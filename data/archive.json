@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T15:06:53.890Z",
+  "updatedAt": "2026-12-16T15:21:49.293Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15073,7 +15073,8 @@
           "seconds": 1254,
           "label": "Game 2"
         }
-      ]
+      ],
+      "publishedTimestamp": "2023-05-07T00:29:59.000Z"
     },
     {
       "id": "py04x5erLuI",
@@ -19315,34 +19316,66 @@
       "startSeconds": 0,
       "champion": "Khazix",
       "lane": "mid",
-      "opponent": null,
+      "opponent": "Irelia",
       "patch": "13.9",
-      "kda": null,
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 0
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        6691,
+        3042,
+        3158
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=ARMZBBrcqvM&t=0s",
-        "label": "Game 1",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=ARMZBBrcqvM&t=1254s",
+        "label": "Final scoreboard",
+        "notes": "The in-game clock reads 1:57 as Kha'Zix lanes against Irelia. The final scoreboard shows 11/2/0 and the post-game progression shows a promotion to Gold IV. Serrated Dirk and Caulfield Warhammer are components. No full rune page was visible in the sampled opening frames.",
+        "laneAt": 95,
+        "scoreboardAt": 1254,
+        "rankSource": "footage",
+        "rankAt": 1213,
+        "rankDivision": 4
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "gold"
     },
     {
       "videoId": "ARMZBBrcqvM",
       "startSeconds": 1254,
       "champion": "Khazix",
       "lane": "mid",
-      "opponent": null,
+      "opponent": "Yone",
       "patch": "13.9",
-      "kda": null,
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 5
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        6691,
+        3158,
+        3042
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=ARMZBBrcqvM&t=1254s",
-        "label": "Game 2",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=ARMZBBrcqvM&t=2720s",
+        "label": "Final scoreboard",
+        "notes": "The in-game clock reads 1:52 as Kha'Zix lanes against Yone. The final scoreboard shows 6/2/5 and a win. The potion and Serrated Dirk are excluded. The rank uses the first game's Gold IV promotion.",
+        "laneAt": 1340,
+        "scoreboardAt": 2720,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "gold"
     },
     {
       "videoId": "IJnkf8TGUS4",

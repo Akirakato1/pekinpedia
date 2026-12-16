@@ -1,15 +1,26 @@
 # Reviewing a game from YouTube
 
-1. Open an upload in [the PekinWoof archive](https://www.youtube.com/@PekinWoof/videos) and identify each Summoner’s Rift game. Keep the existing game-start timestamp when the archive already has a chapter for that game. Review the games separately in multi-game uploads.
-2. Pause when PekinWoof shows the rune page near the start. Record the primary path and four selections, the secondary path and two selections, and all three stat shards. Use the patch and rank visible in the video when available. Record the timestamps in `runesAt` and `rankAt` respectively. Pregame footage can precede `startSeconds`.
-3. Confirm lane and opposing champion from the opening matchup. Follow his position on the minimap, then check which enemy champion he actually lanes against. Add `role` if a lane swap or support assignment makes the intended role different from the observed lane. Use `bot` for the bottom lane and `support` for the support role.
-4. Pause on the final scoreboard and record `scoreboardAt`. When only the game-end HUD is shown, use `finalHudAt` and record only the fields visible there. Include completed items and boots in final inventory order. Use `[]` when the final inventory is visible and has no qualifying items. Use `null` when the inventory is unreadable.
+1. Open the upload using its timestamped link and work through its Summoner’s Rift games in order. Across a cut, look for a fresh game clock, a changed champion or team lineup, or a mode change to identify the next segment. Keep the existing game-start timestamp when the archive already has a chapter for that game.
+2. Pause on the edited rune-page overlay near the opening. Record the primary path and four selections, the secondary path and two selections, and all three stat shards at `runesAt`. Use the patch shown in the video when available. The overlay can appear before `startSeconds`.
+3. Scan around **01:50–02:10 on the in-game clock**. The minimap’s white rectangle shows where the camera is aimed. Confirm that PekinWoof’s champion is on screen in that lane, then identify the enemy visibly laning against him. If he pans to another player or follows a roam, check another frame where his own champion is back in lane. In bot lane, check his starter item for a support quest item to distinguish support from carry. Use `lane: "bot"` for either, with `role: "support"` when the footage confirms that role. On a lane swap, keep the role and observed lane separately. Leave an ambiguous lane, role, or opponent unresolved.
+4. Locate Victory or Defeat and pause just before it on the last readable game HUD. Record the visible KDA and final inventory at `finalHudAt`, and use the result screen to confirm the outcome. Use `scoreboardAt` if a final scoreboard is shown. Include completed items and boots in final inventory order. Use `[]` when the final inventory is visible and has no qualifying items. Use `null` when an edit hides the ending or the inventory is unreadable.
+5. Check the postgame ranked lobby before the cut into the next game. Record the tier shown for PekinWoof with `rankAt` and include the division when visible. A new lineup or reset game clock signals that the previous game’s evidence window has ended.
 
-Use the local champion, rune, and item identifiers in `data/game-assets.json`. Times are whole seconds from the start of the YouTube upload. Footage is sufficient to review historical games. Optional match records can provide independent confirmation.
+Use the local champion, rune, and item identifiers in `data/game-assets.json`. Every stored timestamp is whole seconds from the start of the YouTube upload. For example, if the matchup at **02:00 in game** appears at **32:14 on YouTube**, enter `laneAt: 1934`. Footage is sufficient to review historical games. Optional match records can provide independent confirmation.
+
+Open each game directly from its timestamped YouTube link. Keep one review record per game and check that each evidence timestamp belongs to that game before saving.
 
 Give an observed rank with its evidence timestamp. Add `rankDivision` under `evidence` as `1` through `4` when the screen shows a division. When the footage does not show a rank, omit `rank`. For gameplay reviews, the command uses the most recent observed rank earlier in the upload, or the first observed rank later in the upload. If the upload has no observed rank, the game gets Master with `assumed-master` provenance. Chapter-only entries remain eligible for review.
 
 On a later game, set `runePageAbsent` to `true` only after checking that its rune page is absent. The command copies the first Summoner’s Rift game’s rune page when that page is verified directly from footage and the later game has no verified rune data. Record every game start before relying on this fallback. Use omission when the footage has yet to be checked or the rune page is visible but unreadable.
+
+## Capture a batch from local footage
+
+With FFmpeg on `PATH`, use the [frame extraction helper](../scripts/extract-review-frames.mjs) on an authorized local video. Supply the timestamps on that file’s timeline to capture the four checkpoints in one command.
+
+```sh
+node scripts/extract-review-frames.mjs video.mp4 review-frames runes=00:00:12 lane=00:02:41 final-hud=00:27:08 postgame=00:27:45
+```
 
 ## Add or update the archive
 
