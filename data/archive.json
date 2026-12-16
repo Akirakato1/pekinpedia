@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T18:06:43.263Z",
+  "updatedAt": "2026-12-16T18:22:47.931Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -3563,7 +3563,7 @@
       "title": "This is why Viktor is OP and always picked by Pros and High Elo",
       "publishedAt": "2026-08-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Viktor"
       ],
@@ -3578,6 +3578,9 @@
           "seconds": 1628,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -4299,7 +4302,7 @@
       "title": "ULT SPAM ASHE MID can even work in HIGH ELO",
       "publishedAt": "2026-07-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ashe"
       ],
@@ -4314,6 +4317,9 @@
           "seconds": 1643,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -4553,7 +4559,7 @@
       "title": "JINX is the BEST AD HYPERCARRY. Just ONE KILL SNOWBALLS INTO ENTIRE TEAMS SO FAST.",
       "publishedAt": "2026-06-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Jinx"
       ],
@@ -4568,6 +4574,9 @@
           "seconds": 1636,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6064,12 +6073,15 @@
       "title": "When AP KAISA MID gets 1000 AP. 75% Missing HP on Passive Trigger.",
       "publishedAt": "2026-05-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kaisa"
       ],
       "publishedTimestamp": "2026-05-02T01:33:38.000Z",
-      "durationSeconds": 4015
+      "durationSeconds": 4015,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "Ua-xAl_NjCE",
@@ -6380,7 +6392,7 @@
       "title": "Fizz doesn't care about your tower. Fizz kills you under it.",
       "publishedAt": "2026-04-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fizz"
       ],
@@ -6395,6 +6407,9 @@
           "seconds": 1641,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7037,7 +7052,7 @@
       "title": "SYLAS makes AHRI's life MISERABLE. This is why.",
       "publishedAt": "2026-03-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ahri",
         "Sylas"
@@ -7053,6 +7068,9 @@
           "seconds": 1639,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7372,12 +7390,15 @@
       "title": "This is why XERATH is a MONSTER once he gets to 3 items",
       "publishedAt": "2026-03-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Xerath"
       ],
       "publishedTimestamp": "2026-03-08T01:57:10.000Z",
-      "durationSeconds": 3467
+      "durationSeconds": 3467,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "0GHuwawAZXM",
@@ -7633,12 +7654,15 @@
       "title": "STOP building GALIO Tank, AP for ONE SHOTS is the WAY",
       "publishedAt": "2026-02-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Galio"
       ],
       "publishedTimestamp": "2026-02-25T03:46:54.000Z",
-      "durationSeconds": 3199
+      "durationSeconds": 3199,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "Q6T9capNghI",
@@ -8113,7 +8137,7 @@
       "title": "VEIGAR with the ACTUALIZER BUFFS feels SO STRONG",
       "publishedAt": "2026-02-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -8128,6 +8152,9 @@
           "seconds": 1619,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -26928,6 +26955,474 @@
             "source": "https://www.youtube.com/watch?v=Sfa0r8kEVhE&t=5s"
           }
         }
+      }
+    },
+    {
+      "videoId": "KwRTiI2k2E0",
+      "startSeconds": 0,
+      "champion": "Kaisa",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "16.9.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 3,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3157,
+        6655,
+        3135,
+        3171,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=KwRTiI2k2E0&t=2381s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 2381,
+        "notes": "Kai’Sa lanes against Twisted Fate in mid. The postgame card shows Master. The sole Rift game runs continuously to the 39:50 result. The mid-to-late follow-up shows Arena from round one onward.",
+        "rankSource": "footage",
+        "rankAt": 2366,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "be3mZS2zYMc",
+      "startSeconds": 0,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Anivia",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 6,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3089,
+        4645,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=be3mZS2zYMc&t=1669s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1669,
+        "notes": "Xerath lanes against Anivia in mid. The full guide overlay appears after the opening trade. Pekin Woof’s postgame card shows Master. After this continuous Rift game the footage switches to Arena.",
+        "rankSource": "footage",
+        "rankAt": 1667,
+        "runeSource": "footage",
+        "runesAt": 10
+      }
+    },
+    {
+      "videoId": "XQcPqk48e0Q",
+      "startSeconds": 0,
+      "champion": "Galio",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Twitch",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        4645,
+        4646,
+        3100,
+        3175,
+        3041
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XQcPqk48e0Q&t=1679s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1679,
+        "notes": "Galio lanes against Twitch in mid. Master appears on the personal Progression card. The sole Rift game continues to the 28:10 victory, followed by Arena.",
+        "rankSource": "footage",
+        "rankAt": 1674,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 10,
+            "reason": "No full rune-page overlay is visible across the opening. The postgame scoreboard shows Electrocute with Sorcery but does not show every selection.",
+            "source": "https://www.youtube.com/watch?v=XQcPqk48e0Q&t=10s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "X2OrXC69WIQ",
+      "startSeconds": 0,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Irelia",
+      "patch": "16.3.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        2522,
+        6657,
+        3175,
+        3135
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=X2OrXC69WIQ&t=1588s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "finalHudAt": 1588,
+        "notes": "Veigar lanes against Irelia in mid. The final HUD shows 10/1/5 shortly before the Nexus animation, with the stacked Rod of Ages and active Actualizer. His Progression card shows Diamond III. Arena follows the sole Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1615,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "AYXcL_0rTrg",
+      "startSeconds": 0,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "16.15.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 2,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8992,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8401,
+          8473
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3100,
+        3157,
+        3089,
+        2503,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=AYXcL_0rTrg&t=1628s",
+        "gameplayAt": 0,
+        "laneAt": 70,
+        "scoreboardAt": 1628,
+        "notes": "Viktor lanes against Syndra in mid. The full Deathfire Touch page is visible in the opening. Viktor’s short Progression view shows Master before advanced details. Arena follows the only Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1619,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "k_TwNK4MNYY",
+      "startSeconds": 0,
+      "champion": "Jinx",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Hwei",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 6,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8008,
+          8009,
+          9103,
+          8014
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2523,
+        3046,
+        3031,
+        3033
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=k_TwNK4MNYY&t=1636s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 1636,
+        "notes": "Jinx plays bot carry against Hwei with Anivia support. The victory scoreboard shows four completed items, Doran’s Bow and Quicksilver Sash. The Null-Magic Mantle to Sash purchase is visible in the late-game inventory. The personal Progression card shows Master.",
+        "rankSource": "footage",
+        "rankAt": 1626,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "lsc7ymFw46Q",
+      "startSeconds": 0,
+      "champion": "Sylas",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "16.6.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 4
+      },
+      "runes": null,
+      "items": [
+        3152,
+        4633,
+        3173
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=lsc7ymFw46Q&t=1639s",
+        "gameplayAt": 0,
+        "laneAt": 100,
+        "scoreboardAt": 1639,
+        "notes": "Sylas lanes against Ahri in mid. The Progression card briefly shows Diamond I. The gray inventory icon is Shattered Armguard. Arena follows the only Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1630,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 10,
+            "reason": "The opening has no full rune overlay. The final scoreboard shows the keystone and secondary path, but the advanced segment stays on stats and graphs.",
+            "source": "https://www.youtube.com/watch?v=lsc7ymFw46Q&t=10s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "lrLe1JcY6S0",
+      "startSeconds": 0,
+      "champion": "Fizz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Jhin",
+      "patch": "16.8.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          9111,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3175,
+        3089,
+        3100
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=lrLe1JcY6S0&t=1616s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "finalHudAt": 1616,
+        "notes": "Fizz lanes against Jhin in mid. The last visible HUD shows 9/3/5, while earlier HUD frames reveal Lich Bane outside its brief cooldown. The personal Progression card shows Master just before Arena.",
+        "rankSource": "footage",
+        "rankAt": 1641,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "ft_tFmF2GDE",
+      "startSeconds": 0,
+      "champion": "Ashe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Diana",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 5,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        3042,
+        6696,
+        3171
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ft_tFmF2GDE&t=1643s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 1643,
+        "notes": "Ashe lanes against Diana in mid. The final slots include Muramana, Axiom Arc, Crimson Lucidity, Kindlegem, Phage, and Pickaxe. The personal Progression card shows Diamond II. Arena follows the sole Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1621,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 5
       }
     }
   ]
