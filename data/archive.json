@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T19:55:36.005Z",
+  "updatedAt": "2026-12-16T20:13:20.717Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -692,7 +692,7 @@
       "title": "HWEI is SO CRAZY for CARRYING just after 1 ITEM. Nonstop POKE and OP TEAMFIGHTING",
       "publishedAt": "2026-11-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -711,7 +711,11 @@
         }
       ],
       "publishedTimestamp": "2026-11-22T03:12:19.000Z",
-      "durationSeconds": 4024
+      "durationSeconds": 4024,
+      "reviewedGameStarts": [
+        0,
+        912
+      ]
     },
     {
       "id": "zH0fYUV2Fbo",
@@ -837,7 +841,7 @@
       "title": "How I NEVER MISS HOOK against HIGH ELO OPPONENTS. This is how I Godhand Blitzcrank.",
       "publishedAt": "2026-11-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Blitzcrank"
       ],
@@ -856,6 +860,10 @@
           "seconds": 3111,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        962
       ]
     },
     {
@@ -1026,7 +1034,7 @@
       "title": "How I land crazy Hooks in High Elo to the point my teammates call me Godhand",
       "publishedAt": "2026-11-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2026-11-10T02:14:51.000Z",
       "durationSeconds": 4339,
       "chapters": [
@@ -1042,6 +1050,13 @@
           "seconds": 2508,
           "label": "Arena"
         }
+      ],
+      "champions": [
+        "Blitzcrank"
+      ],
+      "reviewedGameStarts": [
+        0,
+        948
       ]
     },
     {
@@ -1103,7 +1118,7 @@
       "title": "The easiest AD Mid to play AND get FED ON. Just JUMP IN and they lose. Like actually.",
       "publishedAt": "2026-11-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2026-11-07T02:18:48.000Z",
       "durationSeconds": 4315,
       "chapters": [
@@ -1119,6 +1134,13 @@
           "seconds": 2396,
           "label": "Arena"
         }
+      ],
+      "champions": [
+        "Tristana"
+      ],
+      "reviewedGameStarts": [
+        0,
+        931
       ]
     },
     {
@@ -2173,9 +2195,10 @@
       "title": "How I play Pyke to carry High Elo even when I don't main support",
       "publishedAt": "2026-09-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Pyke"
+        "Pyke",
+        "Blitzcrank"
       ],
       "publishedTimestamp": "2026-09-28T02:55:53.000Z",
       "durationSeconds": 4691,
@@ -2192,6 +2215,10 @@
           "seconds": 2980,
           "label": "Arena Pyke"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1193
       ]
     },
     {
@@ -2554,7 +2581,7 @@
       "title": "How I LUX MID and SOLO KILL even against META like VIKTOR or AHRI",
       "publishedAt": "2026-09-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ahri",
         "Lux",
@@ -2575,6 +2602,10 @@
           "seconds": 3166,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1141
       ]
     },
     {
@@ -2710,7 +2741,7 @@
       "title": "Behind 7500 Gold, 1 Kill to 12. Doesn't matter. I'm Brand Mid.",
       "publishedAt": "2026-09-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Brand"
       ],
@@ -2729,6 +2760,9 @@
           "seconds": 2504,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        37
       ]
     },
     {
@@ -3912,7 +3946,7 @@
       "title": "I got 1 Kill every Minute for the ENTIRE GAME. 19 Kills in 19 Mintues. That's Quinn Mid.",
       "publishedAt": "2026-07-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Quinn"
       ],
@@ -3931,6 +3965,10 @@
           "seconds": 2854,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1183
       ]
     },
     {
@@ -4081,7 +4119,7 @@
       "title": "Showing Rank 3 2700 LP Davemon the the  POWER of CRIT TWISTED FATE",
       "publishedAt": "2026-07-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "TwistedFate"
       ],
@@ -4100,6 +4138,9 @@
           "seconds": 1983,
           "label": "Arena (Crit Q Spam Shaco)"
         }
+      ],
+      "reviewedGameStarts": [
+        43
       ]
     },
     {
@@ -4133,7 +4174,7 @@
       "title": "OLD GANGPLANK is a INSANE HYPERSCALING CRIT MONSTER. You nearly ONE TAP with just 1 Q",
       "publishedAt": "2026-07-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Gangplank"
       ],
@@ -4152,6 +4193,10 @@
           "seconds": 1035,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        30,
+        1036
       ]
     },
     {
@@ -4159,7 +4204,7 @@
       "title": "OLD KATARINA is BACK with her ULT that basically ONE TAPS ANYONE. League Classic Katarina",
       "publishedAt": "2026-07-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Katarina"
       ],
@@ -4178,6 +4223,11 @@
           "seconds": 2919,
           "label": "Game 3 (Goes over basics not realizing what version of kat was out)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2043,
+        2920
       ]
     },
     {
@@ -4215,9 +4265,11 @@
       "title": "You've never seen SORAKA MID like this. League Classic Soraka Mid",
       "publishedAt": "2026-07-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Soraka"
+        "Soraka",
+        "Karthus",
+        "Tristana"
       ],
       "publishedTimestamp": "2026-07-15T02:18:51.000Z",
       "durationSeconds": 5853,
@@ -4238,6 +4290,11 @@
           "seconds": 3624,
           "label": "AP Tristana Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        26,
+        1758,
+        3650
       ]
     },
     {
@@ -4667,7 +4724,7 @@
       "title": "This is why FIDDLE MID is SO STRONG even if OFF META",
       "publishedAt": "2026-06-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fiddlesticks"
       ],
@@ -4686,6 +4743,10 @@
           "seconds": 3154,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        931
       ]
     },
     {
@@ -4809,7 +4870,7 @@
       "title": "This is how I have a 72% WINRATE on LUX MID which helped me to SECURE CHALLENGER",
       "publishedAt": "2026-06-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -4828,6 +4889,10 @@
           "seconds": 2656,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1194
       ]
     },
     {
@@ -5082,7 +5147,7 @@
       "title": "Teaching this High Elo Smurf to never disrespect my Warwick Top ever again",
       "publishedAt": "2026-06-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Warwick"
       ],
@@ -5101,6 +5166,9 @@
           "seconds": 1305,
           "label": "Arena (Don't play Warwick ever)"
         }
+      ],
+      "reviewedGameStarts": [
+        38
       ]
     },
     {
@@ -5133,7 +5201,7 @@
       "title": "My FIRST GAME of LOCKE I got a PENTAKILL. The NEW AP ASSASSIN is SO FUN.",
       "publishedAt": "2026-06-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Locke"
       ],
@@ -5152,6 +5220,10 @@
           "seconds": 1519,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        41,
+        1520
       ]
     },
     {
@@ -5159,7 +5231,7 @@
       "title": "AP KOGMAW MID can 1v9 with NONSTOP OFF SCREEN BARRAGES of HUGE DAMAGE",
       "publishedAt": "2026-06-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "KogMaw"
       ],
@@ -5178,6 +5250,9 @@
           "seconds": 2204,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        32
       ]
     },
     {
@@ -7359,7 +7434,7 @@
       "title": "SYNDRA is CRAZY STRONG for CLIMBING. This is why.",
       "publishedAt": "2026-03-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Syndra"
       ],
@@ -7374,6 +7449,9 @@
           "seconds": 2251,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7971,7 +8049,7 @@
       "title": "THE MOST INSANE HWEI GAME I'VE EVER PLAYED",
       "publishedAt": "2026-02-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -7990,6 +8068,10 @@
           "seconds": 3495,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1124
       ]
     },
     {
@@ -8163,7 +8245,7 @@
       "title": "JHIN but I have 76% MOVESPEED INCREASE EVERY AUTO",
       "publishedAt": "2026-02-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Jhin"
       ],
@@ -8182,6 +8264,9 @@
           "seconds": 1320,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        29
       ]
     },
     {
@@ -8536,7 +8621,7 @@
       "title": "FIDDLE MID is HIGHEST WINRATE MID AGAIN.",
       "publishedAt": "2026-02-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fiddlesticks"
       ],
@@ -8555,6 +8640,10 @@
           "seconds": 2772,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        916
       ]
     },
     {
@@ -8617,7 +8706,7 @@
       "title": "No one plays Seraphine Mid in High Elo. It's time.",
       "publishedAt": "2026-01-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Seraphine"
       ],
@@ -8636,6 +8725,10 @@
           "seconds": 2695,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        901
       ]
     },
     {
@@ -8757,7 +8850,7 @@
       "title": "Over 7000 Gold Behind? Gunblade Zoe can WIN THIS.",
       "publishedAt": "2026-01-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -8776,6 +8869,9 @@
           "seconds": 1980,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        34
       ]
     },
     {
@@ -22961,35 +23057,108 @@
       "videoId": "TESqg_zARAs",
       "startSeconds": 0,
       "champion": "Hwei",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "mid",
+      "opponent": "Syndra",
+      "patch": "16.23.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 0,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        2503
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=TESqg_zARAs&t=0s",
-        "label": "Game 1",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=TESqg_zARAs&t=911s",
+        "label": "Final scoreboard",
+        "notes": "The first game opens on the winter Summoner's Rift map. Syndra lanes mid into Hwei. Own progression shows Master, and the final client footer reads 26.23.",
+        "gameplayAt": 0,
+        "laneAt": 83,
+        "scoreboardAt": 911,
+        "rankSource": "footage",
+        "rankAt": 902,
+        "runeSource": "footage",
+        "runesAt": 5
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "TESqg_zARAs",
-      "startSeconds": 911,
+      "startSeconds": 912,
       "champion": "Hwei",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "mid",
+      "opponent": "Aurora",
+      "patch": "16.23.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        2503,
+        3175,
+        4646
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=TESqg_zARAs&t=911s",
-        "label": "Game 2",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=TESqg_zARAs&t=2477s",
+        "label": "Final scoreboard",
+        "notes": "The first scoreboard is still visible at 15:11, and the next game is clean at 15:12. Aurora is shown in the early mid wave. The scoreboard confirms Arcane Comet and Precision, allowing the opening rune page to be carried forward. Own Master panel is visible near 41:05.8. Arena confirmed at 41:27 and round 10 at 60:22.",
+        "gameplayAt": 912,
+        "laneAt": 991,
+        "scoreboardAt": 2477,
+        "rankSource": "footage",
+        "rankAt": 2466,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "zH0fYUV2Fbo",
@@ -33505,6 +33674,1996 @@
         "rankAt": 2133,
         "runeSource": "footage",
         "runesAt": 22
+      }
+    },
+    {
+      "videoId": "WaZwFQu9Fck",
+      "startSeconds": 30,
+      "champion": "Gangplank",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Rammus",
+      "patch": null,
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 1
+      },
+      "runes": null,
+      "items": null,
+      "result": "win",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=WaZwFQu9Fck&t=1035s",
+        "gameplayAt": 30,
+        "laneAt": 112,
+        "scoreboardAt": 1035,
+        "notes": "The first clean level-one shot after the preview starts at 0:30, with the older Rift map and Classic client. Gangplank lanes top into Rammus. The scoreboard displays victory in Classic 5v5. His completed Classic build is Infinity Edge and Boots of Swiftness. Avarice Blade, Sapphire Crystal, and Crystalline Flask are excluded.",
+        "rankSource": "footage",
+        "rankAt": 1035,
+        "unavailable": {
+          "items": {
+            "checked": true,
+            "at": 1035,
+            "reason": "Infinity Edge and Boots of Swiftness use their League Classic stats and cannot be represented by the modern Summoner’s Rift build catalog.",
+            "source": "https://www.youtube.com/watch?v=WaZwFQu9Fck&t=1035s"
+          },
+          "runes": {
+            "checked": true,
+            "at": 34,
+            "reason": "The Classic opening footage does not show a complete legacy runes and masteries page, and Classic uses a different rune system from the modern client.",
+            "source": "https://www.youtube.com/watch?v=WaZwFQu9Fck&t=34s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "WaZwFQu9Fck",
+      "startSeconds": 1036,
+      "champion": "Gangplank",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Pantheon",
+      "patch": null,
+      "kda": {
+        "kills": 18,
+        "deaths": 9,
+        "assists": 15
+      },
+      "runes": null,
+      "items": null,
+      "result": "win",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=WaZwFQu9Fck&t=3389s",
+        "gameplayAt": 1036,
+        "laneAt": 1106,
+        "scoreboardAt": 3389,
+        "notes": "The chapter second 17:15 still shows the first game's scoreboard. Level-one Classic Rift resumes at 17:16, and Gangplank faces Pantheon top. The 39:46 Classic 5v5 victory contains Infinity Edge, Youmuu’s Ghostblade, Boots of Swiftness with Distortion, Trinity Force, Phantom Dancer, and The Bloodthirster. The same game's Classic Rift victory overview remains onscreen near the end.",
+        "rankSource": "footage",
+        "rankAt": 3389,
+        "unavailable": {
+          "items": {
+            "checked": true,
+            "at": 3389,
+            "reason": "These completed League Classic items use the historical item system and cannot be represented by the modern Summoner’s Rift build catalog.",
+            "source": "https://www.youtube.com/watch?v=WaZwFQu9Fck&t=3389s"
+          },
+          "runes": {
+            "checked": true,
+            "at": 1036,
+            "reason": "The second match’s footage does not show the full legacy runes and masteries page, and Classic uses a different rune system from the modern client.",
+            "source": "https://www.youtube.com/watch?v=WaZwFQu9Fck&t=1036s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "eOCjZ0dArkg",
+      "startSeconds": 29,
+      "champion": "Jhin",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Vayne",
+      "patch": "16.3.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8021,
+          8009,
+          9103,
+          8014
+        ],
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        3032,
+        3097,
+        3046,
+        3009
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=eOCjZ0dArkg&t=1320s",
+        "gameplayAt": 29,
+        "laneAt": 106,
+        "scoreboardAt": 1320,
+        "notes": "The 0:28 frame crossfades from the Arena preview. Jhin is the bot carry beside Blitzcrank, against Vayne and Leona. Boots of Swiftness are in the bot-role quest slot, and Doran’s Blade is excluded. The client records promotion to Diamond I. Arena confirmed at 22:10 and round 10 at 41:05.",
+        "rankSource": "footage",
+        "rankAt": 1320,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 33
+      }
+    },
+    {
+      "videoId": "iZlU6R_kX3U",
+      "startSeconds": 32,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "16.11.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 6,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3175,
+        3089,
+        4628,
+        3118,
+        6655
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=iZlU6R_kX3U&t=2204s",
+        "gameplayAt": 32,
+        "laneAt": 104,
+        "scoreboardAt": 2204,
+        "notes": "At 0:31 the preview is still crossfading. The first clean level-one gameplay is at 0:32. Syndra is identified in mid lane by the early footage and the final scoreboard. Arena confirmed at 36:54 and round 10 at 55:43.",
+        "rankSource": "footage",
+        "rankAt": 2189,
+        "runeSource": "footage",
+        "runesAt": 36
+      }
+    },
+    {
+      "videoId": "xoyB97bokA8",
+      "startSeconds": 41,
+      "champion": "Locke",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 5,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        3115,
+        2503,
+        3175,
+        3041,
+        2510
+      ],
+      "result": "win",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xoyB97bokA8&t=1519s",
+        "gameplayAt": 41,
+        "laneAt": 124,
+        "scoreboardAt": 1519,
+        "notes": "The pentakill preview is still crossfading at 0:40. The first clean gameplay begins at 0:41. This is an unranked PBE custom on Summoner’s Rift, with 26.13 in the client footer.",
+        "rankSource": "footage",
+        "rankAt": 1519,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 50,
+            "reason": "The opening gameplay shows no complete rune overlay. The final board shows Conqueror and Domination, but the remaining selections are not visible.",
+            "source": "https://www.youtube.com/watch?v=xoyB97bokA8&t=50s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "xoyB97bokA8",
+      "startSeconds": 1520,
+      "champion": "Locke",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Leblanc",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 27,
+        "deaths": 11,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        3115,
+        3157,
+        3089,
+        3102,
+        2510,
+        4645
+      ],
+      "result": "loss",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xoyB97bokA8&t=3605s",
+        "gameplayAt": 1520,
+        "laneAt": 1595,
+        "scoreboardAt": 3605,
+        "notes": "The 25:19 chapter frame still shows game one’s results. Game two starts cleanly at 25:20. This is an unranked PBE custom, confirmed in the final client. The upload ends in this game’s postgame board.",
+        "rankSource": "footage",
+        "rankAt": 3605,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1531,
+            "reason": "No complete rune overlay appears in the checked opening. The final board shows Conqueror with Resolve, which differs from the first game’s Domination secondary.",
+            "source": "https://www.youtube.com/watch?v=xoyB97bokA8&t=1531s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "3hLvfMWcMBU",
+      "startSeconds": 43,
+      "champion": "TwistedFate",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gnar",
+      "patch": "16.14.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        3031,
+        3032,
+        3094,
+        6672,
+        3033,
+        3009
+      ],
+      "result": "win",
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3hLvfMWcMBU&t=1983s",
+        "gameplayAt": 43,
+        "laneAt": 120,
+        "scoreboardAt": 1983,
+        "notes": "The 0:42 frame is still a transition from the preview. Twisted Fate actually lanes top against Gnar. His personal Progression shows Grandmaster around 32:29.65. Arena confirmed at 33:13 and 53:55.",
+        "rankSource": "footage",
+        "rankAt": 1950,
+        "runeSource": "footage",
+        "runesAt": 48
+      }
+    },
+    {
+      "videoId": "y1XnHq67WTQ",
+      "startSeconds": 0,
+      "champion": "Syndra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8234
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        4629,
+        3135,
+        3171,
+        2503
+      ],
+      "result": "loss",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=y1XnHq67WTQ&t=2251s",
+        "gameplayAt": 0,
+        "laneAt": 67,
+        "scoreboardAt": 2251,
+        "notes": "Hwei is visible in the early mid wave and named in the Mid position on the honor screen. The 26.05 footer is visible despite the upload date. Arena confirmed at 37:41 and 58:09.",
+        "rankSource": "footage",
+        "rankAt": 2246,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "wMwL0AwdOuo",
+      "startSeconds": 34,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Garen",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 23,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3146,
+        3157,
+        3100,
+        3135,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wMwL0AwdOuo&t=1962s",
+        "gameplayAt": 34,
+        "laneAt": 105,
+        "scoreboardAt": 1962,
+        "notes": "The 0:33 preview is crossfading and gameplay is clear at 0:34. Garen is visibly targeted in mid. The Progression panel cuts to detailed statistics before the player tier appears. The Grandmaster profile shown afterward belongs to Garen. Arena follows, verified at 33:10 and 51:06.",
+        "runeSource": "footage",
+        "runesAt": 34,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "9TZSDkMCkH4",
+      "startSeconds": 37,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.17.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 8,
+        "assists": 23
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8992,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4629,
+        3157,
+        8010,
+        3171,
+        6653,
+        3116
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9TZSDkMCkH4&t=2468s",
+        "gameplayAt": 37,
+        "laneAt": 110,
+        "scoreboardAt": 2468,
+        "notes": "The preview is still crossfading at 0:36 and the first clean game frame is 0:37. Yone is targeted in mid. The Progression panel shows Master. Arena starts after the ranked game, verified at 41:44 and 61:02.",
+        "rankSource": "footage",
+        "rankAt": 2454,
+        "runeSource": "footage",
+        "runesAt": 41
+      }
+    },
+    {
+      "videoId": "_6g2H1LL6Mw",
+      "startSeconds": 38,
+      "champion": "Warwick",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Irelia",
+      "patch": "16.12.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 2,
+        "assists": 3
+      },
+      "runes": null,
+      "items": [
+        3153,
+        3111,
+        6672
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_6g2H1LL6Mw&t=1305s",
+        "gameplayAt": 38,
+        "laneAt": 85,
+        "scoreboardAt": 1305,
+        "notes": "Warwick’s game has a crossfade at 0:37. Irelia is visibly selected and fighting Warwick in top lane. The player’s Progression screen shows Master with Double LP. Arena follows, verified at 21:55 and 42:57.",
+        "rankSource": "footage",
+        "rankAt": 1250,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 38,
+            "reason": "The opening footage was checked at multiple points through 0:55, and the postgame scoreboard displays no complete rune page.",
+            "source": "https://www.youtube.com/watch?v=_6g2H1LL6Mw&t=38s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "qXWTC_IXatA",
+      "startSeconds": 0,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Karthus",
+      "patch": null,
+      "kda": {
+        "kills": 21,
+        "deaths": 7,
+        "assists": 11
+      },
+      "runes": null,
+      "items": null,
+      "result": "loss",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=2042s",
+        "gameplayAt": 0,
+        "laneAt": 82,
+        "scoreboardAt": 2042,
+        "notes": "The footage is Classic 5v5 PvP draft on the original Summoner’s Rift. Classic final build was Hextech Gunblade, Zhonya’s Hourglass, Mejai’s Soulstealer, Abyssal Scepter, Sorcerer’s Shoes, and Void Staff. The first game still appears on the second chapter marker at 34:02.",
+        "rankSource": "footage",
+        "rankAt": 2042,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 4,
+            "reason": "The checked opening does not display a full Classic rune and mastery page. League Classic uses a different rune and mastery system from modern Ranked Summoner’s Rift.",
+            "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=4s"
+          },
+          "items": {
+            "checked": true,
+            "at": 2042,
+            "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
+            "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=2042s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "qXWTC_IXatA",
+      "startSeconds": 2043,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Gragas",
+      "patch": null,
+      "kda": {
+        "kills": 8,
+        "deaths": 4,
+        "assists": 1
+      },
+      "runes": null,
+      "items": null,
+      "result": "win",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=2919s",
+        "gameplayAt": 2043,
+        "laneAt": 2125,
+        "scoreboardAt": 2919,
+        "notes": "The footage is Classic 5v5 PvP draft on the original Summoner’s Rift. Classic final build was Hextech Gunblade and Sorcerer’s Shoes. Cloth Armor and Amplifying Tome were unfinished components. The second game still appears on the third chapter marker at 48:39.",
+        "rankSource": "footage",
+        "rankAt": 2919,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2048,
+            "reason": "The checked opening does not display a full Classic rune and mastery page. League Classic uses a different rune and mastery system from modern Ranked Summoner’s Rift.",
+            "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=2048s"
+          },
+          "items": {
+            "checked": true,
+            "at": 2919,
+            "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
+            "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=2919s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "qXWTC_IXatA",
+      "startSeconds": 2920,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": null,
+      "kda": {
+        "kills": 16,
+        "deaths": 6,
+        "assists": 9
+      },
+      "runes": null,
+      "items": null,
+      "result": "win",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=4615s",
+        "gameplayAt": 2920,
+        "laneAt": 3020,
+        "scoreboardAt": 4615,
+        "notes": "The footage is Classic 5v5 PvP draft on the original Summoner’s Rift. Classic final build was Hextech Gunblade, Liandry’s Torment, Sorcerer’s Shoes, Abyssal Scepter, and Rylai’s Crystal Scepter. Needlessly Large Rod was an unfinished component. The upload ends on this third match’s results.",
+        "rankSource": "footage",
+        "rankAt": 4615,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2925,
+            "reason": "The checked opening does not display a full Classic rune and mastery page. League Classic uses a different rune and mastery system from modern Ranked Summoner’s Rift.",
+            "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=2925s"
+          },
+          "items": {
+            "checked": true,
+            "at": 4615,
+            "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
+            "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=4615s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "axi7RjHYOKE",
+      "startSeconds": 26,
+      "champion": "Soraka",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Nidalee",
+      "patch": null,
+      "kda": {
+        "kills": 7,
+        "deaths": 5,
+        "assists": 14
+      },
+      "runes": null,
+      "items": null,
+      "result": "win",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=1756s",
+        "gameplayAt": 26,
+        "laneAt": 105,
+        "scoreboardAt": 1756,
+        "notes": "The footage is Classic 5v5 PvP draft on the original Summoner’s Rift on PBE. Classic final build was Rylai’s Crystal Scepter, Sorcerer’s Shoes, and Shushei’s Mana Jug. Tear of the Goddess and Philosopher’s Stone were unfinished items. The yellow trinket is also visible. The spoiler continues through 0:25 and the first game starts at 0:26.",
+        "rankSource": "footage",
+        "rankAt": 1756,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 26,
+            "reason": "The checked opening does not display a full Classic rune and mastery page. League Classic uses a different rune and mastery system from modern Ranked Summoner’s Rift.",
+            "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=26s"
+          },
+          "items": {
+            "checked": true,
+            "at": 1756,
+            "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
+            "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=1756s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "axi7RjHYOKE",
+      "startSeconds": 1758,
+      "champion": "Karthus",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ezreal",
+      "patch": null,
+      "kda": {
+        "kills": 19,
+        "deaths": 9,
+        "assists": 7
+      },
+      "runes": null,
+      "items": null,
+      "result": "win",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=3649s",
+        "gameplayAt": 1758,
+        "laneAt": 1838,
+        "scoreboardAt": 3649,
+        "notes": "The footage is Classic 5v5 PvP draft on the original Summoner’s Rift on PBE. The result screen shows a Salt III Summoner’s Journey promotion. Classic final build was Void Staff, Seraph’s Embrace, Liandry’s Torment, Morellonomicon, Sorcerer’s Shoes, and Rabadon’s Deathcap. The prior postgame remains onscreen through 29:17.",
+        "rankSource": "footage",
+        "rankAt": 3649,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1764,
+            "reason": "The checked opening does not display a full Classic rune and mastery page. League Classic uses a different rune and mastery system from modern Ranked Summoner’s Rift.",
+            "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=1764s"
+          },
+          "items": {
+            "checked": true,
+            "at": 3649,
+            "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
+            "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=3649s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "axi7RjHYOKE",
+      "startSeconds": 3650,
+      "champion": "Tristana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Corki",
+      "patch": null,
+      "kda": {
+        "kills": 15,
+        "deaths": 10,
+        "assists": 5
+      },
+      "runes": null,
+      "items": null,
+      "result": "loss",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=5839s",
+        "gameplayAt": 3650,
+        "laneAt": 3727,
+        "scoreboardAt": 5839,
+        "notes": "The footage is Classic 5v5 PvP draft on the original Summoner’s Rift on PBE. Classic final build was Deathfire Grasp, Sorcerer’s Shoes, Rabadon’s Deathcap, Mejai’s Soulstealer, Void Staff, and Lich Bane. The previous scoreboard is still visible at 1:00:49. The upload ends on the third match’s defeat screen.",
+        "rankSource": "footage",
+        "rankAt": 5839,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3655,
+            "reason": "The checked opening does not display a full Classic rune and mastery page. League Classic uses a different rune and mastery system from modern Ranked Summoner’s Rift.",
+            "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=3655s"
+          },
+          "items": {
+            "checked": true,
+            "at": 5839,
+            "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
+            "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=5839s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "6fbgKgny8Kk",
+      "startSeconds": 0,
+      "champion": "Seraphine",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 0,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3175,
+        3041,
+        2503
+      ],
+      "result": "win",
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6fbgKgny8Kk&t=900s",
+        "gameplayAt": 0,
+        "laneAt": 83,
+        "scoreboardAt": 900,
+        "notes": "First ranked Rift game starts immediately. Ryze is the mid opponent. The personal progression panel remains blank before the cut to advanced stats. The full rune overlay appears near the opening.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 901
+      }
+    },
+    {
+      "videoId": "6fbgKgny8Kk",
+      "startSeconds": 901,
+      "champion": "Seraphine",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3040,
+        2503,
+        3171,
+        3135
+      ],
+      "result": "win",
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6fbgKgny8Kk&t=2695s",
+        "gameplayAt": 901,
+        "laneAt": 979,
+        "scoreboardAt": 2695,
+        "notes": "The 15:00 chapter marker is still the first scoreboard. The second game's first clean frame is 15:01. The late board confirms Qiyana, Aery and Precision. With no new full overlay, the first game's rune page is carried forward. Arena confirmed at 45:05 and round 7 at 58:37.",
+        "rankSource": "footage",
+        "rankAt": 2653,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "0Z3jmmVlIVY",
+      "startSeconds": 0,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 0,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        3116
+      ],
+      "result": "win",
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0Z3jmmVlIVY&t=915s",
+        "gameplayAt": 0,
+        "laneAt": 82,
+        "scoreboardAt": 915,
+        "notes": "The opening and lane footage show Fiddlesticks mid. The client identifies Ryze opposite and records the Emerald I placement promotion. Rylai's Crystal Scepter is the completed non-boot item.",
+        "rankSource": "footage",
+        "rankAt": 915,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "0Z3jmmVlIVY",
+      "startSeconds": 916,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 5,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3175,
+        6653,
+        3116
+      ],
+      "result": "win",
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0Z3jmmVlIVY&t=2772s",
+        "gameplayAt": 916,
+        "laneAt": 998,
+        "scoreboardAt": 2772,
+        "notes": "The 15:15 chapter marker still has the first-game scoreboard, with the next clean game at 15:16. The mid lane and honors card identify Ryze again. Arcane Comet and Domination still match, and the second opening has no full card. Arena confirmed at 46:22 and round 9 at 62:54.",
+        "rankSource": "footage",
+        "rankAt": 2763,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "Q1lYmmnp5a0",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Chogath",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        6653,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Q1lYmmnp5a0&t=1123s",
+        "gameplayAt": 0,
+        "laneAt": 65,
+        "scoreboardAt": 1123,
+        "notes": "The personal Progression card shows Master around 18:36.65. The 18:43 chapter marker still shows the first game’s final board.",
+        "rankSource": "footage",
+        "rankAt": 1117,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "Q1lYmmnp5a0",
+      "startSeconds": 1124,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Xerath",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 4,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3157,
+        6653,
+        3135,
+        3175,
+        4628
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Q1lYmmnp5a0&t=3495s",
+        "gameplayAt": 1124,
+        "laneAt": 1205,
+        "scoreboardAt": 3495,
+        "notes": "Second game starts at 18:44. The last board shows the same Comet and Precision paths, with no new full rune card. The second game is on a different account, whose personal Progression card shows Diamond II around 57:59.52. Arena confirmed at 58:25 and 1:14:28.",
+        "rankSource": "footage",
+        "rankAt": 3480,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "wsHZrcx8w6I",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "16.18.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4646,
+        3175,
+        3118
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wsHZrcx8w6I&t=1140s",
+        "gameplayAt": 0,
+        "laneAt": 81,
+        "scoreboardAt": 1140,
+        "notes": "Personal Progression shows Master around 18:14.65 before the video opens Viktor’s profile. Game two’s marker at 19:00 is still the first final scoreboard.",
+        "rankSource": "footage",
+        "rankAt": 1095,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "wsHZrcx8w6I",
+      "startSeconds": 1141,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "16.18.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 8,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3118,
+        4646,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wsHZrcx8w6I&t=3166s",
+        "gameplayAt": 1141,
+        "laneAt": 1215,
+        "scoreboardAt": 3166,
+        "notes": "The second game begins cleanly at 19:01. No new rune card appears, and the final board shows the same Comet and Domination paths. The personal rank card shows Master around 52:36.70. Arena confirmed at 52:56 and 1:10:03.",
+        "rankSource": "footage",
+        "rankAt": 3157,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "IfStT-yoro0",
+      "startSeconds": 0,
+      "champion": "Tristana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8304,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3032,
+        3168
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=IfStT-yoro0&t=930s",
+        "gameplayAt": 0,
+        "laneAt": 65,
+        "scoreboardAt": 930,
+        "notes": "Orianna is selected while laning against Tristana, and is named on the honor panel at 14:46. The Progression panel shows Master. The first game’s scoreboard is still visible at 15:30.",
+        "rankSource": "footage",
+        "rankAt": 895,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "IfStT-yoro0",
+      "startSeconds": 931,
+      "champion": "Tristana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8304,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3031,
+        3172,
+        6676,
+        3036
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=IfStT-yoro0&t=2396s",
+        "gameplayAt": 931,
+        "laneAt": 1008,
+        "scoreboardAt": 2396,
+        "notes": "Game 2 begins at 15:31. Aurora is selected and trading with Tristana in mid. The opening lacks a full rune overlay and the final scoreboard shows the same Lethal Tempo and Inspiration paths. Progression shows Master. Arena follows, verified at 40:06 and 64:44.",
+        "rankSource": "footage",
+        "rankAt": 2386,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "5rmfdMqUmhc",
+      "startSeconds": 0,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5rmfdMqUmhc&t=930s",
+        "gameplayAt": 0,
+        "laneAt": 60,
+        "scoreboardAt": 930,
+        "notes": "Fiddlesticks trades with Akshan in mid. Both champions are identified on the final scoreboard. The player’s Progression panel shows Master. The first scoreboard is still visible at 15:30.",
+        "rankSource": "footage",
+        "rankAt": 905,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "5rmfdMqUmhc",
+      "startSeconds": 931,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Heimerdinger",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 7,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        8010,
+        6653,
+        3116,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5rmfdMqUmhc&t=3154s",
+        "gameplayAt": 931,
+        "laneAt": 1009,
+        "scoreboardAt": 3154,
+        "notes": "Game 2 starts at 15:31. Heimerdinger is selected while placing turrets in mid. The opening has no separate rune overlay, and Comet with Domination is consistent across both scoreboards. The player’s rank briefly renders at 52:15.3 as Master. Arena follows, checked at 52:44 and 68:10.",
+        "rankSource": "footage",
+        "rankAt": 3135,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "ECxYCXN95H8",
+      "startSeconds": 0,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Rakan",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 0,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8400,
+        "primary": [
+          8351,
+          8306,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8473,
+          8242
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3869,
+        3009
+      ],
+      "result": "win",
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ECxYCXN95H8&t=947s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 947,
+        "notes": "Blitzcrank supports Draven against Rakan and Xayah. The early bot fight includes Rakan’s death in the kill log. The displayed rank is Grandmaster. The first scoreboard is still visible at 15:47.",
+        "rankSource": "footage",
+        "rankAt": 924,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "ECxYCXN95H8",
+      "startSeconds": 948,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Taric",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8400,
+        "primary": [
+          8351,
+          8306,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8473,
+          8242
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3190,
+        3009,
+        3869,
+        3109
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ECxYCXN95H8&t=2508s",
+        "gameplayAt": 948,
+        "laneAt": 1033,
+        "scoreboardAt": 2508,
+        "notes": "Game 2 starts at 15:48. Blitzcrank supports Kai’Sa against Taric and Tristana. The opening has no complete rune overlay and its displayed Glacial Augment and Resolve combination matches the first game. The player’s Progression screen shows Master with Double LP on a different account. Arena follows, verified at 41:58 and 65:05.",
+        "rankSource": "footage",
+        "rankAt": 2480,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "0kvyxLoBq2E",
+      "startSeconds": 0,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "16.14.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6698,
+        6676,
+        3170,
+        3814
+      ],
+      "result": "win",
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0kvyxLoBq2E&t=1182s",
+        "gameplayAt": 0,
+        "laneAt": 79,
+        "scoreboardAt": 1182,
+        "notes": "The creator labels this opening chapter Game 2. It is the first Rift match in the upload and the game with 19 kills.",
+        "rankSource": "footage",
+        "rankAt": 1144,
+        "runeSource": "footage",
+        "runesAt": 8
+      }
+    },
+    {
+      "videoId": "0kvyxLoBq2E",
+      "startSeconds": 1183,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.14.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6698,
+        6676,
+        3170,
+        3031
+      ],
+      "result": "win",
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0kvyxLoBq2E&t=2854s",
+        "gameplayAt": 1183,
+        "laneAt": 1262,
+        "scoreboardAt": 2854,
+        "notes": "The later chapter is titled Game 1. Its opening lacks a full rune page, and the scoreboard matches the first upload game’s Electrocute and Sorcery paths. Arena is visible in round 1 at 47:44 and round 10 at 1:05:54.",
+        "rankSource": "footage",
+        "rankAt": 2842,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "g7F7AMxJ2wY",
+      "startSeconds": 0,
+      "champion": "Pyke",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Nami",
+      "patch": "16.19.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8400,
+        "primary": [
+          9923,
+          8126,
+          8137,
+          8106
+        ],
+        "secondary": [
+          8473,
+          8242
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3179,
+        3142,
+        3869,
+        3171
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=g7F7AMxJ2wY&t=1192s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 1192,
+        "notes": "Pyke starts with a support quest item and plays the bot lane versus Lucian and Nami. Nami is the opposing support. The next game starts at 19:53.",
+        "rankSource": "footage",
+        "rankAt": 1180,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "g7F7AMxJ2wY",
+      "startSeconds": 1193,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Leona",
+      "patch": "16.18.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": null,
+      "items": [
+        3190,
+        3009,
+        3869,
+        3110
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=g7F7AMxJ2wY&t=2980s",
+        "gameplayAt": 1193,
+        "laneAt": 1272,
+        "scoreboardAt": 2980,
+        "notes": "Blitzcrank and Zeri face Xayah and support Leona in bot lane. The Aegis of Valor animation obscures the personal tier as the client advances to match details. Arena is visible in round 1 at 49:50 and round 11 at 1:10:22.",
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1198,
+            "reason": "The checked opening has no full rune page. The final scoreboard shows Guardian as the keystone, which differs from Pyke’s Hail of Blades in the first game.",
+            "source": "https://www.youtube.com/watch?v=g7F7AMxJ2wY&t=1198s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "sFRlxSiRTis",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "16.12.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3175,
+        3118,
+        4646
+      ],
+      "result": "win",
+      "rank": "challenger",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sFRlxSiRTis&t=1187s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 1187,
+        "notes": "The first match is visible through the progression screen at the second chapter marker. The next Rift game starts at 19:54.",
+        "rankSource": "footage",
+        "rankAt": 1193,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "sFRlxSiRTis",
+      "startSeconds": 1194,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zilean",
+      "patch": "16.12.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        4646,
+        3175,
+        3118
+      ],
+      "result": "win",
+      "rank": "challenger",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sFRlxSiRTis&t=2653s",
+        "gameplayAt": 1194,
+        "laneAt": 1274,
+        "scoreboardAt": 2653,
+        "notes": "The second opening has no full rune page. Its final scoreboard shows the same Arcane Comet and Domination paths. Arena is already visible at 44:16 and continues into round 10 at 1:02:23.",
+        "rankSource": "footage",
+        "rankAt": 2613,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "6X9DE631Nvs",
+      "startSeconds": 0,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Soraka",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8400,
+        "primary": [
+          8351,
+          8306,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8473,
+          8242
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3009,
+        3869
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6X9DE631Nvs&t=961s",
+        "gameplayAt": 0,
+        "laneAt": 72,
+        "scoreboardAt": 961,
+        "notes": "Blitzcrank supports Ezreal against Soraka and Zyra. The personal Progression card reads Master. The second chapter marker at 16:01 still shows the first final scoreboard.",
+        "rankSource": "footage",
+        "rankAt": 912,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "6X9DE631Nvs",
+      "startSeconds": 962,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Pantheon",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 7,
+        "assists": 22
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8400,
+        "primary": [
+          8351,
+          8306,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8473,
+          8242
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3190,
+        3869,
+        3109,
+        3009,
+        3742
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6X9DE631Nvs&t=3111s",
+        "gameplayAt": 962,
+        "laneAt": 1030,
+        "scoreboardAt": 3111,
+        "notes": "Blitzcrank supports Varus against Pantheon and Miss Fortune. The final board matches the first game’s Glacial Augment and Resolve paths. The personal Progression card reads Master around 51:35.40 on the second account. Arena confirmed at 52:01 and 1:08:44.",
+        "rankSource": "footage",
+        "rankAt": 3095,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
