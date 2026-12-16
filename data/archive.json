@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T19:42:49.799Z",
+  "updatedAt": "2026-12-16T19:55:36.005Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -3361,7 +3361,7 @@
       "title": "No one expects FULL CRIT BRIAR MID in High Elo. INSTANT KILL ANYONE YOU HIT.",
       "publishedAt": "2026-08-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Briar"
       ],
@@ -3380,6 +3380,9 @@
           "seconds": 2040,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        15
       ]
     },
     {
@@ -3412,7 +3415,7 @@
       "title": "KENNEN MID had his ULT BUFFED?! Now getting Pentakills on him are SO easy.",
       "publishedAt": "2026-08-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kennen"
       ],
@@ -3431,6 +3434,9 @@
           "seconds": 1788,
           "label": "Arena (Bravery Only so it isn't Kennen)"
         }
+      ],
+      "reviewedGameStarts": [
+        15
       ]
     },
     {
@@ -4179,7 +4185,7 @@
       "title": "AP SION MID is BACK with the EASIEST ONE-SHOTS in the GAME. League Classic Sion Mid",
       "publishedAt": "2026-07-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Sion"
       ],
@@ -4198,6 +4204,10 @@
           "seconds": 2200,
           "label": "Game 2 (Stream game so has music)"
         }
+      ],
+      "reviewedGameStarts": [
+        20,
+        2201
       ]
     },
     {
@@ -4337,7 +4347,7 @@
       "title": "44 STACKS of DARK HARVEST and 28 KILLS. The most INSANE XERATH GAME I'VE PLAYED IN YEARS.",
       "publishedAt": "2026-07-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Xerath"
       ],
@@ -4356,6 +4366,9 @@
           "seconds": 2388,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        21
       ]
     },
     {
@@ -5014,9 +5027,10 @@
       "title": "This Sona was NOT prepared for ONE BLUE CARD to ONE SHOT HER",
       "publishedAt": "2026-06-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Sona"
+        "Sona",
+        "TwistedFate"
       ],
       "publishedTimestamp": "2026-06-15T03:17:50.000Z",
       "durationSeconds": 3793,
@@ -5033,6 +5047,9 @@
           "seconds": 2286,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        15
       ]
     },
     {
@@ -5306,7 +5323,7 @@
       "title": "Not even this Challenger Yasuo expected my GODHAND HOOK ANGLES. My Blitzcrank is too clean",
       "publishedAt": "2026-06-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Blitzcrank",
         "Yasuo"
@@ -5326,6 +5343,9 @@
           "seconds": 1622,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        14
       ]
     },
     {
@@ -5763,7 +5783,7 @@
       "title": "VAYNE MID but ONE Q almost ONE SHOTS. 1400+ DMG from ONE AUTO.",
       "publishedAt": "2026-05-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Vayne"
       ],
@@ -5782,6 +5802,9 @@
           "seconds": 2172,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        18
       ]
     },
     {
@@ -7040,7 +7063,7 @@
       "title": "BLUE KAYN is SO EASY and ONE SHOTS ANYONE. I always get Double LP when I play him.",
       "publishedAt": "2026-03-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kayn"
       ],
@@ -7059,6 +7082,9 @@
           "seconds": 2019,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        13
       ]
     },
     {
@@ -7092,7 +7118,7 @@
       "title": "No one expects Attack Speed Lulu Mid in High Elo. Then they get solo killed.",
       "publishedAt": "2026-03-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lulu"
       ],
@@ -7111,6 +7137,9 @@
           "seconds": 1735,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        20
       ]
     },
     {
@@ -7172,7 +7201,7 @@
       "title": "I think I broke the World Record for Stacking on Veigar (400 Stacks at 21 Minutes)",
       "publishedAt": "2026-03-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -7191,6 +7220,9 @@
           "seconds": 1396,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        19
       ]
     },
     {
@@ -7479,7 +7511,7 @@
       "title": "8k Behind? 1500 AP Veigar can ONE SHOT with QW and NOTHING ELSE. Winnable.",
       "publishedAt": "2026-03-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -7498,6 +7530,9 @@
           "seconds": 2731,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        18
       ]
     },
     {
@@ -7837,7 +7872,7 @@
       "title": "It is IMPOSSIBLE to RUN from NEW CASSIOPEIA. 700+ MOVE SPEED EASILY ACHIEVABLE",
       "publishedAt": "2026-02-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Cassiopeia"
       ],
@@ -7856,6 +7891,9 @@
           "seconds": 2397,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        24
       ]
     },
     {
@@ -7878,7 +7916,7 @@
       "title": "AHRI is the BEST MID S+ TIER. This is why.",
       "publishedAt": "2026-02-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ahri"
       ],
@@ -7897,6 +7935,9 @@
           "seconds": 1876,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        23
       ]
     },
     {
@@ -7956,7 +7997,7 @@
       "title": "These ANNIE BUFFS make her feel SO STRONG",
       "publishedAt": "2026-02-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Annie"
       ],
@@ -7975,6 +8016,9 @@
           "seconds": 1901,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        18
       ]
     },
     {
@@ -8195,7 +8239,7 @@
       "title": "AP SNIPER KAISA can 1v9 in HIGH ELO?! W does over 1000 every 2 seconds",
       "publishedAt": "2026-02-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kaisa"
       ],
@@ -8214,6 +8258,9 @@
           "seconds": 1911,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        26
       ]
     },
     {
@@ -8766,7 +8813,7 @@
       "title": "The MOST INSANE 1100 AP Ryze game I have played in YEARS",
       "publishedAt": "2026-01-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ryze"
       ],
@@ -8785,6 +8832,9 @@
           "seconds": 2994,
           "label": "Arena (Nid cuz Ryze permabnned)"
         }
+      ],
+      "reviewedGameStarts": [
+        20
       ]
     },
     {
@@ -8998,7 +9048,7 @@
       "title": "Actualizer gives Ryze 44% more damage. Literally 2000 Dmg Q's.",
       "publishedAt": "2026-01-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ryze"
       ],
@@ -9017,6 +9067,9 @@
           "seconds": 1896,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        25
       ]
     },
     {
@@ -9024,7 +9077,7 @@
       "title": "GUNBLADE ZOE is REAL and IS ACTUALLY INSANE?!",
       "publishedAt": "2026-01-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -9043,6 +9096,9 @@
           "seconds": 2153,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        22
       ]
     },
     {
@@ -32412,6 +32468,1043 @@
         "rankAt": 2340,
         "runeSource": "footage",
         "runesAt": 18
+      }
+    },
+    {
+      "videoId": "oPJ617WA_Wk",
+      "startSeconds": 15,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "16.16.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 2,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        4646,
+        3135,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=oPJ617WA_Wk&t=1788s",
+        "gameplayAt": 15,
+        "laneAt": 100,
+        "scoreboardAt": 1788,
+        "notes": "At 0:14 the highlight and opening are still crossfading. Level-one Kennen is clean at 0:15. Twisted Fate is the mid opponent in the wave and the client. The postgame Runes tab confirms the visible opening selections. Needlessly Large Rod and Dark Seal are excluded. Arena confirmed at 29:58 and round 10 at 49:58.",
+        "rankSource": "footage",
+        "rankAt": 1770,
+        "runeSource": "footage",
+        "runesAt": 19
+      }
+    },
+    {
+      "videoId": "O8Ti7flqKrw",
+      "startSeconds": 15,
+      "champion": "TwistedFate",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sona",
+      "patch": "16.12.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 8,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8139,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        4645,
+        3100,
+        3135,
+        6655,
+        4646
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=O8Ti7flqKrw&t=2286s",
+        "gameplayAt": 15,
+        "laneAt": 91,
+        "scoreboardAt": 2286,
+        "notes": "The 0:14 highlight still crossfades into the opening, which is clean at 0:15. The title’s Sona is the actual opposing mid champion, confirmed by the early lane and scoreboard. The six final item slots show completed items without boots. Arena confirmed at 38:16 and in a later round at 56:54.",
+        "rankSource": "footage",
+        "rankAt": 2266,
+        "runeSource": "footage",
+        "runesAt": 19
+      }
+    },
+    {
+      "videoId": "8-ZOd_dfKW0",
+      "startSeconds": 18,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Morgana",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 10,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        6657,
+        3157,
+        3102,
+        3089,
+        3040,
+        3137
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=8-ZOd_dfKW0&t=2680s",
+        "gameplayAt": 18,
+        "laneAt": 114,
+        "finalHudAt": 2680,
+        "notes": "The 0:17 frame still overlaps the high-level preview. The first clean level-one footage is at 0:18. Early gameplay shows Morgana's mid pool and the postgame honors card labels her mid. Earlier full inventory snapshots distinguish the active item timers, and the final HUD shows 14/10/16 before the Nexus falls. Arena confirmed at 45:41 and round 10 at 64:01.",
+        "rankSource": "footage",
+        "rankAt": 2697,
+        "runeSource": "footage",
+        "runesAt": 22
+      }
+    },
+    {
+      "videoId": "Xlx5DyD4I4s",
+      "startSeconds": 13,
+      "champion": "Kayn",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Morgana",
+      "patch": "16.6.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 7,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8300,
+        "primary": [
+          8128,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8304,
+          8313
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6697,
+        3142,
+        6696,
+        3158,
+        6694,
+        3814
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Xlx5DyD4I4s&t=2019s",
+        "gameplayAt": 13,
+        "laneAt": 90,
+        "scoreboardAt": 2019,
+        "notes": "The preview is still crossfading at 0:12. Kayn’s clean jungle gameplay begins at 0:13 and his first clear is visible at 1:30. The final scoreboard identifies Morgana as the opposing jungler. Kayn’s Progression screen shows Master with Double LP. Arena follows, verified at 33:49 and 52:04.",
+        "rankSource": "footage",
+        "rankAt": 2006,
+        "runeSource": "footage",
+        "runesAt": 18
+      }
+    },
+    {
+      "videoId": "QzRr2gclilM",
+      "startSeconds": 14,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Alistar",
+      "patch": "16.11.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 0,
+        "assists": 23
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8300,
+        "primary": [
+          8439,
+          8446,
+          8429,
+          8451
+        ],
+        "secondary": [
+          8306,
+          8347
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3190,
+        3009,
+        3876,
+        3110,
+        3075
+      ],
+      "result": "win",
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=QzRr2gclilM&t=1622s",
+        "gameplayAt": 14,
+        "laneAt": 90,
+        "scoreboardAt": 1622,
+        "notes": "The preview crossfades at 0:13. Blitzcrank and Caitlyn lane against Alistar and Jhin. Blitzcrank’s Progression screen shows Grandmaster. The scoreboard confirms which champion he faced in lane. Arena follows, verified at 27:12 and 45:43.",
+        "rankSource": "footage",
+        "rankAt": 1588,
+        "runeSource": "footage",
+        "runesAt": 19
+      }
+    },
+    {
+      "videoId": "rY1-jSYMnUw",
+      "startSeconds": 15,
+      "champion": "Briar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "16.15.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 5,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8444,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        3168,
+        6676,
+        3036,
+        6333
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=rY1-jSYMnUw&t=2040s",
+        "gameplayAt": 15,
+        "laneAt": 92,
+        "scoreboardAt": 2040,
+        "notes": "The preview crossfades at 0:14, followed by clean gameplay at 0:15. Mel is visibly targeted in mid. The player’s Progression screen shows Master. Arena follows, verified at 34:10 and 52:49.",
+        "rankSource": "footage",
+        "rankAt": 2000,
+        "runeSource": "footage",
+        "runesAt": 17
+      }
+    },
+    {
+      "videoId": "zFMJPahjFFU",
+      "startSeconds": 20,
+      "champion": "Ryze",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 24,
+        "deaths": 14,
+        "assists": 21
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        4628,
+        6657,
+        3040,
+        3135,
+        3089
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=zFMJPahjFFU&t=2994s",
+        "gameplayAt": 20,
+        "laneAt": 104,
+        "scoreboardAt": 2994,
+        "notes": "The Baron highlight remains visible at 0:19. Clean level-one footage starts at 0:20. Yone is visible in the early mid wave. The final client reports Diamond IV and six completed items without boots. Arena confirmed at 50:04 and round 9 at 66:49.",
+        "rankSource": "footage",
+        "rankAt": 2983,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 24
+      }
+    },
+    {
+      "videoId": "Q6T9capNghI",
+      "startSeconds": 23,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 3,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        3118,
+        3171,
+        4645,
+        4628
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Q6T9capNghI&t=1865s",
+        "gameplayAt": 23,
+        "laneAt": 101,
+        "scoreboardAt": 1865,
+        "notes": "The 0:22 chapter mark is a visible crossfade. Clean level-one footage begins at 0:23. Sylas is confirmed by the early wave and honors card marked mid. Ahri's personal progression shows Master. Arena confirmed at 31:26 and round 10 at 50:42.",
+        "rankSource": "footage",
+        "rankAt": 1863,
+        "runeSource": "footage",
+        "runesAt": 27
+      }
+    },
+    {
+      "videoId": "gZiMA3PRw98",
+      "startSeconds": 22,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 3,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3146,
+        3157,
+        3089,
+        3175,
+        4645,
+        3100
+      ],
+      "result": "win",
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=gZiMA3PRw98&t=2153s",
+        "gameplayAt": 22,
+        "laneAt": 100,
+        "scoreboardAt": 2153,
+        "notes": "The preview is still visible at 0:21. The level-one footage is clean at 0:22. Yasuo appears in the mid wave and the final scoreboard. The personal rank panel shows Emerald I. Arena confirmed at 36:03 and round 8 at 51:49.",
+        "rankSource": "footage",
+        "rankAt": 2146,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 26
+      }
+    },
+    {
+      "videoId": "_TkxSYasiCU",
+      "startSeconds": 19,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "16.6.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 2,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3089,
+        3040,
+        6657,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=_TkxSYasiCU&t=1370s",
+        "gameplayAt": 19,
+        "laneAt": 65,
+        "finalHudAt": 1370,
+        "notes": "The clip at 0:18 still shows the preview. Rift gameplay is clean at 0:19. Malzahar is visible in mid and named on the honor screen. The following Arena segment is confirmed in round 1 at 23:26 and round 10 at 40:40.",
+        "rankSource": "footage",
+        "rankAt": 1396,
+        "runeSource": "footage",
+        "runesAt": 22
+      }
+    },
+    {
+      "videoId": "9RGmipENklc",
+      "startSeconds": 20,
+      "champion": "Sion",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": null,
+      "kda": {
+        "kills": 19,
+        "deaths": 5,
+        "assists": 7
+      },
+      "runes": null,
+      "items": null,
+      "result": "win",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9RGmipENklc&t=2200s",
+        "gameplayAt": 20,
+        "laneAt": 83,
+        "scoreboardAt": 2200,
+        "notes": "Riot’s League Classic PvP draft on the original Summoner’s Rift. The final screen identifies Classic 5v5 and shows a Wood III Summoner’s Journey promotion. Final Classic slots are Deathfire Grasp, Boots of Mobility, Rabadon’s Deathcap, Void Staff, Liandry’s Torment, and Lich Bane. The spoiler crossfade ends at 0:20.",
+        "rankSource": "footage",
+        "rankAt": 2200,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 24,
+            "reason": "League Classic uses its own original rune and mastery system. No compatible modern rune page is available.",
+            "source": "https://www.youtube.com/watch?v=9RGmipENklc&t=24s"
+          },
+          "items": {
+            "checked": true,
+            "at": 2200,
+            "reason": "The scoreboard shows the six Classic item variants listed in the notes. Those versions are unavailable in the modern item-import catalog.",
+            "source": "https://www.youtube.com/watch?v=9RGmipENklc&t=2200s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "9RGmipENklc",
+      "startSeconds": 2201,
+      "champion": "Sion",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": null,
+      "kda": {
+        "kills": 27,
+        "deaths": 5,
+        "assists": 7
+      },
+      "runes": null,
+      "items": null,
+      "result": "win",
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9RGmipENklc&t=4001s",
+        "gameplayAt": 2201,
+        "laneAt": 2227,
+        "scoreboardAt": 4001,
+        "notes": "Riot’s League Classic PvP draft on the original Summoner’s Rift. The final screen identifies Classic 5v5 and shows a Wood IV Summoner’s Journey promotion. Final Classic slots are Deathfire Grasp, Rabadon’s Deathcap, Lich Bane, Void Staff, Boots of Mobility, and Liandry’s Torment. The upload closes on the second match’s scoreboard.",
+        "rankSource": "footage",
+        "rankAt": 4001,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2201,
+            "reason": "League Classic uses its own original rune and mastery system. No compatible modern rune page is available.",
+            "source": "https://www.youtube.com/watch?v=9RGmipENklc&t=2201s"
+          },
+          "items": {
+            "checked": true,
+            "at": 4001,
+            "reason": "The scoreboard shows the six Classic item variants listed in the notes. Those versions are unavailable in the modern item-import catalog.",
+            "source": "https://www.youtube.com/watch?v=9RGmipENklc&t=4001s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "98k61p0mZi0",
+      "startSeconds": 21,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 28,
+        "deaths": 3,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3118,
+        3135,
+        4646,
+        4645,
+        3175
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=98k61p0mZi0&t=2388s",
+        "gameplayAt": 21,
+        "laneAt": 100,
+        "scoreboardAt": 2388,
+        "notes": "The spoiler crossfade is still visible at 0:20. Clean Rift footage starts at 0:21. The postgame scoreboard header confirms promotion to Diamond I. Arena is visible in round 1 at 39:58 and round 14 at 1:05:39.",
+        "rankSource": "footage",
+        "rankAt": 2382,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 24
+      }
+    },
+    {
+      "videoId": "sWOtHaQmocc",
+      "startSeconds": 18,
+      "champion": "Annie",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 5,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8224,
+          8233
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3157,
+        3118,
+        3175,
+        4646
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sWOtHaQmocc&t=1897s",
+        "gameplayAt": 18,
+        "laneAt": 79,
+        "scoreboardAt": 1897,
+        "finalHudAt": 1877,
+        "notes": "The opening crossfade resolves by 0:18. Items are visible on the last clean live tray, with Stormsurge unobscured at 30:57. Postgame Stats records the final 20/5/6 after a kill during the Nexus finish. The personal rank panel briefly shows Diamond I around 31:36.55. Arena confirmed at 31:51 and 51:32.",
+        "rankSource": "footage",
+        "rankAt": 1897,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 22
+      }
+    },
+    {
+      "videoId": "pD_dhj7MSIY",
+      "startSeconds": 20,
+      "champion": "Lulu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "16.6.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3153,
+        3172,
+        6672,
+        3124,
+        3302
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pD_dhj7MSIY&t=1714s",
+        "gameplayAt": 20,
+        "laneAt": 75,
+        "scoreboardAt": 1714,
+        "notes": "The first clean gameplay follows the crossfade at 0:19. Lulu faces Galio in mid. Arena is already visible at 28:45, before its chapter marker, and stays Arena through round 10 at 46:10.",
+        "rankSource": "footage",
+        "rankAt": 1686,
+        "runeSource": "footage",
+        "runesAt": 24
+      }
+    },
+    {
+      "videoId": "buEEjqLccv8",
+      "startSeconds": 24,
+      "champion": "Cassiopeia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 0,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        6657,
+        4629,
+        3170,
+        8010,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=buEEjqLccv8&t=2397s",
+        "gameplayAt": 24,
+        "laneAt": 100,
+        "scoreboardAt": 2397,
+        "notes": "A crossfade is still visible at 0:23. Galio is selected and visible opposing Cassiopeia in mid. The player’s Progression panel shows Master. The inventory includes Swiftmarch, enabled by Cassiopeia’s season-opening passive rework. Arena follows, verified at 40:07 and 56:11.",
+        "rankSource": "footage",
+        "rankAt": 2383,
+        "runeSource": "footage",
+        "runesAt": 29
+      }
+    },
+    {
+      "videoId": "zEtAMc2WZ0I",
+      "startSeconds": 25,
+      "champion": "Ryze",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8230,
+          8226,
+          8234,
+          8236
+        ],
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        2522,
+        3135,
+        3040,
+        6657,
+        3173
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=zEtAMc2WZ0I&t=1871s",
+        "gameplayAt": 25,
+        "laneAt": 100,
+        "finalHudAt": 1871,
+        "notes": "A crossfade is still visible at 0:24. Syndra is visible opposing Ryze in mid. The final in-game scoreboard shows 13/3/13 and the completed build. Earlier HUD footage at 29:24 exposes Actualizer’s icon while its cooldown is inactive. The Progression screen shows Diamond IV. Arena follows, verified at 31:51 and 49:11.",
+        "rankSource": "footage",
+        "rankAt": 1896,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 35
+      }
+    },
+    {
+      "videoId": "25wfaQ_2Pqc",
+      "startSeconds": 26,
+      "champion": "Kaisa",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Chogath",
+      "patch": "16.3.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 8,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2510,
+        3042,
+        6655,
+        3171,
+        3137,
+        3089
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=25wfaQ_2Pqc&t=1910s",
+        "gameplayAt": 26,
+        "laneAt": 100,
+        "scoreboardAt": 1910,
+        "notes": "A crossfade is still visible at 0:25. Cho’Gath is visibly selected and trading with Kai’Sa in mid. The Progression panel shows Diamond III. Arena follows, verified at 32:01 and 49:29.",
+        "rankSource": "footage",
+        "rankAt": 1877,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 30
+      }
+    },
+    {
+      "videoId": "r2CAwa5QVN8",
+      "startSeconds": 18,
+      "champion": "Vayne",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "16.10.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 6,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8100,
+        "primary": [
+          8021,
+          9111,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8143,
+          8135
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3033,
+        6699,
+        3508,
+        3168,
+        3031,
+        2523
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=r2CAwa5QVN8&t=2172s",
+        "gameplayAt": 18,
+        "laneAt": 83,
+        "scoreboardAt": 2172,
+        "notes": "The 0:17 crossfade resolves by 0:18. The personal Progression panel shows Master around 35:33.35. The final six slots include Voltaic Cyclosword and Hexoptics C44, verified against official icons. Arena confirmed at 36:22 and 59:28.",
+        "rankSource": "footage",
+        "rankAt": 2133,
+        "runeSource": "footage",
+        "runesAt": 22
       }
     }
   ]
