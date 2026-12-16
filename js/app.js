@@ -470,14 +470,14 @@ document.addEventListener('keydown', event => {
   input.focus();
 });
 
-async function loadJson(path) {
-  const response = await fetch(path);
+async function loadJson(path, cache = 'default') {
+  const response = await fetch(path, { cache });
   if (!response.ok) throw new Error(`${path} returned ${response.status}`);
   return response.json();
 }
 
 try {
-  [archive, assets] = await Promise.all([loadJson('data/archive.json'), loadJson('data/game-assets.json')]);
+  [archive, assets] = await Promise.all([loadJson('data/archive.json', 'no-cache'), loadJson('data/game-assets.json')]);
   championIds = Object.keys(assets.champions).sort((a, b) => championName(a).localeCompare(championName(b)));
   videoById = new Map(archive.videos.map((video, order) => [video.id, { ...video, order }]));
   const params = new URLSearchParams(location.search);
