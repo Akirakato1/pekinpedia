@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T18:43:38.812Z",
+  "updatedAt": "2026-12-16T19:02:13.014Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -1543,7 +1543,7 @@
       "title": "BRAND MID is SO INSANE for CARRYING by just BLOWING HIS WHOLE KIT which KILLS EVERYONE",
       "publishedAt": "2026-10-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Brand"
       ],
@@ -1558,6 +1558,9 @@
           "seconds": 1847,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -3523,7 +3526,7 @@
       "title": "AKALI MID just TWO TAPS ANYONE with LICH. Here's how to POP OFF with her.",
       "publishedAt": "2026-08-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akali"
       ],
@@ -3538,6 +3541,9 @@
           "seconds": 1852,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -4002,7 +4008,7 @@
       "title": "QUINN MID is SO UNDERRATED for CARRYING. INSANE DAMAGE and ROAMS while being SUPER EASY.",
       "publishedAt": "2026-07-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Quinn"
       ],
@@ -4021,6 +4027,10 @@
           "seconds": 1822,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        900
       ]
     },
     {
@@ -5667,7 +5677,7 @@
       "title": "How to play Reworked Zoe SO WELL that your own team will ping and type about it",
       "publishedAt": "2026-05-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -5682,6 +5692,9 @@
           "seconds": 1849,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7343,7 +7356,7 @@
       "title": "HIGH ELO doesn't RESPECT VEX MID ANYMORE. Time to change that.",
       "publishedAt": "2026-03-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Vex"
       ],
@@ -7362,6 +7375,10 @@
           "seconds": 1839,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        893
       ]
     },
     {
@@ -7431,7 +7448,7 @@
       "title": "Blitzcrank is how I always get Double LP when filled Support in High Elo",
       "publishedAt": "2026-03-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Blitzcrank"
       ],
@@ -7446,6 +7463,9 @@
           "seconds": 1781,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7475,7 +7495,7 @@
       "title": "VIKTOR is INSANE FOR CARRYING. Almost 0 downside champion!",
       "publishedAt": "2026-03-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Viktor"
       ],
@@ -7494,6 +7514,10 @@
           "seconds": 2048,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1108
       ]
     },
     {
@@ -8711,7 +8735,7 @@
       "title": "Win so hard on Orianna the enemy Mid gets reported by his own team",
       "publishedAt": "2026-01-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Orianna"
       ],
@@ -8726,6 +8750,9 @@
           "seconds": 1847,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8948,7 +8975,7 @@
       "title": "Yes, Blue Card Twisted Fate is strong enough for High Elo",
       "publishedAt": "2026-01-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "TwistedFate"
       ],
@@ -8963,6 +8990,9 @@
           "seconds": 1818,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -28084,6 +28114,630 @@
         "rankAt": 1709,
         "runeSource": "footage",
         "runesAt": 5
+      }
+    },
+    {
+      "videoId": "0GHuwawAZXM",
+      "startSeconds": 0,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Sejuani",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 3,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8351,
+          8306,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8275,
+          8234
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3110,
+        3107,
+        3876,
+        3009
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0GHuwawAZXM&t=1781s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1781,
+        "notes": "Blitzcrank starts with a support item and plays bot against Sejuani support and Zeri carry. The final client shows a promotion to Diamond II. The sole Rift game is followed by Arena.",
+        "rankSource": "footage",
+        "rankAt": 1781,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "qJkK9wXimmI",
+      "startSeconds": 0,
+      "champion": "TwistedFate",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        6655,
+        3020,
+        3100,
+        3041,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qJkK9wXimmI&t=1806s",
+        "gameplayAt": 0,
+        "laneAt": 60,
+        "scoreboardAt": 1806,
+        "notes": "Twisted Fate faces Yone in mid. Twisted Fate’s own Progression screen shows Master. The sole Rift game is followed by Arena.",
+        "rankSource": "footage",
+        "rankAt": 1797,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "syZdg0mngo8",
+      "startSeconds": 0,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Leblanc",
+      "patch": "16.20.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8992,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        4645,
+        3041,
+        3175,
+        3116,
+        6653
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=syZdg0mngo8&t=1847s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1847,
+        "notes": "Brand faces LeBlanc in mid. The personal Progression card shows Master. The sole Rift game is followed by Arena.",
+        "rankSource": "footage",
+        "rankAt": 1828,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "JLySTqBrrZg",
+      "startSeconds": 0,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kassadin",
+      "patch": "16.14.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 2,
+        "assists": 3
+      },
+      "runes": null,
+      "items": [
+        6698,
+        3170
+      ],
+      "result": "win",
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JLySTqBrrZg&t=899s",
+        "gameplayAt": 0,
+        "laneAt": 84,
+        "scoreboardAt": 899,
+        "notes": "Mid lane trades with Kassadin. Final scoreboard shows Profane Hydra and Swiftmarch. Personal Progression shows Grandmaster. The game opens directly on Rift gameplay and the full rune page is never exposed in the sampled opening or postgame.",
+        "rankSource": "footage",
+        "rankAt": 887,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 7,
+            "reason": "The opening through 0:24 shows gameplay without a complete rune page. The scoreboard exposes the keystone and secondary path only.",
+            "source": "https://www.youtube.com/watch?v=JLySTqBrrZg&t=7s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "JLySTqBrrZg",
+      "startSeconds": 900,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zoe",
+      "patch": "16.14.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": null,
+      "items": [
+        6698,
+        3170
+      ],
+      "result": "win",
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JLySTqBrrZg&t=1822s",
+        "gameplayAt": 900,
+        "laneAt": 975,
+        "scoreboardAt": 1822,
+        "notes": "The first game's scoreboard remains at 14:59. Rift footage of the new game follows at 15:00. Zoe lanes against Quinn. Personal Progression shows Grandmaster. The final segment is Arena, confirmed in round 1 and round 11.",
+        "rankSource": "footage",
+        "rankAt": 1816,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 905,
+            "reason": "The opening of game two shows no complete rune page. The final scoreboard exposes the keystone and secondary path only, and the first game has no verified full page to reuse.",
+            "source": "https://www.youtube.com/watch?v=JLySTqBrrZg&t=905s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "VcMQy1y-Jhk",
+      "startSeconds": 0,
+      "champion": "Vex",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        6655
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VcMQy1y-Jhk&t=892s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 892,
+        "notes": "The edited opener shows the full Electrocute rune page. Taliyah trades with Vex in mid. The postgame Progression content does not render before the switch to advanced details. The rank comes from the second game in this upload.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 893
+      }
+    },
+    {
+      "videoId": "VcMQy1y-Jhk",
+      "startSeconds": 893,
+      "champion": "Vex",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 0,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VcMQy1y-Jhk&t=1804s",
+        "gameplayAt": 893,
+        "laneAt": 971,
+        "scoreboardAt": 1804,
+        "notes": "The first game's scoreboard remains at 14:52. The next Rift game starts at 14:53. Viktor lanes against Vex. The result and build are in the player's scoreboard before the opponent's profile opens. The same Electrocute and Sorcery path appear, with no second full rune overlay. Round 1 and round 10 confirm the final segment is Arena.",
+        "rankSource": "footage",
+        "rankAt": 1802,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "mkJinos_MnE",
+      "startSeconds": 0,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Seraphine",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8401,
+          8473
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        3100
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=mkJinos_MnE&t=1080s",
+        "gameplayAt": 0,
+        "laneAt": 83,
+        "finalHudAt": 1080,
+        "notes": "The edited opener shows the full Aery rune page. The early lane footage and the postgame honor cards identify Seraphine mid. The last live HUD after the surrender vote shows 11/1/6, Blackfire Torch, Spellslinger's Shoes and Lich Bane. Personal Progression confirms the win and Master rank.",
+        "rankSource": "footage",
+        "rankAt": 1095,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "mkJinos_MnE",
+      "startSeconds": 1108,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8401,
+          8473
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=mkJinos_MnE&t=2048s",
+        "gameplayAt": 1108,
+        "laneAt": 1190,
+        "scoreboardAt": 2048,
+        "notes": "At 18:27 the upload still shows the previous game's Progression screen. The next Rift game begins at 18:28. Akshan lanes against Viktor. The scoreboard shows Aery and Resolve with no second complete rune overlay. Round 1 and the later augment screen confirm the final segment is Arena.",
+        "rankSource": "footage",
+        "rankAt": 2037,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "30J1Ub9sXfE",
+      "startSeconds": 0,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6653,
+        2503,
+        3173,
+        3041,
+        3102
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=30J1Ub9sXfE&t=1813s",
+        "gameplayAt": 0,
+        "laneAt": 41,
+        "finalHudAt": 1813,
+        "notes": "The HUD shows the final KDA immediately before the victory sequence and the item tray at 30:54 game time. The Banshee’s Veil icon is visible with its shield ready at 29:36 in the upload. The postgame panel shows promotion to Diamond III and client patch 26.01. The following chapter stays in Arena.",
+        "rankSource": "footage",
+        "rankAt": 1847,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "50nWhhIJcS4",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "16.10.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 0,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        4629,
+        4628,
+        3041,
+        6655,
+        3171
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=50nWhhIJcS4&t=1849s",
+        "gameplayAt": 0,
+        "laneAt": 65,
+        "scoreboardAt": 1849,
+        "notes": "Mid lane shows Twisted Fate. The postgame Progression panel shows Master and the client footer shows patch 26.10. The following chapter stays in Arena.",
+        "rankSource": "footage",
+        "rankAt": 1837,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "OpbZUHJgAiY",
+      "startSeconds": 0,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "16.15.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 3,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8014
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3146,
+        3157,
+        3041,
+        3175,
+        3089,
+        3100
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=OpbZUHJgAiY&t=1852s",
+        "gameplayAt": 0,
+        "laneAt": 76,
+        "scoreboardAt": 1852,
+        "notes": "Master appears briefly on the personal Progression panel at 30:41.7 before the switch to advanced details. The client footer shows patch 26.15. The following chapter stays in Arena.",
+        "rankSource": "footage",
+        "rankAt": 1841,
+        "runeSource": "footage",
+        "runesAt": 9
       }
     }
   ]
