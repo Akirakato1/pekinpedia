@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T17:44:39.571Z",
+  "updatedAt": "2026-12-16T18:06:43.263Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -3352,7 +3352,7 @@
       "title": "Aatrox doesn't care if you play safe under turret. I'll heal back all the damage during the dive.",
       "publishedAt": "2026-08-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Aatrox"
       ],
@@ -3367,6 +3367,9 @@
           "seconds": 1576,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -5841,7 +5844,7 @@
       "title": "VAMPGAR. THE HEALING VEIGAR BUILD YOU NEVER KNEW YOU NEEDED.",
       "publishedAt": "2026-05-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -5856,6 +5859,9 @@
           "seconds": 1565,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -5988,7 +5994,7 @@
       "title": "VLADIMIR MID is a MONSTER for CARRYING THROUGH SCALING",
       "publishedAt": "2026-05-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Vladimir"
       ],
@@ -6003,6 +6009,9 @@
           "seconds": 1562,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6250,7 +6259,7 @@
       "title": "EKKO is literally get 2 items just E Auto and they explode. And it scales even faster after that.",
       "publishedAt": "2026-04-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ekko"
       ],
@@ -6265,6 +6274,9 @@
           "seconds": 1559,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6643,7 +6655,7 @@
       "title": "This Yasuo didn't respect AP Kogmaw. I made sure he'll never forget to not do that again.",
       "publishedAt": "2026-04-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "KogMaw",
         "Yasuo"
@@ -6659,6 +6671,9 @@
           "seconds": 1605,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6714,7 +6729,7 @@
       "title": "Malz and Zed thought I couldn't take both of them at the same time. Too bad I'm Swain.",
       "publishedAt": "2026-04-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Swain",
         "Zed"
@@ -6730,6 +6745,9 @@
           "seconds": 1587,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6760,9 +6778,11 @@
       "title": "This is why NECROBINDER is OP for beating ASCENSION 10 in SLAY THE SPIRE 2",
       "publishedAt": "2026-04-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "excluded",
       "publishedTimestamp": "2026-04-02T07:27:21.000Z",
-      "durationSeconds": 6593
+      "durationSeconds": 6593,
+      "reviewedGameStarts": [],
+      "reviewNotes": "The full upload is a Slay the Spire 2 Necrobinder Ascension 10 run. The character selection, samples at every tenth of the runtime, and the last 20 seconds show sequential progression to floor 49. No League of Legends segment appears."
     },
     {
       "id": "lZkJxnc6bM4",
@@ -7209,7 +7229,7 @@
       "title": "2 W's Kills ANYONE with this KAISA BUILD. TRUE FULL AP KAISA MID (No Muramana)",
       "publishedAt": "2026-03-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kaisa"
       ],
@@ -7224,6 +7244,9 @@
           "seconds": 1575,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7534,7 +7557,7 @@
       "title": "RYLAIS FIRST BRAND makes MELEE CHAMPS IMPOSSIBLE TO PLAY. LIKE ACTUALLY.",
       "publishedAt": "2026-02-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Brand"
       ],
@@ -7549,6 +7572,9 @@
           "seconds": 1509,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8109,7 +8135,7 @@
       "title": "BRIAR MID got BUFFED. HIGH ELO IS NOT READY.",
       "publishedAt": "2026-02-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Briar"
       ],
@@ -8124,6 +8150,9 @@
           "seconds": 1588,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8554,7 +8583,7 @@
       "title": "How to Leblanc where you just One Shot everyone on repeat all game",
       "publishedAt": "2026-01-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -8569,6 +8598,9 @@
           "seconds": 1531,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8948,7 +8980,7 @@
       "title": "Viktor is the most popular Mid, and this is why. Absurd Scaling Champ",
       "publishedAt": "2026-01-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Viktor"
       ],
@@ -8963,6 +8995,9 @@
           "seconds": 1521,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8970,7 +9005,7 @@
       "title": "Hwei is still insane for climbing. Even after the nerfs",
       "publishedAt": "2026-01-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -8985,6 +9020,9 @@
           "seconds": 1608,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -26266,6 +26304,630 @@
         "rankAt": 1442,
         "runeSource": "footage",
         "runesAt": 5
+      }
+    },
+    {
+      "videoId": "VCzrp_25s4o",
+      "startSeconds": 0,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Nasus",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 0,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        8010,
+        3175,
+        3116
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VCzrp_25s4o&t=1509s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1509,
+        "notes": "Brand lanes against Nasus in mid. The personal Progression card briefly shows Master just after 25:00 in the upload. Arena follows the only Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1500,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "Vd_4utN1Mtw",
+      "startSeconds": 0,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 4,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8234,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        6653,
+        2503,
+        3020
+      ],
+      "result": "win",
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Vd_4utN1Mtw&t=1496s",
+        "gameplayAt": 0,
+        "laneAt": 60,
+        "scoreboardAt": 1496,
+        "notes": "Viktor lanes against Yasuo in mid. The victory scoreboard and Grandmaster rank are from the featured 25:31 game, before he opens a different 25:35 result from match history. Arena follows the featured game.",
+        "rankSource": "footage",
+        "rankAt": 1486,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "qDdayqjfyXI",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Anivia",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 2,
+        "assists": 9
+      },
+      "runes": null,
+      "items": [
+        3041,
+        4646,
+        3135,
+        3175,
+        6655
+      ],
+      "result": "win",
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qDdayqjfyXI&t=1508s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 1508,
+        "notes": "LeBlanc lanes against Anivia in mid. The personal Progression card shows Emerald I. The subsequent Diamond II profile belongs to the opposing Anivia. Arena is already visible at 25:26, before its published chapter marker.",
+        "rankSource": "footage",
+        "rankAt": 1501,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 5,
+            "reason": "The uninterrupted opening has no full rune overlay and the postgame scoreboard only identifies the keystone and secondary path.",
+            "source": "https://www.youtube.com/watch?v=qDdayqjfyXI&t=5s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "IwhqUjU1ouE",
+      "startSeconds": 0,
+      "champion": "Ekko",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "16.8.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3157,
+        3175,
+        3100
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=IwhqUjU1ouE&t=1536s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "finalHudAt": 1536,
+        "notes": "Ekko lanes against Yasuo in mid. At 25:36 the final HUD and in-game scoreboard both show 10/5/11 immediately before the Nexus falls. Rocketbelt is visible without a cooldown overlay at 20:14. The Progression card shows Master before Arena.",
+        "rankSource": "footage",
+        "rankAt": 1551,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "3k1dK4sEdCw",
+      "startSeconds": 0,
+      "champion": "Vladimir",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ambessa",
+      "patch": "16.9.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8275,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        3152,
+        4633,
+        3168,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3k1dK4sEdCw&t=1559s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 1559,
+        "notes": "Vladimir lanes against Ambessa in mid. The personal Progression card shows Master. The Arena chapter starts after the Rift scoreboard.",
+        "rankSource": "footage",
+        "rankAt": 1549,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "I3GbWxGmuBY",
+      "startSeconds": 0,
+      "champion": "Kaisa",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 1,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        6655,
+        3089,
+        4628,
+        3171
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=I3GbWxGmuBY&t=1575s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 1575,
+        "notes": "Kai’Sa lanes against Yone in mid, as corroborated by his label on the honor screen. The short personal Progression view is blank before the advanced details open. The Master profile shown later belongs to Yone. Arena follows the sole Rift game.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "izs4ntfGwWM",
+      "startSeconds": 0,
+      "champion": "Aatrox",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Yone",
+      "patch": "16.15.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6333,
+        3161,
+        6610,
+        3047
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=izs4ntfGwWM&t=1576s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 1576,
+        "notes": "Aatrox lanes against Yone in top. The personal rank card after Aegis of Valor shows Master. Arena follows the sole Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1558,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "DDUncwI7pr0",
+      "startSeconds": 0,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "16.9.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8000,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3146,
+        3089,
+        3121,
+        3168
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DDUncwI7pr0&t=1565s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 1565,
+        "notes": "Veigar lanes against Katarina in mid. The rank card shows Master. Earlier footage shows the stacked Tear and its completed Fimbulwinter upgrade. The final Blighting Jewel and Dark Seal are components or starters. Arena follows the only Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1534,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "ZJHStIJTKG8",
+      "startSeconds": 0,
+      "champion": "Swain",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "16.7.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        2503,
+        3175,
+        3116
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ZJHStIJTKG8&t=1587s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 1587,
+        "notes": "Swain lanes against Malzahar in mid, with Zed assigned jungle. The personal Progression panel stays blank until the advanced stats open. Arena follows the sole Rift game.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "nHzW6QUMwCU",
+      "startSeconds": 0,
+      "champion": "Briar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.3.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 7,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8444,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2517,
+        6610,
+        6333,
+        3174
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nHzW6QUMwCU&t=1588s",
+        "gameplayAt": 0,
+        "laneAt": 60,
+        "scoreboardAt": 1588,
+        "notes": "Briar lanes against Yone in mid. The victory scoreboard shows both the final loadout and the promotion to Diamond III. Arena follows the only Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1588,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "pqbm2iPO6Rg",
+      "startSeconds": 0,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "16.7.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        2510,
+        4645,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pqbm2iPO6Rg&t=1605s",
+        "gameplayAt": 0,
+        "laneAt": 65,
+        "scoreboardAt": 1605,
+        "notes": "Kog’Maw lanes against Yasuo in mid. The Progression view remains blank before the client switches to advanced stats. The profile opened afterward is Yasuo’s. Arena follows the only Rift game.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "Sfa0r8kEVhE",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        3157,
+        3171,
+        4628,
+        2503
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=Sfa0r8kEVhE&t=1586s",
+        "gameplayAt": 0,
+        "laneAt": 70,
+        "finalHudAt": 1586,
+        "notes": "Hwei lanes against Mel in mid. The final live HUD before the Nexus animation shows 8/6/8. Earlier footage confirms Zhonya’s icon beneath its endgame cooldown. The Progression card shows Master, and then the footage switches to Arena.",
+        "rankSource": "footage",
+        "rankAt": 1608,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 5,
+            "reason": "The upload opens on a continuous river fight and shows no full rune overlay or postgame rune detail before Arena.",
+            "source": "https://www.youtube.com/watch?v=Sfa0r8kEVhE&t=5s"
+          }
+        }
       }
     }
   ]
