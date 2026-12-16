@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T21:33:47.595Z",
+  "updatedAt": "2026-12-16T21:42:23.897Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -371,7 +371,7 @@
       ]
     },
     {
-      "status": "partial",
+      "status": "reviewed",
       "id": "pMZ51_-IzJI",
       "title": "I made a HIGH ELO ZED ONE TRICK look IRON against my LUX MID. Here's how you can too!",
       "publishedAt": "2026-12-04",
@@ -395,7 +395,11 @@
         }
       ],
       "publishedTimestamp": "2026-12-04T04:08:41.000Z",
-      "durationSeconds": 5746
+      "durationSeconds": 5746,
+      "reviewedGameStarts": [
+        0,
+        1883
+      ]
     },
     {
       "status": "reviewed",
@@ -626,7 +630,7 @@
       "title": "Make the ENEMY want to QUIT with your INSANE ANTI-DASH KIT. Taliyah Mid is SO UNDERRATED.",
       "publishedAt": "2026-11-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Taliyah"
       ],
@@ -645,7 +649,11 @@
         }
       ],
       "publishedTimestamp": "2026-11-25T02:50:01.000Z",
-      "durationSeconds": 4035
+      "durationSeconds": 4035,
+      "reviewedGameStarts": [
+        0,
+        1888
+      ]
     },
     {
       "id": "BoOIRd3o9bk",
@@ -1255,7 +1263,7 @@
       "title": "Making High Elo know to NEVER disrespect AP EZREAL's ONE SHOT POTENTIAL One Kill at a time",
       "publishedAt": "2026-11-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ezreal"
       ],
@@ -1274,6 +1282,10 @@
           "seconds": 3718,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1890
       ]
     },
     {
@@ -2236,9 +2248,10 @@
       "title": "YUNARA is an INSANE HYPERSCALER who can SOLO CARRY TEAMFIGHTS with her insane AOE",
       "publishedAt": "2026-09-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Yunara"
+        "Yunara",
+        "Zeri"
       ],
       "publishedTimestamp": "2026-09-30T02:56:29.000Z",
       "durationSeconds": 5054,
@@ -2255,6 +2268,10 @@
           "seconds": 3486,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1853
       ]
     },
     {
@@ -2400,7 +2417,7 @@
       "title": "AP GALIO MID where ONE E can ONE SHOT ANYONE when it LANDS",
       "publishedAt": "2026-09-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Galio"
       ],
@@ -2419,6 +2436,10 @@
           "seconds": 3920,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1765
       ]
     },
     {
@@ -5437,7 +5458,7 @@
       "title": "DARK HARVEST XERATH is SO STRONG you could reach CHALLENGER with it",
       "publishedAt": "2026-06-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Xerath"
       ],
@@ -5456,6 +5477,10 @@
           "seconds": 3433,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1821
       ]
     },
     {
@@ -5668,7 +5693,7 @@
       "title": "How to LEBLANC SO WELL that you can beat even the HARDEST MATCHUPS",
       "publishedAt": "2026-06-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -5687,6 +5712,10 @@
           "seconds": 3906,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1880
       ]
     },
     {
@@ -5985,7 +6014,7 @@
       "title": "AP XIN HEALING is SO STRONG and FUN. Heal for THOUSANDS in 1 FIGHT.",
       "publishedAt": "2026-05-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2026-05-21T01:36:43.000Z",
       "durationSeconds": 4827,
       "chapters": [
@@ -6001,6 +6030,13 @@
           "seconds": 3360,
           "label": "Arena"
         }
+      ],
+      "champions": [
+        "XinZhao"
+      ],
+      "reviewedGameStarts": [
+        0,
+        1761
       ]
     },
     {
@@ -8277,7 +8313,7 @@
       "title": "This is why people HATE MEL MID. You can't lane against her when she gets fed.",
       "publishedAt": "2026-02-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Mel"
       ],
@@ -8296,6 +8332,10 @@
           "seconds": 2974,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1861
       ]
     },
     {
@@ -9165,7 +9205,7 @@
       "title": "AP VARUS is SO GOOD with DUSK AND DAWN. NONSTOP W TRIGGERS.",
       "publishedAt": "2026-01-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Varus"
       ],
@@ -9188,6 +9228,10 @@
           "seconds": 2260,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        19,
+        968
       ]
     },
     {
@@ -9378,7 +9422,7 @@
       "title": "AP TWITCH TRUE DAMAGE is INSANE. Almost 120% AP RATIO.",
       "publishedAt": "2026-01-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Twitch"
       ],
@@ -9397,6 +9441,10 @@
           "seconds": 4249,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2201
       ]
     },
     {
@@ -9689,7 +9737,7 @@
       "title": "AP Kogmaw is NONSTOP BARRAGE of SLOWING NUKES. Get hit by one and there is no escape.",
       "publishedAt": "2026-01-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "KogMaw"
       ],
@@ -9708,6 +9756,10 @@
           "seconds": 4094,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1874
       ]
     },
     {
@@ -23059,34 +23111,109 @@
       "startSeconds": 0,
       "champion": "Lux",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Zed",
+      "patch": "16.23.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3118,
+        4646,
+        3175
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=pMZ51_-IzJI&t=0s",
-        "label": "Game 1",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=pMZ51_-IzJI&t=1882s",
+        "label": "Final scoreboard",
+        "notes": "Lux and Zed are directly visible together mid at 70. Own Progression shows Master at 1835.50. Client footer reads 26.23.",
+        "gameplayAt": 0,
+        "laneAt": 70,
+        "scoreboardAt": 1882,
+        "rankSource": "footage",
+        "rankAt": 1835,
+        "runeSource": "footage",
+        "runesAt": 5
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "pMZ51_-IzJI",
-      "startSeconds": 1882,
+      "startSeconds": 1883,
       "champion": "Lux",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Viktor",
+      "patch": "16.23.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 4,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        6655,
+        3175,
+        3089
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=pMZ51_-IzJI&t=1882s",
-        "label": "Game 2",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=pMZ51_-IzJI&t=3971s",
+        "label": "Final scoreboard",
+        "notes": "The clean second Rift frame follows the chapter marker at 1883. Lux and Viktor are visible together mid at 1953.82. No second full opening rune page is shown. Arcane Comet and Domination match game one. Own Progression shows Master at 3941. Client footer reads 26.23. The remaining segment is Arena, visible at 3981 and round 11 at 5171.",
+        "gameplayAt": 1883,
+        "laneAt": 1954,
+        "scoreboardAt": 3971,
+        "rankSource": "footage",
+        "rankAt": 3941,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "FsweuNnDnzI",
@@ -23574,34 +23701,107 @@
       "startSeconds": 0,
       "champion": "Taliyah",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Ahri",
+      "patch": "16.23.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 7,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        4629,
+        3089
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=phGdLP-QtXA&t=0s",
-        "label": "Game 1",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=phGdLP-QtXA&t=1887s",
+        "label": "Final scoreboard",
+        "notes": "Taliyah and Ahri are directly visible together mid at 75. Own Progression shows Master at 1878.25. Client footer reads 26.23.",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1887,
+        "rankSource": "footage",
+        "rankAt": 1878,
+        "runeSource": "footage",
+        "runesAt": 5
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "phGdLP-QtXA",
-      "startSeconds": 1887,
+      "startSeconds": 1888,
       "champion": "Taliyah",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Ahri",
+      "patch": "16.23.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=phGdLP-QtXA&t=1887s",
-        "label": "Game 2",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=phGdLP-QtXA&t=2789s",
+        "label": "Final scoreboard",
+        "notes": "Second Rift opening is clean at 1888. Taliyah faces the same Ahri account in mid at 1957.64. No new full opening rune page is shown. Stormraider’s Surge and Precision match game one. Own Progression shows Master at 2766.80. Client footer reads 26.23. Remaining footage is Arena, visible at 2799 and round 8 at 3631.",
+        "gameplayAt": 1888,
+        "laneAt": 1958,
+        "scoreboardAt": 2789,
+        "rankSource": "footage",
+        "rankAt": 2766,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "BoOIRd3o9bk",
@@ -43643,6 +43843,1085 @@
         "rankFromSeconds": 0,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "AZQk29D6GAo",
+      "startSeconds": 0,
+      "champion": "Yunara",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Syndra",
+      "patch": "16.19.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8008,
+          9111,
+          9103,
+          8017
+        ],
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6676,
+        3085,
+        3031,
+        3032,
+        6673,
+        3008
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=AZQk29D6GAo&t=1852s",
+        "gameplayAt": 0,
+        "laneAt": 50,
+        "scoreboardAt": 1852,
+        "notes": "Yunara plays bot carry with Galio against Syndra carry and Senna support. The final scoreboard has five completed non-boot items, plus Gluttonous Greaves to the right of the trinket in the separate bot quest slot. The first personal rank panel fails to display the tier around 1830, so the second game’s Master tier is inherited. Patch is inferred from the upload window.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1853
+      }
+    },
+    {
+      "videoId": "AZQk29D6GAo",
+      "startSeconds": 1853,
+      "champion": "Zeri",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Yunara",
+      "patch": "16.19.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8008,
+          9111,
+          9103,
+          8017
+        ],
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3031,
+        3085,
+        3095,
+        3008
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=AZQk29D6GAo&t=3486s",
+        "gameplayAt": 1853,
+        "laneAt": 1902,
+        "scoreboardAt": 3486,
+        "notes": "Zeri and Lulu lane against Yunara and Seraphine. The postgame confirms 7/3/9 and personal Master at 3471.28. The final tray contains Noonquiver and Last Whisper as components, with Gluttonous Greaves in the separate bot quest slot. Lethal Tempo and Inspiration match the first game; the second opening has no complete page. Arena is shown at 3506 and 4548. Patch is inferred from the upload window.",
+        "rankSource": "footage",
+        "rankAt": 3471,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "aRmfQum5VKA",
+      "startSeconds": 0,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3175,
+        4629,
+        3041,
+        2503
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=aRmfQum5VKA&t=1860s",
+        "gameplayAt": 0,
+        "laneAt": 50,
+        "scoreboardAt": 1860,
+        "notes": "Mel lanes against Orianna mid. The final board gives 13/3/12, and personal Progression shows Master 206 LP. A Needlessly Large Rod remains as a component. Patch is inferred from the dated February match history visible in the footage.",
+        "rankSource": "footage",
+        "rankAt": 1830,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "aRmfQum5VKA",
+      "startSeconds": 1861,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 0,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        3041
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=aRmfQum5VKA&t=2974s",
+        "gameplayAt": 1861,
+        "laneAt": 1910,
+        "scoreboardAt": 2974,
+        "notes": "Mel lanes against Galio mid. The second game still shows Arcane Comet with Precision, with no second full overlay. The personal Progression card stays blank before advanced details open, so the verified first-game Master tier is inherited. Arena is visible at 2994 and 3941.",
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "0srb-bJ-jy0",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vex",
+      "patch": "16.11.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 2,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        3102,
+        4645,
+        6655,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0srb-bJ-jy0&t=1879s",
+        "gameplayAt": 0,
+        "laneAt": 50,
+        "scoreboardAt": 1879,
+        "notes": "LeBlanc faces Vex mid. The personal Progression screen shows Master 62 LP, and the final board confirms the build alongside Dark Seal. Patch is inferred from the upload window.",
+        "rankSource": "footage",
+        "rankAt": 1835,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "0srb-bJ-jy0",
+      "startSeconds": 1880,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "16.11.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3175,
+        6655,
+        4645
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0srb-bJ-jy0&t=3906s",
+        "gameplayAt": 1880,
+        "laneAt": 1929,
+        "scoreboardAt": 3906,
+        "notes": "LeBlanc faces Aurora mid. The scoreboard again shows Electrocute and Sorcery without a new full page. The second personal rank card is skipped around 3896 and uses the first game’s Master tier. Arena is shown at 3926 and 4810. Patch is inferred from the upload window.",
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "m6Q5HYAvuOI",
+      "startSeconds": 0,
+      "champion": "Ezreal",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "16.21.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 3,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3146,
+        3100,
+        3089,
+        3175,
+        4646
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=m6Q5HYAvuOI&t=1889s",
+        "gameplayAt": 0,
+        "laneAt": 70,
+        "scoreboardAt": 1889,
+        "notes": "The mid-lane frame at 70 shows Sylas opposite Ezreal. Own Progression shows Master at 1845.50. Client footer reads 26.21.",
+        "rankSource": "footage",
+        "rankAt": 1845,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "m6Q5HYAvuOI",
+      "startSeconds": 1890,
+      "champion": "Ezreal",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "16.21.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3146,
+        3089,
+        4646,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=m6Q5HYAvuOI&t=3718s",
+        "gameplayAt": 1890,
+        "laneAt": 1963,
+        "scoreboardAt": 3718,
+        "notes": "Second Rift opening is clean at 1890. Ezreal and Sylas are directly visible mid at 1963.43. No full opening rune page is shown. Electrocute and Sorcery match game one. Own Progression shows Master at 3688. Client footer reads 26.21. Remaining footage is Arena, visible at 3728 and round 9 at 4856.",
+        "rankSource": "footage",
+        "rankAt": 3688,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "6_TQLZMcyJg",
+      "startSeconds": 19,
+      "champion": "Varus",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 4,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2510,
+        3175
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6_TQLZMcyJg&t=963s",
+        "gameplayAt": 19,
+        "laneAt": 80,
+        "scoreboardAt": 963,
+        "notes": "First clean whole second after the opening spoiler. Syndra is named and shown in the early mid waves. The video switches straight into the player’s match history without a readable own rank. The full rune overlay and the selected victory scoreboard are visible. Excluded the starter, Dark Seal, and unfinished components.",
+        "runeSource": "footage",
+        "runesAt": 23,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 968
+      }
+    },
+    {
+      "videoId": "6_TQLZMcyJg",
+      "startSeconds": 968,
+      "champion": "Varus",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malphite",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        3115,
+        2510
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=6_TQLZMcyJg&t=2238s",
+        "gameplayAt": 968,
+        "laneAt": 1030,
+        "finalHudAt": 2238,
+        "notes": "First clean whole gameplay second after the match-found transition. Malphite is named and visibly targeted in mid. The opening scoreboard shows Press the Attack and Resolve matching Game 1. Last active HUD shows 7/2/0 with Dusk and Dawn, Nashor’s Tooth and Spellslinger’s Shoes. Malignance is discussed but unfinished. Own victory promotion to Diamond III 10 LP at 37:38. Arena is shown at 37:50 and 54:10.",
+        "rankSource": "footage",
+        "rankAt": 2258,
+        "rankDivision": 3,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 19
+      }
+    },
+    {
+      "videoId": "OMMcLubPyFU",
+      "startSeconds": 0,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 4,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3102,
+        3115,
+        3041,
+        3089,
+        3170
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=OMMcLubPyFU&t=2199s",
+        "gameplayAt": 0,
+        "laneAt": 76,
+        "scoreboardAt": 2199,
+        "notes": "Aurora is named and visibly targeted in the early mid waves. Full opening page, own Diamond IV 92 LP victory progression, and final items. The extra Needlessly Large Rod is unfinished.",
+        "rankSource": "footage",
+        "rankAt": 2198,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "OMMcLubPyFU",
+      "startSeconds": 2201,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3170,
+        3157,
+        3089,
+        3115,
+        3102
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=OMMcLubPyFU&t=4248s",
+        "gameplayAt": 2201,
+        "laneAt": 2265,
+        "scoreboardAt": 4248,
+        "notes": "First clean whole second after the first game’s scoreboard. Aurora is named and targeted again as the early mid opponent. The final scoreboard confirms Press the Attack and Sorcery matching Game 1; no second complete page shown. Own victory promotion to Diamond III 7 LP. Dark Seal is excluded. Arena is shown at 1:10:59 and 1:25:10.",
+        "rankSource": "footage",
+        "rankAt": 4246,
+        "rankDivision": 3,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "OiOGfq5hnPA",
+      "startSeconds": 0,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 4,
+        "assists": 21
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8000,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3040,
+        2503,
+        3116,
+        3135,
+        3020
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=OiOGfq5hnPA&t=1872s",
+        "gameplayAt": 0,
+        "laneAt": 76,
+        "scoreboardAt": 1872,
+        "notes": "Winter-themed Summoner’s Rift. Galio is named in the opening and his Birdio skin is identified on the in-game scoreboard. Complete opening rune page and final victory scoreboard. Own rank animation is skipped in the footage. The Grandmaster and Challenger emblems displayed in inspected profiles belong to opponents.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1874
+      }
+    },
+    {
+      "videoId": "OiOGfq5hnPA",
+      "startSeconds": 1874,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vex",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 11,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8000,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        2503,
+        3118,
+        3135,
+        3020,
+        3116
+      ],
+      "result": "loss",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=OiOGfq5hnPA&t=4093s",
+        "gameplayAt": 1874,
+        "laneAt": 1938,
+        "scoreboardAt": 4093,
+        "notes": "First clean whole second after the first game’s scoreboard. Vex is named and visible in the early mid lane. First Strike and Precision on the final scoreboard match the first full page. Own defeat progression shows Master 216 LP at 1:08:04.312. Arena verified at 1:08:24 and 1:25:20.",
+        "rankSource": "footage",
+        "rankAt": 4084,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "-2hpNU7WIwY",
+      "startSeconds": 0,
+      "champion": "XinZhao",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "AurelionSol",
+      "patch": "16.10.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 6,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9111,
+          9104
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2510,
+        4633,
+        3115,
+        3168
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-2hpNU7WIwY&t=1760s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1760,
+        "notes": "The early target portrait and named opposing lineup confirm Aurelion Sol mid. The personal tier does not render before the transition to advanced details.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1761
+      }
+    },
+    {
+      "videoId": "-2hpNU7WIwY",
+      "startSeconds": 1761,
+      "champion": "XinZhao",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "16.10.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 5,
+        "assists": 4
+      },
+      "runes": null,
+      "items": [
+        3168,
+        2510,
+        3115
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-2hpNU7WIwY&t=3360s",
+        "gameplayAt": 1761,
+        "laneAt": 1846,
+        "scoreboardAt": 3360,
+        "notes": "The early mid-lane footage and opposing honor card identify Viktor. Personal progression shows Diamond I at 97 LP at 55:48.8. Arena round 1 appears at 56:10 and round 8 at 1:12:24.",
+        "rankSource": "footage",
+        "rankAt": 3349,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3360,
+            "reason": "No full page is shown in the second opening. The final scoreboard shows Stormraider’s Surge with Resolve secondary, which differs from the first game’s Precision secondary.",
+            "source": "https://www.youtube.com/watch?v=-2hpNU7WIwY&t=3360s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "_Z0iiYDAzAs",
+      "startSeconds": 0,
+      "champion": "Galio",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Veigar",
+      "patch": "16.18.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 4,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3100,
+        4645,
+        4646,
+        3041,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_Z0iiYDAzAs&t=1764s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1764,
+        "notes": "The early in-game board and final named opposing lineup both identify Veigar. The personal progression shows Master at 1,109 LP.",
+        "rankSource": "footage",
+        "rankAt": 1744,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "_Z0iiYDAzAs",
+      "startSeconds": 1765,
+      "champion": "Galio",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Veigar",
+      "patch": "16.19.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 4,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        4646,
+        3100,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_Z0iiYDAzAs&t=3920s",
+        "gameplayAt": 1765,
+        "laneAt": 1850,
+        "scoreboardAt": 3920,
+        "notes": "This second game has a different Veigar player, confirmed by the named opposing lineup. The second opening has no full rune page and its final scoreboard matches Electrocute and Sorcery. The personal progression shows Master at 1,140 LP and the client footer shows 26.19. Arena round 1 appears at 1:05:30 and round 8 at 1:18:58.",
+        "rankSource": "footage",
+        "rankAt": 3910,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "7bv1-tcqBZs",
+      "startSeconds": 0,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.11.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8137,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4645,
+        4646,
+        3118,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=7bv1-tcqBZs&t=1820s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1820,
+        "notes": "The early mid-lane sample and named final lineup establish the Yone matchup. The personal tier does not render before the transition to advanced details.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1821
+      }
+    },
+    {
+      "videoId": "7bv1-tcqBZs",
+      "startSeconds": 1821,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Seraphine",
+      "patch": "16.11.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 6
+      },
+      "runes": null,
+      "items": [
+        6655,
+        4646,
+        3175,
+        4645,
+        3041
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=7bv1-tcqBZs&t=3408s",
+        "gameplayAt": 1821,
+        "laneAt": 1910,
+        "finalHudAt": 3408,
+        "notes": "Seraphine’s floating stage is visible in mid and the early in-game scoreboard shows her in the opposing mid slot. The terminal HUD shows the final inventory and KDA before the Nexus animation. Personal ranked progression shows Master at 189 LP. Arena round 1 appears at 57:23 and round 8 at 1:11:13.",
+        "rankSource": "footage",
+        "rankAt": 3433,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1826,
+            "reason": "The second opening does not show a full rune page. The early in-game scoreboard displays First Strike on Xerath, which differs from the first game’s Dark Harvest.",
+            "source": "https://www.youtube.com/watch?v=7bv1-tcqBZs&t=1826s"
+          }
+        }
       }
     }
   ]
