@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T14:30:26.557Z",
+  "updatedAt": "2026-12-16T14:35:40.466Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16589,34 +16589,57 @@
       "startSeconds": 0,
       "champion": "Ezreal",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Akshan",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 6
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3146,
+        4646,
+        3175,
+        3041
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=UxKoAZ_EIGE&t=0s",
-        "label": "Game 1",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=UxKoAZ_EIGE&t=1575s",
+        "label": "Final scoreboard",
+        "notes": "The ranked postgame scoreboard matches the 26:24 LadderEye record by participant roster, result and KDA. The two Needlessly Large Rods are components.",
+        "laneAt": 1575,
+        "scoreboardAt": 1575,
+        "matchId": "NA1_5695465649",
+        "matchSource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1"
+      },
+      "result": "win"
     },
     {
       "videoId": "UxKoAZ_EIGE",
       "startSeconds": 1590,
       "champion": "Ezreal",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Hwei",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 6,
+        "assists": 11
+      },
       "runes": null,
       "items": null,
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=UxKoAZ_EIGE&t=1590s",
-        "label": "Game 2",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=UxKoAZ_EIGE&t=3533s",
+        "label": "Final scoreboard",
+        "notes": "The final 32:56 match matches LadderEye by the ranked participant roster, including allied Swain and opposing mid Hwei. The client displays victory at 59:20.",
+        "laneAt": 1690,
+        "scoreboardAt": 3533,
+        "matchId": "NA1_5695493703",
+        "matchSource": "https://laddereye.com/player/NA1/Expired%20Twink-NA1"
+      },
+      "result": "win"
     },
     {
       "videoId": "L1lS8j82STM",
@@ -16772,16 +16795,27 @@
       "startSeconds": 0,
       "champion": "Warwick",
       "lane": "top",
-      "opponent": null,
+      "opponent": "Aatrox",
       "patch": null,
-      "kda": null,
+      "kda": {
+        "kills": 11,
+        "deaths": 4,
+        "assists": 8
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3153,
+        3302,
+        6333,
+        3047
+      ],
+      "result": "win",
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=xwm2WPjMKEM&t=0s",
-        "label": "Warwick Top",
-        "notes": "The creator identifies this game in the video description."
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=xwm2WPjMKEM&t=1679s",
+        "label": "Post-game match details at 27:59",
+        "notes": "OP.GG corroborates the 28:06 Warwick vs Aatrox victory by both teams and final game duration. Lethal Tempo and Resolve are visible in the match listing.",
+        "matchSource": "https://op.gg/lol/champion-expertise/counter?champion=19&position=TOP&role=ALL&target=266"
       }
     },
     {
@@ -16794,11 +16828,12 @@
       "kda": null,
       "runes": null,
       "items": null,
+      "result": "win",
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=xwm2WPjMKEM&t=1713s",
-        "label": "Bonus Sylas Top (unable to get Warwick Top again)",
-        "notes": "The creator identifies this game in the video description."
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=xwm2WPjMKEM&t=2609s",
+        "label": "Post-game match details at 43:29",
+        "notes": "The creator labels the bonus game Sylas Top. The post-game screen verifies a 15:14 Ranked Solo/Duo victory."
       }
     },
     {

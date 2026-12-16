@@ -12,7 +12,7 @@ python -m http.server 8000
 
 ## Sync and publish
 
-[GitHub Pages](https://akirakato1.github.io/pekinpedia/) uses **GitHub Actions** as its publishing source. The workflow checks [the official YouTube uploads feed](https://www.youtube.com/feeds/videos.xml?channel_id=UCP9q8DRbsTDPhU4E0R3-1rA) twice an hour, commits changes to `data/archive.json`, and deploys the same snapshot. The Actions tab also offers an on-demand refresh. GitHub can delay scheduled runs, and the feed covers recent uploads.
+In [Settings → Pages](https://github.com/Akirakato1/pekinpedia/settings/pages), select **GitHub Actions** as the publishing source. The workflow checks [the official YouTube uploads feed](https://www.youtube.com/feeds/videos.xml?channel_id=UCP9q8DRbsTDPhU4E0R3-1rA) twice an hour, commits changes to `data/archive.json`, and deploys the same snapshot to [GitHub Pages](https://akirakato1.github.io/pekinpedia/). The Actions tab also offers an on-demand refresh. GitHub can delay scheduled runs, and the feed covers recent uploads.
 
 Use Node.js 24 or newer to refresh the feed manually. Set `YOUTUBE_API_KEY` locally to use the official YouTube Data API for a full uploads inventory and exact metadata. Keep the key out of this repository. Refreshing preserves manually reviewed game rows.
 
@@ -22,6 +22,8 @@ node scripts/sync-game-assets.mjs
 ```
 
 [`data/archive.json`](data/archive.json) contains the upload index and per-game evidence. Uploads with only title metadata can have a null publication date. Each reviewed game uses the YouTube ID and start time as its identity. Add the exact opponent, role, final KDA, finished inventory and rune IDs only when supported by the linked video or independently matched game data. Use `null` for an unverified field. Include the game patch when known so older rune and item records can use the appropriate metadata.
+
+The [game review guide](docs/reviewing-games.md) explains how to capture evidence from the video and update the archive with `node scripts/review-game.mjs`.
 
 ## League client
 

@@ -8,6 +8,7 @@ const results = $('#results');
 const toast = $('#toast');
 const pageSize = 12;
 const lanes = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot', adc: 'Bot', support: 'Support' };
+const evidenceLabel = { scoreboard: 'Scoreboard checked', video: 'Footage checked' };
 const actions = new Map();
 let nextAction = 0;
 let toastTimer;
@@ -188,7 +189,10 @@ function matchDetails(game, video) {
   const matchup = opponent ? ` vs. ${championName(opponent)}` : '';
   const sourceLink = safeLink(evidence?.source);
   const corroboration = safeLink(evidence?.matchSource);
-  const origin = evidence?.kind === 'scoreboard' ? 'Scoreboard checked' : 'Creator chapter';
+  const timestamps = [['Opening rune page', evidence?.runesAt], ['Lane footage', evidence?.laneAt], ['Final scoreboard', evidence?.scoreboardAt]]
+    .filter(([, seconds]) => Number.isInteger(seconds) && seconds >= 0)
+    .map(([label, seconds]) => `<a href="${escape(youtube(video.id, seconds))}" ${external}>${label} · ${timeLabel(seconds)} ↗</a>`);
+  const origin = evidenceLabel[evidence?.kind] || 'Creator chapter';
   const details = [lane && lanes[lane], patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
   openDialog(`${championName(champion)}${matchup}`, `<div class="dialog-copy">
     <p><a href="${escape(youtube(video.id, game.startSeconds))}" ${external}>Watch ${escape(video.title)} at ${timeLabel(game.startSeconds)} ↗</a></p>
@@ -196,7 +200,7 @@ function matchDetails(game, video) {
     <h3>Rune page</h3>${runes ? runeBoard(runes, patch) + runeActions(runes, champion) : '<p>Rune selections are pending review.</p>'}
     <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds))}` : '<p>Finished items are pending review.</p>'}
     <h3>${origin}</h3>${evidence?.notes ? `<p>${escape(evidence.notes)}</p>` : ''}
-    ${sourceLink ? `<p><a href="${sourceLink}" ${external}>${escape(evidence.label || 'View video evidence')} ↗</a></p>` : ''}
+    ${timestamps.length ? `<p>${timestamps.join(' · ')}</p>` : sourceLink ? `<p><a href="${sourceLink}" ${external}>${escape(evidence.label || 'View video evidence')} ↗</a></p>` : ''}
     ${corroboration ? `<p><a href="${corroboration}" ${external}>View match history ↗</a></p>` : ''}
   </div>`);
 }
@@ -207,13 +211,13 @@ function matchRow(game) {
   const date = videoDate(video);
   const keystone = runes?.primary?.[0];
   const detail = register(() => matchDetails(game, video));
-  const isScoreboard = game.evidence?.kind === 'scoreboard';
+  const proof = evidenceLabel[game.evidence?.kind] || 'Creator chapter';
   const resultClass = ['win', 'loss'].includes(result) ? result : '';
   return `<article class="match ${resultClass}">
     <div class="match-identity">${icon(assets.champions[champion], 41, '', true)}<div><strong>${escape(championName(champion))}${lane && lanes[lane] ? ` · ${lanes[lane]}` : ''}</strong><small>${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small></div></div>
     <div class="match-body">${opponent ? `<span>${icon(assets.champions[opponent], 19, '', true)} vs. ${escape(championName(opponent))}</span>` : '<span class="stat-label">Matchup pending</span>'}
       ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</div>
-    <div class="match-items" aria-label="${items?.length ? 'Finished items' : keystone ? 'Keystone' : 'Review status'}">${items?.length ? itemsRow(items, patch, 22) : keystone ? icon(assets.runes[keystone], 22, 'round-icon rune-icon') : `<span class="stat-label">${isScoreboard ? 'Scoreboard checked' : 'Creator chapter'}</span>`}</div>
+    <div class="match-items" aria-label="${items?.length ? 'Finished items' : keystone ? 'Keystone' : 'Review status'}">${items?.length ? itemsRow(items, patch, 22) : keystone ? icon(assets.runes[keystone], 22, 'round-icon rune-icon') : `<span class="stat-label">${proof}</span>`}</div>
     ${thumbnail(video, game.startSeconds)}
     <button class="icon-button" type="button" data-action="${detail}" aria-label="Details for ${escape(championName(champion))} at ${timeLabel(game.startSeconds)}">›</button>
   </article>`;
