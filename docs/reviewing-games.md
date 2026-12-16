@@ -90,4 +90,6 @@ Existing observed ranks and verified rune data are retained when omitted or supp
 
 After checking the entire upload, set `videoComplete: true` and give `expectedGameStarts` as the list of every verified Summoner’s Rift start. Each game needs confirmed footage and a recorded or checked-unavailable value for its lane, opponent, final KDA, rune page, and finished items. Eligible inherited rune pages count as recorded. This marks the review complete even if one of the builds cannot be recreated. For an upload containing only other modes, submit `mode: "no-summoners-rift"`, `videoComplete: true`, `expectedGameStarts: []`, and a brief description under `evidence.notes`. Optional `evidence.matchId` and `evidence.matchSource` can record independent corroboration.
 
+If a creator’s chapter marker cuts off the final evidence, add `verifiedChapterStart` with the exact chapter `label` and the first clean whole second under `seconds`. Describe the transition in `evidence.notes`. The archive retains the published chapter time and uses the footage-confirmed time to bound reviews.
+
 Run `node scripts/audit-archive.mjs` before publishing a batch. The audit reports review coverage and flags broken references, timestamp boundaries, invalid builds, and unsupported source labels. Review the original footage for any flagged rows.

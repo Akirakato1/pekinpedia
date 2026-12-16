@@ -80,7 +80,10 @@ function evidenceWindow(start, video, otherGames) {
   const previous = otherGames.filter(game => game.startSeconds < start).sort((a, b) => b.startSeconds - a.startSeconds)[0];
   const priorEnd = previous?.evidence?.finalHudAt ?? previous?.evidence?.scoreboardAt ?? previous?.startSeconds ?? 0;
   const laterGames = otherGames.map(game => game.startSeconds).filter(seconds => seconds > start);
-  const laterChapters = (video.chapters ?? []).filter(chapter => chapter.seconds > start && /^(?:game\s+\d+\b|arena\b|aram\b|outro\b)/i.test(chapter.label)).map(chapter => chapter.seconds);
+  const laterChapters = (video.chapters ?? [])
+    .filter(chapter => /^(?:game\s+\d+\b|arena\b|aram\b|outro\b)/i.test(chapter.label))
+    .map(chapter => video.verifiedChapterStarts?.[chapter.label] ?? chapter.seconds)
+    .filter(seconds => seconds > start);
   return { pregameStart: Math.min(priorEnd, start), end: Math.min(video.durationSeconds ?? Infinity, ...laterGames, ...laterChapters) };
 }
 
@@ -266,6 +269,14 @@ async function main() {
     if (review.videoDurationSeconds !== undefined) {
       requireValue(isTimestamp(review.videoDurationSeconds, 1), 'Record the upload duration as a positive whole number of seconds.');
       video.durationSeconds = review.videoDurationSeconds;
+    }
+    if (review.verifiedChapterStart !== undefined) {
+      const { label, seconds } = review.verifiedChapterStart ?? {};
+      requireValue(typeof label === 'string' && (video.chapters ?? []).filter(chapter => chapter.label === label).length === 1,
+        'Use a unique chapter label from the upload for verifiedChapterStart.');
+      requireValue(isTimestamp(seconds) && seconds < (video.durationSeconds ?? Infinity),
+        'Give the verified chapter start in whole seconds within the upload.');
+      video.verifiedChapterStarts = { ...video.verifiedChapterStarts, [label]: seconds };
     }
     const games = archive.games.filter(game => game.videoId === video.id);
     if (review.mode === 'no-summoners-rift') {

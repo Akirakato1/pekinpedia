@@ -173,6 +173,12 @@ function audit(archive, assets) {
     for (const champion of video.champions ?? []) check(known(assets.champions, champion), `${id}: unknown champion mention ${champion}`);
     const starts = (video.chapters ?? []).map(chapter => chapter.seconds);
     check(starts.every(seconds => whole(seconds)) && new Set(starts).size === starts.length, `${id}: invalid or duplicate chapter timestamp`);
+    if (video.verifiedChapterStarts !== undefined) {
+      const verified = video.verifiedChapterStarts;
+      check(verified && typeof verified === 'object' && !Array.isArray(verified) && Object.entries(verified).every(([label, seconds]) =>
+        (video.chapters ?? []).filter(chapter => chapter.label === label).length === 1 &&
+        whole(seconds) && seconds < (video.durationSeconds ?? Infinity)), `${id}: invalid verified chapter start`);
+    }
     videos.set(id, video);
   }
   for (const game of archive.games) {
@@ -191,7 +197,8 @@ function audit(archive, assets) {
     const chapters = new Set(video?.chapters?.map(chapter => chapter.seconds));
     const ordered = matches.toSorted((a, b) => a.startSeconds - b.startSeconds);
     const first = ordered[0];
-    const boundaries = [...(video?.chapters ?? []).filter(chapter => segmentStart.test(chapter.label)).map(chapter => chapter.seconds),
+    const boundaries = [...(video?.chapters ?? []).filter(chapter => segmentStart.test(chapter.label))
+      .map(chapter => video.verifiedChapterStarts?.[chapter.label] ?? chapter.seconds),
       ...matches.map(game => game.startSeconds), video?.durationSeconds ?? Infinity].sort((a, b) => a - b);
     for (const [index, game] of ordered.entries()) {
       const key = gameKey(id, game.startSeconds);
