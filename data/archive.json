@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T17:01:04.224Z",
+  "updatedAt": "2026-12-16T17:09:52.417Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -933,7 +933,7 @@
       "title": "Aurelion got BUFFED and has become even MORE of a LATE GAME MONSTER",
       "publishedAt": "2026-11-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2026-11-13T03:18:14.000Z",
       "durationSeconds": 3091,
       "chapters": [
@@ -945,6 +945,12 @@
           "seconds": 1631,
           "label": "Arena"
         }
+      ],
+      "champions": [
+        "AurelionSol"
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -1426,7 +1432,7 @@
       "title": "No one expects the Singed Mid level 3 Solo Kill. And I scale into a monster late game.",
       "publishedAt": "2026-10-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Singed"
       ],
@@ -1441,6 +1447,9 @@
           "seconds": 1770,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -1475,7 +1484,7 @@
       "title": "Tahm Kench becomes an unkillable RAID BOSS who kills ADCs in just a COUPLE AUTOS with just 2 items",
       "publishedAt": "2026-10-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "TahmKench"
       ],
@@ -1490,6 +1499,9 @@
           "seconds": 1622,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -2222,7 +2234,7 @@
       "title": "Aurora buffs means it's time to Aurora Mid",
       "publishedAt": "2026-09-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Aurora"
       ],
@@ -2237,6 +2249,9 @@
           "seconds": 1741,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -2370,7 +2385,7 @@
       "title": "Vayne Mid but I nearly One Shot with just Q",
       "publishedAt": "2026-09-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Vayne"
       ],
@@ -2389,6 +2404,9 @@
           "seconds": 1736,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        26
       ]
     },
     {
@@ -2570,7 +2588,7 @@
       "title": "KASSADIN BUFFS means it's time to BRING HIM BACK TO HIGH ELO",
       "publishedAt": "2026-09-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kassadin"
       ],
@@ -2585,6 +2603,9 @@
           "seconds": 1622,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -23596,6 +23617,326 @@
         "rankAt": 2095,
         "runeSource": "footage",
         "runesAt": 5
+      }
+    },
+    {
+      "videoId": "krzlLc64T1I",
+      "startSeconds": 0,
+      "champion": "AurelionSol",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Nasus",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 2,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8992,
+          8226,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        6653,
+        8010,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=krzlLc64T1I&t=1631s",
+        "laneAt": 85,
+        "scoreboardAt": 1631,
+        "notes": "Aurelion Sol faces Nasus mid. The scoreboard confirms a 13/2/15 win and the client shows Master 1,308 LP. The next segment is Arena.",
+        "rankSource": "footage",
+        "rankAt": 1616,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "3lv2lg6jWME",
+      "startSeconds": 0,
+      "champion": "TahmKench",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Malphite",
+      "patch": "16.21.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8000,
+        "primary": [
+          8437,
+          8401,
+          8444,
+          8451
+        ],
+        "secondary": [
+          9111,
+          9104
+        ],
+        "shards": [
+          5005,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        4633,
+        3084,
+        2510,
+        3111
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3lv2lg6jWME&t=1622s",
+        "laneAt": 84,
+        "scoreboardAt": 1622,
+        "notes": "Tahm Kench faces Malphite top. The final score is 11/1/10 and the progression screen shows Master 658 LP. The following segment is Arena. The patch is based on the client’s Oct. 21 match date and the patch calendar.",
+        "rankSource": "footage",
+        "rankAt": 1585,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "eBcmoD1y9qQ",
+      "startSeconds": 0,
+      "champion": "Singed",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "16.21.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 6,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8992,
+          8275,
+          8234,
+          8237
+        ],
+        "secondary": [
+          8345,
+          8347
+        ],
+        "shards": [
+          5008,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        2525,
+        6653,
+        3170,
+        3116
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=eBcmoD1y9qQ&t=1770s",
+        "laneAt": 90,
+        "scoreboardAt": 1770,
+        "notes": "Singed faces Twisted Fate mid. The scoreboard reads 12/6/7 and the progression screen shows Master 668 LP. The next segment shows Arena augments.",
+        "rankSource": "footage",
+        "rankAt": 1742,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "8P5xQ4OqNX8",
+      "startSeconds": 0,
+      "champion": "Aurora",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Veigar",
+      "patch": "16.19.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        3089,
+        4646,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=8P5xQ4OqNX8&t=1741s",
+        "laneAt": 90,
+        "scoreboardAt": 1741,
+        "notes": "Aurora faces Veigar mid. The final score reads 8/3/9 and the ControlMageEGirl rank card shows Master 973 LP. The following segment shows Arena augments.",
+        "rankSource": "footage",
+        "rankAt": 1715,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "sOsmxZO-9ds",
+      "startSeconds": 0,
+      "champion": "Kassadin",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.18.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 0,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8992,
+          8224,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8143,
+          8106
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3157,
+        6657,
+        3173,
+        3040
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sOsmxZO-9ds&t=1622s",
+        "laneAt": 71,
+        "scoreboardAt": 1622,
+        "notes": "The early scoreboard and lane identify Yone mid. Kassadin finishes 10/0/4, and the ControlMageEGirl progression card shows Master 519 LP. The next segment shows Arena augments.",
+        "rankSource": "footage",
+        "rankAt": 1594,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "bK0--vzbOYE",
+      "startSeconds": 26,
+      "champion": "Vayne",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "16.18.1",
+      "kda": {
+        "kills": 21,
+        "deaths": 6,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6697,
+        2523,
+        3508,
+        3168,
+        3031
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=bK0--vzbOYE&t=1736s",
+        "gameplayAt": 26,
+        "laneAt": 101,
+        "scoreboardAt": 1736,
+        "notes": "The full game starts after the spoiler montage. Vayne faces Sylas in mid and finishes 21/6/2. The rank screen shows Master 489 LP. Last Whisper is a component. The following segment is Arena.",
+        "rankSource": "footage",
+        "rankAt": 1690,
+        "runeSource": "footage",
+        "runesAt": 30
       }
     }
   ]
