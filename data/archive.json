@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T16:07:30.405Z",
+  "updatedAt": "2026-12-16T16:22:20.607Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -61,7 +61,7 @@
       "publishedTimestamp": "2026-12-15T05:12:49.000Z"
     },
     {
-      "status": "partial",
+      "status": "reviewed",
       "id": "i-mReuyS6PU",
       "title": "AD KENNEN got BUFFED so it's time to show High Elo how insane his carry potential is",
       "publishedAt": "2026-12-14",
@@ -79,7 +79,11 @@
           "label": "Arena"
         }
       ],
-      "publishedTimestamp": "2026-12-14T04:06:34.000Z"
+      "publishedTimestamp": "2026-12-14T04:06:34.000Z",
+      "durationSeconds": 3534,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "status": "partial",
@@ -648,7 +652,7 @@
       "title": "How I consistently beat even CHALLENGERS with LUX MID. 86% Winrate currently.",
       "publishedAt": "2026-11-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -661,7 +665,12 @@
           "seconds": 1721,
           "label": "Arena"
         }
-      ]
+      ],
+      "durationSeconds": 3201,
+      "reviewedGameStarts": [
+        0
+      ],
+      "publishedTimestamp": "2026-11-21T01:56:49.000Z"
     },
     {
       "id": "XxdozKXMM9g",
@@ -4268,24 +4277,24 @@
     {
       "id": "Sfa0r8kEVhE",
       "title": "Hwei is still insane for climbing. Even after the nerfs",
-      "publishedAt": null,
+      "publishedAt": "2026-01-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Hwei"
-      ]
+      ],
+      "publishedTimestamp": "2026-01-02T04:45:12.000Z"
     },
     {
       "id": "q_7oY7Ju3F0",
       "title": "When Leblanc gets fed no one on the enemy team has fun for the rest of the game",
-      "publishedAt": null,
+      "publishedAt": "2026-01-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Leblanc"
-      ]
+      ],
+      "publishedTimestamp": "2026-01-01T02:45:35.000Z"
     },
     {
       "id": "4himuhfe0zE",
@@ -16488,18 +16497,55 @@
       "videoId": "i-mReuyS6PU",
       "startSeconds": 0,
       "champion": "Kennen",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "top",
+      "opponent": "Poppy",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8008,
+          9101,
+          9103,
+          8299
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        3032,
+        3009,
+        3085,
+        3036
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=i-mReuyS6PU&t=0s",
-        "label": "Kennen",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=i-mReuyS6PU&t=2094s",
+        "label": "Final scoreboard",
+        "notes": "The edited rune overlay is visible at 0:05. At 2:01 on the game clock, Kennen lanes top against Poppy. The final scoreboard shows 9/2/7 and five finished items including Boots of Swiftness. The progression screen shows Master with 554 LP after the win. The remaining chapter is Arena.",
+        "laneAt": 82,
+        "scoreboardAt": 2094,
+        "rankSource": "footage",
+        "rankAt": 2079,
+        "runeSource": "footage",
+        "runesAt": 5
+      },
+      "role": "top",
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "mOp6qg5POIA",
@@ -17408,17 +17454,54 @@
       "startSeconds": 0,
       "champion": "Lux",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Yone",
+      "patch": "16.23.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 1,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        3157,
+        6655,
+        3175,
+        4646
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=zH0fYUV2Fbo&t=0s",
-        "label": "Lux",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=zH0fYUV2Fbo&t=1707s",
+        "label": "Final scoreboard",
+        "notes": "The full rune page is displayed at 0:05. The 2:00 in-game frame shows Lux facing Yone in mid. The final scoreboard reports 12/1/9 and a win. Dark Seal is excluded from the completed items. The ranked progression screen shows Grandmaster with 1,945 LP. The remaining chapter is Arena.",
+        "laneAt": 88,
+        "scoreboardAt": 1707,
+        "rankSource": "footage",
+        "rankAt": 1700,
+        "runeSource": "footage",
+        "runesAt": 5
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "grandmaster"
     },
     {
       "videoId": "XxdozKXMM9g",

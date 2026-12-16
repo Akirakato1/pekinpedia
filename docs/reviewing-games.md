@@ -1,5 +1,7 @@
 # Reviewing a game from YouTube
 
+The current backfill starts with 2026 uploads in UTC. In the newest-first catalog, work through [the January 1 LeBlanc upload](https://www.youtube.com/watch?v=q_7oY7Ju3F0) and leave earlier uploads for a later pass.
+
 1. Open the upload using its timestamped link and work through its Summoner’s Rift games in order. Across a cut, look for a fresh game clock, a changed champion or team lineup, or a mode change to identify the next segment. Keep the existing game-start timestamp when the archive already has a chapter for that game.
 2. Pause on the edited rune-page overlay near the opening. Record the primary path and four selections, the secondary path and two selections, and all three stat shards at `runesAt`. Use the patch shown in the video when available. The overlay can appear before `startSeconds`.
 3. Scan around **01:50–02:10 on the in-game clock**. The minimap’s white rectangle shows where the camera is aimed. Confirm that PekinWoof’s champion is on screen in that lane, then identify the enemy visibly laning against him. If he pans to another player or follows a roam, check another frame where his own champion is back in lane. In bot lane, check his starter item for a support quest item to distinguish support from carry. Use `lane: "bot"` for either, with `role: "support"` when the footage confirms that role. On a lane swap, keep the role and observed lane separately. Leave an ambiguous lane, role, or opponent unresolved.
