@@ -7,6 +7,8 @@ const ARCHIVE = new URL('../data/archive.json', import.meta.url);
 const ASSETS = new URL('../data/game-assets.json', import.meta.url);
 const RETRYABLE_STATUS = new Set([408, 429, 500, 502, 503, 504]);
 const VIDEO_ID = /^[\w-]{11}$/;
+const PUBLISHED_DATE = /^\d{4}-\d{2}-\d{2}$/;
+const PUBLISHED_TIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/i;
 const XML_ENTITIES = { amp: '&', apos: "'", gt: '>', lt: '<', quot: '"' };
 
 async function request(resource, query, apiKey) {
@@ -65,6 +67,16 @@ function readXmlTag(xml, tag) {
   });
 }
 
+function readPublication(value) {
+  const publishedAt = typeof value === 'string' ? value.slice(0, 10) : '';
+  if (!PUBLISHED_DATE.test(publishedAt)) return null;
+
+  const timestamp = PUBLISHED_TIME.test(value) ? Date.parse(value) : NaN;
+  return Number.isFinite(timestamp)
+    ? { publishedAt, publishedTimestamp: new Date(timestamp).toISOString() }
+    : { publishedAt };
+}
+
 export function readFeed(xml, channelId, cutoff) {
   if (!/<feed(?:\s[^>]*)?>[\s\S]*<\/feed>/u.test(xml)) throw new Error('YouTube returned an invalid Atom feed.');
   const videos = [];
@@ -72,14 +84,14 @@ export function readFeed(xml, channelId, cutoff) {
     const id = readXmlTag(entry, 'yt:videoId');
     const owner = readXmlTag(entry, 'yt:channelId');
     const title = readXmlTag(entry, 'title');
-    const publishedAt = readXmlTag(entry, 'published')?.slice(0, 10);
+    const publication = readPublication(readXmlTag(entry, 'published'));
     const description = readXmlTag(entry, 'media:description');
-    if (!VIDEO_ID.test(id) || owner !== channelId || !title || !/^\d{4}-\d{2}-\d{2}$/.test(publishedAt)) {
+    if (!VIDEO_ID.test(id) || owner !== channelId || !title || !publication) {
       throw new Error(`Invalid video metadata in the YouTube feed for ${channelId}.`);
     }
-    if (publishedAt < cutoff) continue;
+    if (publication.publishedAt < cutoff) continue;
 
-    videos.push({ id, title, publishedAt, channelId, ...(description !== undefined && { chapters: readChapters(description) }) });
+    videos.push({ id, title, ...publication, channelId, ...(description !== undefined && { chapters: readChapters(description) }) });
   }
   return videos;
 }
@@ -141,13 +153,13 @@ async function collectUploads(channel, cutoff, apiKey) {
     for (const entry of page.items || []) {
       const { videoId, videoPublishedAt } = entry.contentDetails || {};
       const title = entry.snippet?.title;
-      const publishedAt = videoPublishedAt?.slice(0, 10);
-      if (!videoId || !publishedAt || publishedAt < cutoff || !title || entry.status?.privacyStatus !== 'public') continue;
+      const publication = readPublication(videoPublishedAt);
+      if (!videoId || !publication || publication.publishedAt < cutoff || !title || entry.status?.privacyStatus !== 'public') continue;
 
       videos.set(videoId, {
         id: videoId,
         title,
-        publishedAt,
+        ...publication,
         channelId: channel.id,
         chapters: readChapters(entry.snippet?.description),
       });
@@ -192,7 +204,8 @@ async function sync() {
     console.log(`${channel.name}: ${publicUploads.length} ${apiKey ? 'uploads in API backfill' : 'recent feed uploads'}`);
   }
 
-  const orderedUpdates = [...updates.values()].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  const orderedUpdates = [...updates.values()].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)
+    || (b.publishedTimestamp ?? '').localeCompare(a.publishedTimestamp ?? ''));
   const videos = [...orderedUpdates, ...archive.videos.filter(video => !updates.has(video.id))];
   if (JSON.stringify(videos) === JSON.stringify(archive.videos)) {
     console.log('The upload catalog is up to date.');

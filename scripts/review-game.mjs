@@ -4,6 +4,9 @@ const archivePath = new URL('../data/archive.json', import.meta.url);
 const assetsPath = new URL('../data/game-assets.json', import.meta.url);
 const lanes = ['top', 'jungle', 'mid', 'bot', 'support'];
 const finished = ['complete', 'boots'];
+const ranks = ['unranked', 'iron', 'bronze', 'silver', 'gold', 'platinum', 'emerald', 'diamond', 'master', 'grandmaster', 'challenger'];
+const dividedRanks = new Set(['iron', 'bronze', 'silver', 'gold', 'platinum', 'emerald', 'diamond']);
+const footageKinds = new Set(['video', 'scoreboard', 'final-hud']);
 
 function requireValue(condition, message) {
   if (!condition) throw new Error(message);
@@ -50,41 +53,109 @@ function asReviewedGame(review, original = {}, assets) {
   requireValue(review.mode === 'summoners-rift', 'Confirm Summoner’s Rift with "mode": "summoners-rift".');
   const fields = { ...original, ...review };
   const { champion, lane = null, opponent = null, patch = null, kda = null, items = null, result = null } = fields;
+  const normalizedRole = typeof fields.role === 'string' ? fields.role.trim().toLowerCase() : fields.role;
+  const role = normalizedRole === 'adc' ? 'bot' : normalizedRole;
+  const observedRank = typeof review.rank === 'string' ? review.rank.toLowerCase().replace(/[\s-]+/g, '') : review.rank;
   requireValue(typeof champion === 'string' && Object.hasOwn(assets.champions, champion), 'Use a valid Riot champion ID.');
   requireValue(opponent === null || (typeof opponent === 'string' && Object.hasOwn(assets.champions, opponent)), 'Use a valid Riot opponent ID or null.');
   requireValue(lane === null || lanes.includes(lane), `Use a lane from ${lanes.join(', ')} or null.`);
+  requireValue(role == null || lanes.includes(role), `Use a role from ${lanes.join(', ')} or null.`);
+  requireValue(observedRank == null || ranks.includes(observedRank), 'Use a League tier, such as master or grandmaster, for an observed rank.');
   requireValue(patch === null || (typeof patch === 'string' && /^\d+\.\d+(?:\.\d+)?$/.test(patch) &&
     comparePatches(patch, assets.runeLayouts[0].fromPatch) >= 0 && comparePatches(patch, assets.patch) <= 0), 'Use a Riot Data Dragon patch such as 16.23.1, or null if unknown.');
   requireValue(kda === null || ['kills', 'deaths', 'assists'].every(key => isTimestamp(kda[key])), 'KDA requires nonnegative whole numbers for kills, deaths and assists.');
   requireValue(result === null || ['win', 'loss'].includes(result), 'Use win, loss, or null for result.');
   if (items !== null) validateItems(items, assets, patch);
-  const runes = fields.runes == null ? null : validateRunes(fields.runes, assets, patch);
+  requireValue(review.runePageAbsent === undefined || typeof review.runePageAbsent === 'boolean', 'runePageAbsent must be true or false.');
+  const recordedRunes = review.runes ?? (original.evidence?.runeSource === 'same-video' ? null : original.runes);
+  const runes = recordedRunes == null ? null : validateRunes(recordedRunes, assets, patch);
 
   const incoming = review.evidence ?? {};
   const previous = original.evidence ?? {};
-  const { laneAt, runesAt, scoreboardAt, notes, matchId, matchSource } = { ...previous, ...incoming };
-  const checkpoints = [incoming.laneAt, incoming.runesAt, incoming.scoreboardAt].filter(time => time !== undefined);
-  requireValue(checkpoints.length && checkpoints.every(time => isTimestamp(time, review.startSeconds)), 'Give at least one evidence timestamp at or after game start, in whole seconds.');
-  requireValue(!review.runes || runesAt !== undefined, 'Give runesAt for the rune-page evidence.');
-  requireValue(!(review.kda || review.items || review.result) || scoreboardAt !== undefined, 'Give scoreboardAt for KDA, items or result.');
-  requireValue(!(review.lane || review.opponent) || laneAt !== undefined, 'Give laneAt for lane or matchup evidence.');
+  const { laneAt, runesAt, scoreboardAt, finalHudAt, rankAt, notes, matchId, matchSource } = { ...previous, ...incoming };
+  const duringGame = [incoming.laneAt, incoming.scoreboardAt, incoming.finalHudAt].filter(time => time !== undefined);
+  const pregame = [incoming.runesAt, incoming.rankAt].filter(time => time !== undefined);
+  requireValue(duringGame.length + pregame.length > 0 && duringGame.every(time => isTimestamp(time, review.startSeconds)) &&
+    pregame.every(time => isTimestamp(time)), 'Give at least one valid evidence timestamp in whole seconds from the start of the upload.');
+  requireValue(!review.runes || incoming.runesAt !== undefined, 'Give runesAt for the rune-page evidence.');
+  requireValue(!review.runePageAbsent || (!review.runes && previous.runeSource !== 'footage'), 'An absent rune page cannot also be visible in footage.');
+  requireValue((observedRank != null) === (incoming.rankAt !== undefined), 'Give rank and rankAt together when the rank is visible in footage.');
+  requireValue(incoming.rankDivision === undefined || (dividedRanks.has(observedRank) && Number.isInteger(incoming.rankDivision) && incoming.rankDivision >= 1 && incoming.rankDivision <= 4), 'Give rankDivision as 1–4 with an observed tier from Iron through Diamond.');
+  requireValue(!(review.kda || review.items || review.result) || scoreboardAt !== undefined || finalHudAt !== undefined, 'Give scoreboardAt or finalHudAt for KDA, items or result.');
+  requireValue(!(review.lane || review.opponent || review.role) || laneAt !== undefined, 'Give laneAt for lane, role or matchup evidence.');
   requireValue(notes == null || typeof notes === 'string', 'Evidence notes must be text.');
   requireValue(matchId == null || typeof matchId === 'string', 'The optional match ID must be text.');
   requireValue(matchSource == null || (typeof matchSource === 'string' && URL.canParse(matchSource) && new URL(matchSource).protocol === 'https:'), 'Use an HTTPS URL for optional match corroboration.');
 
+  const evidence = { ...previous };
   const previousScoreboard = previous.kind === 'scoreboard' && scoreboardAt === undefined;
-  const source = previousScoreboard ? previous.source : videoLink(review.videoId, scoreboardAt ?? runesAt ?? laneAt);
+  const sourceAt = scoreboardAt ?? finalHudAt ?? runesAt ?? laneAt ?? rankAt;
+  const kind = scoreboardAt !== undefined || previousScoreboard ? 'scoreboard' : finalHudAt !== undefined ? 'final-hud' : 'video';
+  const label = scoreboardAt !== undefined ? 'Final scoreboard' : previousScoreboard ? previous.label : finalHudAt !== undefined ? 'Final game HUD' : 'Gameplay evidence';
+  Object.assign(evidence, {
+    kind, label, source: previousScoreboard ? previous.source : videoLink(review.videoId, sourceAt),
+    ...(laneAt !== undefined && { laneAt }), ...(scoreboardAt !== undefined && { scoreboardAt }),
+    ...(finalHudAt !== undefined && { finalHudAt }), ...(notes && { notes }),
+    ...(matchId && { matchId }), ...(matchSource && { matchSource }),
+  });
+  if (observedRank != null) {
+    evidence.rankSource = 'footage';
+    evidence.rankAt = rankAt;
+    if (incoming.rankDivision !== undefined) evidence.rankDivision = incoming.rankDivision;
+    else if (observedRank !== original.rank) delete evidence.rankDivision;
+    delete evidence.rankFromSeconds;
+  }
+  if (review.runes) {
+    evidence.runeSource = 'footage';
+    evidence.runesAt = runesAt;
+    delete evidence.runePageAbsent;
+    delete evidence.runeFromSeconds;
+  } else if (review.runes === null && !runes) {
+    delete evidence.runeSource;
+    delete evidence.runesAt;
+    delete evidence.runeFromSeconds;
+  }
+  if (review.runePageAbsent) evidence.runePageAbsent = true;
+  if (review.runePageAbsent === false) delete evidence.runePageAbsent;
   return {
     ...original, videoId: review.videoId, startSeconds: review.startSeconds,
-    champion, lane, opponent, patch, kda, runes, items, result,
-    evidence: {
-      ...previous, kind: scoreboardAt !== undefined || previousScoreboard ? 'scoreboard' : 'video', source,
-      label: scoreboardAt !== undefined ? 'Final scoreboard' : previousScoreboard ? previous.label : 'Gameplay evidence',
-      ...(laneAt !== undefined && { laneAt }), ...(runesAt !== undefined && { runesAt }),
-      ...(scoreboardAt !== undefined && { scoreboardAt }), ...(notes && { notes }),
-      ...(matchId && { matchId }), ...(matchSource && { matchSource }),
-    },
+    champion, lane, ...(role !== undefined && { role }), opponent, patch, kda, runes, items, result,
+    rank: observedRank ?? original.rank ?? null, evidence,
   };
+}
+
+function applyVideoFallbacks(games) {
+  const ordered = games.toSorted((a, b) => a.startSeconds - b.startSeconds);
+  const first = ordered[0];
+  const observedRanks = ordered.filter(game => footageKinds.has(game.evidence?.kind) && ranks.includes(game.rank) && game.evidence.rankSource === 'footage');
+  const firstRunes = footageKinds.has(first?.evidence?.kind) && first.runes && (first.evidence.runeSource === 'footage' ||
+    (!first.evidence.runeSource && isTimestamp(first.evidence.runesAt))) ? first.runes : null;
+  for (const game of ordered) {
+    const evidence = game.evidence;
+    if (!footageKinds.has(evidence?.kind)) continue;
+
+    if (game.rank == null || evidence.rankSource === 'same-video' || evidence.rankSource === 'assumed-master') {
+      const donor = observedRanks.findLast(entry => entry.startSeconds <= game.startSeconds) ?? observedRanks[0];
+      game.rank = donor?.rank ?? 'master';
+      evidence.rankSource = donor ? 'same-video' : 'assumed-master';
+      delete evidence.rankAt;
+      if (donor?.evidence.rankDivision !== undefined) evidence.rankDivision = donor.evidence.rankDivision;
+      else delete evidence.rankDivision;
+      if (donor) evidence.rankFromSeconds = donor.startSeconds;
+      else delete evidence.rankFromSeconds;
+    }
+
+    if (evidence.runeSource === 'same-video') {
+      game.runes = null;
+      delete evidence.runeSource;
+      delete evidence.runeFromSeconds;
+    }
+    if (game !== first && !game.runes && evidence.runePageAbsent && firstRunes) {
+      game.runes = firstRunes;
+      evidence.runeSource = 'same-video';
+      evidence.runeFromSeconds = first.startSeconds;
+    }
+  }
 }
 
 async function main() {
@@ -110,7 +181,8 @@ async function main() {
 
   video.champions = [...new Set([...(video.champions ?? []), verified.champion])];
   const games = archive.games.filter(game => game.videoId === video.id);
-  const allReviewed = games.every(game => game.evidence.kind === 'scoreboard' && game.kda && game.runes && game.items && game.lane && game.opponent);
+  applyVideoFallbacks(games);
+  const allReviewed = games.every(game => ['scoreboard', 'final-hud'].includes(game.evidence.kind) && game.kda && game.runes && game.items && game.lane && game.opponent);
   if (review.videoComplete) {
     requireValue(allReviewed, 'Finish reviewing the build, KDA and matchup for every listed game before marking the video complete.');
   }

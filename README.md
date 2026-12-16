@@ -21,7 +21,7 @@ node scripts/sync-youtube.mjs
 node scripts/sync-game-assets.mjs
 ```
 
-[`data/archive.json`](data/archive.json) contains the upload index and per-game evidence. Uploads with only title metadata can have a null publication date. Each reviewed game uses the YouTube ID and start time as its identity. Add the exact opponent, role, final KDA, finished inventory and rune IDs only when supported by the linked video or independently matched game data. Use `null` for an unverified field. Include the game patch when known so older rune and item records can use the appropriate metadata.
+[`data/archive.json`](data/archive.json) contains the upload index and per-game evidence. Games use the publication time of their upload. Historical rows can have a date without an exact time, or a pending date until the upload is verified. Each reviewed game uses the YouTube ID and start time as its identity. Include the game patch when known so older rune and item records use the appropriate metadata. Rank and rune pages carried over from other games in an upload retain their source, and the Master fallback is labeled as assumed.
 
 The [game review guide](docs/reviewing-games.md) explains how to capture evidence from the video and update the archive with `node scripts/review-game.mjs`.
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T14:47:37.315Z",
+  "updatedAt": "2026-12-16T15:06:53.890Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -32,7 +32,8 @@
           "seconds": 3174,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-16T02:55:55.000Z"
     },
     {
       "status": "partial",
@@ -56,7 +57,8 @@
           "seconds": 3080,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-15T05:12:49.000Z"
     },
     {
       "status": "partial",
@@ -76,7 +78,8 @@
           "seconds": 2094,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-14T04:06:34.000Z"
     },
     {
       "status": "partial",
@@ -100,7 +103,8 @@
           "seconds": 3657,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-13T02:54:34.000Z"
     },
     {
       "status": "partial",
@@ -132,7 +136,8 @@
           "seconds": 4031,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-12T02:53:54.000Z"
     },
     {
       "status": "partial",
@@ -156,7 +161,8 @@
           "seconds": 3740,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-11T02:18:04.000Z"
     },
     {
       "status": "partial",
@@ -180,7 +186,8 @@
           "seconds": 3572,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-10T03:41:00.000Z"
     },
     {
       "status": "reviewed",
@@ -204,7 +211,8 @@
           "seconds": 3801,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-09T03:51:45.000Z"
     },
     {
       "status": "partial",
@@ -228,7 +236,8 @@
           "seconds": 3303,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-08T04:23:55.000Z"
     },
     {
       "status": "partial",
@@ -252,7 +261,8 @@
           "seconds": 3267,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-07T02:24:31.000Z"
     },
     {
       "status": "partial",
@@ -277,7 +287,8 @@
           "seconds": 2609,
           "label": "Warwick Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-06T02:55:14.000Z"
     },
     {
       "status": "partial",
@@ -301,7 +312,8 @@
           "seconds": 4092,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-05T02:32:53.000Z"
     },
     {
       "status": "partial",
@@ -326,7 +338,8 @@
           "seconds": 3971,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-04T04:08:41.000Z"
     },
     {
       "status": "partial",
@@ -350,7 +363,8 @@
           "seconds": 2149,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-03T03:10:40.000Z"
     },
     {
       "status": "partial",
@@ -374,7 +388,8 @@
           "seconds": 3031,
           "label": "Arena"
         }
-      ]
+      ],
+      "publishedTimestamp": "2026-12-02T03:02:37.000Z"
     },
     {
       "id": "o5U5EKHNWyE",
@@ -11002,12 +11017,22 @@
     {
       "id": "IJnkf8TGUS4",
       "title": "Abusing Gold Generating Runes to make 2000+ every game. Qiyana Mid. (You can do this on any champ)",
-      "publishedAt": null,
+      "publishedAt": "2024-05-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
-      "publishedLabel": "2y ago",
+      "status": "reviewed",
       "champions": [
         "Qiyana"
+      ],
+      "publishedTimestamp": "2024-05-18T02:58:19.000Z",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1589,
+          "label": "Game 2"
+        }
       ]
     },
     {
@@ -16485,9 +16510,11 @@
         "label": "Final scoreboard",
         "notes": "The 1:56 lane footage shows Neeko facing Kassadin in mid. The ranked Summoner's Rift scoreboard shows victory, 15/9/7, and a 30:47 game duration. The full rune page and item IDs remain pending.",
         "laneAt": 116,
-        "scoreboardAt": 1843
+        "scoreboardAt": 1843,
+        "rankSource": "assumed-master"
       },
-      "result": "win"
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "mOp6qg5POIA",
@@ -16509,9 +16536,11 @@
         "label": "Final scoreboard",
         "notes": "The 31:50 lane footage shows Neeko facing Viktor in mid. The ranked Solo/Duo scoreboard shows victory, 15/4/17, and a 30:33 game duration. The full rune page and item IDs remain pending.",
         "laneAt": 1910,
-        "scoreboardAt": 3657
+        "scoreboardAt": 3657,
+        "rankSource": "assumed-master"
       },
-      "result": "win"
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "s2U8FaqVblQ",
@@ -16625,9 +16654,12 @@
         "laneAt": 1575,
         "scoreboardAt": 1575,
         "matchId": "NA1_5695465649",
-        "matchSource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1"
+        "matchSource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1",
+        "rankSource": "footage",
+        "rankAt": 1560
       },
-      "result": "win"
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "UxKoAZ_EIGE",
@@ -16651,9 +16683,12 @@
         "laneAt": 1690,
         "scoreboardAt": 3533,
         "matchId": "NA1_5695493703",
-        "matchSource": "https://laddereye.com/player/NA1/Expired%20Twink-NA1"
+        "matchSource": "https://laddereye.com/player/NA1/Expired%20Twink-NA1",
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
       },
-      "result": "win"
+      "result": "win",
+      "rank": "master"
     },
     {
       "videoId": "L1lS8j82STM",
@@ -16698,12 +16733,15 @@
       "evidence": {
         "kind": "scoreboard",
         "source": "https://www.youtube.com/watch?v=L1lS8j82STM&t=2282s",
-        "label": "Final scoreboard at 38:02",
+        "label": "Final scoreboard",
         "notes": "Summoner’s Rift Ranked Solo/Duo. Match NA1_5694854387 corroborated by LadderEye using both teams, final KDA, and 37:48 duration. OP.GG confirms the full rune page for the same roster and KDA.",
         "matchId": "NA1_5694854387",
         "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/eq3KyFixtgUAQIU4vdF0Vsu3DKx7e7fD1roScPiKTns%3D/1796772621000",
-        "inventorySource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1"
-      }
+        "inventorySource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1",
+        "scoreboardAt": 2282,
+        "rankSource": "assumed-master"
+      },
+      "rank": "master"
     },
     {
       "videoId": "L1lS8j82STM",
@@ -16750,8 +16788,10 @@
         "notes": "Summoner’s Rift Ranked Solo/Duo. Match NA1_5694900718 corroborated by LadderEye using both teams, final KDA, and 25:15 duration. OP.GG confirms the full rune page for the same roster and KDA. Doran’s Shield and Winged Moonplate are excluded from the finished build.",
         "matchId": "NA1_5694900718",
         "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/eq3KyFixtgVVzBkknX8x_fNDDZcGlNQGEw5lwBA7L_Q%3D/1796777247000",
-        "inventorySource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1"
-      }
+        "inventorySource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1",
+        "rankSource": "assumed-master"
+      },
+      "rank": "master"
     },
     {
       "videoId": "7IWm8v2nQfk",
@@ -16829,8 +16869,11 @@
         "source": "https://www.youtube.com/watch?v=xwm2WPjMKEM&t=1679s",
         "label": "Post-game match details at 27:59",
         "notes": "OP.GG corroborates the 28:06 Warwick vs Aatrox victory by both teams and final game duration. Lethal Tempo and Resolve are visible in the match listing.",
-        "matchSource": "https://op.gg/lol/champion-expertise/counter?champion=19&position=TOP&role=ALL&target=266"
-      }
+        "matchSource": "https://op.gg/lol/champion-expertise/counter?champion=19&position=TOP&role=ALL&target=266",
+        "rankSource": "same-video",
+        "rankFromSeconds": 1713
+      },
+      "rank": "master"
     },
     {
       "videoId": "xwm2WPjMKEM",
@@ -16847,8 +16890,11 @@
         "kind": "scoreboard",
         "source": "https://www.youtube.com/watch?v=xwm2WPjMKEM&t=2609s",
         "label": "Post-game match details at 43:29",
-        "notes": "The creator labels the bonus game Sylas Top. The post-game screen verifies a 15:14 Ranked Solo/Duo victory."
-      }
+        "notes": "The creator labels the bonus game Sylas Top. The post-game screen verifies a 15:14 Ranked Solo/Duo victory.",
+        "rankSource": "footage",
+        "rankAt": 2609
+      },
+      "rank": "master"
     },
     {
       "videoId": "J3XyhWVtMNw",
@@ -19296,6 +19342,117 @@
         "source": "https://www.youtube.com/watch?v=ARMZBBrcqvM&t=1254s",
         "label": "Game 2",
         "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
+      }
+    },
+    {
+      "videoId": "IJnkf8TGUS4",
+      "startSeconds": 0,
+      "champion": "Qiyana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Brand",
+      "patch": "14.10.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8100,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8143,
+          8135
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6698,
+        6694,
+        3158,
+        3814,
+        6695
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=IJnkf8TGUS4&t=1588s",
+        "laneAt": 39,
+        "scoreboardAt": 1588,
+        "notes": "The rune board is shown at 0:07. The final roster identifies the mid opponent as Brand. The scoreboard shows 16/1/5, and the client shows a promotion to Diamond III. The last non-trinket slot is a Caulfield Warhammer component.",
+        "rankSource": "footage",
+        "rankAt": 1570,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 7
+      }
+    },
+    {
+      "videoId": "IJnkf8TGUS4",
+      "startSeconds": 1589,
+      "champion": "Qiyana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Tristana",
+      "patch": "14.10.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8100,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8143,
+          8135
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6698,
+        3158,
+        3814,
+        6696,
+        6694
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=IJnkf8TGUS4&t=3245s",
+        "laneAt": 1641,
+        "finalHudAt": 3245,
+        "notes": "The opening lane footage shows Tristana mid. The final HUD shows 9/4/9, and the closing inventory was checked against the patch 14.10 icons. Long Sword is a component. The progression screen shows a win and Diamond III at 54:35. The first game's rune page is carried over after checking for a separate opening page.",
+        "rankSource": "footage",
+        "rankAt": 3275,
+        "rankDivision": 3,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]

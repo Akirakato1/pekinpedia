@@ -7,8 +7,11 @@ const dialog = $('#detail-dialog');
 const results = $('#results');
 const toast = $('#toast');
 const pageSize = 12;
-const lanes = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot', adc: 'Bot', support: 'Support' };
-const evidenceLabel = { scoreboard: 'Scoreboard checked', video: 'Footage checked' };
+const lanes = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot', adc: 'Bot', support: 'Bot' };
+const roles = { ...lanes, bot: 'Bot carry', adc: 'Bot carry', support: 'Support' };
+const ranks = { unranked: 'Unranked', iron: 'Iron', bronze: 'Bronze', silver: 'Silver', gold: 'Gold', platinum: 'Platinum', emerald: 'Emerald', diamond: 'Diamond', master: 'Master', grandmaster: 'Grandmaster', challenger: 'Challenger' };
+const divisions = ['I', 'II', 'III', 'IV'];
+const evidenceLabel = { scoreboard: 'Scoreboard checked', 'final-hud': 'Final HUD checked', video: 'Footage checked' };
 const actions = new Map();
 let nextAction = 0;
 let toastTimer;
@@ -27,6 +30,7 @@ const countText = (count, noun) => `${count.toLocaleString()} ${noun}${count ===
 const youtube = (id, seconds) => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}${seconds == null ? '' : `&t=${seconds}s`}`;
 const external = 'target="_blank" rel="noopener noreferrer"';
 const dateLabel = new Intl.DateTimeFormat('en', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+const timestampLabel = new Intl.DateTimeFormat('en', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' });
 const leading = value => String(value).padStart(2, '0');
 
 function timeLabel(seconds) {
@@ -34,9 +38,11 @@ function timeLabel(seconds) {
   return `${mins >= 60 ? `${Math.floor(mins / 60)}:${leading(mins % 60)}` : mins}:${leading(seconds % 60)}`;
 }
 
-function videoDate(video) {
-  if (video.publishedAt) return dateLabel.format(new Date(video.publishedAt));
-  return 'Date pending';
+function videoDate(video, includeTime = false) {
+  const date = new Date(video.publishedTimestamp || video.publishedAt || '');
+  if (Number.isNaN(date.getTime())) return 'Upload date pending';
+  if (includeTime && video.publishedTimestamp) return `${timestampLabel.format(date)} UTC`;
+  return dateLabel.format(date);
 }
 
 function safeLink(value) {
@@ -184,20 +190,47 @@ function runeActions(runes, champion) {
   return `<div class="actions"><button type="button" class="action" data-action="${copy}">Copy rune selections</button></div>${compatible ? '' : '<p class="build-caption">Some selections may have changed since this match.</p>'}`;
 }
 
+function rankLabel(game, detail = false) {
+  const tier = ranks[game.rank];
+  if (!tier) return '';
+  const division = divisions[game.evidence?.rankDivision - 1];
+  const rank = division ? `${tier} ${division}` : tier;
+  if (game.evidence?.rankSource === 'assumed-master') return `${rank} (assumed)`;
+  if (detail && game.evidence?.rankSource === 'same-video') return `${rank} (from another game in this upload)`;
+  return rank;
+}
+
+function runeProvenance(game) {
+  const { evidence, videoId } = game;
+  if (evidence?.runeSource === 'same-video') {
+    const seconds = evidence.runeFromSeconds;
+    const firstGame = Number.isInteger(seconds) ? `<a href="${escape(youtube(videoId, seconds))}" ${external}>first game at ${timeLabel(seconds)} ↗</a>` : 'first game';
+    return `<p class="build-caption">Carried over from the ${firstGame} in this upload.</p>`;
+  }
+  if (evidence?.runeSource !== 'footage' && evidence?.matchSource) return '<p class="build-caption">Rune selections come from the matched game record.</p>';
+  return '';
+}
+
 function matchDetails(game, video) {
   const { champion, opponent, lane, kda, runes, items, patch, evidence } = game;
   const matchup = opponent ? ` vs. ${championName(opponent)}` : '';
   const sourceLink = safeLink(evidence?.source);
   const corroboration = safeLink(evidence?.matchSource);
-  const timestamps = [['Opening rune page', evidence?.runesAt], ['Lane footage', evidence?.laneAt], ['Final scoreboard', evidence?.scoreboardAt]]
+  const timestamps = [['Rune page', evidence?.runesAt], ['Lane footage', evidence?.laneAt], ['Final HUD', evidence?.finalHudAt], ['Final scoreboard', evidence?.scoreboardAt], ['Rank shown', evidence?.rankAt]]
     .filter(([, seconds]) => Number.isInteger(seconds) && seconds >= 0)
     .map(([label, seconds]) => `<a href="${escape(youtube(video.id, seconds))}" ${external}>${label} · ${timeLabel(seconds)} ↗</a>`);
   const origin = evidenceLabel[evidence?.kind] || 'Creator chapter';
-  const details = [lane && lanes[lane], patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
+  const role = roles[game.role || lane];
+  const playedLane = lanes[lane];
+  const position = playedLane && playedLane !== 'Jungle' ? `${playedLane} lane` : playedLane;
+  const details = [role !== playedLane && role, position, patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
+  const rank = rankLabel(game, true);
+  const date = video.publishedAt || video.publishedTimestamp ? `Upload date · ${videoDate(video, true)}` : 'Upload date pending';
   openDialog(`${championName(champion)}${matchup}`, `<div class="dialog-copy">
     <p><a href="${escape(youtube(video.id, game.startSeconds))}" ${external}>Watch ${escape(video.title)} at ${timeLabel(game.startSeconds)} ↗</a></p>
     ${details ? `<p>${escape(details)}</p>` : ''}
-    <h3>Rune page</h3>${runes ? runeBoard(runes, patch) + runeActions(runes, champion) : '<p>Rune selections are pending review.</p>'}
+    <p>${escape(date)}${rank ? ` · ${escape(rank)}` : ''}</p>
+    <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runes, patch) + runeActions(runes, champion) : '<p>Rune selections are pending review.</p>'}
     <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds))}` : '<p>Finished items are pending review.</p>'}
     <h3>${origin}</h3>${evidence?.notes ? `<p>${escape(evidence.notes)}</p>` : ''}
     ${timestamps.length ? `<p>${timestamps.join(' · ')}</p>` : sourceLink ? `<p><a href="${sourceLink}" ${external}>${escape(evidence.label || 'View video evidence')} ↗</a></p>` : ''}
@@ -209,12 +242,14 @@ function matchRow(game) {
   const video = videoById.get(game.videoId);
   const { champion, opponent, lane, kda, items, runes, patch, result } = game;
   const date = videoDate(video);
+  const rank = rankLabel(game);
+  const role = roles[game.role || lane];
   const keystone = runes?.primary?.[0];
   const detail = register(() => matchDetails(game, video));
   const proof = evidenceLabel[game.evidence?.kind] || 'Creator chapter';
   const resultClass = ['win', 'loss'].includes(result) ? result : '';
   return `<article class="match ${resultClass}">
-    <div class="match-identity">${icon(assets.champions[champion], 41, '', true)}<div><strong>${escape(championName(champion))}${lane && lanes[lane] ? ` · ${lanes[lane]}` : ''}</strong><small>${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small></div></div>
+    <div class="match-identity">${icon(assets.champions[champion], 41, '', true)}<div><strong>${escape(championName(champion))}${role ? ` · ${role}` : ''}</strong><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rank ? `<small>${escape(rank)}</small>` : ''}</div></div>
     <div class="match-body">${opponent ? `<span>${icon(assets.champions[opponent], 19, '', true)} vs. ${escape(championName(opponent))}</span>` : '<span class="stat-label">Matchup pending</span>'}
       ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</div>
     <div class="match-items" aria-label="${items?.length ? 'Finished items' : keystone ? 'Keystone' : 'Review status'}">${items?.length ? itemsRow(items, patch, 22) : keystone ? icon(assets.runes[keystone], 22, 'round-icon rune-icon') : `<span class="stat-label">${proof}</span>`}</div>
@@ -256,14 +291,16 @@ function renderBuilds(games) {
     if (!runes) return 'pending';
     return JSON.stringify([runes.primaryStyle, runes.secondaryStyle, runes.primary, [...(runes.secondary || [])].sort((a, b) => a - b), runes.shards]);
   });
-  const header = `<p class="build-caption">${countText(eligible.length, 'game')} with recorded builds out of ${games.length.toLocaleString()} indexed.</p>`;
+  const header = `<p class="build-caption">${countText(eligible.length, 'game')} with build details out of ${games.length.toLocaleString()} indexed.</p>`;
   $('#build-results').innerHTML = header + buildGroups.map((group, index) => {
     const { runes, patch } = group[0];
     const byItemSet = groupBy(group.filter(game => game.items?.length), game => JSON.stringify([...game.items].sort((a, b) => a - b)));
     const variants = byItemSet.map(games => `<div class="build-variant"><p class="build-caption">${countText(games.length, 'game')}</p><div class="match-items">${itemsRow(games[0].items, games[0].patch, 25)}</div>${itemActions(games[0].items, state.champion, runeName(runes?.primary?.[0]))}</div>`).join('');
     const label = runeName(runes?.primary?.[0]) || (runes ? 'Partial rune page' : 'Rune page pending');
+    const inheritedCount = group.filter(game => game.evidence?.runeSource === 'same-video').length;
+    const observed = group.find(game => game.evidence?.runeSource !== 'same-video') ?? group[0];
     return `<details class="build-summary" ${index === 0 ? 'open' : ''}><summary>${runes?.primary?.[0] ? icon(assets.runes[runes.primary[0]], 23, 'round-icon rune-icon', true) : ''}<strong>${escape(label)}</strong><span>${countText(group.length, 'game')} ▾</span></summary>
-      ${runes ? runeBoard(runes, patch) + runeActions(runes, state.champion) : ''}
+      ${runes ? runeBoard(runes, patch) + runeActions(runes, state.champion) + (inheritedCount === group.length ? runeProvenance(observed) : inheritedCount ? `<p class="build-caption">${countText(inheritedCount, 'game')} ${inheritedCount === 1 ? 'uses' : 'use'} the first rune page from the same upload.</p>` : runeProvenance(observed)) : ''}
       <p class="build-caption">Finished items and boots</p><div class="build-variants">${variants || '<p class="empty">Finished items are pending review.</p>'}</div></details>`;
   }).join('');
 }
@@ -349,11 +386,12 @@ function suggest() {
 
 function coverage() {
   if (!archive) return openDialog('Archive coverage', '<p>Archive data is loading.</p>');
-  const reviewed = archive.games.filter(game => game.evidence?.kind === 'scoreboard').length;
+  const reviewed = archive.games.filter(game => evidenceLabel[game.evidence?.kind]).length;
   const date = archive.updatedAt ? dateLabel.format(new Date(archive.updatedAt)) : '';
   openDialog('Archive coverage', `<div class="dialog-copy"><p>The public guide archive starts in 2023 and follows PekinWoof’s main YouTube channel. It currently indexes ${countText(archive.videos.length, 'upload')} and ${countText(archive.games.length, 'timestamped game')}${date ? `, updated ${escape(date)}` : ''}.</p>
-  <ul><li><strong>Creator chapter.</strong> A timestamp listed by PekinWoof. The attached champion and lane may come from the title or description.</li><li><strong>Scoreboard checked.</strong> ${countText(reviewed, 'game')} with scoreboard or match evidence. The details panel links to the evidence used.</li><li><strong>Guide videos.</strong> Indexed uploads. Champion suggestions use the title and known chapters. Some uploads include multiple game modes.</li></ul>
-  <p>Only recorded finished items and boots appear in build summaries. Missing selections, opponents, and KDA show as pending.</p>
+  <ul><li><strong>Creator chapter.</strong> A timestamp listed by PekinWoof. The attached champion and lane may come from the title or description.</li><li><strong>Footage review.</strong> ${countText(reviewed, 'game')} with gameplay or final-score evidence. The details panel links to the footage and any corroboration.</li><li><strong>Guide videos.</strong> Indexed uploads. Champion suggestions use the title and known chapters. Some uploads include multiple game modes.</li></ul>
+  <p>Game dates use the YouTube upload date. A later game can use the opening game’s rune page when a reviewer confirms it has no separate page. Rank comes from footage, another game in the same upload, or a labeled Master assumption.</p>
+  <p>Build summaries include recorded finished items and boots. Missing selections, opponents, and KDA show as pending.</p>
   <h3>Using builds in League</h3><p>For items, open Collection → Items → Import Item Sets and paste the copied set or open the downloaded JSON. For runes, open Collection → Runes and recreate the page using the copied selections.</p>
   <p><a href="https://www.youtube.com/@PekinWoof/videos" ${external}>PekinWoof’s uploads ↗</a></p></div>`);
 }
