@@ -1,6 +1,8 @@
 # Pekinpedia
 
-A static archive of Summoner’s Rift games from [PekinWoof’s main YouTube channel](https://www.youtube.com/@PekinWoof/videos), starting in 2023. Search by champion to find timestamped games, indexed uploads, recorded rune pages, and finished items and boots. The archive labels chapter and scoreboard evidence and leaves unavailable details pending.
+A static archive of Summoner’s Rift games from [PekinWoof’s main YouTube channel](https://www.youtube.com/@PekinWoof/videos), starting in 2023. Search by champion to find timestamped games, indexed uploads, recorded rune pages, and finished items and boots. The archive labels the footage behind each review and marks details the footage could not establish.
+
+The 2026 backfill covers the main channel’s uploads from January 1 through December 16 UTC. The site also indexes earlier uploads as review coverage permits.
 
 ## Run locally
 
@@ -12,7 +14,7 @@ python -m http.server 8000
 
 ## Sync and publish
 
-In [Settings → Pages](https://github.com/Akirakato1/pekinpedia/settings/pages), select **GitHub Actions** as the publishing source. The workflow checks [the official YouTube uploads feed](https://www.youtube.com/feeds/videos.xml?channel_id=UCP9q8DRbsTDPhU4E0R3-1rA) twice an hour, commits changes to `data/archive.json`, and deploys the same snapshot to [GitHub Pages](https://akirakato1.github.io/pekinpedia/). The Actions tab also offers an on-demand refresh. GitHub can delay scheduled runs, and the feed covers recent uploads.
+In [Settings → Pages](https://github.com/Akirakato1/pekinpedia/settings/pages), select **GitHub Actions** as the publishing source. The workflow checks [the official YouTube uploads feed](https://www.youtube.com/feeds/videos.xml?channel_id=UCP9q8DRbsTDPhU4E0R3-1rA) twice an hour, commits changes to `data/archive.json`, and deploys the same snapshot to [GitHub Pages](https://akirakato1.github.io/pekinpedia/). New uploads appear in Guide videos automatically. Their individual match rows are added after a footage review. The Actions tab also offers an on-demand refresh. GitHub can delay scheduled runs, and the feed covers recent uploads.
 
 Use Node.js 24 or newer to refresh the feed manually. Set `YOUTUBE_API_KEY` locally to use the official YouTube Data API for a full uploads inventory and exact metadata. Keep the key out of this repository. Refreshing preserves manually reviewed game rows.
 

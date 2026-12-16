@@ -290,16 +290,17 @@ function renderBuilds(games) {
     $('#build-results').innerHTML = `<p class="empty">Builds for ${escape(championName(state.champion))} are pending review. Check the game’s timestamp to see the original footage.</p>`;
     return;
   }
-  const buildGroups = groupBy(eligible, ({ runes }) => {
-    if (!runes) return 'pending';
+  const buildGroups = groupBy(eligible, ({ runes, evidence }) => {
+    if (!runes) return evidence?.unavailable?.runes?.checked ? 'unavailable' : 'pending';
     return JSON.stringify([runes.primaryStyle, runes.secondaryStyle, runes.primary, [...(runes.secondary || [])].sort((a, b) => a - b), runes.shards]);
   });
   const header = `<p class="build-caption">${countText(eligible.length, 'game')} with build details out of ${games.length.toLocaleString()} indexed.</p>`;
   $('#build-results').innerHTML = header + buildGroups.map((group, index) => {
-    const { runes, patch } = group[0];
+    const { runes, patch, evidence } = group[0];
     const byItemSet = groupBy(group.filter(game => game.items?.length), game => JSON.stringify([...game.items].sort((a, b) => a - b)));
     const variants = byItemSet.map(games => `<div class="build-variant"><p class="build-caption">${countText(games.length, 'game')}</p><div class="match-items">${itemsRow(games[0].items, games[0].patch, 25)}</div>${itemActions(games[0].items, state.champion, runeName(runes?.primary?.[0]))}</div>`).join('');
-    const label = runeName(runes?.primary?.[0]) || (runes ? 'Partial rune page' : 'Rune page pending');
+    const missingRuneLabel = evidence?.unavailable?.runes?.checked ? 'Rune page unavailable' : 'Rune page pending';
+    const label = runeName(runes?.primary?.[0]) || (runes ? 'Partial rune page' : missingRuneLabel);
     const inheritedCount = group.filter(game => game.evidence?.runeSource === 'same-video').length;
     const observed = group.find(game => game.evidence?.runeSource !== 'same-video') ?? group[0];
     return `<details class="build-summary" ${index === 0 ? 'open' : ''}><summary>${runes?.primary?.[0] ? icon(assets.runes[runes.primary[0]], 23, 'round-icon rune-icon', true) : ''}<strong>${escape(label)}</strong><span>${countText(group.length, 'game')} ▾</span></summary>
