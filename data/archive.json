@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T14:35:40.466Z",
+  "updatedAt": "2026-12-16T14:47:37.315Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16470,34 +16470,48 @@
       "startSeconds": 0,
       "champion": "Neeko",
       "lane": "mid",
-      "opponent": null,
+      "opponent": "Kassadin",
       "patch": null,
-      "kda": null,
+      "kda": {
+        "kills": 15,
+        "deaths": 9,
+        "assists": 7
+      },
       "runes": null,
       "items": null,
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=mOp6qg5POIA&t=0s",
-        "label": "Game 1",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=mOp6qg5POIA&t=1843s",
+        "label": "Final scoreboard",
+        "notes": "The 1:56 lane footage shows Neeko facing Kassadin in mid. The ranked Summoner's Rift scoreboard shows victory, 15/9/7, and a 30:47 game duration. The full rune page and item IDs remain pending.",
+        "laneAt": 116,
+        "scoreboardAt": 1843
+      },
+      "result": "win"
     },
     {
       "videoId": "mOp6qg5POIA",
       "startSeconds": 1844,
       "champion": "Neeko",
       "lane": "mid",
-      "opponent": null,
+      "opponent": "Viktor",
       "patch": null,
-      "kda": null,
+      "kda": {
+        "kills": 15,
+        "deaths": 4,
+        "assists": 17
+      },
       "runes": null,
       "items": null,
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=mOp6qg5POIA&t=1844s",
-        "label": "Game 2",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=mOp6qg5POIA&t=3657s",
+        "label": "Final scoreboard",
+        "notes": "The 31:50 lane footage shows Neeko facing Viktor in mid. The ranked Solo/Duo scoreboard shows victory, 15/4/17, and a 30:33 game duration. The full rune page and item IDs remain pending.",
+        "laneAt": 1910,
+        "scoreboardAt": 3657
+      },
+      "result": "win"
     },
     {
       "videoId": "s2U8FaqVblQ",
