@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T15:21:49.293Z",
+  "updatedAt": "2026-12-16T15:58:29.158Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11033,6 +11033,11 @@
           "seconds": 1589,
           "label": "Game 2"
         }
+      ],
+      "durationSeconds": 3279,
+      "reviewedGameStarts": [
+        0,
+        1589
       ]
     },
     {
@@ -16398,11 +16403,13 @@
       "title": "I made a ZED ONE-TRICK look IRON with my KENNEN MID | 12.23 - League of Legends",
       "publishedAt": "2023-01-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "partial",
       "champions": [
         "Kennen",
         "Zed"
-      ]
+      ],
+      "publishedTimestamp": "2023-01-01T22:33:29.000Z",
+      "durationSeconds": 2215
     }
   ],
   "games": [
@@ -16740,7 +16747,8 @@
         "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/eq3KyFixtgUAQIU4vdF0Vsu3DKx7e7fD1roScPiKTns%3D/1796772621000",
         "inventorySource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1",
         "scoreboardAt": 2282,
-        "rankSource": "assumed-master"
+        "rankSource": "assumed-master",
+        "runeSource": "match-record"
       },
       "rank": "master"
     },
@@ -16785,12 +16793,14 @@
       "evidence": {
         "kind": "scoreboard",
         "source": "https://www.youtube.com/watch?v=L1lS8j82STM&t=3801s",
-        "label": "Final scoreboard at 1:03:21",
+        "label": "Final scoreboard",
         "notes": "Summoner’s Rift Ranked Solo/Duo. Match NA1_5694900718 corroborated by LadderEye using both teams, final KDA, and 25:15 duration. OP.GG confirms the full rune page for the same roster and KDA. Doran’s Shield and Winged Moonplate are excluded from the finished build.",
         "matchId": "NA1_5694900718",
         "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/eq3KyFixtgVVzBkknX8x_fNDDZcGlNQGEw5lwBA7L_Q%3D/1796777247000",
         "inventorySource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1",
-        "rankSource": "assumed-master"
+        "rankSource": "assumed-master",
+        "scoreboardAt": 3801,
+        "runeSource": "match-record"
       },
       "rank": "master"
     },
@@ -19486,6 +19496,38 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "9ygH88UdKS0",
+      "startSeconds": 0,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "12.23.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 4,
+        "assists": 12
+      },
+      "runes": null,
+      "items": [
+        3152,
+        3157,
+        3020,
+        3135
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9ygH88UdKS0&t=2177s",
+        "laneAt": 94,
+        "scoreboardAt": 2177,
+        "notes": "The 1:58 in-game footage shows Kennen facing Zed in mid. The ranked final scoreboard confirms 8/4/12 and a 35:48 victory. Patch 12.23 icon comparison identified Hextech Rocketbelt, Zhonya, Sorcerer boots, and Void Staff. Two Needlessly Large Rods are excluded. Rank and the full rune page were not visible in the checked frames.",
+        "rankSource": "assumed-master"
       }
     }
   ]

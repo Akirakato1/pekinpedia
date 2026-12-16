@@ -1,5 +1,6 @@
 import { pathToFileURL } from 'node:url';
-import { readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
+import { withArchiveWrite } from './archive-write.mjs';
 
 const API_BASE = 'https://www.googleapis.com/youtube/v3/';
 const RSS_FEED = 'https://www.youtube.com/feeds/videos.xml';
@@ -175,53 +176,56 @@ async function collectUploads(channel, cutoff, apiKey) {
 
 async function sync() {
   const apiKey = process.env.YOUTUBE_API_KEY?.trim();
-  const archive = JSON.parse(await readFile(ARCHIVE, 'utf8'));
-  const assets = JSON.parse(await readFile(ASSETS, 'utf8'));
+  const [initialArchive, assets] = await Promise.all([ARCHIVE, ASSETS].map(async path => JSON.parse(await readFile(path, 'utf8'))));
   const patterns = championPatterns(assets.champions);
-  const previous = new Map(archive.videos.map(video => [video.id, video]));
-  const reviewedChampions = new Map();
-  for (const game of archive.games) {
-    const champions = reviewedChampions.get(game.videoId) ?? new Set();
-    champions.add(game.champion);
-    reviewedChampions.set(game.videoId, champions);
-  }
-  const updates = new Map();
-
-  for (const channel of archive.channels) {
-    const publicUploads = apiKey ? await collectUploads(channel, archive.from, apiKey) : await collectFeed(channel, archive.from);
-    for (const video of publicUploads) {
-      const existing = previous.get(video.id);
-      const updated = { status: 'unreviewed', ...existing, ...video };
-      delete updated.publishedLabel;
-      const matches = readTitleChampions(video.title, patterns);
-      const remembered = existing?.title === video.title ? existing.champions || [] : [];
-      const champions = [...new Set([...remembered, ...(reviewedChampions.get(video.id) ?? []), ...matches])];
-      if (champions.length) updated.champions = champions;
-      else delete updated.champions;
-      if (updated.chapters?.length === 0) delete updated.chapters;
-      updates.set(video.id, updated);
-    }
+  const uploadsByChannel = new Map();
+  for (const channel of initialArchive.channels) {
+    const publicUploads = apiKey ? await collectUploads(channel, initialArchive.from, apiKey) : await collectFeed(channel, initialArchive.from);
+    uploadsByChannel.set(channel.id, publicUploads);
     console.log(`${channel.name}: ${publicUploads.length} ${apiKey ? 'uploads in API backfill' : 'recent feed uploads'}`);
   }
 
-  const orderedUpdates = [...updates.values()].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)
-    || (b.publishedTimestamp ?? '').localeCompare(a.publishedTimestamp ?? ''));
-  const videos = [...orderedUpdates, ...archive.videos.filter(video => !updates.has(video.id))];
-  if (JSON.stringify(videos) === JSON.stringify(archive.videos)) {
-    console.log('The upload catalog is up to date.');
-    return;
-  }
-  archive.videos = videos;
-  archive.updatedAt = new Date().toISOString();
+  await withArchiveWrite(ARCHIVE, async (archive, save) => {
+    if (archive.from < initialArchive.from || archive.channels.some(channel => !uploadsByChannel.has(channel.id))) {
+      throw new Error('The archive channels or start date changed while fetching uploads. Run the sync again.');
+    }
+    const previous = new Map(archive.videos.map(video => [video.id, video]));
+    const reviewedChampions = new Map();
+    for (const game of archive.games) {
+      const champions = reviewedChampions.get(game.videoId) ?? new Set();
+      champions.add(game.champion);
+      reviewedChampions.set(game.videoId, champions);
+    }
+    const updates = new Map();
 
-  const temp = new URL(`../data/.archive-${process.pid}.json`, import.meta.url);
-  try {
-    await writeFile(temp, `${JSON.stringify(archive, null, 2)}\n`);
-    await rename(temp, ARCHIVE);
-  } finally {
-    await rm(temp, { force: true });
-  }
-  console.log(`Refreshed ${updates.size} videos and kept ${archive.games.length} game entries.`);
+    for (const channel of archive.channels) {
+      for (const video of uploadsByChannel.get(channel.id)) {
+        if (video.publishedAt < archive.from) continue;
+        const existing = previous.get(video.id);
+        const updated = { status: 'unreviewed', ...existing, ...video };
+        delete updated.publishedLabel;
+        const matches = readTitleChampions(video.title, patterns);
+        const remembered = existing?.title === video.title ? existing.champions || [] : [];
+        const champions = [...new Set([...remembered, ...(reviewedChampions.get(video.id) ?? []), ...matches])];
+        if (champions.length) updated.champions = champions;
+        else delete updated.champions;
+        if (updated.chapters?.length === 0) delete updated.chapters;
+        updates.set(video.id, updated);
+      }
+    }
+
+    const orderedUpdates = [...updates.values()].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)
+      || (b.publishedTimestamp ?? '').localeCompare(a.publishedTimestamp ?? ''));
+    const videos = [...orderedUpdates, ...archive.videos.filter(video => !updates.has(video.id))];
+    if (JSON.stringify(videos) === JSON.stringify(archive.videos)) {
+      console.log('The upload catalog is up to date.');
+      return;
+    }
+    archive.videos = videos;
+    archive.updatedAt = new Date().toISOString();
+    await save();
+    console.log(`Refreshed ${updates.size} videos and kept ${archive.games.length} game entries.`);
+  });
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

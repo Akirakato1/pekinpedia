@@ -61,4 +61,10 @@ Create `review.json` using this template and replace the example values with you
 node scripts/review-game.mjs review.json
 ```
 
-The command updates the game at that upload and start time, or adds it if it is missing. Existing observed ranks and verified rune data are retained when omitted or supplied as `null`. Set `runePageAbsent` to `false` to clear an inherited page when you find the fallback was applied incorrectly. Set `videoComplete` to `true` once every Summoner’s Rift game in the upload has been reviewed. Optional `evidence.matchId` and `evidence.matchSource` can record independent corroboration.
+The command updates the game at that upload and start time, or adds it if it is missing. To correct a start, supply the old timestamp in `previousStartSeconds` and the corrected timestamp in `startSeconds`. Give `videoDurationSeconds` when the exact length is available. The command checks timestamps against known game boundaries and accepts the boundary second when it still shows the preceding scoreboard.
+
+Existing observed ranks and verified rune data are retained when omitted or supplied as `null`. Set `runePageAbsent` to `false` to retract an inherited page. A later patch must still support the original rune selections before they can be carried over.
+
+After checking the entire upload, set `videoComplete: true` and give `expectedGameStarts` as the list of every verified Summoner’s Rift start. For an upload containing only other modes, submit `mode: "no-summoners-rift"`, `videoComplete: true`, `expectedGameStarts: []`, and a brief description under `evidence.notes`. Optional `evidence.matchId` and `evidence.matchSource` can record independent corroboration.
+
+Run `node scripts/audit-archive.mjs` before publishing a batch. The audit reports review coverage and flags broken references, timestamp boundaries, invalid builds, and unsupported source labels. Review the original footage for any flagged rows.

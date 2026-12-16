@@ -25,6 +25,8 @@ node scripts/sync-game-assets.mjs
 
 The [game review guide](docs/reviewing-games.md) explains how to capture evidence from the video and update the archive with `node scripts/review-game.mjs`.
 
+Run `node scripts/audit-archive.mjs` to check game boundaries, patch-specific builds, and source provenance and report the remaining review coverage. The Pages workflow runs this check before publishing.
+
 ## League client
 
 For an item set, use **Collection → Items → Import Item Sets** and paste the copied set or open the downloaded JSON. Exports include client-available finished items and boots. For runes, use **Collection → Runes** to recreate the page from the on-site board or copied selections.

@@ -1,4 +1,5 @@
-import { readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
+import { withArchiveWrite } from './archive-write.mjs';
 
 const archivePath = new URL('../data/archive.json', import.meta.url);
 const assetsPath = new URL('../data/game-assets.json', import.meta.url);
@@ -35,6 +36,8 @@ function validateItems(items, assets, patch) {
   for (const id of items) {
     const item = Number.isInteger(id) && assets.items[id];
     requireValue(item, `Unknown Riot item ID ${id}.`);
+    const firstPatch = item.firstRiftPatch;
+    requireValue(firstPatch !== null && (!patch || !firstPatch || comparePatches(patch, firstPatch) >= 0), `${item.name} is unavailable on Summoner’s Rift for this game.`);
     const versions = assets.itemHistory[id];
     const snapshot = patch && versions ? versions.findLast(entry => comparePatches(entry.fromPatch, patch) <= 0) : item;
     requireValue(snapshot && finished.includes(snapshot.kind) && snapshot.inRift !== false, `${item.name} is not a finished Summoner’s Rift item or boots on this patch.`);
@@ -49,7 +52,15 @@ function videoLink(id, seconds) {
   return `https://www.youtube.com/watch?v=${id}&t=${seconds}s`;
 }
 
-function asReviewedGame(review, original = {}, assets) {
+function evidenceWindow(start, video, otherGames) {
+  const previous = otherGames.filter(game => game.startSeconds < start).sort((a, b) => b.startSeconds - a.startSeconds)[0];
+  const priorEnd = previous?.evidence?.finalHudAt ?? previous?.evidence?.scoreboardAt ?? previous?.startSeconds ?? 0;
+  const laterGames = otherGames.map(game => game.startSeconds).filter(seconds => seconds > start);
+  const laterChapters = (video.chapters ?? []).filter(chapter => chapter.seconds > start && /^(?:game\s+\d+\b|arena\b|aram\b|outro\b)/i.test(chapter.label)).map(chapter => chapter.seconds);
+  return { pregameStart: Math.min(priorEnd, start), end: Math.min(video.durationSeconds ?? Infinity, ...laterGames, ...laterChapters) };
+}
+
+function asReviewedGame(review, original = {}, assets, window) {
   requireValue(review.mode === 'summoners-rift', 'Confirm Summoner’s Rift with "mode": "summoners-rift".');
   const fields = { ...original, ...review };
   const { champion, lane = null, opponent = null, patch = null, kda = null, items = null, result = null } = fields;
@@ -75,8 +86,10 @@ function asReviewedGame(review, original = {}, assets) {
   const { laneAt, runesAt, scoreboardAt, finalHudAt, rankAt, notes, matchId, matchSource } = { ...previous, ...incoming };
   const duringGame = [incoming.laneAt, incoming.scoreboardAt, incoming.finalHudAt].filter(time => time !== undefined);
   const pregame = [incoming.runesAt, incoming.rankAt].filter(time => time !== undefined);
-  requireValue(duringGame.length + pregame.length > 0 && duringGame.every(time => isTimestamp(time, review.startSeconds)) &&
-    pregame.every(time => isTimestamp(time)), 'Give at least one valid evidence timestamp in whole seconds from the start of the upload.');
+  requireValue(duringGame.length + pregame.length > 0, 'Give at least one evidence timestamp in whole seconds from the start of the upload.');
+  const within = (time, earliest) => time === undefined || (isTimestamp(time, earliest) && time <= window.end);
+  requireValue([laneAt, scoreboardAt, finalHudAt].every(time => within(time, review.startSeconds)) &&
+    [runesAt, rankAt].every(time => within(time, window.pregameStart)), 'Evidence falls outside this game’s timestamp window. Check the upload seconds and neighboring game starts.');
   requireValue(!review.runes || incoming.runesAt !== undefined, 'Give runesAt for the rune-page evidence.');
   requireValue(!review.runePageAbsent || (!review.runes && previous.runeSource !== 'footage'), 'An absent rune page cannot also be visible in footage.');
   requireValue((observedRank != null) === (incoming.rankAt !== undefined), 'Give rank and rankAt together when the rank is visible in footage.');
@@ -124,7 +137,7 @@ function asReviewedGame(review, original = {}, assets) {
   };
 }
 
-function applyVideoFallbacks(games) {
+function applyVideoFallbacks(games, assets) {
   const ordered = games.toSorted((a, b) => a.startSeconds - b.startSeconds);
   const first = ordered[0];
   const observedRanks = ordered.filter(game => footageKinds.has(game.evidence?.kind) && ranks.includes(game.rank) && game.evidence.rankSource === 'footage');
@@ -151,53 +164,89 @@ function applyVideoFallbacks(games) {
       delete evidence.runeFromSeconds;
     }
     if (game !== first && !game.runes && evidence.runePageAbsent && firstRunes) {
-      game.runes = firstRunes;
+      try {
+        game.runes = validateRunes(firstRunes, assets, game.patch);
+      } catch {
+        continue;
+      }
       evidence.runeSource = 'same-video';
       evidence.runeFromSeconds = first.startSeconds;
     }
   }
 }
 
+function reviewedStarts(review) {
+  if (review.expectedGameStarts === undefined) return null;
+  requireValue(Array.isArray(review.expectedGameStarts) && review.expectedGameStarts.every(time => isTimestamp(time)) &&
+    new Set(review.expectedGameStarts).size === review.expectedGameStarts.length, 'List each audited Summoner’s Rift start once in expectedGameStarts.');
+  return review.expectedGameStarts.toSorted((a, b) => a - b);
+}
+
 async function main() {
   const reviewPath = process.argv[2];
   requireValue(reviewPath && process.argv.length === 3, 'Usage: node scripts/review-game.mjs <review.json>');
-  const [before, assetsJson, reviewJson] = await Promise.all([
-    readFile(archivePath, 'utf8'), readFile(assetsPath, 'utf8'), readFile(reviewPath, 'utf8'),
+  const [assetsJson, reviewJson] = await Promise.all([
+    readFile(assetsPath, 'utf8'), readFile(reviewPath, 'utf8'),
   ]);
-  const archive = JSON.parse(before);
   const assets = JSON.parse(assetsJson);
   const review = JSON.parse(reviewJson.replace(/^\uFEFF/, ''));
   requireValue(review && typeof review === 'object' && !Array.isArray(review), 'Review must be a JSON object.');
-  requireValue(isTimestamp(review.startSeconds), 'Game start must be a nonnegative whole number of seconds.');
-  const video = archive.videos.find(entry => entry.id === review.videoId);
-  requireValue(video, 'This YouTube video is missing from the upload archive.');
   requireValue(review.videoComplete === undefined || typeof review.videoComplete === 'boolean', 'videoComplete must be true or false.');
-  const sameGame = game => game.videoId === review.videoId && game.startSeconds === review.startSeconds;
-  requireValue(archive.games.filter(sameGame).length <= 1, 'The archive already has duplicate entries for this timestamp.');
-  const index = archive.games.findIndex(sameGame);
-  const verified = asReviewedGame(review, archive.games[index], assets);
-  if (index < 0) archive.games.push(verified);
-  else archive.games[index] = verified;
+  const expected = reviewedStarts(review);
+  requireValue(review.videoComplete ? expected !== null : expected === null, 'Supply expectedGameStarts together with videoComplete: true.');
 
-  video.champions = [...new Set([...(video.champions ?? []), verified.champion])];
-  const games = archive.games.filter(game => game.videoId === video.id);
-  applyVideoFallbacks(games);
-  const allReviewed = games.every(game => ['scoreboard', 'final-hud'].includes(game.evidence.kind) && game.kda && game.runes && game.items && game.lane && game.opponent);
-  if (review.videoComplete) {
-    requireValue(allReviewed, 'Finish reviewing the build, KDA and matchup for every listed game before marking the video complete.');
-  }
-  video.status = allReviewed && (review.videoComplete ?? video.status === 'reviewed') ? 'reviewed' : 'partial';
-  archive.updatedAt = new Date().toISOString();
+  await withArchiveWrite(archivePath, async (archive, save) => {
+    const video = archive.videos.find(entry => entry.id === review.videoId);
+    requireValue(video, 'This YouTube video is missing from the upload archive.');
+    if (review.videoDurationSeconds !== undefined) {
+      requireValue(isTimestamp(review.videoDurationSeconds, 1), 'Record the upload duration as a positive whole number of seconds.');
+      video.durationSeconds = review.videoDurationSeconds;
+    }
+    const games = archive.games.filter(game => game.videoId === video.id);
+    if (review.mode === 'no-summoners-rift') {
+      requireValue(expected?.length === 0 && games.length === 0, 'Mark an upload with no Summoner’s Rift games using videoComplete: true and expectedGameStarts: []. Resolve any existing game entries first.');
+      requireValue(typeof review.evidence?.notes === 'string' && review.evidence.notes.trim(), 'Record what was seen when excluding an upload.');
+      video.status = 'excluded';
+      video.reviewedGameStarts = [];
+      video.reviewNotes = review.evidence.notes.trim();
+      archive.updatedAt = new Date().toISOString();
+      await save();
+      console.log(`Cleared ${review.videoId} as containing no Summoner’s Rift games.`);
+      return;
+    }
+    requireValue(isTimestamp(review.startSeconds), 'Game start must be a nonnegative whole number of seconds.');
+    requireValue(!video.durationSeconds || review.startSeconds < video.durationSeconds, 'The game start must be before the end of the upload.');
+    const previous = review.previousStartSeconds;
+    requireValue(previous === undefined || isTimestamp(previous), 'Use an existing whole-second timestamp in previousStartSeconds.');
+    const originalStart = previous ?? review.startSeconds;
+    const originals = games.filter(game => game.startSeconds === originalStart);
+    const original = originals[0];
+    requireValue(originals.length <= 1, 'The archive already has duplicate entries for this timestamp.');
+    requireValue(previous === undefined || original, 'The game at previousStartSeconds is missing.');
+    const otherGames = games.filter(game => game !== original);
+    requireValue(!otherGames.some(game => game.startSeconds === review.startSeconds), 'Another game already uses the corrected timestamp.');
 
-  const temp = new URL(`../data/.review-${process.pid}.json`, import.meta.url);
-  try {
-    await writeFile(temp, `${JSON.stringify(archive, null, 2)}\n`, { flag: 'wx' });
-    requireValue(await readFile(archivePath, 'utf8') === before, 'The archive changed during review. Run the command again.');
-    await rename(temp, archivePath);
-  } finally {
-    await rm(temp, { force: true });
-  }
-  console.log(`${index < 0 ? 'Added' : 'Updated'} ${verified.champion} at ${review.videoId} ${review.startSeconds}s.`);
+    const verified = asReviewedGame(review, original, assets, evidenceWindow(review.startSeconds, video, otherGames));
+    if (original) archive.games[archive.games.indexOf(original)] = verified;
+    else archive.games.push(verified);
+    const updatedGames = [...otherGames, verified];
+    video.champions = [...new Set([...(video.champions ?? []), verified.champion])];
+    applyVideoFallbacks(updatedGames, assets);
+    const allReviewed = updatedGames.every(game => ['scoreboard', 'final-hud'].includes(game.evidence.kind) && game.kda && game.runes && game.items && game.lane && game.opponent);
+    const actual = updatedGames.map(game => game.startSeconds).toSorted((a, b) => a - b);
+    if (review.videoComplete) {
+      requireValue(allReviewed && JSON.stringify(expected) === JSON.stringify(actual), 'Finish reviewing every game and list all verified starts before marking the upload complete.');
+      video.reviewedGameStarts = actual;
+    } else if (previous !== undefined && video.reviewedGameStarts?.includes(previous)) {
+      video.reviewedGameStarts = video.reviewedGameStarts.map(time => time === previous ? review.startSeconds : time).toSorted((a, b) => a - b);
+    }
+    video.status = allReviewed && (review.videoComplete ?? (video.status === 'reviewed' && original !== undefined)) ? 'reviewed' : 'partial';
+    if (video.status === 'partial') delete video.reviewedGameStarts;
+    delete video.reviewNotes;
+    archive.updatedAt = new Date().toISOString();
+    await save();
+    console.log(`${original ? 'Updated' : 'Added'} ${verified.champion} at ${review.videoId} ${review.startSeconds}s.`);
+  });
 }
 
 await main().catch(error => {

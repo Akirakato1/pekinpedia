@@ -141,7 +141,8 @@ const shards = Object.fromEntries(Object.entries(shardSheet.shards).map(([id, en
 function recordItems({ patch, items: patchItems }) {
   for (const [rawId, item] of Object.entries(patchItems)) {
     const id = Number(rawId);
-    if (!item.maps?.[11] && !items[id]) continue;
+    const previous = items[id];
+    if (!item.maps?.[11] && !previous) continue;
     const name = itemName(item);
     const kind = classifyItem(item, id, patchItems, itemSheet);
     const entry = itemSheet.items[id];
@@ -154,13 +155,14 @@ function recordItems({ patch, items: patchItems }) {
     const last = history.at(-1);
     if (!last || last.name !== name || last.kind !== kind || last.inRift !== inRift) history.push(change);
 
-    const presentation = !inRift && items[id] ? items[id] : {
+    const presentation = !inRift && previous ? previous : {
       id, name, icon: itemIcon(item, patch), patch, kind,
       ...(item.requiredChampion && { requiredChampion: item.requiredChampion }),
       ...(entry?.name === name && { sprite: sprite(itemSheet, entry) }),
     };
     items[id] = {
       ...presentation,
+      firstRiftPatch: previous?.firstRiftPatch ?? (inRift ? patch : null),
       available: patch === currentPatch && inRift, exportable: patch === currentPatch && exportable,
       purchaseId: patch === currentPatch && eligible ? purchaseId : null,
     };
