@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T17:22:52.370Z",
+  "updatedAt": "2026-12-16T17:44:39.571Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -3200,7 +3200,7 @@
       "title": "No one expects Caitlyn Mids INSANE DAMAGE SPIKE at 3 items. Just 3 taps even the BUSTED OP PICKS",
       "publishedAt": "2026-08-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Caitlyn"
       ],
@@ -3215,6 +3215,9 @@
           "seconds": 1549,
           "label": "Arena (Bravery cuz cant choose champ today)"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -4341,7 +4344,7 @@
       "title": "This is why CHALLENGERS SPAM LEE SIN. INSANE BURST DUELIST who TAKES OVER GAMES.",
       "publishedAt": "2026-07-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "LeeSin"
       ],
@@ -4356,6 +4359,9 @@
           "seconds": 1337,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -4363,7 +4369,7 @@
       "title": "KATARINA is CRAZY STRONG for CLIMBING. S TIER MID LANER.",
       "publishedAt": "2026-07-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Katarina"
       ],
@@ -4378,6 +4384,9 @@
           "seconds": 1185,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6760,7 +6769,7 @@
       "title": "Reminding High Elo to fear Caitlyn Mid. Yone will never forget what I did to him.",
       "publishedAt": "2026-04-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Caitlyn",
         "Yone"
@@ -6776,6 +6785,9 @@
           "seconds": 1500,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7080,7 +7092,7 @@
       "title": "AZIR just got BUFFED. He hasn't been THIS STRONG in a LONG TIME",
       "publishedAt": "2026-03-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Azir"
       ],
@@ -7095,6 +7107,9 @@
           "seconds": 1407,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7416,7 +7431,7 @@
       "title": "This is how Aurora Mid is used to dominate High Elo",
       "publishedAt": "2026-03-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Aurora"
       ],
@@ -7431,6 +7446,9 @@
           "seconds": 1470,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7538,7 +7556,7 @@
       "title": "HIGH ELO doesn't RESPECT MORGANA MID. Time to change that.",
       "publishedAt": "2026-02-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Morgana"
       ],
@@ -7553,6 +7571,9 @@
           "seconds": 1365,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8378,7 +8399,7 @@
       "title": "AURORA is still an INSANE LANE BULLY",
       "publishedAt": "2026-01-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Aurora"
       ],
@@ -8393,6 +8414,9 @@
           "seconds": 1289,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8782,7 +8806,7 @@
       "title": "I tried ACTUALIZER ZOE in HIGH ELO. Is it worth it?!",
       "publishedAt": "2026-01-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -8797,6 +8821,9 @@
           "seconds": 1164,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8848,7 +8875,7 @@
       "title": "GOLD PRINTING LUX is SO STRONG but also FUN. Get to 3 core SO FAST.",
       "publishedAt": "2026-01-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -8863,6 +8890,9 @@
           "seconds": 1477,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8962,7 +8992,7 @@
       "title": "When Leblanc gets fed no one on the enemy team has fun for the rest of the game",
       "publishedAt": "2026-01-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -8981,6 +9011,10 @@
           "seconds": 2488,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        942
       ]
     },
     {
@@ -25613,6 +25647,625 @@
             "source": "https://www.youtube.com/watch?v=bktgmBZALNQ&t=5s"
           }
         }
+      }
+    },
+    {
+      "videoId": "uL70sY71rRY",
+      "startSeconds": 0,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9111,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        3100,
+        4645
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=uL70sY71rRY&t=1185s",
+        "laneAt": 87,
+        "scoreboardAt": 1185,
+        "notes": "Katarina faces Taliyah mid and wins 8/2/5. The rank card shows Master 307 LP. The next game is Arena.",
+        "rankSource": "footage",
+        "rankAt": 1170,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "5_mvqRcOw-E",
+      "startSeconds": 0,
+      "champion": "LeeSin",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Vi",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8304,
+          8347
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6610,
+        6692,
+        3071,
+        3111
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=5_mvqRcOw-E&t=1295s",
+        "laneAt": 87,
+        "finalHudAt": 1295,
+        "notes": "Lee Sin clears jungle with Smite, and the postgame roster identifies Vi as the opposing jungler. The final readable HUD beside the nexus shows 10/3/9. The client confirms victory and Master 327 LP. Arena follows.",
+        "rankSource": "footage",
+        "rankAt": 1329,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "OdvUXiI0Nlk",
+      "startSeconds": 0,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.16.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8008,
+          8009,
+          9103,
+          8014
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6697,
+        2523,
+        3036,
+        3170
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=OdvUXiI0Nlk&t=1549s",
+        "laneAt": 90,
+        "scoreboardAt": 1549,
+        "notes": "Caitlyn faces Yone mid. The final scoreboard shows 13/2/8 and the client shows Master 635 LP. The player appears as Tristana in the following Arena lobby.",
+        "rankSource": "footage",
+        "rankAt": 1525,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "lZkJxnc6bM4",
+      "startSeconds": 0,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.6.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 3,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        3009,
+        6676,
+        2523,
+        3036
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=lZkJxnc6bM4&t=1500s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 1500,
+        "notes": "Caitlyn lanes against Yone in mid. The victory scoreboard shows the final KDA and five completed items including Boots of Swiftness. The personal Progression screen shows Master. Arena follows the sole Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1483,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "q_7oY7Ju3F0",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3041,
+        6655,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=q_7oY7Ju3F0&t=941s",
+        "gameplayAt": 0,
+        "laneAt": 65,
+        "scoreboardAt": 941,
+        "notes": "The early lane and ranked scoreboard identify Viktor as LeBlanc’s mid opponent. The rank card shows Master. The second Rift game cuts in at 15:42.",
+        "rankSource": "footage",
+        "rankAt": 928,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "q_7oY7Ju3F0",
+      "startSeconds": 942,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Tristana",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4628,
+        3135,
+        6655,
+        3020
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=q_7oY7Ju3F0&t=2435s",
+        "gameplayAt": 942,
+        "laneAt": 1006,
+        "finalHudAt": 2435,
+        "notes": "Tristana lanes against LeBlanc in mid. The ending HUD shows 11/2/5 just before the victory animation. The client’s Progression card shows Master. The second opening omits the rune-page overlay. The following chapter is Arena.",
+        "rankSource": "footage",
+        "rankAt": 2488,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "hqmxFWE59A4",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": null,
+      "items": [
+        2522,
+        3175,
+        6655
+      ],
+      "result": "win",
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hqmxFWE59A4&t=1164s",
+        "gameplayAt": 0,
+        "laneAt": 68,
+        "scoreboardAt": 1164,
+        "notes": "Zoe lanes against Akali in mid. The client shows Emerald I as the provisional tier after the third of five placements. Arena follows the only Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1134,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 5,
+            "reason": "The game opens directly on the mid wave and the opening does not show a full guide page. The final scoreboard shows Electrocute but not the full selections.",
+            "source": "https://www.youtube.com/watch?v=hqmxFWE59A4&t=5s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "RZqKtoWMp-E",
+      "startSeconds": 0,
+      "champion": "Aurora",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ornn",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        6653,
+        3175,
+        2503
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RZqKtoWMp-E&t=1289s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 1289,
+        "notes": "Aurora lanes against Ornn in mid. Pekin Woof’s personal Progression card shows Diamond II. The later Grandmaster profile shown is Ornn’s account. Arena follows the sole Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1266,
+        "rankDivision": 2,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 5,
+            "reason": "No full rune overlay appears in the opening. The postgame scoreboard shows Electrocute and the secondary path icon without the rest of the page.",
+            "source": "https://www.youtube.com/watch?v=RZqKtoWMp-E&t=5s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "FUGqHSWNiEo",
+      "startSeconds": 0,
+      "champion": "Morgana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 0,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9111,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3041,
+        2503,
+        3175,
+        3116
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=FUGqHSWNiEo&t=1365s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 1365,
+        "notes": "Morgana lanes against Akshan in mid. Master is shown on the Progression card. Arena follows this Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1360,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "ONiLlv-VmjA",
+      "startSeconds": 0,
+      "champion": "Azir",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "16.6.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2510,
+        3115,
+        3173
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ONiLlv-VmjA&t=1407s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 1407,
+        "notes": "Azir lanes against Viktor in mid. The Azir account’s Progression card shows Diamond I. The later Master profile in the client belongs to Viktor. Arena follows the sole Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1382,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "iwbNNS8MwgY",
+      "startSeconds": 0,
+      "champion": "Aurora",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "16.4.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 2,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3152,
+        4645,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=iwbNNS8MwgY&t=1470s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 1470,
+        "notes": "Aurora lanes against Qiyana in mid. The postgame opener switches from an empty Progression panel to advanced details and the scoreboard before displaying an account tier. Arena follows the only Rift game.",
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "ma4J-kniNTc",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Quinn",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 0,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3118,
+        3175,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ma4J-kniNTc&t=1477s",
+        "gameplayAt": 0,
+        "laneAt": 50,
+        "scoreboardAt": 1477,
+        "notes": "Lux lanes against Quinn in mid. Master is briefly visible on the Progression card before the advanced details, which also corroborate First Strike, Cash Back, and Triple Tonic. Arena follows the only Rift game.",
+        "rankSource": "footage",
+        "rankAt": 1442,
+        "runeSource": "footage",
+        "runesAt": 5
       }
     }
   ]
