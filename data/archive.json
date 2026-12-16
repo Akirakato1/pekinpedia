@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T16:40:50.365Z",
+  "updatedAt": "2026-12-16T16:48:07.525Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -221,7 +221,12 @@
           "label": "Arena"
         }
       ],
-      "publishedTimestamp": "2026-12-09T03:51:45.000Z"
+      "publishedTimestamp": "2026-12-09T03:51:45.000Z",
+      "durationSeconds": 5351,
+      "reviewedGameStarts": [
+        0,
+        2283
+      ]
     },
     {
       "status": "partial",
@@ -850,12 +855,16 @@
     {
       "id": "VmK0jzA64so",
       "title": "No one expects KOGMAW to be FULL CRIT. Then I MELT THEM from HUGE RANGE and they will remember.",
-      "publishedAt": null,
+      "publishedAt": "2026-11-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
-      "publishedLabel": "1mo ago",
+      "status": "reviewed",
       "champions": [
         "KogMaw"
+      ],
+      "publishedTimestamp": "2026-11-09T02:50:20.000Z",
+      "durationSeconds": 3636,
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -884,12 +893,16 @@
     {
       "id": "DPVpMGQ_QCc",
       "title": "No way that I POP OFF on LEE SIN when I RARELY play him in HIGH ELO... Unless...",
-      "publishedAt": null,
+      "publishedAt": "2026-11-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
-      "publishedLabel": "1mo ago",
+      "status": "reviewed",
       "champions": [
         "LeeSin"
+      ],
+      "publishedTimestamp": "2026-11-06T02:55:12.000Z",
+      "durationSeconds": 3544,
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -932,12 +945,16 @@
     {
       "id": "32RaK85mfTk",
       "title": "ONE PUNCH GALIO just got MORE INSANE. Just land E and they get ONE SHOT.",
-      "publishedAt": null,
+      "publishedAt": "2026-11-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
-      "publishedLabel": "1mo ago",
+      "status": "reviewed",
       "champions": [
         "Galio"
+      ],
+      "publishedTimestamp": "2026-11-02T02:41:10.000Z",
+      "durationSeconds": 4010,
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -16880,21 +16897,25 @@
       "result": "win",
       "evidence": {
         "kind": "scoreboard",
-        "source": "https://www.youtube.com/watch?v=L1lS8j82STM&t=2282s",
+        "source": "https://www.youtube.com/watch?v=L1lS8j82STM&t=2252s",
         "label": "Final scoreboard",
-        "notes": "Summoner’s Rift Ranked Solo/Duo. Match NA1_5694854387 corroborated by LadderEye using both teams, final KDA, and 37:48 duration. OP.GG confirms the full rune page for the same roster and KDA.",
+        "notes": "The edited rune page confirms Bone Plating. Sion faces Lissandra mid. The postgame shows a 4/10/5 win in Master, at 359 LP after the match.",
         "matchId": "NA1_5694854387",
         "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/eq3KyFixtgUAQIU4vdF0Vsu3DKx7e7fD1roScPiKTns%3D/1796772621000",
         "inventorySource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1",
-        "scoreboardAt": 2282,
-        "rankSource": "assumed-master",
-        "runeSource": "match-record"
+        "scoreboardAt": 2252,
+        "rankSource": "footage",
+        "runeSource": "footage",
+        "laneAt": 82,
+        "rankAt": 2239,
+        "runesAt": 5
       },
-      "rank": "master"
+      "rank": "master",
+      "role": "mid"
     },
     {
       "videoId": "L1lS8j82STM",
-      "startSeconds": 2282,
+      "startSeconds": 2283,
       "champion": "Sion",
       "lane": "mid",
       "opponent": "Aurora",
@@ -16934,15 +16955,19 @@
         "kind": "scoreboard",
         "source": "https://www.youtube.com/watch?v=L1lS8j82STM&t=3801s",
         "label": "Final scoreboard",
-        "notes": "Summoner’s Rift Ranked Solo/Duo. Match NA1_5694900718 corroborated by LadderEye using both teams, final KDA, and 25:15 duration. OP.GG confirms the full rune page for the same roster and KDA. Doran’s Shield and Winged Moonplate are excluded from the finished build.",
+        "notes": "The game begins one second after the chapter marker. Sion faces Aurora in mid. The postgame shows a 3/8/7 win at Master 451 LP. The opening lacks a separate full rune page. The corroborated match record identifies Second Wind in place of the first game's Bone Plating. The next segment shows Arena augments.",
         "matchId": "NA1_5694900718",
         "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/eq3KyFixtgVVzBkknX8x_fNDDZcGlNQGEw5lwBA7L_Q%3D/1796777247000",
         "inventorySource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1",
-        "rankSource": "assumed-master",
+        "rankSource": "footage",
         "scoreboardAt": 3801,
-        "runeSource": "match-record"
+        "runeSource": "match-record",
+        "gameplayAt": 2283,
+        "laneAt": 2369,
+        "rankAt": 3779
       },
-      "rank": "master"
+      "rank": "master",
+      "role": "mid"
     },
     {
       "videoId": "7IWm8v2nQfk",
@@ -19937,6 +19962,172 @@
         "notes": "Warwick lanes top against Shen. The ranked progression screen shows Master 778 LP and the scoreboard shows 11/2/9. The next segment shows Arena augments.",
         "rankSource": "footage",
         "rankAt": 1893,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "VmK0jzA64so",
+      "startSeconds": 0,
+      "champion": "KogMaw",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Ezreal",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 4,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          9111,
+          9103,
+          8299
+        ],
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3072,
+        2523,
+        3031,
+        3036,
+        3032
+      ],
+      "result": "win",
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VmK0jzA64so&t=2301s",
+        "gameplayAt": 0,
+        "laneAt": 91,
+        "scoreboardAt": 2301,
+        "notes": "Kog’Maw plays bot carry against Ezreal with Bard supporting. The postgame shows Grandmaster 1,367 LP and a 12/4/12 win. The final inventory has five finished items and no boots. The next segment shows Arena augments.",
+        "rankSource": "footage",
+        "rankAt": 2291,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "32RaK85mfTk",
+      "startSeconds": 0,
+      "champion": "Galio",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "16.21.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 3,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4005,
+        3157,
+        4646,
+        3089,
+        3100,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=32RaK85mfTk&t=2515s",
+        "gameplayAt": 0,
+        "laneAt": 88,
+        "scoreboardAt": 2515,
+        "notes": "Galio faces Hwei mid. The final scoreboard is 17/3/14 and the progression screen shows Master 878 LP. Arena augments appear after the ranked game.",
+        "rankSource": "footage",
+        "rankAt": 2499,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "DPVpMGQ_QCc",
+      "startSeconds": 0,
+      "champion": "LeeSin",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Aatrox",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 6,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8304,
+          8347
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6610,
+        3047,
+        3071,
+        6333,
+        6692
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DPVpMGQ_QCc&t=2106s",
+        "gameplayAt": 0,
+        "laneAt": 74,
+        "scoreboardAt": 2106,
+        "notes": "Lee Sin clears red buff with Smite. Aatrox is the opposing jungler on the postgame roster. The final score is 13/6/13 and the client shows Master 1,082 LP. Tunneler is a component. The next segment is Arena.",
+        "rankSource": "footage",
+        "rankAt": 2095,
         "runeSource": "footage",
         "runesAt": 5
       }
