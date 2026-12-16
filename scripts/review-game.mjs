@@ -8,6 +8,9 @@ const finished = ['complete', 'boots'];
 const ranks = ['unranked', 'iron', 'bronze', 'silver', 'gold', 'platinum', 'emerald', 'diamond', 'master', 'grandmaster', 'challenger'];
 const dividedRanks = new Set(['iron', 'bronze', 'silver', 'gold', 'platinum', 'emerald', 'diamond']);
 const footageKinds = new Set(['video', 'scoreboard', 'final-hud']);
+const finalKinds = new Set(['scoreboard', 'final-hud']);
+const requiredFields = ['lane', 'opponent', 'kda', 'runes', 'items'];
+const reviewableFields = new Set([...requiredFields, 'result']);
 
 function requireValue(condition, message) {
   if (!condition) throw new Error(message);
@@ -60,6 +63,39 @@ function evidenceWindow(start, video, otherGames) {
   return { pregameStart: Math.min(priorEnd, start), end: Math.min(video.durationSeconds ?? Infinity, ...laterGames, ...laterChapters) };
 }
 
+function recordUnavailable(incoming, previous, game, window) {
+  if (incoming !== undefined) {
+    requireValue(incoming && typeof incoming === 'object' && !Array.isArray(incoming), 'Use an object of field attestations in evidence.unavailable.');
+  }
+  const unavailable = { ...previous };
+  for (const [field, entry] of Object.entries(incoming ?? {})) {
+    requireValue(reviewableFields.has(field), `Cannot attest unavailability for ${field}.`);
+    if (entry === null) {
+      delete unavailable[field];
+      continue;
+    }
+    requireValue(game[field] == null, `${field} already has a recorded value.`);
+    unavailable[field] = entry;
+  }
+  for (const [field, entry] of Object.entries(unavailable)) {
+    if (game[field] != null) {
+      delete unavailable[field];
+      continue;
+    }
+    const earliest = field === 'runes' ? window.pregameStart : game.startSeconds;
+    requireValue(entry?.checked === true && isTimestamp(entry.at, earliest) && entry.at <= window.end &&
+      typeof entry.reason === 'string' && entry.reason.trim(), `Missing explicit checked: true, footage timestamp, or reason for unavailable ${field}.`);
+    if (incoming?.[field]) unavailable[field] = { checked: true, at: entry.at, reason: entry.reason.trim(), source: videoLink(game.videoId, entry.at) };
+  }
+  if (Object.keys(unavailable).length) game.evidence.unavailable = unavailable;
+  else delete game.evidence.unavailable;
+}
+
+function accounted(game) {
+  return footageKinds.has(game.evidence.kind) && ((game.kda == null && game.items == null) || finalKinds.has(game.evidence.kind)) &&
+    requiredFields.every(field => game[field] != null || game.evidence.unavailable?.[field]?.checked === true);
+}
+
 function asReviewedGame(review, original = {}, assets, window) {
   requireValue(review.mode === 'summoners-rift', 'Confirm Summoner’s Rift with "mode": "summoners-rift".');
   const fields = { ...original, ...review };
@@ -83,14 +119,15 @@ function asReviewedGame(review, original = {}, assets, window) {
 
   const incoming = review.evidence ?? {};
   const previous = original.evidence ?? {};
-  const { laneAt, runesAt, scoreboardAt, finalHudAt, rankAt, notes, matchId, matchSource } = { ...previous, ...incoming };
-  const duringGame = [incoming.laneAt, incoming.scoreboardAt, incoming.finalHudAt].filter(time => time !== undefined);
+  const { gameplayAt, laneAt, runesAt, scoreboardAt, finalHudAt, rankAt, notes, matchId, matchSource } = { ...previous, ...incoming };
+  const duringGame = [incoming.gameplayAt, incoming.laneAt, incoming.scoreboardAt, incoming.finalHudAt].filter(time => time !== undefined);
   const pregame = [incoming.runesAt, incoming.rankAt].filter(time => time !== undefined);
-  requireValue(duringGame.length + pregame.length > 0, 'Give at least one evidence timestamp in whole seconds from the start of the upload.');
+  const updatingChecks = Object.keys(incoming.unavailable ?? {}).length > 0 && footageKinds.has(previous.kind);
+  requireValue(duringGame.length + pregame.length > 0 || updatingChecks, 'Give at least one evidence timestamp in whole seconds from the start of the upload.');
   const within = (time, earliest) => time === undefined || (isTimestamp(time, earliest) && time <= window.end);
-  requireValue([laneAt, scoreboardAt, finalHudAt].every(time => within(time, review.startSeconds)) &&
+  requireValue([gameplayAt, laneAt, scoreboardAt, finalHudAt].every(time => within(time, review.startSeconds)) &&
     [runesAt, rankAt].every(time => within(time, window.pregameStart)), 'Evidence falls outside this game’s timestamp window. Check the upload seconds and neighboring game starts.');
-  requireValue(!review.runes || incoming.runesAt !== undefined, 'Give runesAt for the rune-page evidence.');
+  requireValue((review.runes != null) === (incoming.runesAt !== undefined), 'Give the full rune page and runesAt together. Use gameplayAt to link other footage.');
   requireValue(!review.runePageAbsent || (!review.runes && previous.runeSource !== 'footage'), 'An absent rune page cannot also be visible in footage.');
   requireValue((observedRank != null) === (incoming.rankAt !== undefined), 'Give rank and rankAt together when the rank is visible in footage.');
   requireValue(incoming.rankDivision === undefined || (dividedRanks.has(observedRank) && Number.isInteger(incoming.rankDivision) && incoming.rankDivision >= 1 && incoming.rankDivision <= 4), 'Give rankDivision as 1–4 with an observed tier from Iron through Diamond.');
@@ -102,12 +139,12 @@ function asReviewedGame(review, original = {}, assets, window) {
 
   const evidence = { ...previous };
   const previousScoreboard = previous.kind === 'scoreboard' && scoreboardAt === undefined;
-  const sourceAt = scoreboardAt ?? finalHudAt ?? runesAt ?? laneAt ?? rankAt;
+  const sourceAt = scoreboardAt ?? finalHudAt ?? runesAt ?? laneAt ?? gameplayAt ?? rankAt;
   const kind = scoreboardAt !== undefined || previousScoreboard ? 'scoreboard' : finalHudAt !== undefined ? 'final-hud' : 'video';
   const label = scoreboardAt !== undefined ? 'Final scoreboard' : previousScoreboard ? previous.label : finalHudAt !== undefined ? 'Final game HUD' : 'Gameplay evidence';
   Object.assign(evidence, {
     kind, label, source: previousScoreboard ? previous.source : videoLink(review.videoId, sourceAt),
-    ...(laneAt !== undefined && { laneAt }), ...(scoreboardAt !== undefined && { scoreboardAt }),
+    ...(gameplayAt !== undefined && { gameplayAt }), ...(laneAt !== undefined && { laneAt }), ...(scoreboardAt !== undefined && { scoreboardAt }),
     ...(finalHudAt !== undefined && { finalHudAt }), ...(notes && { notes }),
     ...(matchId && { matchId }), ...(matchSource && { matchSource }),
   });
@@ -128,13 +165,15 @@ function asReviewedGame(review, original = {}, assets, window) {
     delete evidence.runesAt;
     delete evidence.runeFromSeconds;
   }
-  if (review.runePageAbsent) evidence.runePageAbsent = true;
+  if (review.runePageAbsent && !runes) evidence.runePageAbsent = true;
   if (review.runePageAbsent === false) delete evidence.runePageAbsent;
-  return {
+  const game = {
     ...original, videoId: review.videoId, startSeconds: review.startSeconds,
     champion, lane, ...(role !== undefined && { role }), opponent, patch, kda, runes, items, result,
     rank: observedRank ?? original.rank ?? null, evidence,
   };
+  recordUnavailable(incoming.unavailable, previous.unavailable, game, window);
+  return game;
 }
 
 function applyVideoFallbacks(games, assets) {
@@ -171,6 +210,10 @@ function applyVideoFallbacks(games, assets) {
       }
       evidence.runeSource = 'same-video';
       evidence.runeFromSeconds = first.startSeconds;
+      if (evidence.unavailable?.runes) {
+        delete evidence.unavailable.runes;
+        if (!Object.keys(evidence.unavailable).length) delete evidence.unavailable;
+      }
     }
   }
 }
@@ -232,7 +275,11 @@ async function main() {
     const updatedGames = [...otherGames, verified];
     video.champions = [...new Set([...(video.champions ?? []), verified.champion])];
     applyVideoFallbacks(updatedGames, assets);
-    const allReviewed = updatedGames.every(game => ['scoreboard', 'final-hud'].includes(game.evidence.kind) && game.kda && game.runes && game.items && game.lane && game.opponent);
+    for (const game of otherGames.filter(game => game.evidence.unavailable)) {
+      const neighbors = updatedGames.filter(other => game !== other);
+      recordUnavailable(undefined, game.evidence.unavailable, game, evidenceWindow(game.startSeconds, video, neighbors));
+    }
+    const allReviewed = updatedGames.every(accounted);
     const actual = updatedGames.map(game => game.startSeconds).toSorted((a, b) => a - b);
     if (review.videoComplete) {
       requireValue(allReviewed && JSON.stringify(expected) === JSON.stringify(actual), 'Finish reviewing every game and list all verified starts before marking the upload complete.');

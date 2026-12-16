@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T16:22:20.607Z",
+  "updatedAt": "2026-12-16T16:33:22.340Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11,7 +11,7 @@
   ],
   "videos": [
     {
-      "status": "partial",
+      "status": "reviewed",
       "id": "2lRTBqeZArs",
       "title": "I have a 68% Winrate on Veigar Mid in High Elo. He is INSANE for CARRYING, even when it feels DOOMED",
       "publishedAt": "2026-12-16",
@@ -33,7 +33,12 @@
           "label": "Arena"
         }
       ],
-      "publishedTimestamp": "2026-12-16T02:55:55.000Z"
+      "publishedTimestamp": "2026-12-16T02:55:55.000Z",
+      "durationSeconds": 4746,
+      "reviewedGameStarts": [
+        0,
+        1658
+      ]
     },
     {
       "status": "partial",
@@ -16430,34 +16435,108 @@
       "startSeconds": 0,
       "champion": "Veigar",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Syndra",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        3175,
+        6655
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=2lRTBqeZArs&t=0s",
-        "label": "Game 1",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=2lRTBqeZArs&t=1636s",
+        "label": "Final scoreboard",
+        "notes": "Veigar lanes against Syndra. The postgame scoreboard shows 9/2/6. The account name matches the Grandmaster profile shown after game two.",
+        "laneAt": 89,
+        "scoreboardAt": 1636,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1658
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "grandmaster"
     },
     {
       "videoId": "2lRTBqeZArs",
-      "startSeconds": 1657,
+      "startSeconds": 1658,
       "champion": "Veigar",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Viktor",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 2,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3137,
+        3171,
+        6657
+      ],
       "evidence": {
-        "kind": "chapter-context",
-        "source": "https://www.youtube.com/watch?v=2lRTBqeZArs&t=1657s",
-        "label": "Game 2",
-        "notes": "Timestamp from the creator’s chapter. The featured champion and any stated lane come from the video title or description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=2lRTBqeZArs&t=3153s",
+        "label": "Final scoreboard",
+        "notes": "The second game starts one second after the chapter marker. Veigar lanes against Viktor. The Goodras Hips Solo/Duo profile shows Grandmaster. The opening has no separate full rune overlay. The following segment shows Arena augment cards.",
+        "gameplayAt": 1658,
+        "laneAt": 1753,
+        "scoreboardAt": 3153,
+        "rankSource": "footage",
+        "rankAt": 3149,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "rank": "grandmaster"
     },
     {
       "videoId": "dR4POk5K1Xg",

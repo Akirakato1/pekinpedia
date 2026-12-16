@@ -16,6 +16,25 @@ Give an observed rank with its evidence timestamp. Add `rankDivision` under `evi
 
 On a later game, set `runePageAbsent` to `true` only after checking that its rune page is absent. The command copies the first Summoner’s Rift game’s rune page when that page is verified directly from footage and the later game has no verified rune data. Record every game start before relying on this fallback. Use omission when the footage has yet to be checked or the rune page is visible but unreadable.
 
+## Record a checked-unavailable field
+
+When the footage still leaves a field unreadable after checking the relevant part of the game, leave its value null and add an entry under `evidence.unavailable`. Use the time that lets another reviewer see the obstruction or edit, and say what you checked. A quick scan or an uninspected opening stays pending. This applies to `lane`, `opponent`, `kda`, `runes`, `items`, and optionally `result`.
+
+```json
+{
+  "gameplayAt": 42,
+  "unavailable": {
+    "runes": {
+      "checked": true,
+      "at": 42,
+      "reason": "Checked the entire opening through the first wave. The edit starts in lane and never shows a rune page."
+    }
+  }
+}
+```
+
+These are fields inside `evidence`. Add a `gameplayAt` checkpoint that shows the confirmed game when you have no other visual checkpoint to enter. The command links each unavailable claim to the supplied YouTube timestamp. To retract one and return that field to pending, submit `null` for its entry under `evidence.unavailable`. A verified value or eligible inherited rune page resolves the checked-unavailable entry automatically.
+
 ## Capture a batch from local footage
 
 With FFmpeg on `PATH`, use the [frame extraction helper](../scripts/extract-review-frames.mjs) on an authorized local video. Supply the timestamps on that file’s timeline to capture the four checkpoints in one command.
@@ -67,6 +86,6 @@ The command updates the game at that upload and start time, or adds it if it is 
 
 Existing observed ranks and verified rune data are retained when omitted or supplied as `null`. Set `runePageAbsent` to `false` to retract an inherited page. A later patch must still support the original rune selections before they can be carried over.
 
-After checking the entire upload, set `videoComplete: true` and give `expectedGameStarts` as the list of every verified Summoner’s Rift start. For an upload containing only other modes, submit `mode: "no-summoners-rift"`, `videoComplete: true`, `expectedGameStarts: []`, and a brief description under `evidence.notes`. Optional `evidence.matchId` and `evidence.matchSource` can record independent corroboration.
+After checking the entire upload, set `videoComplete: true` and give `expectedGameStarts` as the list of every verified Summoner’s Rift start. Each game needs confirmed footage and a recorded or checked-unavailable value for its lane, opponent, final KDA, rune page, and finished items. Eligible inherited rune pages count as recorded. This marks the review complete even if one of the builds cannot be recreated. For an upload containing only other modes, submit `mode: "no-summoners-rift"`, `videoComplete: true`, `expectedGameStarts: []`, and a brief description under `evidence.notes`. Optional `evidence.matchId` and `evidence.matchSource` can record independent corroboration.
 
 Run `node scripts/audit-archive.mjs` before publishing a batch. The audit reports review coverage and flags broken references, timestamp boundaries, invalid builds, and unsupported source labels. Review the original footage for any flagged rows.

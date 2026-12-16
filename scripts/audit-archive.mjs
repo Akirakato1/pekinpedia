@@ -8,6 +8,8 @@ const lanes = ['top', 'jungle', 'mid', 'bot', 'support'];
 const divisions = ['iron', 'bronze', 'silver', 'gold', 'platinum', 'emerald', 'diamond'];
 const ranks = ['unranked', ...divisions, 'master', 'grandmaster', 'challenger'];
 const finished = ['complete', 'boots'];
+const requiredFields = ['lane', 'opponent', 'kda', 'runes', 'items'];
+const reviewableFields = new Set([...requiredFields, 'result']);
 const segmentStart = /^(?:game\s+\d+\b|arena\b|aram\b|outro\b)/i;
 const gameKey = (id, time) => `${id}:${time}`;
 const whole = (number, min = 0) => Number.isSafeInteger(number) && number >= min;
@@ -16,6 +18,13 @@ const validDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.te
   Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
 const complete = game => finalKinds.has(game.evidence?.kind) && game.kda != null && game.runes != null &&
   game.items != null && Boolean(game.lane && game.opponent);
+const unavailable = (game, field) => {
+  const entry = game.evidence?.unavailable?.[field];
+  return entry?.checked === true && whole(entry.at) && typeof entry.reason === 'string' && Boolean(entry.reason.trim()) &&
+    sourceTime(entry.source, game.videoId) === entry.at;
+};
+const accounted = game => reviewKinds.has(game.evidence?.kind) && ((game.kda == null && game.items == null) || finalKinds.has(game.evidence.kind)) &&
+  requiredFields.every(field => game[field] != null || unavailable(game, field));
 
 function comparePatches(first, second) {
   const [a, b, c = 1] = first.split('.').map(Number);
@@ -68,7 +77,20 @@ function validateBuild(game, assets, check, warn) {
   }
 }
 
-function checkEvidence(game, getGame, firstGame, nextStart, check, warn) {
+function checkUnavailable(game, pregameStart, nextStart, check) {
+  const entries = game.evidence.unavailable;
+  if (entries === undefined) return;
+  if (!check(entries && typeof entries === 'object' && !Array.isArray(entries) && Object.keys(entries).length > 0, 'invalid or empty unavailable attestations')) return;
+  check(reviewKinds.has(game.evidence.kind), 'chapter-only game cannot attest unavailable fields');
+  for (const [field, entry] of Object.entries(entries)) {
+    check(reviewableFields.has(field) && game[field] == null, `unavailable ${field} is unknown or already populated`);
+    const earliest = field === 'runes' ? pregameStart : game.startSeconds;
+    check(entry?.checked === true && whole(entry.at, earliest) && entry.at <= nextStart && typeof entry.reason === 'string' &&
+      entry.reason.trim() && sourceTime(entry.source, game.videoId) === entry.at, `unavailable ${field} lacks an explicit check, in-game footage link, or reason`);
+  }
+}
+
+function checkEvidence(game, getGame, firstGame, pregameStart, nextStart, check, warn) {
   const { evidence, videoId, startSeconds, rank, runes, kda, items, result } = game;
   if (!check(evidence && evidenceKinds.includes(evidence.kind), 'missing or unrecognized evidence kind')) return;
   const time = sourceTime(evidence.source, videoId);
@@ -77,8 +99,8 @@ function checkEvidence(game, getGame, firstGame, nextStart, check, warn) {
     check(whole(time, startSeconds), 'final evidence link precedes the game start');
     check(nextStart === undefined || time <= nextStart, 'final evidence extends past the next known chapter or game');
   }
-  for (const key of ['laneAt', 'scoreboardAt', 'finalHudAt', 'rankAt', 'runesAt']) {
-    const minimum = ['laneAt', 'scoreboardAt', 'finalHudAt'].includes(key) ? startSeconds : 0;
+  for (const key of ['gameplayAt', 'laneAt', 'scoreboardAt', 'finalHudAt', 'rankAt', 'runesAt']) {
+    const minimum = ['gameplayAt', 'laneAt', 'scoreboardAt', 'finalHudAt'].includes(key) ? startSeconds : 0;
     const value = evidence[key];
     check(value === undefined || (whole(value, minimum) && value <= nextStart), `invalid or out-of-game ${key} timestamp`);
   }
@@ -90,8 +112,9 @@ function checkEvidence(game, getGame, firstGame, nextStart, check, warn) {
   if (evidence.kind === 'final-hud') check(whole(evidence.finalHudAt, startSeconds), 'final HUD requires finalHudAt');
   const finalTime = evidence.kind === 'scoreboard' ? evidence.scoreboardAt : evidence.kind === 'final-hud' ? evidence.finalHudAt : undefined;
   if (finalTime !== undefined) check(time === finalTime, 'primary evidence link disagrees with the final checkpoint');
-  if (evidence.kind === 'video') check([evidence.laneAt, evidence.runesAt, evidence.rankAt].some(checkpoint => checkpoint === time), 'gameplay evidence link has no matching visual checkpoint');
+  if (evidence.kind === 'video') check([evidence.gameplayAt, evidence.laneAt, evidence.runesAt, evidence.rankAt].some(checkpoint => checkpoint === time), 'gameplay evidence link has no matching visual checkpoint');
   if (kda != null || items != null || result != null) check(finalKinds.has(evidence.kind), 'final KDA, inventory, or result lacks final-game evidence');
+  checkUnavailable(game, pregameStart, nextStart, check);
   if (!reviewKinds.has(evidence.kind)) {
     check(time === startSeconds, 'chapter link differs from the game start');
     check(runes == null && rank == null && evidence.rankSource === undefined && evidence.runeSource === undefined, 'chapter-only game contains rank or rune claims without footage');
@@ -116,7 +139,9 @@ function checkEvidence(game, getGame, firstGame, nextStart, check, warn) {
   check(runePageAbsent === undefined || typeof runePageAbsent === 'boolean', 'runePageAbsent must be a boolean');
   if (runeSource === 'footage') check(runes != null && whole(runesAt) && !runePageAbsent && runeFromSeconds === undefined, 'observed rune page requires runesAt and no fallback');
   else if (runeSource === 'same-video') {
-    check(runes != null && firstGame !== game && firstGame?.startSeconds === runeFromSeconds && firstGame.evidence?.runeSource === 'footage' &&
+    const donor = firstGame?.evidence;
+    const observed = donor?.runeSource === 'footage' || (!donor?.runeSource && whole(donor?.runesAt));
+    check(runes != null && firstGame !== game && firstGame?.startSeconds === runeFromSeconds && observed &&
       runePageAbsent === true && runesAt === undefined && isDeepStrictEqual(firstGame.runes, runes), 'inherited rune page lacks an explicitly absent page or matching first-game footage');
   } else if (runeSource === 'match-record') {
     check(runes != null && typeof evidence.matchSource === 'string' && runesAt === undefined && runeFromSeconds === undefined && !runePageAbsent,
@@ -164,10 +189,11 @@ function audit(archive, assets) {
   for (const [id, matches] of byVideo) {
     const video = videos.get(id);
     const chapters = new Set(video?.chapters?.map(chapter => chapter.seconds));
-    const first = matches.toSorted((a, b) => a.startSeconds - b.startSeconds)[0];
+    const ordered = matches.toSorted((a, b) => a.startSeconds - b.startSeconds);
+    const first = ordered[0];
     const boundaries = [...(video?.chapters ?? []).filter(chapter => segmentStart.test(chapter.label)).map(chapter => chapter.seconds),
       ...matches.map(game => game.startSeconds), video?.durationSeconds ?? Infinity].sort((a, b) => a - b);
-    for (const game of matches) {
+    for (const [index, game] of ordered.entries()) {
       const key = gameKey(id, game.startSeconds);
       const issue = (valid, message) => check(valid, `${key}: ${message}`);
       const note = message => warnings.push(`${key}: ${message}`);
@@ -177,14 +203,16 @@ function audit(archive, assets) {
       issue(game.result == null || ['win', 'loss'].includes(game.result), 'invalid result');
       if (chapters.size && ['chapter', 'chapter-context'].includes(game.evidence?.kind)) issue(chapters.has(game.startSeconds), 'chapter evidence does not match an indexed chapter timestamp');
       validateBuild(game, assets, issue, note);
-      checkEvidence(game, key => games.get(key), first, boundaries.find(seconds => seconds > game.startSeconds) ?? Infinity, issue, note);
+      const prior = ordered[index - 1];
+      const priorEnd = prior?.evidence?.finalHudAt ?? prior?.evidence?.scoreboardAt ?? prior?.startSeconds ?? 0;
+      checkEvidence(game, key => games.get(key), first, Math.min(priorEnd, game.startSeconds), boundaries.find(seconds => seconds > game.startSeconds) ?? Infinity, issue, note);
     }
   }
 
   const years = new Map();
   const rowFor = date => {
     const year = validDate(date) ? date.slice(0, 4) : 'Unknown';
-    if (!years.has(year)) years.set(year, { Uploads: 0, Reviewed: 0, 'No Rift': 0, Games: 0, Chapter: 0, Context: 0, Gameplay: 0, Scoreboard: 0, 'Final HUD': 0, Complete: 0 });
+    if (!years.has(year)) years.set(year, { Uploads: 0, Reviewed: 0, 'No Rift': 0, Games: 0, Chapter: 0, Context: 0, Gameplay: 0, Scoreboard: 0, 'Final HUD': 0, Complete: 0, Accounted: 0 });
     return years.get(year);
   };
   const columns = { chapter: 'Chapter', 'chapter-context': 'Context', video: 'Gameplay', scoreboard: 'Scoreboard', 'final-hud': 'Final HUD' };
@@ -194,7 +222,7 @@ function audit(archive, assets) {
     row.Uploads += 1;
     if (video.status === 'reviewed') {
       row.Reviewed += 1;
-      check(matches.length && matches.every(complete), `${video.id}: reviewed video contains missing or incomplete game reviews`);
+      check(matches.length && matches.every(accounted), `${video.id}: reviewed video contains missing or unresolved game reviews`);
     }
     if (video.status === 'partial') check(matches.length, `${video.id}: partial video has no games`);
     if (video.status === 'excluded') row['No Rift'] += 1;
@@ -208,6 +236,7 @@ function audit(archive, assets) {
       row.Games += 1;
       if (columns[game.evidence?.kind]) row[columns[game.evidence.kind]] += 1;
       if (complete(game)) row.Complete += 1;
+      if (accounted(game)) row.Accounted += 1;
     }
   }
   return { years, errors, warnings };
@@ -217,13 +246,17 @@ async function main() {
   const [archivePath = new URL('../data/archive.json', import.meta.url), assetsPath = new URL('../data/game-assets.json', import.meta.url)] = process.argv.slice(2);
   const [archive, assets] = await Promise.all([archivePath, assetsPath].map(async path => JSON.parse(await readFile(path, 'utf8'))));
   const { years, errors, warnings } = audit(archive, assets);
-  const breakdown = field => Object.groupBy(archive.games, game => game.evidence?.[field] ?? (game[field === 'rankSource' ? 'rank' : 'runes'] == null ? 'pending' : 'legacy'));
+  const breakdown = source => Object.groupBy(archive.games, game => {
+    const field = source === 'rankSource' ? 'rank' : 'runes';
+    return game.evidence?.[source] ?? (unavailable(game, field) ? 'unavailable' : game[field] == null ? 'pending' : 'legacy');
+  });
   console.table(Object.fromEntries([...years].sort(([a], [b]) => a.localeCompare(b))));
   for (const field of ['rankSource', 'runeSource']) {
     console.log(`${field}: ${Object.entries(breakdown(field)).map(([source, entries]) => `${source}=${entries.length}`).join(', ')}`);
   }
   const populated = ['lane', 'opponent', 'kda', 'runes', 'items', 'rank', 'patch', 'result'];
   console.log(`Recorded fields: ${populated.map(field => `${field}=${archive.games.filter(game => game[field] != null).length}`).join(', ')}`);
+  console.log(`Checked unavailable: ${[...reviewableFields].map(field => `${field}=${archive.games.filter(game => unavailable(game, field)).length}`).join(', ')}`);
   for (const warning of warnings) console.warn(`Warning: ${warning}`);
   for (const error of errors) console.error(`Error: ${error}`);
   console.log(`${archive.videos.length} uploads, ${archive.games.length} games, ${errors.length} errors, ${warnings.length} warnings.`);
