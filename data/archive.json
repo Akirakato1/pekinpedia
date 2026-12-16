@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T19:35:18.972Z",
+  "updatedAt": "2026-12-16T19:42:49.799Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -1151,7 +1151,7 @@
       "title": "Teaching High Elo to NEVER disrespect CRIT TWISTED FATE again",
       "publishedAt": "2026-11-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "TwistedFate"
       ],
@@ -1166,6 +1166,9 @@
           "seconds": 2596,
           "label": "Arena (Bravery only)"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -2299,7 +2302,7 @@
       "title": "AP Kogmaw Mid can CARRY 1v5 with his CRAZY BURST. Not even tanks can survive his 30% Max HP Autos",
       "publishedAt": "2026-09-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "KogMaw"
       ],
@@ -2314,6 +2317,9 @@
           "seconds": 2502,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -3120,7 +3126,7 @@
       "title": "I permaban Akali except when I want to play an OP Mid for easy dubs",
       "publishedAt": "2026-08-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akali"
       ],
@@ -3139,6 +3145,9 @@
           "seconds": 2665,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        13
       ]
     },
     {
@@ -3519,7 +3528,7 @@
       "title": "Hwei Mid can SOLO CARRY ENTIRE TEAMFIGHTS with his OP AOE",
       "publishedAt": "2026-08-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -3538,6 +3547,9 @@
           "seconds": 2140,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        15
       ]
     },
     {
@@ -3729,7 +3741,7 @@
       "title": "Showing High Elo that my Nidalee Jungle is to be feared. I did main her back in the day.",
       "publishedAt": "2026-08-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nidalee"
       ],
@@ -3748,6 +3760,9 @@
           "seconds": 1726,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        13
       ]
     },
     {
@@ -4373,7 +4388,7 @@
       "title": "THE CORRECT WAY to AP EZREAL MID. ONE SHOT at only 2 ITEMS and it gets CRAZIER AFTER THAT.",
       "publishedAt": "2026-07-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ezreal"
       ],
@@ -4392,6 +4407,9 @@
           "seconds": 1866,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        15
       ]
     },
     {
@@ -5176,7 +5194,7 @@
       "title": "I never thought ONLY Lux R being able to ONE SHOT was possible. Well it is.",
       "publishedAt": "2026-06-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -5195,6 +5213,9 @@
           "seconds": 2200,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        12
       ]
     },
     {
@@ -6170,7 +6191,7 @@
       "title": "BRAND MID is SO BROKEN with the NEW BURN RUNE",
       "publishedAt": "2026-05-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Brand"
       ],
@@ -6185,6 +6206,9 @@
           "seconds": 2540,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6394,7 +6418,7 @@
       "title": "Getting 21 KILLS on NUNU MID in HIGH ELO like it's BRONZE",
       "publishedAt": "2026-04-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nunu"
       ],
@@ -6413,6 +6437,9 @@
           "seconds": 1922,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        12
       ]
     },
     {
@@ -6445,7 +6472,7 @@
       "title": "ONE SHOTTING THEM while ACROSS THE MAP. That's what Xerath is all about.",
       "publishedAt": "2026-04-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Xerath"
       ],
@@ -6464,6 +6491,9 @@
           "seconds": 1767,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        10
       ]
     },
     {
@@ -6765,7 +6795,7 @@
       "title": "Reminding High Elo to be TERRIFIED of SHROOM TEEMO MID. Step on 2 R's and you're dead.",
       "publishedAt": "2026-04-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Teemo"
       ],
@@ -6784,6 +6814,9 @@
           "seconds": 2356,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        15
       ]
     },
     {
@@ -7110,7 +7143,7 @@
       "title": "Stop playing AP KAISA MID WRONG. NO MURAMANA FULL AP IS THE WAY.",
       "publishedAt": "2026-03-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kaisa"
       ],
@@ -7129,6 +7162,9 @@
           "seconds": 1462,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        12
       ]
     },
     {
@@ -7313,7 +7349,7 @@
       "title": "THIS is why LUX MID is SO STRONG. ONE SHOT THE CARRIES INSTANTLY.",
       "publishedAt": "2026-03-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -7332,6 +7368,9 @@
           "seconds": 1703,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        10
       ]
     },
     {
@@ -8587,7 +8626,7 @@
       "title": "I took ONE SHOT GALIO to HIGH ELO and made everyone look BRONZE",
       "publishedAt": "2026-01-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Galio"
       ],
@@ -8606,6 +8645,9 @@
           "seconds": 1704,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        9
       ]
     },
     {
@@ -8750,7 +8792,7 @@
       "title": "ZIGGS is INSANE in the NEW SEASON. Plates everywhere is just free money for getting fed.",
       "publishedAt": "2026-01-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ziggs"
       ],
@@ -8769,6 +8811,9 @@
           "seconds": 2352,
           "label": "Arena Ziggs (God Run - Insane Luck)"
         }
+      ],
+      "reviewedGameStarts": [
+        10
       ]
     },
     {
@@ -31546,6 +31591,827 @@
         "rankDivision": 2,
         "runeSource": "footage",
         "runesAt": 5
+      }
+    },
+    {
+      "videoId": "aQjN232fBv4",
+      "startSeconds": 0,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "16.18.1",
+      "kda": {
+        "kills": 24,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": null,
+      "items": [
+        3089,
+        3157,
+        3175,
+        2510,
+        3135,
+        4645
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=aQjN232fBv4&t=2472s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 2472,
+        "notes": "Viktor is selected and visibly opposing Kog’Maw in mid. The player’s own Progression screen shows Master. Arena follows, verified at 41:52 and 59:39.",
+        "rankSource": "footage",
+        "rankAt": 2466,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 0,
+            "reason": "The opening scoreboard and laning footage were checked through 0:25. No full rune page appeared, including in the postgame statistics viewed in the upload.",
+            "source": "https://www.youtube.com/watch?v=aQjN232fBv4&t=0s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "Ua-xAl_NjCE",
+      "startSeconds": 0,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "16.9.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 5,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8992,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        2503,
+        3175,
+        4645,
+        6653,
+        8010
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ua-xAl_NjCE&t=2506s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 2506,
+        "notes": "Syndra is targeted in mid. The player’s own Progression screen shows Master. Arena follows, verified at 42:30 and 62:51.",
+        "rankSource": "footage",
+        "rankAt": 2505,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "y4AC0bP9Qjc",
+      "startSeconds": 0,
+      "champion": "TwistedFate",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Zac",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 5,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3031,
+        3094,
+        6672,
+        3009,
+        3032,
+        3036
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=y4AC0bP9Qjc&t=2596s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 2596,
+        "notes": "Twisted Fate lanes top against Zac throughout the opening. The Progression screen shows Master with Double LP. Bravery Arena follows, verified at 43:26 and 64:39.",
+        "rankSource": "footage",
+        "rankAt": 2585,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "OWvYu1bII1w",
+      "startSeconds": 9,
+      "champion": "Galio",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3102,
+        3100,
+        3175,
+        3041,
+        4646
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=OWvYu1bII1w&t=1704s",
+        "gameplayAt": 9,
+        "laneAt": 85,
+        "scoreboardAt": 1704,
+        "notes": "The 0:08 chapter marker still shows the previous highlight in a crossfade. Galio's clean level-one footage begins at 0:09. Taliyah is visible in mid lane and the final client scoreboard. Arena confirmed at 28:34 and round 11 at 47:11.",
+        "rankSource": "footage",
+        "rankAt": 1681,
+        "runeSource": "footage",
+        "runesAt": 13
+      }
+    },
+    {
+      "videoId": "Iyt5y5Okq_g",
+      "startSeconds": 10,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Irelia",
+      "patch": "16.8.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 1,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8400,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        4646,
+        3041,
+        3175,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Iyt5y5Okq_g&t=1767s",
+        "gameplayAt": 10,
+        "laneAt": 100,
+        "scoreboardAt": 1767,
+        "notes": "The opening highlight still crossfades at 0:09. Level-one Xerath's first clean gameplay begins at 0:10. Irelia appears in the early lane and final scoreboard. Needlessly Large Rod is excluded. Arena confirmed at 29:37 and round 9 at 46:35.",
+        "rankSource": "footage",
+        "rankAt": 1695,
+        "runeSource": "footage",
+        "runesAt": 14
+      }
+    },
+    {
+      "videoId": "Izm5gFdVvV4",
+      "startSeconds": 10,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "16.5.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3118,
+        3175,
+        4646,
+        4645
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Izm5gFdVvV4&t=1703s",
+        "gameplayAt": 10,
+        "laneAt": 84,
+        "scoreboardAt": 1703,
+        "notes": "The level-sixteen preview is still visible at 0:09. The first clean level-one Rift footage is 0:10. Galio is confirmed in the early mid wave. Dark Seal is excluded. Arena confirmed at 28:33 and round 10 at 44:25.",
+        "rankSource": "footage",
+        "rankAt": 1689,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 14
+      }
+    },
+    {
+      "videoId": "prFjULmaFU0",
+      "startSeconds": 10,
+      "champion": "Ziggs",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 8,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        3100,
+        4646,
+        3137,
+        3040
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=prFjULmaFU0&t=2352s",
+        "gameplayAt": 10,
+        "laneAt": 87,
+        "scoreboardAt": 2352,
+        "notes": "The opening crossfade is still visible at 0:09. Clean Rift gameplay starts at 0:10. All six final item slots are occupied by completed items. Arena is visible at 39:22 and in late-round play at 57:59.",
+        "rankSource": "footage",
+        "rankAt": 2344,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 13
+      }
+    },
+    {
+      "videoId": "4bBNx7w1-14",
+      "startSeconds": 13,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Fizz",
+      "patch": "16.16.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 8,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8014
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3146,
+        3157,
+        3135,
+        3089,
+        3100,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4bBNx7w1-14&t=2665s",
+        "gameplayAt": 13,
+        "laneAt": 91,
+        "scoreboardAt": 2665,
+        "notes": "The chapter starts during the spoiler. The crossfade is still visible at 0:12, and clean Rift gameplay starts at 0:13. Arena is visible at 44:35 and in round 12 at 1:07:47.",
+        "rankSource": "footage",
+        "rankAt": 2655,
+        "runeSource": "footage",
+        "runesAt": 16
+      }
+    },
+    {
+      "videoId": "SYZ2s1umQUU",
+      "startSeconds": 12,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "16.8.1",
+      "kda": {
+        "kills": 21,
+        "deaths": 6,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8300,
+        "primary": [
+          8112,
+          8126,
+          8137,
+          8105
+        ],
+        "secondary": [
+          8306,
+          8313
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3152,
+        3102,
+        4646,
+        4645,
+        3041,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SYZ2s1umQUU&t=1922s",
+        "gameplayAt": 12,
+        "laneAt": 95,
+        "scoreboardAt": 1922,
+        "notes": "The opening chapter marker still shows a crossfade at 0:11. Clean Rift gameplay starts at 0:12. Nunu rolls a snowball into mid lane facing Ahri at 1:35. Arena is visible at 32:12 and in round 8 at 48:12.",
+        "rankSource": "footage",
+        "rankAt": 1902,
+        "runeSource": "footage",
+        "runesAt": 16
+      }
+    },
+    {
+      "videoId": "ntcsj2n_Er0",
+      "startSeconds": 12,
+      "champion": "Kaisa",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Tristana",
+      "patch": "16.6.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 0,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        6655,
+        4628,
+        4645
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ntcsj2n_Er0&t=1462s",
+        "gameplayAt": 12,
+        "laneAt": 74,
+        "scoreboardAt": 1462,
+        "notes": "The 0:11 marker is still a crossfade from the preview. The first clean gameplay is 0:12. Arena confirmed at 24:32 and 41:14.",
+        "rankSource": "footage",
+        "rankAt": 1458,
+        "runeSource": "footage",
+        "runesAt": 16
+      }
+    },
+    {
+      "videoId": "ntLA6g2J7pg",
+      "startSeconds": 13,
+      "champion": "Nidalee",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Viego",
+      "patch": "16.15.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 1,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8210,
+          8232
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3135,
+        3157,
+        3089,
+        3100,
+        3020
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ntLA6g2J7pg&t=1726s",
+        "gameplayAt": 13,
+        "laneAt": 97,
+        "scoreboardAt": 1726,
+        "notes": "The opening preview is Arena through the 0:12 crossfade. Rift begins cleanly at 0:13. Nidalee clears a jungle camp with a companion and faces opposing jungler Viego. Arena confirmed at 28:56 and 44:47.",
+        "rankSource": "footage",
+        "rankAt": 1706,
+        "runeSource": "footage",
+        "runesAt": 17
+      }
+    },
+    {
+      "videoId": "NR5U5U2uIrA",
+      "startSeconds": 12,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.11.1",
+      "kda": {
+        "kills": 23,
+        "deaths": 4,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4628,
+        3157,
+        3089,
+        4646,
+        4645,
+        6655
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=NR5U5U2uIrA&t=2200s",
+        "gameplayAt": 12,
+        "laneAt": 87,
+        "scoreboardAt": 2200,
+        "notes": "The 0:11 frame is still a crossfade. The personal Progression screen remains blank before Advanced Details opens around 36:17. The final scoreboard shows six completed items with no boots. Arena confirmed at 36:50 and 55:34.",
+        "runeSource": "footage",
+        "runesAt": 16,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "MBMr62RANUc",
+      "startSeconds": 15,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "16.15.1",
+      "kda": {
+        "kills": 23,
+        "deaths": 5,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8992,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        2503,
+        4645,
+        3171
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=MBMr62RANUc&t=2140s",
+        "gameplayAt": 15,
+        "laneAt": 95,
+        "scoreboardAt": 2140,
+        "notes": "The spoiler crossfade is still visible at 0:14. Clean Rift footage starts at 0:15. Verdant Barrier is a component. Arena is visible in round 1 at 35:48 and round 11 at 56:13.",
+        "rankSource": "footage",
+        "rankAt": 2128,
+        "runeSource": "footage",
+        "runesAt": 18
+      }
+    },
+    {
+      "videoId": "zQAi421-uCs",
+      "startSeconds": 15,
+      "champion": "Ezreal",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Leblanc",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 3,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3146,
+        4646,
+        3089,
+        3175,
+        3100
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=zQAi421-uCs&t=1866s",
+        "gameplayAt": 15,
+        "laneAt": 82,
+        "scoreboardAt": 1866,
+        "notes": "The spoiler crossfade is still visible at 0:14. Clean Rift footage starts at 0:15. Arena is visible in round 1 at 31:16 and round 11 at 49:51.",
+        "rankSource": "footage",
+        "rankAt": 1851,
+        "runeSource": "footage",
+        "runesAt": 18
+      }
+    },
+    {
+      "videoId": "6QCaoWA5gYc",
+      "startSeconds": 15,
+      "champion": "Teemo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "16.7.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 4,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8141,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3135,
+        4645,
+        3118,
+        3175,
+        3041
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6QCaoWA5gYc&t=2356s",
+        "gameplayAt": 15,
+        "laneAt": 95,
+        "scoreboardAt": 2356,
+        "notes": "The spoiler crossfade is still visible at 0:14. Clean Rift footage starts at 0:15. Arena is visible in round 1 at 39:27 and round 10 at 56:35.",
+        "rankSource": "footage",
+        "rankAt": 2340,
+        "runeSource": "footage",
+        "runesAt": 18
       }
     }
   ]
