@@ -92,4 +92,6 @@ After checking the entire upload, set `videoComplete: true` and give `expectedGa
 
 If a creator’s chapter marker cuts off the final evidence, add `verifiedChapterStart` with the exact chapter `label` and the first clean whole second under `seconds`. Describe the transition in `evidence.notes`. The archive retains the published chapter time and uses the footage-confirmed time to bound reviews.
 
+For bot carries from patch 16.1.1 onward, check the role quest slot after the trinket for boots. A completed build can have six items plus those boots.
+
 Run `node scripts/audit-archive.mjs` before publishing a batch. The audit reports review coverage and flags broken references, timestamp boundaries, invalid builds, and unsupported source labels. Review the original footage for any flagged rows.

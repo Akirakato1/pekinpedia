@@ -226,12 +226,15 @@ function matchDetails(game, video) {
   const details = [role !== playedLane && role, position, patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
   const rank = rankLabel(game, true);
   const date = video.publishedAt || video.publishedTimestamp ? `Upload date · ${videoDate(video, true)}` : 'Upload date pending';
+  const runeNote = evidence?.unavailable?.runes?.reason ?? 'Rune selections are pending review.';
+  const itemNote = Array.isArray(items) ? 'The final inventory had no finished items or boots.'
+    : evidence?.unavailable?.items?.reason ?? 'Finished items are pending review.';
   openDialog(`${championName(champion)}${matchup}`, `<div class="dialog-copy">
     <p><a href="${escape(youtube(video.id, game.startSeconds))}" ${external}>Watch ${escape(video.title)} at ${timeLabel(game.startSeconds)} ↗</a></p>
     ${details ? `<p>${escape(details)}</p>` : ''}
     <p>${escape(date)}${rank ? ` · ${escape(rank)}` : ''}</p>
-    <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runes, patch) + runeActions(runes, champion) : '<p>Rune selections are pending review.</p>'}
-    <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds))}` : `<p>${Array.isArray(items) ? 'The final inventory had no finished items or boots.' : 'Finished items are pending review.'}</p>`}
+    <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runes, patch) + runeActions(runes, champion) : `<p>${escape(runeNote)}</p>`}
+    <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds))}` : `<p>${escape(itemNote)}</p>`}
     <h3>${origin}</h3>${evidence?.notes ? `<p>${escape(evidence.notes)}</p>` : ''}
     ${timestamps.length ? `<p>${timestamps.join(' · ')}</p>` : sourceLink ? `<p><a href="${sourceLink}" ${external}>${escape(evidence.label || 'View video evidence')} ↗</a></p>` : ''}
     ${corroboration ? `<p><a href="${corroboration}" ${external}>View match history ↗</a></p>` : ''}

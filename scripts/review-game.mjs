@@ -34,8 +34,11 @@ function validateRunes(runes, assets, patch) {
   return { ...runes, secondary: runes.secondary.toSorted((a, b) => secondary.findIndex(row => row.includes(a)) - secondary.findIndex(row => row.includes(b))) };
 }
 
-function validateItems(items, assets, patch) {
-  requireValue(Array.isArray(items) && items.length <= 6, 'List up to six finished items and boots.');
+function validateItems(items, assets, patch, role) {
+  const hasQuestSlot = role === 'bot' && patch && comparePatches(patch, '16.1.1') >= 0;
+  requireValue(Array.isArray(items) && items.length <= (hasQuestSlot ? 7 : 6),
+    'List up to six finished items and boots, with an extra boot slot for bot carries from patch 16.1.1.');
+  let boots = 0;
   for (const id of items) {
     const item = Number.isInteger(id) && assets.items[id];
     requireValue(item, `Unknown Riot item ID ${id}.`);
@@ -44,7 +47,9 @@ function validateItems(items, assets, patch) {
     const versions = assets.itemHistory[id];
     const snapshot = patch && versions ? versions.findLast(entry => comparePatches(entry.fromPatch, patch) <= 0) : item;
     requireValue(snapshot && finished.includes(snapshot.kind) && snapshot.inRift !== false, `${item.name} is not a finished Summoner’s Rift item or boots on this patch.`);
+    if (snapshot.kind === 'boots') boots += 1;
   }
+  requireValue(items.length !== 7 || boots === 1, 'A seven-item final build must include exactly one pair of boots.');
 }
 
 function isTimestamp(value, start = 0) {
@@ -136,7 +141,7 @@ function asReviewedGame(review, original = {}, assets, window) {
     comparePatches(patch, assets.runeLayouts[0].fromPatch) >= 0 && comparePatches(patch, assets.patch) <= 0), 'Use a Riot Data Dragon patch such as 16.23.1, or null if unknown.');
   requireValue(kda === null || ['kills', 'deaths', 'assists'].every(key => isTimestamp(kda[key])), 'KDA requires nonnegative whole numbers for kills, deaths and assists.');
   requireValue(result === null || ['win', 'loss'].includes(result), 'Use win, loss, or null for result.');
-  if (items !== null) validateItems(items, assets, patch);
+  if (items !== null) validateItems(items, assets, patch, role);
   requireValue(review.runePageAbsent === undefined || typeof review.runePageAbsent === 'boolean', 'runePageAbsent must be true or false.');
   const recordedRunes = review.runes ?? (original.evidence?.runeSource === 'same-video' ? null : original.runes);
   const runes = recordedRunes == null ? null : validateRunes(recordedRunes, assets, patch);

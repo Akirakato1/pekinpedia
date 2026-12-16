@@ -64,7 +64,9 @@ function validateBuild(game, assets, check, warn) {
     check(validShape && layouts.some(fitsLayout), `invalid rune path, selection, or shard layout for ${patch ?? 'known patches'}`);
   }
 
-  if (items == null || !check(Array.isArray(items) && items.length <= 6, 'expected at most six item IDs')) return;
+  const hasQuestSlot = game.role === 'bot' && validPatch && comparePatches(patch, '16.1.1') >= 0;
+  if (items == null || !check(Array.isArray(items) && items.length <= (hasQuestSlot ? 7 : 6), 'too many items for this role and patch')) return;
+  let boots = 0;
   for (const id of items) {
     if (!check(whole(id, 1) && known(assets.items, id), `unknown item ID ${id}`)) continue;
     const item = assets.items[id];
@@ -74,7 +76,9 @@ function validateBuild(game, assets, check, warn) {
     const fitsPatch = item.firstRiftPatch !== null && (validPatch ? isFinished(snapshot) && comparePatches(patch, item.patch) <= 0 &&
       (!item.firstRiftPatch || comparePatches(patch, item.firstRiftPatch) >= 0) : history.some(isFinished));
     check(fitsPatch, `${id} ${item.name} is not a finished Summoner’s Rift item or boots for ${patch ?? 'any recorded patch'}`);
+    if (snapshot?.kind === 'boots') boots += 1;
   }
+  check(items.length !== 7 || boots === 1, 'a seven-item final build must include exactly one pair of boots');
 }
 
 function checkUnavailable(game, pregameStart, nextStart, check) {
