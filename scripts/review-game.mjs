@@ -55,6 +55,27 @@ function videoLink(id, seconds) {
   return `https://www.youtube.com/watch?v=${id}&t=${seconds}s`;
 }
 
+function utcPublication(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/.test(value)) return null;
+  const milliseconds = Date.parse(value);
+  if (!Number.isFinite(milliseconds)) return null;
+  const canonical = new Date(milliseconds).toISOString();
+  return canonical === value || canonical.replace(/\.000Z$/, 'Z') === value ? canonical : null;
+}
+
+function recordPublication(video, timestamp, cutoff) {
+  if (timestamp === undefined) return;
+  const exact = utcPublication(timestamp);
+  requireValue(exact, 'Use a valid UTC ISO publication timestamp such as 2026-01-01T02:45:35Z.');
+  const day = exact.slice(0, 10);
+  requireValue(day >= cutoff, 'The publication date is before the archive cutoff.');
+  requireValue(video.publishedTimestamp == null || utcPublication(video.publishedTimestamp) === exact,
+    `Publication timestamp conflicts with the existing exact timestamp for ${video.id}.`);
+  video.publishedAt = day;
+  video.publishedTimestamp = exact;
+  delete video.publishedLabel;
+}
+
 function evidenceWindow(start, video, otherGames) {
   const previous = otherGames.filter(game => game.startSeconds < start).sort((a, b) => b.startSeconds - a.startSeconds)[0];
   const priorEnd = previous?.evidence?.finalHudAt ?? previous?.evidence?.scoreboardAt ?? previous?.startSeconds ?? 0;
@@ -241,6 +262,7 @@ async function main() {
   await withArchiveWrite(archivePath, async (archive, save) => {
     const video = archive.videos.find(entry => entry.id === review.videoId);
     requireValue(video, 'This YouTube video is missing from the upload archive.');
+    recordPublication(video, review.videoPublishedTimestamp, archive.from);
     if (review.videoDurationSeconds !== undefined) {
       requireValue(isTimestamp(review.videoDurationSeconds, 1), 'Record the upload duration as a positive whole number of seconds.');
       video.durationSeconds = review.videoDurationSeconds;

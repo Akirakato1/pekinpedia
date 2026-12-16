@@ -84,6 +84,8 @@ node scripts/review-game.mjs review.json
 
 The command updates the game at that upload and start time, or adds it if it is missing. To correct a start, supply the old timestamp in `previousStartSeconds` and the corrected timestamp in `startSeconds`. Give `videoDurationSeconds` when the exact length is available. The command checks timestamps against known game boundaries and accepts the boundary second when it still shows the preceding scoreboard.
 
+When YouTube supplies the exact publication time, include `videoPublishedTimestamp` as a UTC ISO timestamp such as `2026-01-01T02:45:35Z`. Convert any displayed offset to UTC first. The command records the UTC publication day, replaces the relative age label, and rejects a timestamp that conflicts with an existing exact time.
+
 Existing observed ranks and verified rune data are retained when omitted or supplied as `null`. Set `runePageAbsent` to `false` to retract an inherited page. A later patch must still support the original rune selections before they can be carried over.
 
 After checking the entire upload, set `videoComplete: true` and give `expectedGameStarts` as the list of every verified Summoner’s Rift start. Each game needs confirmed footage and a recorded or checked-unavailable value for its lane, opponent, final KDA, rune page, and finished items. Eligible inherited rune pages count as recorded. This marks the review complete even if one of the builds cannot be recreated. For an upload containing only other modes, submit `mode: "no-summoners-rift"`, `videoComplete: true`, `expectedGameStarts: []`, and a brief description under `evidence.notes`. Optional `evidence.matchId` and `evidence.matchSource` can record independent corroboration.

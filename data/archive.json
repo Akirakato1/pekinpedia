@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T16:33:22.340Z",
+  "updatedAt": "2026-12-16T16:40:50.365Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -861,12 +861,16 @@
     {
       "id": "ede1fYAmoaI",
       "title": "Destroying the Enemy Mid SO BADLY with MISS FORTUNE MID that his own team wants him reported",
-      "publishedAt": null,
+      "publishedAt": "2026-11-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
-      "publishedLabel": "1mo ago",
+      "status": "reviewed",
       "champions": [
         "MissFortune"
+      ],
+      "publishedTimestamp": "2026-11-08T01:37:20.000Z",
+      "durationSeconds": 3231,
+      "reviewedGameStarts": [
+        16
       ]
     },
     {
@@ -902,12 +906,16 @@
     {
       "id": "oH41A94pM18",
       "title": "This is how I EASILY get FED on LEBLANC in almost EVERY GAME. She is SO INSANE at ALL POINTS.",
-      "publishedAt": null,
+      "publishedAt": "2026-11-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
-      "publishedLabel": "1mo ago",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
+      ],
+      "publishedTimestamp": "2026-11-04T02:17:23.000Z",
+      "durationSeconds": 3462,
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -946,13 +954,17 @@
     {
       "id": "0msCxurxvXQ",
       "title": "Shen thought he saw a low HP free kill. But 100 HP is all Warwick Top needs to win.",
-      "publishedAt": null,
+      "publishedAt": "2026-10-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
-      "publishedLabel": "1mo ago",
+      "status": "reviewed",
       "champions": [
         "Shen",
         "Warwick"
+      ],
+      "publishedTimestamp": "2026-10-31T02:08:32.000Z",
+      "durationSeconds": 3370,
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -19762,6 +19774,171 @@
         "notes": "Orianna lanes against Viktor at the 1:58 game-clock mark. The final in-game scoreboard shows 12/5/19 and six finished slots, and the result screen shows a 34:13 loss and Master with 28 LP. No full rune page was visible in the sampled opening or post-game frames.",
         "rankSource": "footage",
         "rankAt": 2056
+      }
+    },
+    {
+      "videoId": "ede1fYAmoaI",
+      "startSeconds": 16,
+      "champion": "MissFortune",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Veigar",
+      "patch": "16.22.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3031,
+        3170,
+        3072,
+        6676,
+        3036
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ede1fYAmoaI&t=1513s",
+        "gameplayAt": 16,
+        "laneAt": 101,
+        "scoreboardAt": 1513,
+        "finalHudAt": 1470,
+        "notes": "The first full match frame follows a spoiler montage. The final HUD shows 14/3/9 and the client confirms a win and Master 1,279 LP. The next segment is Arena.",
+        "rankSource": "footage",
+        "rankAt": 1488,
+        "runeSource": "footage",
+        "runesAt": 21
+      }
+    },
+    {
+      "videoId": "oH41A94pM18",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Gwen",
+      "patch": "16.21.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 4,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        4646,
+        3175
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=oH41A94pM18&t=1702s",
+        "gameplayAt": 5,
+        "laneAt": 123,
+        "scoreboardAt": 1702,
+        "notes": "Gwen solos the mid wave under her tower. The ranked postgame shows 14/4/8 and Master 914 LP. The next segment shows Arena augments.",
+        "rankSource": "footage",
+        "rankAt": 1693,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "0msCxurxvXQ",
+      "startSeconds": 0,
+      "champion": "Warwick",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Shen",
+      "patch": "16.21.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8444,
+          8453
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6631,
+        6333,
+        3302,
+        3111,
+        3153
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0msCxurxvXQ&t=1916s",
+        "gameplayAt": 0,
+        "laneAt": 93,
+        "scoreboardAt": 1916,
+        "notes": "Warwick lanes top against Shen. The ranked progression screen shows Master 778 LP and the scoreboard shows 11/2/9. The next segment shows Arena augments.",
+        "rankSource": "footage",
+        "rankAt": 1893,
+        "runeSource": "footage",
+        "runesAt": 5
       }
     }
   ]
