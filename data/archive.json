@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T19:02:13.014Z",
+  "updatedAt": "2026-12-16T19:18:05.884Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -3236,7 +3236,7 @@
       "title": "ZOE ALWAYS has KILL PRESSURE. Here's how to use that to WIN.",
       "publishedAt": "2026-08-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -3251,6 +3251,9 @@
           "seconds": 1881,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -3414,7 +3417,7 @@
       "title": "AHRI is SO INSANE for SOLO KILLS on ULT CD. EASILY GET FED.",
       "publishedAt": "2026-08-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ahri"
       ],
@@ -3433,6 +3436,10 @@
           "seconds": 2055,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        952
       ]
     },
     {
@@ -4249,7 +4256,7 @@
       "title": "No one expects it when DAISY has the NASHORS. Ivern Mid DAMAGE is CRAZY.",
       "publishedAt": "2026-07-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ivern"
       ],
@@ -4264,6 +4271,9 @@
           "seconds": 1965,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -4502,7 +4512,7 @@
       "title": "This TOXIC ADC was TRASH TALKING ME ALL GAME. But I will still carry him. Pyke",
       "publishedAt": "2026-07-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Pyke"
       ],
@@ -4517,6 +4527,9 @@
           "seconds": 1876,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -4988,7 +5001,7 @@
       "title": "SYNDRA got BIG BUFFS making her one of the BEST MIDS for CLIMBING",
       "publishedAt": "2026-06-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Syndra"
       ],
@@ -5003,6 +5016,9 @@
           "seconds": 1860,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -5832,7 +5848,7 @@
       "title": "EASILY get DOUBLE LP when FILLED SUP with SORAKA. Help the team even across the map with GLOBAL HEAL",
       "publishedAt": "2026-05-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Soraka"
       ],
@@ -5847,6 +5863,9 @@
           "seconds": 1865,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6058,7 +6077,7 @@
       "title": "THE ZOE REWORK makes BUBBLE CD SO SHORT IT BASICALLY RESETS BEFORE THEY WAKE UP",
       "publishedAt": "2026-05-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -6073,6 +6092,9 @@
           "seconds": 1867,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6231,7 +6253,7 @@
       "title": "This is why Viktor is always INSANE for CARRYING",
       "publishedAt": "2026-04-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Viktor"
       ],
@@ -6246,6 +6268,9 @@
           "seconds": 1888,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6352,7 +6377,7 @@
       "title": "This is how to CARRY on AP TWITCH MID",
       "publishedAt": "2026-04-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Twitch"
       ],
@@ -6367,6 +6392,9 @@
           "seconds": 1937,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6400,7 +6428,7 @@
       "title": "HWEI got BUFFED so his AOE is even MORE INSANE",
       "publishedAt": "2026-04-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -6415,6 +6443,9 @@
           "seconds": 1859,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6447,7 +6478,7 @@
       "title": "No one expects Seraphine Mid being able to SOLO KILL. But she can, and I will.",
       "publishedAt": "2026-04-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Seraphine"
       ],
@@ -6462,6 +6493,9 @@
           "seconds": 1902,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -6551,7 +6585,7 @@
       "title": "ZED can just ONE SHOT with R without landing a single Q. Seems balanced.",
       "publishedAt": "2026-04-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zed"
       ],
@@ -6570,6 +6604,10 @@
           "seconds": 2214,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        997
       ]
     },
     {
@@ -6755,7 +6793,7 @@
       "title": "Vex past 2 items is just R and One Shot. You can even engage for your team.",
       "publishedAt": "2026-04-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Vex"
       ],
@@ -6770,6 +6808,9 @@
           "seconds": 1872,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -7983,7 +8024,7 @@
       "title": "We lost early game but OP ZOE can STILL CARRY EVEN WHILE BEHIND.",
       "publishedAt": "2026-02-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -7998,6 +8039,9 @@
           "seconds": 1894,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8266,7 +8310,7 @@
       "title": "AP Twitch is INSANE for CARRYING. 110% TRUE DAMAGE AP RATIO.",
       "publishedAt": "2026-02-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Twitch"
       ],
@@ -8281,6 +8325,9 @@
           "seconds": 1862,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8374,7 +8421,7 @@
       "title": "Cho'gath is so BROKEN EASY that it makes High Elo look BRONZE",
       "publishedAt": "2026-01-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Chogath"
       ],
@@ -8389,6 +8436,9 @@
           "seconds": 1879,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -8641,7 +8691,7 @@
       "title": "Is AD SYLAS INSANE with the NEW ITEM?!",
       "publishedAt": "2026-01-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Sylas"
       ],
@@ -8656,6 +8706,9 @@
           "seconds": 1925,
           "label": "Arena Sylas"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -28738,6 +28791,1004 @@
         "rankAt": 1841,
         "runeSource": "footage",
         "runesAt": 9
+      }
+    },
+    {
+      "videoId": "w6uO2N5eubQ",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "16.8.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        4628,
+        3175,
+        2503
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=w6uO2N5eubQ&t=1859s",
+        "gameplayAt": 0,
+        "laneAt": 74,
+        "scoreboardAt": 1859,
+        "notes": "The final scoreboard shows Seeker’s Armguard and Dark Seal in separate slots. The following segment is Arena, confirmed at 31:09 and in round 10 at 50:12.",
+        "rankSource": "footage",
+        "rankAt": 1814,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "3BErBxHNQcc",
+      "startSeconds": 0,
+      "champion": "Syndra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "16.12.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 6,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        4629,
+        2503,
+        3171
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=3BErBxHNQcc&t=1833s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "finalHudAt": 1833,
+        "notes": "The in-game scoreboard during the Nexus finish shows the final KDA and inventory. The following segment is Arena, confirmed in round 1 at 31:00 and round 11 at 50:04.",
+        "rankSource": "footage",
+        "rankAt": 1858,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "xK2rKNlqL0s",
+      "startSeconds": 0,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malphite",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3102,
+        3170,
+        3115,
+        3089
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xK2rKNlqL0s&t=1862s",
+        "gameplayAt": 0,
+        "laneAt": 74,
+        "scoreboardAt": 1862,
+        "notes": "The final scoreboard shows Banshee’s Veil, Swiftmarch, Nashor’s Tooth, and Rabadon’s Deathcap, alongside Amplifying Tome and Dark Seal. The following segment is Arena, confirmed at 31:12 and in round 10 at 50:15.",
+        "rankSource": "footage",
+        "rankAt": 1849,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "q4Fhpe8Gd68",
+      "startSeconds": 0,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "16.8.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 4,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        2503,
+        3173,
+        3135
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=q4Fhpe8Gd68&t=1888s",
+        "gameplayAt": 0,
+        "laneAt": 60,
+        "scoreboardAt": 1888,
+        "notes": "Ranked mid gameplay opens the upload. The second chapter is Arena, confirmed at 31:38 and again at 46:28.",
+        "rankSource": "footage",
+        "rankAt": 1872,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "K836R4uvZTY",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "16.3.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        3175,
+        4628,
+        3135
+      ],
+      "result": "win",
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=K836R4uvZTY&t=1877s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1877,
+        "notes": "Ranked mid gameplay opens the upload. The second chapter is Arena, confirmed at 31:44 and again at 49:35.",
+        "rankSource": "footage",
+        "rankAt": 1868,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "hT9ViodA_Zo",
+      "startSeconds": 0,
+      "champion": "Seraphine",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "16.8.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4628,
+        2503,
+        3089,
+        3175,
+        4645
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hT9ViodA_Zo&t=1902s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1902,
+        "notes": "The personal Progression panel is briefly visible around 31:32.85. The second chapter is Arena, confirmed at 31:52 and again at 56:06.",
+        "rankSource": "footage",
+        "rankAt": 1893,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "Ns6I2PoKw0c",
+      "startSeconds": 0,
+      "champion": "Soraka",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Lulu",
+      "patch": "16.9.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 6,
+        "assists": 13
+      },
+      "runes": null,
+      "items": [
+        3158,
+        3222,
+        3869,
+        6621,
+        6617
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ns6I2PoKw0c&t=1865s",
+        "gameplayAt": 0,
+        "laneAt": 73,
+        "scoreboardAt": 1865,
+        "notes": "Soraka supports Brand against Lulu and Nilah. The postgame Progression panel shows Master with Double LP. Arena is visible from 31:15 and at 47:44 (Round 9).",
+        "rankSource": "footage",
+        "rankAt": 1838,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 0,
+            "reason": "The opening lane sequence shows gameplay without the complete rune page. The final scoreboard shows Aery and Resolve but cannot establish the whole page.",
+            "source": "https://www.youtube.com/watch?v=Ns6I2PoKw0c&t=0s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "g0B6pH0bmC4",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.9.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4629,
+        4628,
+        3041,
+        3171,
+        2503,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=g0B6pH0bmC4&t=1867s",
+        "gameplayAt": 0,
+        "laneAt": 48,
+        "scoreboardAt": 1867,
+        "notes": "Yone is visible trading with Zoe in mid. Zoe’s own Progression panel shows Master. The 31:07 ranked game is followed by Arena, verified at 31:17 and 49:59 (Round 9).",
+        "rankSource": "footage",
+        "rankAt": 1856,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "Aop5xuDrVXg",
+      "startSeconds": 0,
+      "champion": "Vex",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "16.7.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 7,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3175,
+        6655,
+        4645
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Aop5xuDrVXg&t=1872s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1872,
+        "notes": "Syndra is selected on screen and stuns Vex in mid. The Progression panel shows Master. Arena follows, verified at 31:22 and 50:15 (Round 10).",
+        "rankSource": "footage",
+        "rankAt": 1857,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "yZwJuDE1o88",
+      "startSeconds": 0,
+      "champion": "Pyke",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Xerath",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 7,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8300,
+        "primary": [
+          9923,
+          8126,
+          8137,
+          8106
+        ],
+        "secondary": [
+          8321,
+          8347
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3179,
+        3158,
+        3869,
+        6699,
+        3814
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=yZwJuDE1o88&t=1876s",
+        "gameplayAt": 0,
+        "laneAt": 87,
+        "scoreboardAt": 1876,
+        "notes": "Pyke starts bot lane with World Atlas beside Lucian and faces Xerath and Kai’Sa. The client scoreboard labels Xerath support, and its 26.13 footer identifies the patch. Arena augment selection at 31:26 and round 9 at 49:30 verify the remainder.",
+        "rankSource": "footage",
+        "rankAt": 1864,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "nHRegyh3Yvw",
+      "startSeconds": 0,
+      "champion": "Chogath",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Warwick",
+      "patch": "16.2.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        2502,
+        3009,
+        3084,
+        3742
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nHRegyh3Yvw&t=1849s",
+        "gameplayAt": 0,
+        "laneAt": 54,
+        "scoreboardAt": 1849,
+        "finalHudAt": 1807,
+        "notes": "The 30:07 upload frame just before the Nexus finish has the final 8/2/5. The final scoreboard confirms first-row items and lane opponent. Client footer shows 26.02. Arena augment selection at 31:19 and round 8 at 46:40 verify the remainder.",
+        "rankSource": "footage",
+        "rankAt": 1829,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 10,
+            "reason": "The opening footage and the scoreboard show Hail of Blades and a Sorcery secondary icon. No full rune overlay or opened postgame rune page was shown.",
+            "source": "https://www.youtube.com/watch?v=nHRegyh3Yvw&t=10s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "Aa2mWK6LPRc",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "16.16.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 4,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8275,
+          8234,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4629,
+        2503,
+        3171,
+        3089
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=Aa2mWK6LPRc&t=1838s",
+        "gameplayAt": 0,
+        "laneAt": 92,
+        "finalHudAt": 1838,
+        "notes": "The last HUD shows 8/4/12 and the complete items. Seeker’s Armguard had already been used and is excluded with Dark Seal. The honors cards identify Syndra in mid, and the 26.16 client footer identifies the patch. Arena augment selection at 31:31 and round 12 at 54:15 verify the remainder.",
+        "rankSource": "footage",
+        "rankAt": 1881,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "objyz7S1UdU",
+      "startSeconds": 0,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Veigar",
+      "patch": "16.15.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8992,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8143,
+          8106
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3171,
+        2503
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=objyz7S1UdU&t=951s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 951,
+        "notes": "The Game 2 chapter marker still shows the first game’s scoreboard at 15:51. The next match begins at 15:52.",
+        "rankSource": "footage",
+        "rankAt": 934,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "objyz7S1UdU",
+      "startSeconds": 952,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "16.15.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 0,
+        "assists": 1
+      },
+      "runes": null,
+      "items": [
+        3118,
+        3171,
+        3100
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=objyz7S1UdU&t=2055s",
+        "gameplayAt": 952,
+        "laneAt": 1033,
+        "scoreboardAt": 2055,
+        "notes": "The personal rank screen does not render before advanced details. Arena is visible in round 1 at 34:25 and round 10 at 52:23.",
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 957,
+            "reason": "No full rune overlay appears in the checked opening footage. The final scoreboard shows Deathfire Touch with Resolve secondary, which differs from the first game’s Domination secondary.",
+            "source": "https://www.youtube.com/watch?v=objyz7S1UdU&t=957s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "2sWKrxdk6PE",
+      "startSeconds": 0,
+      "champion": "Zed",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "16.7.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 0,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8000,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6697,
+        3171,
+        6699
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2sWKrxdk6PE&t=996s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 996,
+        "notes": "The Game 2 chapter marker still shows the first game’s scoreboard at 16:36. The next match begins at 16:37.",
+        "rankSource": "footage",
+        "rankAt": 986,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "2sWKrxdk6PE",
+      "startSeconds": 997,
+      "champion": "Zed",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ekko",
+      "patch": "16.7.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 0,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8000,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6699,
+        3173,
+        6696
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2sWKrxdk6PE&t=2210s",
+        "gameplayAt": 997,
+        "laneAt": 1076,
+        "scoreboardAt": 2210,
+        "notes": "The opening has no full rune overlay. The final scoreboard matches the first game’s First Strike and Precision paths. The mastery animation covers the progression screen, then it cuts to advanced details without a readable personal rank. The following Arena segment is visible at 36:54 in round 1 and at 58:04 in round 11.",
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "wFvxg82GCew",
+      "startSeconds": 0,
+      "champion": "Sylas",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Ekko",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8444,
+          8242
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3042,
+        6610,
+        2517,
+        3158,
+        3161
+      ],
+      "result": "win",
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wFvxg82GCew&t=1925s",
+        "gameplayAt": 0,
+        "laneAt": 72,
+        "scoreboardAt": 1925,
+        "notes": "Sylas starts with a jungle companion, clears red buff, and faces the opposing jungler Ekko. The personal rank panel shows Emerald I with Double LP. Arena confirmed at 32:15 and 52:48.",
+        "rankSource": "footage",
+        "rankAt": 1865,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "58cEoVwSBX4",
+      "startSeconds": 0,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "16.8.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 5,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3157,
+        3115,
+        3089,
+        3171
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=58cEoVwSBX4&t=1937s",
+        "gameplayAt": 0,
+        "laneAt": 75,
+        "scoreboardAt": 1937,
+        "notes": "The match transitions from honors to a blank Progression page and then to Advanced Details around 31:38. No personal rank is readable. Arena confirmed at 32:27 and 51:35.",
+        "runeSource": "footage",
+        "runesAt": 4,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "dittlzh45xo",
+      "startSeconds": 0,
+      "champion": "Ivern",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "16.13.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 20
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8100,
+        "primary": [
+          8005,
+          8009,
+          9105,
+          8017
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3116,
+        3118,
+        3171,
+        3115
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=dittlzh45xo&t=1965s",
+        "gameplayAt": 0,
+        "laneAt": 80,
+        "scoreboardAt": 1965,
+        "notes": "Ivern lanes against Malzahar in mid. The postgame Runes tab independently confirms the Precision and Domination paths. Arena confirmed at 32:55 and 53:05.",
+        "rankSource": "footage",
+        "rankAt": 1947,
+        "runeSource": "footage",
+        "runesAt": 6
       }
     }
   ]
