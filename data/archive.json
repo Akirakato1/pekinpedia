@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T15:58:29.158Z",
+  "updatedAt": "2026-12-16T16:07:30.405Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16383,20 +16383,23 @@
       "title": "No one plays ORIANNA in HIGH ELO, but I will. | Challenger Orianna Mid | 12.23 - League of Legends",
       "publishedAt": "2023-01-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "partial",
       "champions": [
         "Orianna"
-      ]
+      ],
+      "publishedTimestamp": "2023-01-04T01:02:57.000Z",
+      "durationSeconds": 2104
     },
     {
       "id": "5Bloqjhm-EI",
       "title": "How to CARRY WITH ZOE in SEASON 13 | Challenger Zoe | 12.23 - League of Legends",
       "publishedAt": "2023-01-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "partial",
       "champions": [
         "Zoe"
-      ]
+      ],
+      "durationSeconds": 2563
     },
     {
       "id": "9ygH88UdKS0",
@@ -19528,6 +19531,75 @@
         "scoreboardAt": 2177,
         "notes": "The 1:58 in-game footage shows Kennen facing Zed in mid. The ranked final scoreboard confirms 8/4/12 and a 35:48 victory. Patch 12.23 icon comparison identified Hextech Rocketbelt, Zhonya, Sorcerer boots, and Void Staff. Two Needlessly Large Rods are excluded. Rank and the full rune page were not visible in the checked frames.",
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "5Bloqjhm-EI",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "12.23.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 5,
+        "assists": 10
+      },
+      "runes": null,
+      "items": [
+        3089,
+        3157,
+        4644,
+        3158,
+        3135
+      ],
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5Bloqjhm-EI&t=2544s",
+        "laneAt": 90,
+        "scoreboardAt": 2544,
+        "notes": "Zoe trades with Qiyana in mid at the 2:09 game-clock mark. The ranked result shows a 42:22 win and Master with 352 LP. The final scoreboard shows 14/5/10. The Needlessly Large Rod is a component. No full rune page was visible in the sampled opening frames.",
+        "rankSource": "footage",
+        "rankAt": 2539
+      }
+    },
+    {
+      "videoId": "y4i5lYPmmMU",
+      "startSeconds": 0,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "12.23.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 5,
+        "assists": 19
+      },
+      "runes": null,
+      "items": [
+        6653,
+        3157,
+        3135,
+        3040,
+        3041,
+        3020
+      ],
+      "result": "loss",
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=y4i5lYPmmMU&t=2021s",
+        "laneAt": 88,
+        "finalHudAt": 2021,
+        "notes": "Orianna lanes against Viktor at the 1:58 game-clock mark. The final in-game scoreboard shows 12/5/19 and six finished slots, and the result screen shows a 34:13 loss and Master with 28 LP. No full rune page was visible in the sampled opening or post-game frames.",
+        "rankSource": "footage",
+        "rankAt": 2056
       }
     }
   ]
