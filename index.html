@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0e19">
+  <meta name="description" content="Find PekinWoof’s Summoner’s Rift games, matchups, runes and finished builds from his YouTube guides.">
+  <title>Pekinpedia · PekinWoof’s League of Legends guide archive</title>
+  <link rel="icon" href="assets/channel-avatar.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#archive">Skip to the archive</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./" aria-label="Pekinpedia home"><img src="assets/channel-avatar.webp" alt="" width="27" height="27"><span>Pekin<span>pedia</span></span></a>
+      <nav aria-label="Main navigation">
+        <a class="nav-current" href="#archive">Archive</a>
+        <button class="text-button" type="button" data-help="coverage">Coverage</button>
+      </nav>
+      <a class="channel-link" href="https://www.youtube.com/@PekinWoof" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg><span>PekinWoof on YouTube</span><span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-portrait" aria-hidden="true"><img src="assets/channel-avatar.webp" alt="" width="238" height="238" fetchpriority="high"></div>
+      <div class="hero-content">
+        <p class="hero-label"><span></span>PekinWoof’s guide archive<span class="hero-label-divider"></span>Summoner’s Rift</p>
+        <h1 id="hero-title">Fear the fang.<br><em>Respect the skills.</em></h1>
+        <p class="hero-description">Find PekinWoof’s games, check his runes and builds, and jump straight to the footage.</p>
+        <form class="search" id="search-form" role="search">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.4"/><path d="m16 16 4.2 4.2" stroke-linecap="round"/></svg>
+          <label class="sr-only" for="champion-input">Search by champion</label>
+          <input id="champion-input" type="search" placeholder="Search a champion…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions" spellcheck="false">
+          <kbd class="search-key" aria-hidden="true">/</kbd>
+          <button type="submit">Search<span class="search-arrow" aria-hidden="true"> ↗</span></button>
+          <ul class="suggestions" id="suggestions" role="listbox" hidden></ul>
+        </form>
+      </div>
+    </section>
+
+    <section class="archive" id="archive" aria-labelledby="archive-title">
+      <div class="archive-heading">
+        <div><h2 id="archive-title">Explore the archive</h2><p id="archive-description">Browse games and guide uploads by champion.</p></div>
+        <button class="coverage-button" type="button" data-help="coverage"><span class="status-dot"></span><span id="coverage-summary">2023–present</span><span aria-hidden="true">ⓘ</span></button>
+      </div>
+      <div class="champion-strip" id="champion-strip" aria-label="Featured champions"></div>
+      <div class="archive-columns">
+        <section class="history" aria-labelledby="history-title">
+          <div class="history-heading"><h3 id="history-title">Game history</h3><label class="sort"><span class="sr-only">Sort results</span><select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div>
+          <div class="view-tabs" id="view-tabs" aria-label="Archive view">
+            <button type="button" data-view="games" aria-pressed="true">Games <span id="game-count">—</span></button>
+            <button type="button" data-view="videos" aria-pressed="false">Guide videos <span id="video-count">—</span></button>
+          </div>
+          <div id="results" aria-busy="true"><p class="empty">Loading the archive…</p></div>
+          <nav class="pagination" id="pagination" aria-label="Results pages" hidden></nav>
+        </section>
+        <aside class="builds" aria-labelledby="builds-title">
+          <div class="build-heading"><span class="build-symbol" aria-hidden="true">◇</span><div><h3 id="builds-title">Build overview</h3><p>Rune pages and finished items</p></div></div>
+          <div id="build-results"><p class="empty">Choose a champion to compare builds.</p></div>
+        </aside>
+      </div>
+      <p id="announcement" class="sr-only" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell footer-inner"><a class="brand footer-brand" href="./"><img src="assets/channel-avatar.webp" alt="" width="21" height="21"><span>Pekin<span>pedia</span></span></a><p>Fan project featuring PekinWoof’s videos and Riot Games game assets.</p><a href="https://github.com/Akirakato1/pekinpedia" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-heading"><h2 id="dialog-title"></h2><form method="dialog"><button class="close-dialog" aria-label="Close" type="submit">×</button></form></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

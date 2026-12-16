@@ -1,0 +1,61 @@
+name: Sync guides and publish Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pekinpedia-pages
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        if: github.event_name != 'push'
+        with:
+          node-version: '24'
+      - name: Refresh the public YouTube uploads feed
+        if: github.event_name != 'push'
+        run: node scripts/sync-youtube.mjs
+      - name: Save new or updated uploads
+        if: github.event_name != 'push'
+        run: |
+          if git diff --quiet -- data/archive.json; then exit 0; fi
+          git add data/archive.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit --author='Akirakato1 <32103237+Akirakato1@users.noreply.github.com>' -m 'Sync PekinWoof YouTube uploads'
+          git push origin HEAD:main
+      - name: Assemble static site
+        run: |
+          mkdir public
+          cp index.html styles.css public/
+          cp -R assets data js public/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

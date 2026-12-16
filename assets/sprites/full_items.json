@@ -1,0 +1,628 @@
+{
+    "sprite": "full_items.png",
+    "width": 64,
+    "height": 64,
+    "columns": 10,
+    "items": {
+        "8020": {
+            "name": "Abyssal Mask",
+            "x": 0,
+            "y": 0
+        },
+        "2522": {
+            "name": "Actualizer",
+            "x": 64,
+            "y": 0
+        },
+        "3003": {
+            "name": "Archangel's Staff",
+            "x": 128,
+            "y": 0
+        },
+        "3504": {
+            "name": "Ardent Censer",
+            "x": 192,
+            "y": 0
+        },
+        "3174": {
+            "name": "Armored Advance",
+            "x": 256,
+            "y": 0
+        },
+        "6696": {
+            "name": "Axiom Arc",
+            "x": 320,
+            "y": 0
+        },
+        "2524": {
+            "name": "Bandlepipes",
+            "x": 384,
+            "y": 0
+        },
+        "3102": {
+            "name": "Banshee's Veil",
+            "x": 448,
+            "y": 0
+        },
+        "2520": {
+            "name": "Bastionbreaker",
+            "x": 512,
+            "y": 0
+        },
+        "3071": {
+            "name": "Black Cleaver",
+            "x": 576,
+            "y": 0
+        },
+        "2503": {
+            "name": "Blackfire Torch",
+            "x": 0,
+            "y": 64
+        },
+        "3153": {
+            "name": "Blade of The Ruined King",
+            "x": 64,
+            "y": 64
+        },
+        "8010": {
+            "name": "Bloodletter's Curse",
+            "x": 128,
+            "y": 64
+        },
+        "3877": {
+            "name": "Bloodsong",
+            "x": 192,
+            "y": 64
+        },
+        "3072": {
+            "name": "Bloodthirster",
+            "x": 256,
+            "y": 64
+        },
+        "3869": {
+            "name": "Celestial Opposition",
+            "x": 320,
+            "y": 64
+        },
+        "3173": {
+            "name": "Chainlaced Crushers",
+            "x": 384,
+            "y": 64
+        },
+        "6609": {
+            "name": "Chempunk Chainsword",
+            "x": 448,
+            "y": 64
+        },
+        "4629": {
+            "name": "Cosmic Drive",
+            "x": 512,
+            "y": 64
+        },
+        "3171": {
+            "name": "Crimson Lucidity",
+            "x": 576,
+            "y": 64
+        },
+        "3137": {
+            "name": "Cryptbloom",
+            "x": 0,
+            "y": 128
+        },
+        "6621": {
+            "name": "Dawncore",
+            "x": 64,
+            "y": 128
+        },
+        "3742": {
+            "name": "Dead Man's Plate",
+            "x": 128,
+            "y": 128
+        },
+        "6333": {
+            "name": "Death's Dance",
+            "x": 192,
+            "y": 128
+        },
+        "2530": {
+            "name": "Diadem of Songs",
+            "x": 256,
+            "y": 128
+        },
+        "3870": {
+            "name": "Dream Maker",
+            "x": 320,
+            "y": 128
+        },
+        "2510": {
+            "name": "Dusk and Dawn",
+            "x": 384,
+            "y": 128
+        },
+        "6620": {
+            "name": "Echoes of Helia",
+            "x": 448,
+            "y": 128
+        },
+        "6692": {
+            "name": "Eclipse",
+            "x": 512,
+            "y": 128
+        },
+        "3814": {
+            "name": "Edge of Night",
+            "x": 576,
+            "y": 128
+        },
+        "2517": {
+            "name": "Endless Hunger",
+            "x": 0,
+            "y": 192
+        },
+        "3508": {
+            "name": "Essence Reaver",
+            "x": 64,
+            "y": 192
+        },
+        "3073": {
+            "name": "Experimental Hexplate",
+            "x": 128,
+            "y": 192
+        },
+        "2512": {
+            "name": "Fiendhunter Bolts",
+            "x": 192,
+            "y": 192
+        },
+        "3121": {
+            "name": "Fimbulwinter",
+            "x": 256,
+            "y": 192
+        },
+        "4401": {
+            "name": "Force of Nature",
+            "x": 320,
+            "y": 192
+        },
+        "3110": {
+            "name": "Frozen Heart",
+            "x": 384,
+            "y": 192
+        },
+        "3026": {
+            "name": "Guardian Angel",
+            "x": 448,
+            "y": 192
+        },
+        "3124": {
+            "name": "Guinsoo's Rageblade",
+            "x": 512,
+            "y": 192
+        },
+        "3172": {
+            "name": "Gunmetal Greaves",
+            "x": 576,
+            "y": 192
+        },
+        "3084": {
+            "name": "Heartsteel",
+            "x": 0,
+            "y": 256
+        },
+        "2523": {
+            "name": "Hexoptics C44",
+            "x": 64,
+            "y": 256
+        },
+        "3146": {
+            "name": "Hextech Gunblade",
+            "x": 128,
+            "y": 256
+        },
+        "3152": {
+            "name": "Hextech Rocketbelt",
+            "x": 192,
+            "y": 256
+        },
+        "6664": {
+            "name": "Hollow Radiance",
+            "x": 256,
+            "y": 256
+        },
+        "4628": {
+            "name": "Horizon Focus",
+            "x": 320,
+            "y": 256
+        },
+        "6697": {
+            "name": "Hubris",
+            "x": 384,
+            "y": 256
+        },
+        "3181": {
+            "name": "Hullbreaker",
+            "x": 448,
+            "y": 256
+        },
+        "6662": {
+            "name": "Iceborn Gauntlet",
+            "x": 512,
+            "y": 256
+        },
+        "3168": {
+            "name": "Immortal Path",
+            "x": 576,
+            "y": 256
+        },
+        "6673": {
+            "name": "Immortal Shieldbow",
+            "x": 0,
+            "y": 320
+        },
+        "4005": {
+            "name": "Imperial Mandate",
+            "x": 64,
+            "y": 320
+        },
+        "3031": {
+            "name": "Infinity Edge",
+            "x": 128,
+            "y": 320
+        },
+        "6665": {
+            "name": "Jak'Sho, The Protean",
+            "x": 192,
+            "y": 320
+        },
+        "2504": {
+            "name": "Kaenic Rookern",
+            "x": 256,
+            "y": 320
+        },
+        "3109": {
+            "name": "Knight's Vow",
+            "x": 320,
+            "y": 320
+        },
+        "6672": {
+            "name": "Kraken Slayer",
+            "x": 384,
+            "y": 320
+        },
+        "6653": {
+            "name": "Liandry's Torment",
+            "x": 448,
+            "y": 320
+        },
+        "3100": {
+            "name": "Lich Bane",
+            "x": 512,
+            "y": 320
+        },
+        "3190": {
+            "name": "Locket of the Iron Solari",
+            "x": 576,
+            "y": 320
+        },
+        "3036": {
+            "name": "Lord Dominik's Regards",
+            "x": 0,
+            "y": 384
+        },
+        "6655": {
+            "name": "Luden's Echo",
+            "x": 64,
+            "y": 384
+        },
+        "3118": {
+            "name": "Malignance",
+            "x": 128,
+            "y": 384
+        },
+        "3004": {
+            "name": "Manamune",
+            "x": 192,
+            "y": 384
+        },
+        "3156": {
+            "name": "Maw of Malmortius",
+            "x": 256,
+            "y": 384
+        },
+        "3041": {
+            "name": "Mejai's Soulstealer",
+            "x": 320,
+            "y": 384
+        },
+        "3139": {
+            "name": "Mercurial Scimitar",
+            "x": 384,
+            "y": 384
+        },
+        "3222": {
+            "name": "Mikael's Blessing",
+            "x": 448,
+            "y": 384
+        },
+        "6617": {
+            "name": "Moonstone Renewer",
+            "x": 512,
+            "y": 384
+        },
+        "3165": {
+            "name": "Morellonomicon",
+            "x": 576,
+            "y": 384
+        },
+        "3033": {
+            "name": "Mortal Reminder",
+            "x": 0,
+            "y": 448
+        },
+        "3042": {
+            "name": "Muramana",
+            "x": 64,
+            "y": 448
+        },
+        "3115": {
+            "name": "Nashor's Tooth",
+            "x": 128,
+            "y": 448
+        },
+        "6675": {
+            "name": "Navori Flickerblade",
+            "x": 192,
+            "y": 448
+        },
+        "2501": {
+            "name": "Overlord's Bloodmail",
+            "x": 256,
+            "y": 448
+        },
+        "3046": {
+            "name": "Phantom Dancer",
+            "x": 320,
+            "y": 448
+        },
+        "6698": {
+            "name": "Profane Hydra",
+            "x": 384,
+            "y": 448
+        },
+        "2525": {
+            "name": "Protoplasm Harness",
+            "x": 448,
+            "y": 448
+        },
+        "3089": {
+            "name": "Rabadon's Deathcap",
+            "x": 512,
+            "y": 448
+        },
+        "3143": {
+            "name": "Randuin's Omen",
+            "x": 576,
+            "y": 448
+        },
+        "3094": {
+            "name": "Rapid Firecannon",
+            "x": 0,
+            "y": 512
+        },
+        "3074": {
+            "name": "Ravenous Hydra",
+            "x": 64,
+            "y": 512
+        },
+        "3107": {
+            "name": "Redemption",
+            "x": 128,
+            "y": 512
+        },
+        "4633": {
+            "name": "Riftmaker",
+            "x": 192,
+            "y": 512
+        },
+        "123430": {
+            "name": "Rite of Ruin",
+            "x": 256,
+            "y": 512
+        },
+        "6657": {
+            "name": "Rod of Ages",
+            "x": 320,
+            "y": 512
+        },
+        "3085": {
+            "name": "Runaan's Hurricane",
+            "x": 384,
+            "y": 512
+        },
+        "3866": {
+            "name": "Runic Compass",
+            "x": 448,
+            "y": 512
+        },
+        "3116": {
+            "name": "Rylai's Crystal Scepter",
+            "x": 512,
+            "y": 512
+        },
+        "3040": {
+            "name": "Seraph's Embrace",
+            "x": 576,
+            "y": 512
+        },
+        "6695": {
+            "name": "Serpent's Fang",
+            "x": 0,
+            "y": 576
+        },
+        "6694": {
+            "name": "Serylda's Grudge",
+            "x": 64,
+            "y": 576
+        },
+        "4645": {
+            "name": "Shadowflame",
+            "x": 128,
+            "y": 576
+        },
+        "2065": {
+            "name": "Shurelya's Battlesong",
+            "x": 192,
+            "y": 576
+        },
+        "3876": {
+            "name": "Solstice Sleigh",
+            "x": 256,
+            "y": 576
+        },
+        "3161": {
+            "name": "Spear of Shojin",
+            "x": 320,
+            "y": 576
+        },
+        "3175": {
+            "name": "Spellslinger's Shoes",
+            "x": 384,
+            "y": 576
+        },
+        "3065": {
+            "name": "Spirit Visage",
+            "x": 448,
+            "y": 576
+        },
+        "6616": {
+            "name": "Staff of Flowing Water",
+            "x": 512,
+            "y": 576
+        },
+        "3087": {
+            "name": "Statikk Shiv",
+            "x": 576,
+            "y": 576
+        },
+        "3053": {
+            "name": "Sterak's Gage",
+            "x": 0,
+            "y": 640
+        },
+        "3097": {
+            "name": "Stormrazor",
+            "x": 64,
+            "y": 640
+        },
+        "4646": {
+            "name": "Stormsurge",
+            "x": 128,
+            "y": 640
+        },
+        "6631": {
+            "name": "Stridebreaker",
+            "x": 192,
+            "y": 640
+        },
+        "6610": {
+            "name": "Sundered Sky",
+            "x": 256,
+            "y": 640
+        },
+        "3068": {
+            "name": "Sunfire Aegis",
+            "x": 320,
+            "y": 640
+        },
+        "3170": {
+            "name": "Swiftmarch",
+            "x": 384,
+            "y": 640
+        },
+        "3302": {
+            "name": "Terminus",
+            "x": 448,
+            "y": 640
+        },
+        "6676": {
+            "name": "The Collector",
+            "x": 512,
+            "y": 640
+        },
+        "3075": {
+            "name": "Thornmail",
+            "x": 576,
+            "y": 640
+        },
+        "3748": {
+            "name": "Titanic Hydra",
+            "x": 0,
+            "y": 704
+        },
+        "3078": {
+            "name": "Trinity Force",
+            "x": 64,
+            "y": 704
+        },
+        "3179": {
+            "name": "Umbral Glaive",
+            "x": 128,
+            "y": 704
+        },
+        "2502": {
+            "name": "Unending Despair",
+            "x": 192,
+            "y": 704
+        },
+        "3135": {
+            "name": "Void Staff",
+            "x": 256,
+            "y": 704
+        },
+        "6699": {
+            "name": "Voltaic Cyclosword",
+            "x": 320,
+            "y": 704
+        },
+        "3083": {
+            "name": "Warmog's Armor",
+            "x": 384,
+            "y": 704
+        },
+        "3119": {
+            "name": "Winter's Approach",
+            "x": 448,
+            "y": 704
+        },
+        "3091": {
+            "name": "Wit's End",
+            "x": 512,
+            "y": 704
+        },
+        "3142": {
+            "name": "Youmuu's Ghostblade",
+            "x": 576,
+            "y": 704
+        },
+        "3032": {
+            "name": "Yun Tal Wildarrows",
+            "x": 0,
+            "y": 768
+        },
+        "3871": {
+            "name": "Zaz'Zak's Realmspike",
+            "x": 64,
+            "y": 768
+        },
+        "3050": {
+            "name": "Zeke's Convergence",
+            "x": 128,
+            "y": 768
+        },
+        "3157": {
+            "name": "Zhonya's Hourglass",
+            "x": 192,
+            "y": 768
+        }
+    }
+}

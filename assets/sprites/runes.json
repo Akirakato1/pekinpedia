@@ -1,0 +1,607 @@
+{
+    "version": "16.16.1",
+    "sprite": "runes.png",
+    "columns": 10,
+    "runes": {
+        "8100": {
+            "name": "Domination",
+            "key": "Domination",
+            "tree": "Domination",
+            "type": "tree",
+            "x": 0,
+            "y": 0
+        },
+        "8112": {
+            "name": "Electrocute",
+            "key": "Electrocute",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 64,
+            "y": 0,
+            "row": 0
+        },
+        "8128": {
+            "name": "Dark Harvest",
+            "key": "DarkHarvest",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 128,
+            "y": 0,
+            "row": 0
+        },
+        "9923": {
+            "name": "Hail of Blades",
+            "key": "HailOfBlades",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 192,
+            "y": 0,
+            "row": 0
+        },
+        "8126": {
+            "name": "Cheap Shot",
+            "key": "CheapShot",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 256,
+            "y": 0,
+            "row": 1
+        },
+        "8139": {
+            "name": "Taste of Blood",
+            "key": "TasteOfBlood",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 320,
+            "y": 0,
+            "row": 1
+        },
+        "8143": {
+            "name": "Sudden Impact",
+            "key": "SuddenImpact",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 384,
+            "y": 0,
+            "row": 1
+        },
+        "8137": {
+            "name": "Sixth Sense",
+            "key": "SixthSense",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 448,
+            "y": 0,
+            "row": 2
+        },
+        "8140": {
+            "name": "Grisly Mementos",
+            "key": "GrislyMementos",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 512,
+            "y": 0,
+            "row": 2
+        },
+        "8141": {
+            "name": "Deep Ward",
+            "key": "DeepWard",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 576,
+            "y": 0,
+            "row": 2
+        },
+        "8135": {
+            "name": "Treasure Hunter",
+            "key": "TreasureHunter",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 0,
+            "y": 64,
+            "row": 3
+        },
+        "8105": {
+            "name": "Relentless Hunter",
+            "key": "RelentlessHunter",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 64,
+            "y": 64,
+            "row": 3
+        },
+        "8106": {
+            "name": "Ultimate Hunter",
+            "key": "UltimateHunter",
+            "tree": "Domination",
+            "type": "rune",
+            "x": 128,
+            "y": 64,
+            "row": 3
+        },
+        "8300": {
+            "name": "Inspiration",
+            "key": "Inspiration",
+            "tree": "Inspiration",
+            "type": "tree",
+            "x": 192,
+            "y": 64
+        },
+        "8351": {
+            "name": "Glacial Augment",
+            "key": "GlacialAugment",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 256,
+            "y": 64,
+            "row": 0
+        },
+        "8360": {
+            "name": "Unsealed Spellbook",
+            "key": "UnsealedSpellbook",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 320,
+            "y": 64,
+            "row": 0
+        },
+        "8369": {
+            "name": "First Strike",
+            "key": "FirstStrike",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 384,
+            "y": 64,
+            "row": 0
+        },
+        "8306": {
+            "name": "Hextech Flashtraption",
+            "key": "HextechFlashtraption",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 448,
+            "y": 64,
+            "row": 1
+        },
+        "8304": {
+            "name": "Magical Footwear",
+            "key": "MagicalFootwear",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 512,
+            "y": 64,
+            "row": 1
+        },
+        "8321": {
+            "name": "Cash Back",
+            "key": "CashBack",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 576,
+            "y": 64,
+            "row": 1
+        },
+        "8313": {
+            "name": "Triple Tonic",
+            "key": "PerfectTiming",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 0,
+            "y": 128,
+            "row": 2
+        },
+        "8352": {
+            "name": "Time Warp Tonic",
+            "key": "TimeWarpTonic",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 64,
+            "y": 128,
+            "row": 2
+        },
+        "8345": {
+            "name": "Biscuit Delivery",
+            "key": "BiscuitDelivery",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 128,
+            "y": 128,
+            "row": 2
+        },
+        "8347": {
+            "name": "Cosmic Insight",
+            "key": "CosmicInsight",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 192,
+            "y": 128,
+            "row": 3
+        },
+        "8410": {
+            "name": "Approach Velocity",
+            "key": "ApproachVelocity",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 256,
+            "y": 128,
+            "row": 3
+        },
+        "8316": {
+            "name": "Jack Of All Trades",
+            "key": "JackOfAllTrades",
+            "tree": "Inspiration",
+            "type": "rune",
+            "x": 320,
+            "y": 128,
+            "row": 3
+        },
+        "8000": {
+            "name": "Precision",
+            "key": "Precision",
+            "tree": "Precision",
+            "type": "tree",
+            "x": 384,
+            "y": 128
+        },
+        "8005": {
+            "name": "Press the Attack",
+            "key": "PressTheAttack",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 448,
+            "y": 128,
+            "row": 0
+        },
+        "8008": {
+            "name": "Lethal Tempo",
+            "key": "LethalTempo",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 512,
+            "y": 128,
+            "row": 0
+        },
+        "8021": {
+            "name": "Fleet Footwork",
+            "key": "FleetFootwork",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 576,
+            "y": 128,
+            "row": 0
+        },
+        "8010": {
+            "name": "Conqueror",
+            "key": "Conqueror",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 0,
+            "y": 192,
+            "row": 0
+        },
+        "9101": {
+            "name": "Absorb Life",
+            "key": "AbsorbLife",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 64,
+            "y": 192,
+            "row": 1
+        },
+        "9111": {
+            "name": "Triumph",
+            "key": "Triumph",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 128,
+            "y": 192,
+            "row": 1
+        },
+        "8009": {
+            "name": "Presence of Mind",
+            "key": "PresenceOfMind",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 192,
+            "y": 192,
+            "row": 1
+        },
+        "9104": {
+            "name": "Legend: Alacrity",
+            "key": "LegendAlacrity",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 256,
+            "y": 192,
+            "row": 2
+        },
+        "9105": {
+            "name": "Legend: Haste",
+            "key": "LegendHaste",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 320,
+            "y": 192,
+            "row": 2
+        },
+        "9103": {
+            "name": "Legend: Bloodline",
+            "key": "LegendBloodline",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 384,
+            "y": 192,
+            "row": 2
+        },
+        "8014": {
+            "name": "Coup de Grace",
+            "key": "CoupDeGrace",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 448,
+            "y": 192,
+            "row": 3
+        },
+        "8017": {
+            "name": "Cut Down",
+            "key": "CutDown",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 512,
+            "y": 192,
+            "row": 3
+        },
+        "8299": {
+            "name": "Last Stand",
+            "key": "LastStand",
+            "tree": "Precision",
+            "type": "rune",
+            "x": 576,
+            "y": 192,
+            "row": 3
+        },
+        "8400": {
+            "name": "Resolve",
+            "key": "Resolve",
+            "tree": "Resolve",
+            "type": "tree",
+            "x": 0,
+            "y": 256
+        },
+        "8437": {
+            "name": "Grasp of the Undying",
+            "key": "GraspOfTheUndying",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 64,
+            "y": 256,
+            "row": 0
+        },
+        "8439": {
+            "name": "Aftershock",
+            "key": "Aftershock",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 128,
+            "y": 256,
+            "row": 0
+        },
+        "8465": {
+            "name": "Guardian",
+            "key": "Guardian",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 192,
+            "y": 256,
+            "row": 0
+        },
+        "8446": {
+            "name": "Demolish",
+            "key": "Demolish",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 256,
+            "y": 256,
+            "row": 1
+        },
+        "8463": {
+            "name": "Font of Life",
+            "key": "FontOfLife",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 320,
+            "y": 256,
+            "row": 1
+        },
+        "8401": {
+            "name": "Shield Bash",
+            "key": "ShieldBash",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 384,
+            "y": 256,
+            "row": 1
+        },
+        "8429": {
+            "name": "Conditioning",
+            "key": "Conditioning",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 448,
+            "y": 256,
+            "row": 2
+        },
+        "8444": {
+            "name": "Second Wind",
+            "key": "SecondWind",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 512,
+            "y": 256,
+            "row": 2
+        },
+        "8473": {
+            "name": "Bone Plating",
+            "key": "BonePlating",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 576,
+            "y": 256,
+            "row": 2
+        },
+        "8451": {
+            "name": "Overgrowth",
+            "key": "Overgrowth",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 0,
+            "y": 320,
+            "row": 3
+        },
+        "8453": {
+            "name": "Revitalize",
+            "key": "Revitalize",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 64,
+            "y": 320,
+            "row": 3
+        },
+        "8242": {
+            "name": "Unflinching",
+            "key": "Unflinching",
+            "tree": "Resolve",
+            "type": "rune",
+            "x": 128,
+            "y": 320,
+            "row": 3
+        },
+        "8200": {
+            "name": "Sorcery",
+            "key": "Sorcery",
+            "tree": "Sorcery",
+            "type": "tree",
+            "x": 192,
+            "y": 320
+        },
+        "8214": {
+            "name": "Summon Aery",
+            "key": "SummonAery",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 256,
+            "y": 320,
+            "row": 0
+        },
+        "8229": {
+            "name": "Arcane Comet",
+            "key": "ArcaneComet",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 320,
+            "y": 320,
+            "row": 0
+        },
+        "8230": {
+            "name": "Stormraider's Surge",
+            "key": "PhaseRush",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 384,
+            "y": 320,
+            "row": 0
+        },
+        "8992": {
+            "name": "Deathfire Touch",
+            "key": "DeathfireTouch",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 448,
+            "y": 320,
+            "row": 0
+        },
+        "8224": {
+            "name": "Axiom Arcanist",
+            "key": "NullifyingOrb",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 512,
+            "y": 320,
+            "row": 1
+        },
+        "8226": {
+            "name": "Manaflow Band",
+            "key": "ManaflowBand",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 576,
+            "y": 320,
+            "row": 1
+        },
+        "8275": {
+            "name": "Nimbus Cloak",
+            "key": "NimbusCloak",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 0,
+            "y": 384,
+            "row": 1
+        },
+        "8210": {
+            "name": "Transcendence",
+            "key": "Transcendence",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 64,
+            "y": 384,
+            "row": 2
+        },
+        "8234": {
+            "name": "Celerity",
+            "key": "Celerity",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 128,
+            "y": 384,
+            "row": 2
+        },
+        "8233": {
+            "name": "Absolute Focus",
+            "key": "AbsoluteFocus",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 192,
+            "y": 384,
+            "row": 2
+        },
+        "8237": {
+            "name": "Scorch",
+            "key": "Scorch",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 256,
+            "y": 384,
+            "row": 3
+        },
+        "8232": {
+            "name": "Waterwalking",
+            "key": "Waterwalking",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 320,
+            "y": 384,
+            "row": 3
+        },
+        "8236": {
+            "name": "Gathering Storm",
+            "key": "GatheringStorm",
+            "tree": "Sorcery",
+            "type": "rune",
+            "x": 384,
+            "y": 384,
+            "row": 3
+        }
+    },
+    "width": 64,
+    "height": 64
+}

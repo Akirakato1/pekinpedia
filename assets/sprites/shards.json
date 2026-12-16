@@ -1,0 +1,62 @@
+{
+    "sprite": "shards.png",
+    "columns": 6,
+    "shards": {
+        "5001": {
+            "name": "Health Scaling",
+            "file": "statmodshealthscalingicon.png",
+            "x": 0,
+            "y": 0
+        },
+        "5002": {
+            "name": "Armor",
+            "file": "statmodsarmoricon.png",
+            "x": 64,
+            "y": 0
+        },
+        "5003": {
+            "name": "Magic Resist",
+            "file": "statmodsmagicresicon.png",
+            "x": 128,
+            "y": 0
+        },
+        "5005": {
+            "name": "Attack Speed",
+            "file": "statmodsattackspeedicon.png",
+            "x": 192,
+            "y": 0
+        },
+        "5007": {
+            "name": "Ability Haste",
+            "file": "statmodscdrscalingicon.png",
+            "x": 256,
+            "y": 0
+        },
+        "5008": {
+            "name": "Adaptive Force",
+            "file": "statmodsadaptiveforceicon.png",
+            "x": 320,
+            "y": 0
+        },
+        "5010": {
+            "name": "Move Speed",
+            "file": "statmodsmovementspeedicon.png",
+            "x": 0,
+            "y": 64
+        },
+        "5011": {
+            "name": "Health",
+            "file": "statmodshealthplusicon.png",
+            "x": 64,
+            "y": 64
+        },
+        "5013": {
+            "name": "Tenacity and Slow Resist",
+            "file": "statmodstenacityicon.png",
+            "x": 128,
+            "y": 64
+        }
+    },
+    "width": 64,
+    "height": 64
+}
