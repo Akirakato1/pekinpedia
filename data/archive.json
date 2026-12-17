@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T12:29:03.042Z",
+  "updatedAt": "2026-12-17T14:31:07.303Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -22538,11 +22538,16 @@
         "rankSource": "footage",
         "rankAt": 1612,
         "runeSource": "footage",
-        "runesAt": 5
+        "runesAt": 5,
+        "summonerSpellsAt": 88
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "dR4POk5K1Xg",
@@ -22592,12 +22597,17 @@
         "rankSource": "footage",
         "rankAt": 3055,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1720,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "i-mReuyS6PU",
@@ -22828,11 +22838,16 @@
         "rankSource": "footage",
         "rankAt": 1391,
         "runeSource": "footage",
-        "runesAt": 14
+        "runesAt": 14,
+        "summonerSpellsAt": 47
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "s2U8FaqVblQ",
@@ -22882,12 +22897,17 @@
         "rankSource": "footage",
         "rankAt": 3118,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1476,
         "runeSource": "same-video",
         "runeFromSeconds": 10
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "s2U8FaqVblQ",
@@ -22936,12 +22956,17 @@
         "rankSource": "footage",
         "rankAt": 4014,
         "runePageAbsent": true,
+        "summonerSpellsAt": 3195,
         "runeSource": "same-video",
         "runeFromSeconds": 10
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "RCJRgDzep7k",
@@ -22990,11 +23015,16 @@
         "scoreboardAt": 1634,
         "runeSource": "footage",
         "runesAt": 5,
-        "rankSource": "assumed-master"
+        "rankSource": "assumed-master",
+        "summonerSpellsAt": 11
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "RCJRgDzep7k",
@@ -23410,11 +23440,16 @@
         "rankSource": "footage",
         "rankAt": 1582,
         "runeSource": "footage",
-        "runesAt": 5
+        "runesAt": 5,
+        "summonerSpellsAt": 51
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "wODxuOe7JrE",
@@ -23464,12 +23499,17 @@
         "rankSource": "footage",
         "rankAt": 3232,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1681,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "xwm2WPjMKEM",
@@ -23743,11 +23783,16 @@
         "rankSource": "footage",
         "rankAt": 1835,
         "runeSource": "footage",
-        "runesAt": 5
+        "runesAt": 5,
+        "summonerSpellsAt": 71
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "pMZ51_-IzJI",
@@ -23797,12 +23842,17 @@
         "rankSource": "footage",
         "rankAt": 3941,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1955,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "FsweuNnDnzI",
@@ -24641,11 +24691,16 @@
             "reason": "No full third opening page appears. The third scoreboard uses First Strike, so the first-game Press the Attack page cannot be carried over.",
             "source": "https://www.youtube.com/watch?v=3JpyL8oVTRc&t=2496s"
           }
-        }
+        },
+        "summonerSpellsAt": 2492
       },
       "role": "bot",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        1
+      ]
     },
     {
       "videoId": "h8fGmgGvS8E",
@@ -24934,11 +24989,16 @@
         "rankSource": "footage",
         "rankAt": 2182,
         "runeSource": "footage",
-        "runesAt": 28
+        "runesAt": 28,
+        "summonerSpellsAt": 37
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "BoOIRd3o9bk",
@@ -24989,12 +25049,17 @@
         "rankSource": "footage",
         "rankAt": 4012,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2234,
         "runeSource": "same-video",
         "runeFromSeconds": 26
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "BcCJxg6oi3I",
@@ -25053,7 +25118,7 @@
       "rank": "master",
       "summonerSpells": [
         4,
-        12
+        21
       ]
     },
     {
@@ -25696,12 +25761,17 @@
         "rankSource": "footage",
         "rankAt": 2537,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1447,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       },
       "role": "mid",
       "result": "win",
-      "rank": "grandmaster"
+      "rank": "grandmaster",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "BfKpF6fPv3o",
@@ -25751,12 +25821,17 @@
         "rankSource": "footage",
         "rankAt": 4387,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2578,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       },
       "role": "mid",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "BfKpF6fPv3o",
@@ -27990,8 +28065,13 @@
         "rankSource": "footage",
         "rankAt": 1693,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 51
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "0msCxurxvXQ",
@@ -28172,7 +28252,7 @@
       },
       "summonerSpells": [
         4,
-        6
+        14
       ]
     },
     {
@@ -28227,8 +28307,13 @@
         "rankSource": "footage",
         "rankAt": 2095,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 10
+      },
+      "summonerSpells": [
+        4,
+        11
+      ]
     },
     {
       "videoId": "krzlLc64T1I",
@@ -28943,8 +29028,13 @@
         "rankSource": "footage",
         "rankAt": 1329,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 41
+      },
+      "summonerSpells": [
+        4,
+        11
+      ]
     },
     {
       "videoId": "OdvUXiI0Nlk",
@@ -31206,7 +31296,7 @@
       },
       "summonerSpells": [
         4,
-        12
+        14
       ]
     },
     {
@@ -34399,8 +34489,13 @@
             "reason": "The gameplay opening has no full rune-page overlay. The final scoreboard shows First Strike and a Sorcery secondary, but no full page.",
             "source": "https://www.youtube.com/watch?v=6PQsuXSurSw&t=25s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 73
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "TakgsxI-kS8",
@@ -34448,7 +34543,7 @@
       },
       "summonerSpells": [
         4,
-        12
+        14
       ]
     },
     {
@@ -38376,9 +38471,14 @@
         "rankSource": "footage",
         "rankAt": 2386,
         "runePageAbsent": true,
+        "summonerSpellsAt": 973,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        3
+      ]
     },
     {
       "videoId": "5rmfdMqUmhc",
@@ -38548,8 +38648,13 @@
         "rankSource": "footage",
         "rankAt": 924,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 28
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "ECxYCXN95H8",
@@ -38828,8 +38933,13 @@
           }
         },
         "rankSource": "same-video",
-        "rankFromSeconds": 0
-      }
+        "rankFromSeconds": 0,
+        "summonerSpellsAt": 1203
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "sFRlxSiRTis",
@@ -39361,8 +39471,13 @@
         "rankSource": "footage",
         "rankAt": 1206,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 10
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "c0wZSU9cPDg",
@@ -41587,7 +41702,7 @@
       },
       "summonerSpells": [
         4,
-        12
+        14
       ]
     },
     {
@@ -41641,9 +41756,14 @@
         "rankSource": "footage",
         "rankAt": 3045,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1411,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "Gdnyr9u9NFw",
@@ -43075,7 +43195,7 @@
       },
       "summonerSpells": [
         4,
-        6
+        3
       ]
     },
     {
@@ -44449,7 +44569,7 @@
       },
       "summonerSpells": [
         4,
-        12
+        14
       ]
     },
     {
@@ -44685,8 +44805,13 @@
         "rankSource": "footage",
         "rankAt": 1627,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 2
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "bQkF_hh-ZoI",
@@ -44740,9 +44865,14 @@
         "rankSource": "footage",
         "rankAt": 3976,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1679,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "EEem7yKuFes",
@@ -45078,8 +45208,13 @@
         "rankSource": "footage",
         "rankAt": 1644,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 16
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "jS6QPKhqSmY",
@@ -45315,7 +45450,7 @@
       },
       "summonerSpells": [
         4,
-        21
+        3
       ]
     },
     {
@@ -47954,7 +48089,7 @@
       },
       "summonerSpells": [
         4,
-        12
+        14
       ]
     },
     {
@@ -48134,7 +48269,7 @@
       },
       "summonerSpells": [
         4,
-        12
+        6
       ]
     },
     {
@@ -48295,9 +48430,14 @@
         "rankSource": "footage",
         "rankAt": 3485,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1964,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "5OEcRtQH0lw",
@@ -49496,8 +49636,13 @@
         "rankSource": "footage",
         "rankAt": 2179,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 50
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "eKKInfnDVmk",
@@ -49790,9 +49935,14 @@
         "rankSource": "footage",
         "rankAt": 4305,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2360,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "_d2KbmHqsFA",
@@ -50622,7 +50772,7 @@
       },
       "summonerSpells": [
         4,
-        14
+        1
       ]
     },
     {
@@ -50678,8 +50828,13 @@
         "rankSource": "footage",
         "rankAt": 2236,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 10
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "toDWFMZSolY",
@@ -52202,7 +52357,7 @@
       },
       "summonerSpells": [
         4,
-        12
+        14
       ]
     },
     {
@@ -53396,7 +53551,7 @@
       },
       "summonerSpells": [
         4,
-        1
+        12
       ]
     },
     {
@@ -53690,7 +53845,7 @@
       },
       "summonerSpells": [
         4,
-        12
+        14
       ]
     },
     {
@@ -53734,8 +53889,13 @@
             "reason": "No full second edited page appears. The player calls out Electrocute and both scoreboard icons support it. The first full pasted overlay conflicts with live Electrocute and cannot be reused.",
             "source": "https://www.youtube.com/watch?v=iQM8IqRf0Ds&t=1783s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 1805
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "epa3mhE5hfQ",
@@ -54298,9 +54458,14 @@
         "rankSource": "footage",
         "rankAt": 4116,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2741,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        3
+      ]
     },
     {
       "videoId": "wmL6vAmI4zQ",
@@ -56641,7 +56806,7 @@
       },
       "summonerSpells": [
         4,
-        12
+        6
       ]
     },
     {
