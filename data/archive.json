@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T22:18:11.345Z",
+  "updatedAt": "2026-12-17T22:23:20.838Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14944,44 +14944,108 @@
     {
       "id": "xfmJ3hT7Iko",
       "title": "I'm apparently getting banned for playing AP Nidalee Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-06-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nidalee"
+      ],
+      "publishedTimestamp": "2025-06-27T01:25:06.000Z",
+      "durationSeconds": 6021,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Chat Spoiler"
+        },
+        {
+          "seconds": 29,
+          "label": "AP Nidalee Mid"
+        },
+        {
+          "seconds": 1907,
+          "label": "Support Ekko (Insane game trust)"
+        },
+        {
+          "seconds": 3967,
+          "label": "AP Karma Mid"
+        }
       ]
     },
     {
       "id": "eeeVhmnGJNY",
       "title": "Challenger tries YUNARA. Every CRIT does HUGE MAGIC DAMAGE?!",
-      "publishedAt": null,
+      "publishedAt": "2025-06-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Yunara"
+      ],
+      "publishedTimestamp": "2025-06-25T23:50:40.000Z",
+      "durationSeconds": 5391,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Crit Yunara | Ability Rundowns | Theorycrafting Ideas"
+        },
+        {
+          "seconds": 2910,
+          "label": "Full Crit Yunara | Insane Teamfight Gameplay | Big Comeback"
+        }
       ]
     },
     {
       "id": "tWP1SYeNino",
       "title": "FULL LETHALITY GNAR THROWS NUKES EACH Q ROCK | AP Jax Top",
-      "publishedAt": null,
+      "publishedAt": "2025-06-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Gnar",
         "Jax"
+      ],
+      "publishedTimestamp": "2025-06-24T22:45:33.000Z",
+      "durationSeconds": 3358,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 20,
+          "label": "Lethality Gnar Start"
+        },
+        {
+          "seconds": 1860,
+          "label": "AP Jax"
+        },
+        {
+          "seconds": 2447,
+          "label": "Runaans Gnar"
+        }
       ]
     },
     {
       "id": "YVn5rE6tJzI",
       "title": "Masters Elo is the absolute worst to play in",
-      "publishedAt": null,
+      "publishedAt": "2025-06-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago"
+      "publishedTimestamp": "2025-06-24T02:41:23.000Z",
+      "durationSeconds": 5326,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Twisted Fate Support (AFK Teammate)"
+        },
+        {
+          "seconds": 2292,
+          "label": "Bullet Briar Top (Lethality)"
+        },
+        {
+          "seconds": 3894,
+          "label": "Zilean Top"
+        }
+      ]
     },
     {
       "id": "a4jkJiqFeHA",
