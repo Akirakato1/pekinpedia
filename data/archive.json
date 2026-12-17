@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T20:39:04.817Z",
+  "updatedAt": "2026-12-17T20:48:39.721Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10493,7 +10493,7 @@
       "title": "PRINTING GOLD LUX MID HAS NEVER BEEN STRONGER. +2500 Gold from Runes.",
       "publishedAt": "2025-12-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -10516,6 +10516,13 @@
           "seconds": 4683,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2 (2500 Gold from Runes Game)": 2110
+      },
+      "reviewedGameStarts": [
+        13,
+        2110
       ]
     },
     {
@@ -10523,7 +10530,7 @@
       "title": "I took SHROOM TEEMO MID to HIGH ELO. And it works?!",
       "publishedAt": "2025-12-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "partial",
       "champions": [
         "Teemo"
       ],
@@ -60534,6 +60541,213 @@
         "summonerSpellsAt": 10,
         "runeSource": "footage",
         "runesAt": 3,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "2ERPK3welro",
+      "startSeconds": 13,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8100,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3020,
+        4646,
+        3118,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2ERPK3welro&t=2066s",
+        "gameplayAt": 31,
+        "laneAt": 55,
+        "scoreboardAt": 2066,
+        "notes": "Lux takes Flash and Barrier and faces Ahri in mid. The 0:14 opening overlay records the full First Strike page and all shards, and the 34:39 client Rune tab confirms the primary and secondary picks. The ranked Victory scoreboard shows 6/2/7 and progression shows Master at 183 LP. The finished items are Rabadon’s Deathcap, Sorcerer’s Shoes, Stormsurge, Malignance and Shadowflame. Dark Seal and the trinket are excluded.",
+        "summonerSpellsAt": 31,
+        "rankSource": "footage",
+        "rankAt": 2041,
+        "runeSource": "footage",
+        "runesAt": 14
+      }
+    },
+    {
+      "videoId": "2ERPK3welro",
+      "startSeconds": 2110,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 29
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8100,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        3157,
+        3089,
+        4645,
+        3135,
+        3118
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=2ERPK3welro&t=4639s",
+        "gameplayAt": 2112,
+        "laneAt": 2186,
+        "finalHudAt": 4639,
+        "notes": "The 35:09 chapter marker still shows the first game’s client scoreboard. The next Lux game is clear at 35:10. Lux takes Flash and Barrier and faces Syndra in mid. The continuous opening through the first wave has no separate rune page. The HUD after the enemy surrender shows 10/5/29 and six completed items: Spellslinger’s Shoes, Zhonya’s Hourglass, Rabadon’s Deathcap, Shadowflame, Void Staff and Malignance. Postgame progression confirms a ranked Victory and Master at 402 LP. The final Arena section starts after this progression screen and continues through the end.",
+        "summonerSpellsAt": 2112,
+        "rankSource": "footage",
+        "rankAt": 4674,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 13
+      }
+    },
+    {
+      "videoId": "75fJxGAhVO4",
+      "startSeconds": 0,
+      "champion": "Teemo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "15.24.1",
+      "kda": null,
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8141,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": null,
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=75fJxGAhVO4&t=2370s",
+        "gameplayAt": 3,
+        "laneAt": 59,
+        "finalHudAt": 2370,
+        "notes": "Teemo faces Malzahar in mid from the first waves. The opening shows Flash, Teleport and the full rune page. The postgame graphs confirm the defeat and the client shows patch 25.24. The dying-nexus HUD is still six seconds from the final game clock, so the last KDA and items remain pending.",
+        "summonerSpellsAt": 10,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "75fJxGAhVO4",
+      "startSeconds": 2388,
+      "champion": "Teemo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": null,
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 0,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        1001,
+        3118
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=75fJxGAhVO4&t=3284s",
+        "gameplayAt": 2391,
+        "laneAt": 2465,
+        "scoreboardAt": 3284,
+        "notes": "Teemo starts with Flash and Ignite. Early footage shows mid while the final scoreboard confirms a 0/2/5 win and final Boots and Malignance. The opposing mid and second rune page need further opening footage. Arena begins after the two ranked matches and continues to the end.",
+        "summonerSpellsAt": 2397,
         "rankSource": "assumed-master"
       }
     }
