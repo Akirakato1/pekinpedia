@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T17:05:14.679Z",
+  "updatedAt": "2026-12-17T17:38:02.223Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -59484,25 +59484,35 @@
       "role": "mid",
       "opponent": "Morgana",
       "patch": "15.24.1",
-      "kda": null,
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 6
+      },
       "runes": null,
-      "items": null,
-      "result": null,
+      "items": [
+        3175,
+        6655,
+        3041
+      ],
+      "result": "win",
       "summonerSpells": [
         4,
         14
       ],
       "rank": "grandmaster",
       "evidence": {
-        "kind": "video",
-        "label": "Gameplay evidence",
-        "source": "https://www.youtube.com/watch?v=4himuhfe0zE&t=1715s",
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4himuhfe0zE&t=2726s",
         "gameplayAt": 1638,
         "laneAt": 1715,
-        "notes": "The second chapter starts on a new team lineup. Zoe has Flash and Ignite; she and Morgana contest the first waves in mid.",
+        "notes": "Zoe started mid against Morgana with Flash and Ignite. The final scoreboard shows a 6/1/6 win and the final completed inventory: Spellslinger’s Shoes, Luden’s Companion and Mejai’s Soulstealer. Doran’s Ring, Seeker’s Armguard and the trinket are excluded.",
         "summonerSpellsAt": 1644,
         "rankSource": "same-video",
-        "rankFromSeconds": 0
+        "rankFromSeconds": 0,
+        "scoreboardAt": 2726,
+        "finalHudAt": 2685
       }
     }
   ]
