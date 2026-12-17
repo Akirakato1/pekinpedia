@@ -7,9 +7,8 @@ const dialog = $('#detail-dialog');
 const results = $('#results');
 const toast = $('#toast');
 const pageSize = 12;
-const lanes = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot', adc: 'Bot', support: 'Bot' };
-const roles = { ...lanes, bot: 'Bot carry', adc: 'Bot carry', support: 'Support' };
-const filterRoles = ['top', 'jungle', 'mid', 'bot', 'support'];
+const roles = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot carry', support: 'Support' };
+const filterRoles = Object.keys(roles);
 const ranks = { unranked: 'Unranked', iron: 'Iron', bronze: 'Bronze', silver: 'Silver', gold: 'Gold', platinum: 'Platinum', emerald: 'Emerald', diamond: 'Diamond', master: 'Master', grandmaster: 'Grandmaster', challenger: 'Challenger' };
 const divisions = ['I', 'II', 'III', 'IV'];
 const evidenceLabel = { scoreboard: 'Scoreboard checked', 'final-hud': 'Final HUD checked', video: 'Footage checked' };
@@ -72,11 +71,19 @@ function icon(metadata, size, variant = '', decorative = false) {
   return `<img class="${classes}" src="${escape(metadata.icon)}" alt="${decorative ? '' : escape(label)}" ${decorative ? '' : `title="${escape(label)}"`} style="${style}" width="${size}" height="${size}" decoding="async" loading="lazy">`;
 }
 
-function thumbnail(video, seconds, interactive = true) {
-  const preview = `<img src="https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">`;
-  if (!interactive) return `<span class="thumbnail" aria-hidden="true">${preview}<span class="timestamp">${timeLabel(seconds)}</span></span>`;
+function thumbnail(video, seconds) {
   const label = seconds == null ? video.title : `${video.title} at ${timeLabel(seconds)}`;
-  return `<a class="thumbnail" href="${escape(youtube(video.id, seconds))}" ${external} aria-label="Watch ${escape(label)}">${preview}<span class="timestamp">${seconds == null ? '▶' : `▶ ${timeLabel(seconds)}`}</span></a>`;
+  return `<a class="thumbnail" href="${escape(youtube(video.id, seconds))}" ${external} aria-label="Watch ${escape(label)}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"><span class="thumbnail-play" aria-hidden="true"></span>${seconds == null ? '' : `<span class="timestamp" aria-hidden="true">${timeLabel(seconds)}</span>`}</a>`;
+}
+
+function gameRole({ role, lane }) {
+  const position = role || lane;
+  return position === 'adc' ? 'bot' : position;
+}
+
+function roleIcon(role, decorative = false) {
+  if (!filterRoles.includes(role)) return '';
+  return `<img class="role-icon" src="assets/roles/${role}.svg" alt="${decorative ? '' : roles[role]}" title="${roles[role]}" width="18" height="18">`;
 }
 
 function register(action) {
@@ -220,7 +227,7 @@ function runeProvenance(game) {
 }
 
 function matchDetails(game, video) {
-  const { champion, opponent, lane, kda, runes, items, patch, evidence } = game;
+  const { champion, opponent, kda, runes, items, patch, evidence } = game;
   const matchup = opponent ? ` vs. ${championName(opponent)}` : '';
   const sourceLink = safeLink(evidence?.source);
   const corroboration = safeLink(evidence?.matchSource);
@@ -228,18 +235,20 @@ function matchDetails(game, video) {
     .filter(([, seconds]) => Number.isInteger(seconds) && seconds >= 0)
     .map(([label, seconds]) => `<a href="${escape(youtube(video.id, seconds))}" ${external}>${label} · ${timeLabel(seconds)} ↗</a>`);
   const origin = evidenceLabel[evidence?.kind] || 'Creator chapter';
-  const role = roles[game.role || lane];
-  const playedLane = lanes[lane];
-  const position = playedLane && playedLane !== 'Jungle' ? `${playedLane} lane` : playedLane;
-  const details = [role !== playedLane && role, position, patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
+  const role = roleIcon(gameRole(game));
+  const details = [patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
   const date = video.publishedAt || video.publishedTimestamp ? `Upload date · ${videoDate(video, true)}` : 'Upload date pending';
   const runeNote = evidence?.unavailable?.runes?.reason ?? 'Rune selections are pending review.';
   const itemNote = Array.isArray(items) ? 'The final inventory had no finished items or boots.'
     : evidence?.unavailable?.items?.reason ?? 'Finished items are pending review.';
   openDialog(`${championName(champion)}${matchup}`, `<div class="dialog-copy">
-    <p><a href="${escape(youtube(video.id, game.startSeconds))}" ${external}>Watch ${escape(video.title)} at ${timeLabel(game.startSeconds)} ↗</a></p>
-    ${details ? `<p>${escape(details)}</p>` : ''}
-    <p class="match-meta">${escape(date)}${rankBadge(game, true)}</p>
+    <div class="match-overview">
+      ${thumbnail(video, game.startSeconds)}
+      <div class="match-summary">
+        ${role || details ? `<p class="match-context">${role}${details ? `<span>${escape(details)}</span>` : ''}</p>` : ''}
+        <p class="match-meta">${escape(date)}${rankBadge(game, true)}</p>
+      </div>
+    </div>
     <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runes, patch) + runeActions(runes, champion) : `<p>${escape(runeNote)}</p>`}
     <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds))}` : `<p>${escape(itemNote)}</p>`}
     <h3>${origin}</h3>${evidence?.notes ? `<p>${escape(evidence.notes)}</p>` : ''}
@@ -250,21 +259,21 @@ function matchDetails(game, video) {
 
 function matchRow(game) {
   const video = videoById.get(game.videoId);
-  const { champion, opponent, lane, kda, items, runes, patch, result } = game;
+  const { champion, opponent, kda, items, runes, patch, result } = game;
   const date = videoDate(video);
-  const role = roles[game.role || lane];
+  const position = gameRole(game);
   const keystone = runes?.primary?.[0];
   const detail = register(() => matchDetails(game, video));
   const proof = evidenceLabel[game.evidence?.kind] || 'Creator chapter';
   const resultClass = ['win', 'loss'].includes(result) ? result : '';
-  const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, role, opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date].filter(Boolean).join(', ');
-  return `<button class="match ${resultClass}" type="button" data-action="${detail}" aria-haspopup="dialog" aria-label="${escape(label)}">
-    <span class="match-identity">${icon(assets.champions[champion], 41, '', true)}<span><strong>${escape(championName(champion))}${role ? ` · ${role}` : ''}</strong><span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></span>
+  const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, roles[position], opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date].filter(Boolean).join(', ');
+  return `<article class="match ${resultClass}" data-action="${detail}">
+    <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">${icon(assets.champions[champion], 41, '', true)}<span><span class="match-name"><strong>${escape(championName(champion))}</strong>${roleIcon(position, true)}</span><span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></button>
     <span class="match-body">${opponent ? `<span class="matchup"><span class="matchup-prefix">VS</span>${icon(assets.champions[opponent], 19, '', true)}<span>${escape(championName(opponent))}</span></span>` : '<span class="stat-label">Matchup pending</span>'}
       ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</span>
     <span class="match-items" aria-label="${items?.length ? 'Finished items' : keystone ? 'Keystone' : 'Review status'}">${items?.length ? itemsRow(items, patch, 22) : keystone ? icon(assets.runes[keystone], 22, 'round-icon rune-icon') : `<span class="stat-label">${proof}</span>`}</span>
-    ${thumbnail(video, game.startSeconds, false)}
-  </button>`;
+    ${thumbnail(video, game.startSeconds)}
+  </article>`;
 }
 
 function videoRow(video) {
@@ -329,10 +338,7 @@ function renderFilters() {
 }
 
 function matchingGames() {
-  return archive.games.filter(game => {
-    const role = game.role || game.lane;
-    return (!state.champions.size || state.champions.has(game.champion)) && (!state.roles.size || state.roles.has(role === 'adc' ? 'bot' : role));
-  });
+  return archive.games.filter(game => (!state.champions.size || state.champions.has(game.champion)) && (!state.roles.size || state.roles.has(gameRole(game))));
 }
 
 function matchingVideos(games) {
@@ -446,8 +452,12 @@ document.addEventListener('click', event => {
   const option = event.target.closest('[data-suggestion]');
   if (option) return addChampion(option.dataset.suggestion);
   if (!event.target.closest('#search-form')) closeSuggestions();
+  if (event.target.closest('a[href]')) return;
   const action = event.target.closest('[data-action]');
-  if (action) return actions.get(Number(action.dataset.action))?.();
+  if (action) {
+    if (action.classList.contains('match')) action.querySelector('.match-identity').focus({ preventScroll: true });
+    return actions.get(Number(action.dataset.action))?.();
+  }
   const chip = event.target.closest('[data-champion]');
   if (chip) {
     const next = (chip.nextElementSibling || chip.previousElementSibling)?.dataset.champion;
