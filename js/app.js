@@ -15,7 +15,6 @@ const roles = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot carry', supp
 const filterRoles = Object.keys(roles);
 const ranks = { unranked: 'Unranked', iron: 'Iron', bronze: 'Bronze', silver: 'Silver', gold: 'Gold', platinum: 'Platinum', emerald: 'Emerald', diamond: 'Diamond', master: 'Master', grandmaster: 'Grandmaster', challenger: 'Challenger' };
 const divisions = ['I', 'II', 'III', 'IV'];
-const evidenceLabel = { scoreboard: 'Scoreboard checked', 'final-hud': 'Final HUD checked', video: 'Footage checked' };
 const actions = new Map();
 let nextAction = 0;
 let toastTimer;
@@ -59,15 +58,6 @@ function videoDate(video, includeTime = false) {
   if (Number.isNaN(date.getTime())) return 'Upload date pending';
   if (includeTime && video.publishedTimestamp) return `${timestampLabel.format(date)} UTC`;
   return dateLabel.format(date);
-}
-
-function safeLink(value) {
-  try {
-    const url = new URL(value);
-    return url.protocol === 'https:' ? escape(url.href) : '';
-  } catch {
-    return '';
-  }
 }
 
 function icon(metadata, size, variant = '', decorative = false) {
@@ -236,6 +226,7 @@ function toggleFavorite(button) {
 
 function openDialog(title, markup, game) {
   dismissGameTooltip();
+  dialog.classList.toggle('match-dialog', Boolean(game));
   document.body.append(toast);
   toast.hidden = true;
   $('#dialog-title').textContent = title;
@@ -256,7 +247,7 @@ function copyFallback(title, text) {
   field.focus();
 }
 
-function itemActions(items, champion, context = '') {
+function itemActions(items, champion, context = '', { showQuestUpgradeNote = true } = {}) {
   const mapped = items.map(id => {
     const item = assets.items[id];
     if (item?.exportable) return id;
@@ -274,7 +265,7 @@ function itemActions(items, champion, context = '') {
     }
   });
   const download = register(() => { downloadItemSet(options); notify('Item set downloaded. Import the JSON from Collection → Items.'); });
-  const replacements = mapped.some((id, index) => id && Number(id) !== Number(items[index]));
+  const replacements = showQuestUpgradeNote && mapped.some((id, index) => id && Number(id) !== Number(items[index]));
   const notes = [replacements && 'Quest upgrades export as their purchasable base items.', mapped.includes(null) && 'Unavailable items are omitted from the export.'].filter(Boolean);
   return `<div class="actions"><button type="button" class="action" data-action="${copy}">Copy item set</button><button type="button" class="action" data-action="${download}">Download JSON</button></div>${notes.length ? `<p class="build-caption">${notes.join(' ')}</p>` : ''}`;
 }
@@ -324,12 +315,6 @@ function runeProvenance(game) {
 function matchDetails(game, video) {
   const { champion, opponent, kda, runes, items, patch, evidence } = game;
   const matchup = opponent ? ` vs. ${championName(opponent)}` : '';
-  const sourceLink = safeLink(evidence?.source);
-  const corroboration = safeLink(evidence?.matchSource);
-  const timestamps = [['Rune page', evidence?.runesAt], ['Summoner spells', evidence?.summonerSpellsAt], ['Lane footage', evidence?.laneAt], ['Final HUD', evidence?.finalHudAt], ['Final scoreboard', evidence?.scoreboardAt], ['Rank shown', evidence?.rankAt]]
-    .filter(([, seconds]) => Number.isInteger(seconds) && seconds >= 0)
-    .map(([label, seconds]) => `<a href="${escape(youtube(video.id, seconds))}" ${external}>${label} · ${timeLabel(seconds)} ↗</a>`);
-  const origin = evidenceLabel[evidence?.kind] || 'Creator chapter';
   const role = roleIcon(gameRole(game));
   const spells = summonerSpellIcons(summonerSpellEntries(game), 20);
   const missingSpells = evidence?.unavailable?.summonerSpells;
@@ -348,10 +333,7 @@ function matchDetails(game, video) {
       </div>
     </div>
     <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runes, patch) + runeActions(runes, champion) : `<p>${escape(runeNote)}</p>`}
-    <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds))}` : `<p>${escape(itemNote)}</p>`}
-    <h3>${origin}</h3>${evidence?.notes ? `<p>${escape(evidence.notes)}</p>` : ''}
-    ${timestamps.length ? `<p>${timestamps.join(' · ')}</p>` : sourceLink ? `<p><a href="${sourceLink}" ${external}>${escape(evidence.label || 'View video evidence')} ↗</a></p>` : ''}
-    ${corroboration ? `<p><a href="${corroboration}" ${external}>View match history ↗</a></p>` : ''}
+    <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds), { showQuestUpgradeNote: false })}` : `<p>${escape(itemNote)}</p>`}
   </div>`, game);
 }
 
@@ -394,17 +376,27 @@ function groupBy(values, getKey) {
   return [...groups.values()].sort((a, b) => b.length - a.length);
 }
 
+function compareArchiveOrder(a, b) {
+  const direction = state.sort === 'oldest' ? -1 : 1;
+  const aOrder = videoById.get(a.videoId || a.id).order;
+  const bOrder = videoById.get(b.videoId || b.id).order;
+  return direction * (aOrder - bOrder) || (a.startSeconds || 0) - (b.startSeconds || 0);
+}
+
 function championBuilds(champion, games) {
   const eligible = games.filter(game => game.runes || game.items?.length);
   if (!games.length) return '<p class="empty">No games match these filters.</p>';
   if (!eligible.length) return '<p class="empty">Build details are pending review. Open a game for its footage.</p>';
   const buildGroups = groupBy(eligible, ({ runes, evidence }) => {
     if (!runes) return evidence?.unavailable?.runes?.checked ? 'unavailable' : 'pending';
-    return JSON.stringify([runes.primaryStyle, runes.secondaryStyle, runes.primary, [...(runes.secondary || [])].sort((a, b) => a - b), runes.shards]);
+    return JSON.stringify([runes.primaryStyle, runes.secondaryStyle, runes.primary, [...(runes.secondary || [])].sort((a, b) => a - b)]);
   });
   const header = `<p class="build-caption">${countText(eligible.length, 'game')} with build details out of ${games.length.toLocaleString()} indexed.</p>`;
   return header + buildGroups.map((group, index) => {
-    const { runes, patch, evidence } = group[0];
+    const pagesWithShards = group.filter(({ runes }) => runes?.shards?.length === 3 && runes.shards.every(id => Number.isInteger(id) && id > 0));
+    const [mostUsedShards] = groupBy(pagesWithShards.toSorted(compareArchiveOrder), game => JSON.stringify(game.runes.shards));
+    const representative = mostUsedShards?.[0] ?? group[0];
+    const { runes, patch, evidence } = representative;
     const byItemSet = groupBy(group.filter(game => game.items?.length), game => JSON.stringify([...game.items].sort((a, b) => a - b)));
     const variants = byItemSet.map(games => `<div class="build-variant"><p class="build-caption">${countText(games.length, 'game')}</p><div class="match-items">${itemsRow(games[0].items, games[0].patch, 25)}</div>${itemActions(games[0].items, champion, runeName(runes?.primary?.[0]))}</div>`).join('');
     const missingItemGroups = groupBy(group.filter(game => !game.items?.length), itemReviewLabel);
@@ -412,9 +404,8 @@ function championBuilds(champion, games) {
     const missingRuneLabel = evidence?.unavailable?.runes?.checked ? 'Rune page unavailable' : 'Rune page pending';
     const label = runeName(runes?.primary?.[0]) || (runes ? 'Partial rune page' : missingRuneLabel);
     const inheritedCount = group.filter(game => game.evidence?.runeSource === 'same-video').length;
-    const observed = group.find(game => game.evidence?.runeSource !== 'same-video') ?? group[0];
     return `<details class="build-summary" ${index === 0 ? 'open' : ''}><summary>${runes?.primary?.[0] ? tooltipIcon(assets.runes[runes.primary[0]], 23, 'runes', patch, 'round-icon rune-icon') : ''}<strong>${escape(label)}</strong><span>${countText(group.length, 'game')} ▾</span></summary>
-      ${runes ? runeBoard(runes, patch) + runeActions(runes, champion) + (inheritedCount === group.length ? runeProvenance(observed) : inheritedCount ? `<p class="build-caption">${countText(inheritedCount, 'game')} ${inheritedCount === 1 ? 'uses' : 'use'} the first rune page from the same upload.</p>` : runeProvenance(observed)) : ''}
+      ${runes ? runeBoard(runes, patch) + runeActions(runes, champion) + (inheritedCount === group.length ? runeProvenance(representative) : inheritedCount ? `<p class="build-caption">${countText(inheritedCount, 'game')} ${inheritedCount === 1 ? 'uses' : 'use'} the first rune page from the same upload.</p>` : runeProvenance(representative)) : ''}
       <p class="build-caption">Finished items and boots</p><div class="build-variants">${variants}${itemNotes}</div></details>`;
   }).join('');
 }
@@ -531,13 +522,8 @@ function render({ keepFilters = false } = {}) {
   const pages = Math.max(1, Math.ceil(total / pageSize));
   state.page = Math.min(state.page, pages);
   const pageStart = (state.page - 1) * pageSize;
-  const direction = state.sort === 'oldest' ? -1 : 1;
   const rows = showGames ? games : videos;
-  const ordered = rows.toSorted((a, b) => {
-    const aOrder = videoById.get(a.videoId || a.id).order;
-    const bOrder = videoById.get(b.videoId || b.id).order;
-    return direction * (aOrder - bOrder) || (a.startSeconds || 0) - (b.startSeconds || 0);
-  });
+  const ordered = rows.toSorted(compareArchiveOrder);
   const display = ordered.slice(pageStart, pageStart + pageSize);
   const champion = !favoritesView && state.champions.size === 1 ? state.champions.values().next().value : null;
   $('#history-title').textContent = favoritesView ? 'Saved games' : champion ? `${championName(champion)} history` : 'Game history';

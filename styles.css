@@ -210,6 +210,9 @@ button, select { color: inherit; }
 .footer p { margin: 0; }
 dialog { color: var(--ink); border: 1px solid #444365; border-radius: 12px; background: #16192d; width: min(610px, calc(100vw - 30px)); max-height: calc(100dvh - 30px); padding: 19px; }
 dialog::backdrop { background: #070914c9; }
+:root:has(.match-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
+dialog.match-dialog { overflow: auto; scrollbar-width: none; }
+.match-dialog::-webkit-scrollbar { display: none; }
 .dialog-heading { display: flex; align-items: start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
 .dialog-title-group { display: flex; align-items: center; gap: 9px; min-width: 0; }
 .dialog-heading h2 { font-size: 21px; letter-spacing: -.035em; }
