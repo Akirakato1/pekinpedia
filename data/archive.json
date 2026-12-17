@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T20:48:39.721Z",
+  "updatedAt": "2026-12-17T20:53:14.804Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10530,7 +10530,7 @@
       "title": "I took SHROOM TEEMO MID to HIGH ELO. And it works?!",
       "publishedAt": "2025-12-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Teemo"
       ],
@@ -10549,6 +10549,10 @@
           "seconds": 3287,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2388
       ]
     },
     {
@@ -14063,45 +14067,93 @@
     {
       "id": "RF_ohZKi1BQ",
       "title": "Asked to Yasuo in High Elo when I don't play him? Alright I'll show you.",
-      "publishedAt": null,
+      "publishedAt": "2025-07-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Yasuo"
+      ],
+      "publishedTimestamp": "2025-07-29T23:53:21.000Z",
+      "durationSeconds": 3338,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Yasuo Mid"
+        },
+        {
+          "seconds": 1368,
+          "label": "Briar Mid"
+        }
       ]
     },
     {
       "id": "DCWBNsvaN_w",
       "title": "Yes, Aurora can One-Shot with just Q E. Over 2000 Damage instantly from stealth.",
-      "publishedAt": null,
+      "publishedAt": "2025-07-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Aurora"
+      ],
+      "publishedTimestamp": "2025-07-29T00:56:21.000Z",
+      "durationSeconds": 4118,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 17,
+          "label": "Aurora One-Shot Build"
+        },
+        {
+          "seconds": 2325,
+          "label": "Singed Mid but Rocktbelt first"
+        }
       ]
     },
     {
       "id": "nWhOSOVAhx4",
       "title": "FULL AP JAX IS MY TICKET TO CHALLENGER",
-      "publishedAt": null,
+      "publishedAt": "2025-07-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Jax"
+      ],
+      "publishedTimestamp": "2025-07-28T01:52:26.000Z",
+      "durationSeconds": 3790,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Jax"
+        },
+        {
+          "seconds": 1956,
+          "label": "Ahri Support"
+        }
       ]
     },
     {
       "id": "ppqsqHpAyfU",
       "title": "MEL MID BUT I DEAL TRUE DAMAGE WITH MAXIMUM MAGIC PEN",
-      "publishedAt": null,
+      "publishedAt": "2025-07-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Mel"
+      ],
+      "publishedTimestamp": "2025-07-27T01:50:28.000Z",
+      "durationSeconds": 4234,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Mel"
+        },
+        {
+          "seconds": 1978,
+          "label": "Vex"
+        }
       ]
     },
     {
@@ -60674,7 +60726,11 @@
       "role": "mid",
       "opponent": "Malzahar",
       "patch": "15.24.1",
-      "kda": null,
+      "kda": {
+        "kills": 18,
+        "deaths": 6,
+        "assists": 7
+      },
       "runes": {
         "primaryStyle": 8100,
         "secondaryStyle": 8200,
@@ -60694,7 +60750,14 @@
           5001
         ]
       },
-      "items": null,
+      "items": [
+        4645,
+        6653,
+        3135,
+        4646,
+        3118,
+        3020
+      ],
       "result": "loss",
       "summonerSpells": [
         4,
@@ -60702,17 +60765,19 @@
       ],
       "rank": "master",
       "evidence": {
-        "kind": "final-hud",
-        "label": "Final game HUD",
-        "source": "https://www.youtube.com/watch?v=75fJxGAhVO4&t=2370s",
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=75fJxGAhVO4&t=2376s",
         "gameplayAt": 3,
         "laneAt": 59,
         "finalHudAt": 2370,
-        "notes": "Teemo faces Malzahar in mid from the first waves. The opening shows Flash, Teleport and the full rune page. The postgame graphs confirm the defeat and the client shows patch 25.24. The dying-nexus HUD is still six seconds from the final game clock, so the last KDA and items remain pending.",
+        "notes": "Teemo faces Malzahar in mid from the first waves. The opening shows Flash, Teleport and the full rune page. The in-game scoreboard during the nexus destruction confirms 18/6/7 and all six completed items. The postgame client confirms the ranked defeat and patch 25.24. The rank comes from the second match on the same account.",
         "summonerSpellsAt": 10,
         "runeSource": "footage",
         "runesAt": 3,
-        "rankSource": "assumed-master"
+        "rankSource": "same-video",
+        "scoreboardAt": 2376,
+        "rankFromSeconds": 2388
       }
     },
     {
@@ -60721,14 +60786,32 @@
       "champion": "Teemo",
       "lane": "mid",
       "role": "mid",
-      "opponent": null,
+      "opponent": "Malzahar",
       "patch": "15.24.1",
       "kda": {
         "kills": 0,
         "deaths": 2,
         "assists": 5
       },
-      "runes": null,
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8141,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
       "items": [
         1001,
         3118
@@ -60744,11 +60827,15 @@
         "label": "Final scoreboard",
         "source": "https://www.youtube.com/watch?v=75fJxGAhVO4&t=3284s",
         "gameplayAt": 2391,
-        "laneAt": 2465,
+        "laneAt": 2486,
         "scoreboardAt": 3284,
-        "notes": "Teemo starts with Flash and Ignite. Early footage shows mid while the final scoreboard confirms a 0/2/5 win and final Boots and Malignance. The opposing mid and second rune page need further opening footage. Arena begins after the two ranked matches and continues to the end.",
+        "notes": "Teemo faces Malzahar in mid at 02:09 in game and starts with Flash and Ignite. The checked opening and first-wave checkpoints show no separate rune page, so the first game’s verified page is reused. The victory scoreboard confirms 0/2/5 with Boots and Malignance. Doran’s Ring, Amplifying Tome and the trinket are excluded. The ranked progression screen shows Master, 85 LP, on the same account used in Game 1. The final chapter is Arena.",
         "summonerSpellsAt": 2397,
-        "rankSource": "assumed-master"
+        "rankSource": "footage",
+        "rankAt": 3282,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
