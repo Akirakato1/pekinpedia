@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T22:41:35.994Z",
+  "updatedAt": "2026-12-17T22:49:20.558Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11140,7 +11140,7 @@
       "title": "Quinn Mid is INSANELY BROKEN for climbing. Kill in 2 Autos while moving at 1150 Move Speed",
       "publishedAt": "2025-12-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Quinn"
       ],
@@ -11159,6 +11159,9 @@
           "seconds": 1651,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        12
       ]
     },
     {
@@ -63220,6 +63223,67 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "x14dyEedzo8",
+      "startSeconds": 12,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 24,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6698,
+        3036,
+        3814,
+        3176,
+        3031,
+        6676
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=x14dyEedzo8&t=1625s",
+        "gameplayAt": 12,
+        "laneAt": 81,
+        "scoreboardAt": 1625,
+        "finalHudAt": 1610,
+        "notes": "The level-one Quinn cut follows the teaser at t=12. Runes and starting Flash and Ignite are visible at t=15. Quinn lanes mid against Katarina at 2:00 in-game. All six item icons are readable at t=1542 and occupy the same six slots through the t=1610 HUD. Postgame Stats shows a 24/1/8 victory after 27:34 on client patch 25.23. No tier is shown on the postgame transition or Stats and Graphs tabs. The t=1651 chapter was checked at the Arena augment selection, later round and postgame.",
+        "summonerSpellsAt": 15,
+        "runeSource": "footage",
+        "runesAt": 15,
+        "rankSource": "assumed-master"
       }
     }
   ]
