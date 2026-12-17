@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T20:35:21.155Z",
+  "updatedAt": "2026-12-17T20:39:04.817Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13960,45 +13960,97 @@
     {
       "id": "hRbAObltV3c",
       "title": "I dropped 20 KILLS on MOVESPEED JHIN. You NEED to try it!",
-      "publishedAt": null,
+      "publishedAt": "2025-08-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Jhin"
+      ],
+      "publishedTimestamp": "2025-08-03T00:30:08.000Z",
+      "durationSeconds": 4013,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 29,
+          "label": "Move Speed Jhin (Stream game)"
+        },
+        {
+          "seconds": 1607,
+          "label": "Ivern Top"
+        },
+        {
+          "seconds": 2487,
+          "label": "Lee Sin Top"
+        }
       ]
     },
     {
       "id": "D3q0-KvH1HA",
       "title": "Oh? You're picking Zoe against me?",
-      "publishedAt": null,
+      "publishedAt": "2025-08-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-08-02T01:20:08.000Z",
+      "durationSeconds": 3437,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Lux Mid"
+        },
+        {
+          "seconds": 1742,
+          "label": "Kennen Mid"
+        }
       ]
     },
     {
       "id": "QUMPKZmQu00",
       "title": "WTF IS ZIGGS DAMAGE AFTER THE BUFFS?!",
-      "publishedAt": null,
+      "publishedAt": "2025-08-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ziggs"
+      ],
+      "publishedTimestamp": "2025-08-01T01:40:05.000Z",
+      "durationSeconds": 4246,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Ziggs Mid"
+        },
+        {
+          "seconds": 1857,
+          "label": "Unsealed Bard Support"
+        }
       ]
     },
     {
       "id": "W1hO5aINo0c",
       "title": "First try on New Zoe Build and easily dropping 21 Kills",
-      "publishedAt": null,
+      "publishedAt": "2025-07-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-07-31T01:09:58.000Z",
+      "durationSeconds": 3072,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zoe Mid"
+        },
+        {
+          "seconds": 1608,
+          "label": "Kindred Jungle"
+        }
       ]
     },
     {
