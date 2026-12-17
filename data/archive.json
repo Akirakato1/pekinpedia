@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T21:11:41.451Z",
+  "updatedAt": "2026-12-17T21:17:13.509Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10660,7 +10660,7 @@
       "title": "SWAIN MID has become S TIER after the BUFFS",
       "publishedAt": "2025-12-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Swain"
       ],
@@ -10675,6 +10675,9 @@
           "seconds": 2272,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -10682,7 +10685,7 @@
       "title": "When AP Twitch Mid gets 25 Kills and makes High Elo look bronze",
       "publishedAt": "2025-12-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "partial",
       "champions": [
         "Twitch"
       ],
@@ -14367,45 +14370,89 @@
     {
       "id": "ejPnkiTEcOA",
       "title": "You will think Leona Top is OP after seeing how unkillable she becomes with just 2 items",
-      "publishedAt": null,
+      "publishedAt": "2025-07-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leona"
+      ],
+      "publishedTimestamp": "2025-07-17T00:30:52.000Z",
+      "durationSeconds": 3232,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Leona Top"
+        },
+        {
+          "seconds": 1673,
+          "label": "Yorick Top (Liandries Build)"
+        }
       ]
     },
     {
       "id": "l49ylyW8V78",
       "title": "Warwick but I make my R stronger each purchase to have the strongest Ultimate",
-      "publishedAt": null,
+      "publishedAt": "2025-07-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Warwick"
+      ],
+      "publishedTimestamp": "2025-07-16T04:03:05.000Z",
+      "durationSeconds": 3815,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Warwick Ult Build"
+        },
+        {
+          "seconds": 1863,
+          "label": "Kennen On-Hit and explain how being kind to others is good"
+        }
       ]
     },
     {
       "id": "Io3VRBIiiPI",
       "title": "AP Xin Zhao is a UNKILLABLE HEALING MACHINE. If I can auto, I can't die",
-      "publishedAt": null,
+      "publishedAt": "2025-07-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "XinZhao"
+      ],
+      "publishedTimestamp": "2025-07-15T00:54:34.000Z",
+      "durationSeconds": 2869,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Xin Zhao"
+        },
+        {
+          "seconds": 1504,
+          "label": "Lux Mid but compare her ult to others each kill"
+        }
       ]
     },
     {
       "id": "lOl_Wm3KUrw",
       "title": "TANK AURELION SOL actually WORKS?! Scale Damage with STARDUST while being UNKILLABLE",
-      "publishedAt": null,
+      "publishedAt": "2025-07-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "AurelionSol"
+      ],
+      "publishedTimestamp": "2025-07-14T01:44:00.000Z",
+      "durationSeconds": 3203,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Tank Asol"
+        },
+        {
+          "seconds": 1761,
+          "label": "Lichbane/Nashors HOB Chogath Mid"
+        }
       ]
     },
     {
@@ -61185,6 +61232,166 @@
         "rankAt": 1783,
         "runeSource": "footage",
         "runesAt": 3
+      }
+    },
+    {
+      "videoId": "-kGf3DY1kIU",
+      "startSeconds": 0,
+      "champion": "Swain",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Smolder",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 2,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        4629,
+        3157,
+        3089,
+        3116,
+        2503,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-kGf3DY1kIU&t=2270s",
+        "gameplayAt": 3,
+        "laneAt": 59,
+        "scoreboardAt": 2270,
+        "finalHudAt": 2220,
+        "notes": "Swain takes Flash and Ghost and lanes against Smolder in mid. The opening overlay shows Summon Aery, Manaflow Band, Transcendence, Scorch, Conditioning, Overgrowth, Ability Haste and two Health Scaling shards. The ranked Victory scoreboard confirms 15/2/15 and six completed items: Cosmic Drive, Zhonya’s Hourglass, Rabadon’s Deathcap, Rylai’s Crystal Scepter, Blackfire Torch and Mejai’s Soulstealer. There are no boots in the final inventory. The progression panel shows Master at 270 LP. The second chapter is Arena.",
+        "summonerSpellsAt": 9,
+        "rankSource": "footage",
+        "rankAt": 2263,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "r1knu88-Djw",
+      "startSeconds": 0,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 25,
+        "deaths": 4,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4628,
+        3115,
+        3170,
+        3089,
+        4629,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=r1knu88-Djw&t=1766s",
+        "gameplayAt": 3,
+        "laneAt": 59,
+        "scoreboardAt": 1766,
+        "notes": "The opening shows the full rune page and the level-one HUD shows Flash and Ghost. Twitch faces Orianna in mid at 01:55 in game. The 29:41 victory scoreboard confirms 25/4/13 and all six finished inventory slots. The client shows patch 25.24. This is the first game in the upload, labeled Game 2 by the creator. A different lineup and reset game clock appear at 30:10.",
+        "summonerSpellsAt": 6,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "r1knu88-Djw",
+      "startSeconds": 1810,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Elise",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 5,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        3171,
+        3089,
+        3115
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        3
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=r1knu88-Djw&t=3594s",
+        "gameplayAt": 1813,
+        "laneAt": 1852,
+        "scoreboardAt": 3594,
+        "finalHudAt": 3552,
+        "notes": "The level-one HUD shows Flash and Exhaust. Twitch faces Elise in mid at 01:56 in game. The 30:32 victory scoreboard confirms 9/5/8 and the final inventory. Shattered Armguard, Needlessly Large Rod, Dark Seal and the trinket are excluded. The creator labels this second game Game 1. The last chapter shows Arena at the opening, middle and end. The complete rune page and rank are still being checked.",
+        "summonerSpellsAt": 1816,
+        "rankSource": "assumed-master"
       }
     }
   ]
