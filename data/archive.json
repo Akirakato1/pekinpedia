@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T21:17:13.509Z",
+  "updatedAt": "2026-12-17T21:22:40.366Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10685,7 +10685,7 @@
       "title": "When AP Twitch Mid gets 25 Kills and makes High Elo look bronze",
       "publishedAt": "2025-12-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Twitch"
       ],
@@ -10704,6 +10704,13 @@
           "seconds": 3596,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 1811
+      },
+      "reviewedGameStarts": [
+        0,
+        1811
       ]
     },
     {
@@ -14458,45 +14465,105 @@
     {
       "id": "Ob3XfjS5bQs",
       "title": "WE BRINGING PYKE MID BACK WITH THIS ONE",
-      "publishedAt": null,
+      "publishedAt": "2025-07-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Pyke"
+      ],
+      "publishedTimestamp": "2025-07-13T05:09:31.000Z",
+      "durationSeconds": 4735,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Pyke Mid"
+        },
+        {
+          "seconds": 1911,
+          "label": "Burn Fizz (Even Sunfire Cape)"
+        },
+        {
+          "seconds": 3802,
+          "label": "Tryhard Vayne Top (Autofilled Top was suppose to be bot)"
+        }
       ]
     },
     {
       "id": "lupOkq6ASLA",
       "title": "Jhin Mid but I PENTAKILL and TWO SHOT EVERYONE with 1200+ DAMAGE CRITS",
-      "publishedAt": null,
+      "publishedAt": "2025-07-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Jhin"
+      ],
+      "publishedTimestamp": "2025-07-12T04:58:10.000Z",
+      "durationSeconds": 3458,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER (Not the Penta)"
+        },
+        {
+          "seconds": 9,
+          "label": "Jhin Mid (Pentakill Game)"
+        },
+        {
+          "seconds": 1722,
+          "label": "AD Shaco Support"
+        }
       ]
     },
     {
       "id": "v5hiWLZcdjA",
       "title": "Malzahar but I must play like Caedrel's famous pro performance",
-      "publishedAt": null,
+      "publishedAt": "2025-07-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Malzahar"
+      ],
+      "publishedTimestamp": "2025-07-11T02:04:50.000Z",
+      "durationSeconds": 4153,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Caedrel Malzahar"
+        },
+        {
+          "seconds": 1482,
+          "label": "Ziggs Mid"
+        },
+        {
+          "seconds": 2349,
+          "label": "Go where you please (MS) Mundo"
+        }
       ]
     },
     {
       "id": "wXWmcAGyaXg",
       "title": "When Ryze gets the quaternity of Lost Chapters and begins throwing nukes",
-      "publishedAt": null,
+      "publishedAt": "2025-07-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ryze"
+      ],
+      "publishedTimestamp": "2025-07-10T03:14:11.000Z",
+      "durationSeconds": 5118,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "4 Lost Chapter Item Ryze"
+        },
+        {
+          "seconds": 1760,
+          "label": "Briar Top and describe champion taste on kill"
+        },
+        {
+          "seconds": 3438,
+          "label": "Azir Top and explain why buffs would be bad for him"
+        }
       ]
     },
     {
@@ -61349,16 +61416,17 @@
         "gameplayAt": 3,
         "laneAt": 59,
         "scoreboardAt": 1766,
-        "notes": "The opening shows the full rune page and the level-one HUD shows Flash and Ghost. Twitch faces Orianna in mid at 01:55 in game. The 29:41 victory scoreboard confirms 25/4/13 and all six finished inventory slots. The client shows patch 25.24. This is the first game in the upload, labeled Game 2 by the creator. A different lineup and reset game clock appear at 30:10.",
+        "notes": "The opening shows the full rune page and the level-one HUD shows Flash and Ghost. Twitch faces Orianna in mid at 01:55 in game. The 29:41 victory scoreboard confirms 25/4/13 and all six finished inventory slots. The client shows patch 25.24. This is the first game in the upload, labeled Game 2 by the creator. The postgame goes from honor and a blank Progression panel into the advanced graphs before this account's rank appears. The previous game's scoreboard remains visible at the creator's 30:10 marker before the cut into the second game.",
         "summonerSpellsAt": 6,
         "runeSource": "footage",
         "runesAt": 3,
-        "rankSource": "assumed-master"
+        "rankSource": "same-video",
+        "rankFromSeconds": 1811
       }
     },
     {
       "videoId": "r1knu88-Djw",
-      "startSeconds": 1810,
+      "startSeconds": 1811,
       "champion": "Twitch",
       "lane": "mid",
       "role": "mid",
@@ -61385,13 +61453,22 @@
         "kind": "scoreboard",
         "label": "Final scoreboard",
         "source": "https://www.youtube.com/watch?v=r1knu88-Djw&t=3594s",
-        "gameplayAt": 1813,
+        "gameplayAt": 1811,
         "laneAt": 1852,
         "scoreboardAt": 3594,
         "finalHudAt": 3552,
-        "notes": "The level-one HUD shows Flash and Exhaust. Twitch faces Elise in mid at 01:56 in game. The 30:32 victory scoreboard confirms 9/5/8 and the final inventory. Shattered Armguard, Needlessly Large Rod, Dark Seal and the trinket are excluded. The creator labels this second game Game 1. The last chapter shows Arena at the opening, middle and end. The complete rune page and rank are still being checked.",
+        "notes": "The creator labels this second game Game 1 and marks it at 30:10. The prior scoreboard is still visible at 30:10, and the new lineup and game clock appear at 30:11. The level-one HUD shows Flash and Exhaust. Twitch faces Elise in mid at 01:56 in game. The 30:32 victory scoreboard confirms 9/5/8 and the final inventory. Shattered Armguard, Needlessly Large Rod, Dark Seal and the trinket are excluded. The brief Progression screen shows this account at Master 163 LP. The last chapter shows Arena at the opening, middle and end.",
         "summonerSpellsAt": 1816,
-        "rankSource": "assumed-master"
+        "rankSource": "footage",
+        "rankAt": 3583,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1816,
+            "reason": "Checked the opening from the edit into game through the first waves and the postgame from honor through the final scoreboard. The footage shows the keystone and secondary path icons but never displays the full selected page. At level one and full health this game shows 27 AP with a Doran's Ring, while the earlier game shows 30 AP at full health with the same item and Absolute Focus. The first game's page therefore cannot establish the complete page for this game.",
+            "source": "https://www.youtube.com/watch?v=r1knu88-Djw&t=1816s"
+          }
+        }
       }
     }
   ]
