@@ -1,6 +1,6 @@
 import { checkRunePage, copyItemSet, copyRunePage, createItemSet, downloadItemSet, formatRunePage } from './client-import.js';
 import { installGameTooltips } from './game-tooltips.js';
-import { copyMatchImage } from './match-share.js';
+import { copyMatchImage } from './match-share.js?v=share-thumbnail';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#champion-input');
@@ -392,7 +392,7 @@ function matchDetails(game, video) {
         spellNote: missingSpells?.checked ? 'Summoner spells unavailable' : 'Summoner spells pending',
         runeNote: evidence?.unavailable?.runes?.checked ? 'Rune selections unavailable' : 'Rune selections pending',
         thumbnail: { icon: `https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/mqdefault.jpg` },
-        url: youtube(video.id, game.startSeconds), timestamp: timeLabel(game.startSeconds),
+        videoTitle: video.title, timestamp: timeLabel(game.startSeconds),
       });
       notify(outcome === 'copied' ? 'Match image copied.' : 'Match image downloaded.');
     } catch {

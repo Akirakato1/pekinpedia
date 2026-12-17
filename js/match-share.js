@@ -1,5 +1,5 @@
 
-const siteUrl = 'https://akirakato1.github.io/pekinpedia/';
+const shareFont = 'Segoe UI, sans-serif';
 const brand = { name: 'Pekinpedia', icon: 'assets/channel-avatar.webp' };
 const color = {
   text: '#f1efff', muted: '#b9b8d5', violet: '#b6a1ff', line: '#474467',
@@ -24,6 +24,22 @@ function loadImage(source) {
   });
 }
 
+function wrapTitle(ctx, title, width) {
+  const lines = [];
+  let line = '';
+  for (const word of title.trim().split(/\s+/u)) {
+    const next = line ? `${line} ${word}` : word;
+    if (line && ctx.measureText(next).width > width) {
+      lines.push(line);
+      line = word;
+    } else {
+      line = next;
+    }
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
 export async function renderMatchImage(match) {
   const runes = [...match.runePaths.flatMap(path => path.choices), ...match.shards];
   const sources = new Set([
@@ -37,18 +53,30 @@ export async function renderMatchImage(match) {
   const leftPanelWidth = 536;
   const panelGap = 16;
   const rightPanelWidth = width - margin * 2 - leftPanelWidth - panelGap;
-  const buildY = 273;
+  const frame = 4;
+  const thumbnailWidth = 242;
+  const thumbnailHeight = 136;
+  const previewWidth = thumbnailWidth + 2 * frame;
+  const previewHeight = thumbnailHeight + 2 * frame;
+  const previewX = width - margin - previewWidth;
+  const previewTitleY = 24;
+  const previewTitleSize = 15;
+  const previewTitleLine = 19;
+  const canvas = document.createElement('canvas');
+  const ctx = canvas.getContext('2d');
+  ctx.font = `700 ${previewTitleSize}px ${shareFont}`;
+  const videoTitle = wrapTitle(ctx, match.videoTitle || 'YouTube video', previewWidth);
+  const previewY = previewTitleY + videoTitle.length * previewTitleLine + 8;
+  const statsY = Math.max(202, previewY + previewHeight + 20);
+  const buildY = statsY + 71;
   const runeRows = Math.max(0, ...match.runePaths.map(path => path.choices.length));
   const hasRunes = runeRows || match.shards.length;
   const runeHeight = hasRunes ? 80 + runeRows * 33 + (match.shards.length ? 66 : 0) : 88;
   const itemHeight = 54 + Math.max(1, Math.ceil(match.items.length / 2)) * 46;
   const buildHeight = Math.max(runeHeight, itemHeight);
-  const footer = buildY + buildHeight + 24;
-  const height = footer + 81;
-  const canvas = document.createElement('canvas');
+  const height = buildY + buildHeight + margin;
   canvas.width = width * 2;
   canvas.height = height * 2;
-  const ctx = canvas.getContext('2d');
   ctx.scale(2, 2);
   ctx.textBaseline = 'top';
 
@@ -63,8 +91,8 @@ export async function renderMatchImage(match) {
     }
   }
 
-  function text(value, x, y, size = 15, { ink = color.text, weight = 500, max = width - x - margin, font = 'Segoe UI, sans-serif' } = {}) {
-    ctx.font = `${weight} ${size}px ${font}`;
+  function text(value, x, y, size = 15, { ink = color.text, weight = 500, max = width - x - margin } = {}) {
+    ctx.font = `${weight} ${size}px ${shareFont}`;
     ctx.fillStyle = ink;
     ctx.fillText(value ?? '', x, y, max);
   }
@@ -93,7 +121,7 @@ export async function renderMatchImage(match) {
   const gradient = ctx.createLinearGradient(0, 0, width, height);
   gradient.addColorStop(0, '#211d39');
   gradient.addColorStop(.55, '#151629');
-  gradient.addColorStop(1, '#101123');
+  gradient.addColorStop(1, color.backdrop);
   ctx.fillStyle = gradient;
   ctx.fillRect(0, 0, width, height);
   ctx.fillStyle = '#9b78fa';
@@ -121,31 +149,31 @@ export async function renderMatchImage(match) {
   }
   text(match.date || '', titleX, match.rank ? 176 : 154, 13, { ink: color.muted, max: 665 - titleX });
 
-  const previewX = width - margin - 242;
-  const previewY = 24;
-  box(previewX, previewY, 242, 136, '#282542', 10, color.line);
+  videoTitle.forEach((line, index) => {
+    text(line, previewX, previewTitleY + index * previewTitleLine, previewTitleSize, { weight: 700, max: previewWidth });
+  });
+  box(previewX, previewY, previewWidth, previewHeight, '#3b3352', 11, '#766593');
   const thumbnail = images.get(imageSource(match.thumbnail));
   if (thumbnail) {
     ctx.save();
+    ctx.beginPath();
+    ctx.roundRect(previewX + frame, previewY + frame, thumbnailWidth, thumbnailHeight, 8);
     ctx.clip();
-    ctx.drawImage(thumbnail, previewX, previewY, 242, 136);
+    ctx.drawImage(thumbnail, previewX + frame, previewY + frame, thumbnailWidth, thumbnailHeight);
     ctx.restore();
   } else {
-    text('YouTube video', previewX + 14, previewY + 18, 22, { weight: 700 });
+    text('Thumbnail unavailable', previewX + 14, previewY + 18, 14, { ink: color.muted });
   }
-  const timestamp = `▶  ${match.timestamp}`;
-  box(previewX + 12, previewY + 101, 82, 24, '#121022', 5);
-  text(timestamp, previewX + 20, previewY + 105, 13, { weight: 700, max: 67 });
 
-  box(margin, 202, width - margin * 2, 54, color.panel, 9, color.line);
+  box(margin, statsY, width - margin * 2, 54, color.panel, 9, color.line);
   const resultInk = match.result === 'Victory' ? '#90dec3' : match.result === 'Defeat' ? '#f3a5bb' : color.muted;
-  text(match.kda ? `${match.kda.kills} / ${match.kda.deaths} / ${match.kda.assists} KDA` : 'KDA pending', 46, 219, 20, { weight: 700 });
-  if (match.result) text(match.result, 224, 221, 16, { ink: resultInk, weight: 700 });
+  text(match.kda ? `${match.kda.kills} / ${match.kda.deaths} / ${match.kda.assists} KDA` : 'KDA pending', 46, statsY + 17, 20, { weight: 700 });
+  if (match.result) text(match.result, 224, statsY + 19, 16, { ink: resultInk, weight: 700 });
   if (match.spells.length) {
-    text('Summoner spells', 396, 221, 15, { ink: color.muted });
-    match.spells.forEach((spell, index) => token(spell, 538 + index * 164, 215, 156, 28));
+    text('Summoner spells', 396, statsY + 19, 15, { ink: color.muted });
+    match.spells.forEach((spell, index) => token(spell, 538 + index * 164, statsY + 13, 156, 28));
   } else {
-    text(match.spellNote, 396, 221, 15, { ink: color.muted });
+    text(match.spellNote, 396, statsY + 19, 15, { ink: color.muted });
   }
 
   box(margin, buildY, leftPanelWidth, buildHeight, color.panel, 12, color.line);
@@ -180,12 +208,6 @@ export async function renderMatchImage(match) {
     text(match.itemNote, itemsX + 16, buildY + 49, 15, { ink: color.muted, max: rightPanelWidth - 30 });
   }
 
-  ctx.fillStyle = color.line;
-  ctx.fillRect(margin, footer, width - margin * 2, 1);
-  text('Pekinpedia', margin, footer + 15, 15, { weight: 700 });
-  text('Timestamped YouTube video', 417, footer + 15, 15, { weight: 700 });
-  text(siteUrl, margin, footer + 38, 13, { ink: color.violet, font: 'Consolas, monospace', max: 375 });
-  text(match.url, 417, footer + 38, 13, { ink: color.violet, font: 'Consolas, monospace' });
   return new Promise((resolve, reject) => {
     canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('PNG generation failed')), 'image/png');
   });
