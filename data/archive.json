@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T11:17:28.718Z",
+  "updatedAt": "2026-12-17T12:09:46.605Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -28814,8 +28814,13 @@
         "rankSource": "footage",
         "rankAt": 928,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 66
+      },
+      "summonerSpells": [
+        12,
+        14
+      ]
     },
     {
       "videoId": "q_7oY7Ju3F0",
@@ -28953,8 +28958,13 @@
             "reason": "No full rune overlay appears in the opening. The postgame scoreboard shows Electrocute and the secondary path icon without the rest of the page.",
             "source": "https://www.youtube.com/watch?v=RZqKtoWMp-E&t=5s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "FUGqHSWNiEo",
@@ -29167,8 +29177,13 @@
         "rankSource": "footage",
         "rankAt": 1442,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 51
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "VCzrp_25s4o",
@@ -29274,8 +29289,13 @@
         "rankSource": "footage",
         "rankAt": 1486,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 60
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "qDdayqjfyXI",
@@ -29318,8 +29338,13 @@
             "reason": "The uninterrupted opening has no full rune overlay and the postgame scoreboard only identifies the keystone and secondary path.",
             "source": "https://www.youtube.com/watch?v=qDdayqjfyXI&t=5s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "IwhqUjU1ouE",
@@ -29791,8 +29816,13 @@
             "reason": "The upload opens on a continuous river fight and shows no full rune overlay or postgame rune detail before Arena.",
             "source": "https://www.youtube.com/watch?v=Sfa0r8kEVhE&t=5s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 71
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "KwRTiI2k2E0",
@@ -30883,8 +30913,13 @@
         "rankSource": "footage",
         "rankAt": 1797,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 61
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "syZdg0mngo8",
@@ -31285,8 +31320,13 @@
         "rankAt": 1847,
         "rankDivision": 3,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 42
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "50nWhhIJcS4",
@@ -35273,8 +35313,13 @@
         "rankAt": 2983,
         "rankDivision": 4,
         "runeSource": "footage",
-        "runesAt": 24
-      }
+        "runesAt": 24,
+        "summonerSpellsAt": 105
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "Q6T9capNghI",
@@ -35808,8 +35853,13 @@
         "rankAt": 1896,
         "rankDivision": 4,
         "runeSource": "footage",
-        "runesAt": 35
-      }
+        "runesAt": 35,
+        "summonerSpellsAt": 101
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "25wfaQ_2Pqc",
@@ -39913,8 +39963,13 @@
         "rankAt": 1329,
         "rankDivision": 1,
         "runeSource": "footage",
-        "runesAt": 20
-      }
+        "runesAt": 20,
+        "summonerSpellsAt": 80
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "56yH5YeWVyM",
@@ -39969,9 +40024,14 @@
         "rankAt": 3268,
         "rankDivision": 1,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1411,
         "runeSource": "same-video",
         "runeFromSeconds": 15
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "cOrw_DPuVf8",
@@ -40013,8 +40073,13 @@
             "reason": "No full rune overlay in the opening review, and the postgame Runes tab shows six choices but no stat shards. Visible choices are First Strike, Cash Back, Triple Tonic, Cosmic Insight, Manaflow Band and Transcendence.",
             "source": "https://www.youtube.com/watch?v=cOrw_DPuVf8&t=1378s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 67
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "cOrw_DPuVf8",
@@ -40058,8 +40123,13 @@
             "reason": "No full rune overlay in the opening review, and the postgame Runes tab shows no stat shards. Visible choices are First Strike, Cash Back, Triple Tonic, Cosmic Insight, Bone Plating and Overgrowth. Resolve differs from Game 1’s Sorcery.",
             "source": "https://www.youtube.com/watch?v=cOrw_DPuVf8&t=3707s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 1444
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "6rcIAkMKd8M",
@@ -40113,8 +40183,13 @@
         "rankAt": 1452,
         "rankDivision": 4,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 73
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "6rcIAkMKd8M",
@@ -45797,8 +45872,13 @@
         "rankAt": 2198,
         "rankDivision": 4,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 77
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "OMMcLubPyFU",
@@ -45853,9 +45933,14 @@
         "rankAt": 4246,
         "rankDivision": 3,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2266,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "OiOGfq5hnPA",
@@ -45910,8 +45995,13 @@
         "runeSource": "footage",
         "runesAt": 5,
         "rankSource": "same-video",
-        "rankFromSeconds": 1874
-      }
+        "rankFromSeconds": 1874,
+        "summonerSpellsAt": 77
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "OiOGfq5hnPA",
@@ -45966,9 +46056,14 @@
         "rankSource": "footage",
         "rankAt": 4084,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1939,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "-2hpNU7WIwY",
