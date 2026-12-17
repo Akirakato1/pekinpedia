@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T21:51:05.261Z",
+  "updatedAt": "2026-12-17T22:15:35.434Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10898,7 +10898,7 @@
       "title": "No one expects Rylais first Fiddle Mid to be good. But it is.",
       "publishedAt": "2025-12-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fiddlesticks"
       ],
@@ -10917,6 +10917,10 @@
           "seconds": 3139,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        923
       ]
     },
     {
@@ -62294,6 +62298,125 @@
         "summonerSpellsAt": 1587,
         "rankSource": "footage",
         "rankAt": 2796,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "Sk3qYQHwfBA",
+      "startSeconds": 0,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Pantheon",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 2,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Sk3qYQHwfBA&t=921s",
+        "gameplayAt": 3,
+        "laneAt": 59,
+        "scoreboardAt": 921,
+        "notes": "Fiddlesticks brings Flash and Ignite and faces Pantheon mid. The opening overlay shows Arcane Comet, Manaflow Band, Transcendence, Scorch, Cheap Shot and Ultimate Hunter with two Adaptive Force shards and Health Scaling. The ranked Victory scoreboard shows 5/2/3 and Sorcerer’s Shoes with Rylai’s Crystal Scepter. Doran’s Ring, Haunting Guise, Dark Seal and the effigy are excluded. The progression screen shows Master at 146 LP.",
+        "summonerSpellsAt": 6,
+        "rankSource": "footage",
+        "rankAt": 893,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "Sk3qYQHwfBA",
+      "startSeconds": 923,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ambessa",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3135,
+        3116,
+        6653,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Sk3qYQHwfBA&t=3138s",
+        "gameplayAt": 923,
+        "laneAt": 983,
+        "scoreboardAt": 3138,
+        "finalHudAt": 3109,
+        "notes": "Fiddlesticks brings Flash and Ignite and faces Ambessa mid. The opening from the cut through first-wave combat has no separate rune page. The early HUD shows the same Arcane Comet and Manaflow Band icons and matching starting stats, and the scoreboard shows the same Domination secondary tree. The ranked Victory scoreboard confirms 10/6/8 with Zhonya’s Hourglass, Void Staff, Rylai’s Crystal Scepter, Liandry’s Torment and Spellslinger’s Shoes. Doran’s Ring and the effigy are excluded. Postgame progression shows Master. The rest of the upload is Arena.",
+        "summonerSpellsAt": 926,
+        "rankSource": "footage",
+        "rankAt": 3137,
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
