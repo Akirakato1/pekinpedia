@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T18:10:09.613Z",
+  "updatedAt": "2026-12-17T18:18:36.004Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10312,7 +10312,7 @@
       "title": "I HATE AKSHAN AND HIS STUPID OP KIT. Here's how to easily win on him.",
       "publishedAt": "2025-12-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akshan"
       ],
@@ -10331,6 +10331,10 @@
           "seconds": 2707,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        881
       ]
     },
     {
@@ -10338,7 +10342,7 @@
       "title": "When Jhin gets 26 STACKS of HUBRIS with AXIOM ARC",
       "publishedAt": "2025-12-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Jhin"
       ],
@@ -10357,6 +10361,13 @@
           "seconds": 3442,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2 (Jhin Mid)": 1693
+      },
+      "reviewedGameStarts": [
+        0,
+        1693
       ]
     },
     {
@@ -13679,45 +13690,105 @@
     {
       "id": "RlmletEC_IY",
       "title": "CAITLYN ONE-SHOTS ARE BACK. 100 to 0 WITH PLATED STEELCAPS.",
-      "publishedAt": null,
+      "publishedAt": "2025-08-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Caitlyn"
+      ],
+      "publishedTimestamp": "2025-08-13T02:54:46.000Z",
+      "durationSeconds": 3600,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 25,
+          "label": "Caitlyn Mid (One-Shot)"
+        },
+        {
+          "seconds": 1982,
+          "label": "Camille Top"
+        }
       ]
     },
     {
       "id": "1SZrSyl5Oh4",
       "title": "When SINGED gets the DREAM TEAMFIGHTS to EASILY CARRY",
-      "publishedAt": null,
+      "publishedAt": "2025-08-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Singed"
+      ],
+      "publishedTimestamp": "2025-08-12T03:00:17.000Z",
+      "durationSeconds": 3543,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 29,
+          "label": "Singed Mid"
+        },
+        {
+          "seconds": 1529,
+          "label": "AD Ahri Bot"
+        }
       ]
     },
     {
       "id": "VHm6EuvicoQ",
       "title": "WHY DOES NO ONE PLAY AD AKALI?! AD Items are SO BUSTED",
-      "publishedAt": null,
+      "publishedAt": "2025-08-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Akali"
+      ],
+      "publishedTimestamp": "2025-08-11T03:06:35.000Z",
+      "durationSeconds": 3533,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 25,
+          "label": "AD Akali"
+        },
+        {
+          "seconds": 1851,
+          "label": "Full AP Support Nami"
+        }
       ]
     },
     {
       "id": "-yjJIBAVd88",
       "title": "DEATHCAP FIRST 400 AP at 10 MINUTE VEIGAR DOES NOT ALLOW RESPAWNS",
-      "publishedAt": null,
+      "publishedAt": "2025-08-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
+      ],
+      "publishedTimestamp": "2025-08-10T03:04:07.000Z",
+      "durationSeconds": 3075,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 13,
+          "label": "Deathcap First Baselock Veigar"
+        },
+        {
+          "seconds": 1740,
+          "label": "Syndra Mid"
+        }
       ]
     },
     {
@@ -59721,6 +59792,244 @@
         "scoreboardAt": 2552,
         "runeSource": "same-video",
         "runeFromSeconds": 25
+      }
+    },
+    {
+      "videoId": "_LpUYxulTiU",
+      "startSeconds": 0,
+      "champion": "Jhin",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "MissFortune",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 22,
+        "deaths": 6,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8128,
+          8139,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6697,
+        3031,
+        6696,
+        6676,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_LpUYxulTiU&t=1689s",
+        "gameplayAt": 3,
+        "laneAt": 42,
+        "scoreboardAt": 1689,
+        "notes": "Jhin and Rell face Miss Fortune and Lux in bottom lane. The opening shows both spells and the complete rune board. The lobby shows Master and the final scoreboard shows a 22/6/14 victory. Noonquiver and the trinket are components or utility slots excluded from the completed inventory.",
+        "summonerSpellsAt": 10,
+        "rankSource": "footage",
+        "rankAt": 1674,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "_LpUYxulTiU",
+      "startSeconds": 1693,
+      "champion": "Jhin",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8128,
+          8139,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        6676,
+        6696,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        3
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_LpUYxulTiU&t=3439s",
+        "gameplayAt": 1693,
+        "laneAt": 1751,
+        "scoreboardAt": 3439,
+        "notes": "The published chapter opens on the preceding scoreboard at 28:12. The clean cut to Jhin mid against Katarina is visible at 28:13. Checked the opening through the first mid wave; the edit shows no separate full rune page, so the first game's page applies under the archive's same-upload fallback. The early HUD shows Flash and Exhaust. The final scoreboard confirms a 9/1/13 victory; Last Whisper, Cloak of Agility and the trinket are excluded from the completed inventory. Footage confirms the following chapter is Arena.",
+        "summonerSpellsAt": 1702,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "pHg__PfJ7qw",
+      "startSeconds": 0,
+      "champion": "Akshan",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Anivia",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3087,
+        3013
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=pHg__PfJ7qw&t=851s",
+        "gameplayAt": 3,
+        "laneAt": 42,
+        "finalHudAt": 851,
+        "notes": "The opening overlay shows the full Precision and Resolve page, and Akshan faces Anivia in mid. The enemy surrender is confirmed in chat with 7/2/2 on the final HUD. The two completed items shown are Statikk Shiv and Synchronized Souls. Doran’s Blade, Pickaxe, Serrated Dirk and the trinket are excluded. The ranked progression screen shows Master and Victory.",
+        "summonerSpellsAt": 10,
+        "rankSource": "footage",
+        "rankAt": 878,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "pHg__PfJ7qw",
+      "startSeconds": 881,
+      "champion": "Akshan",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3031,
+        6676,
+        3176,
+        3087,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pHg__PfJ7qw&t=2704s",
+        "gameplayAt": 884,
+        "laneAt": 940,
+        "scoreboardAt": 2704,
+        "notes": "Akshan faces Qiyana in mid. The opening through the early waves shows the same Press the Attack and Resolve icons as Game 1 and no separate full page. The second account’s ranked progression screen shows Master. The final scoreboard shows a 13/2/4 victory with Infinity Edge, The Collector, Forever Forward, Statikk Shiv and Lord Dominik’s Regards. The chapter beginning at 45:07 is Arena through the end of the upload.",
+        "summonerSpellsAt": 891,
+        "rankSource": "footage",
+        "rankAt": 2692,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
