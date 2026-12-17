@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T12:16:16.866Z",
+  "updatedAt": "2026-12-17T12:20:56.000Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -25650,11 +25650,16 @@
             "reason": "The opening has no full rune overlay, and the postgame shows graphs and the scoreboard without exposing all chosen runes and shards.",
             "source": "https://www.youtube.com/watch?v=tSODAHtCk6E&t=5s"
           }
-        }
+        },
+        "summonerSpellsAt": 46
       },
       "role": "support",
       "result": "win",
-      "rank": "master"
+      "rank": "master",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "JGnMUgH1sOI",
@@ -28209,8 +28214,13 @@
         "rankSource": "footage",
         "rankAt": 1715,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 91
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "sOsmxZO-9ds",
@@ -28262,8 +28272,13 @@
         "rankSource": "footage",
         "rankAt": 1594,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 72
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "bK0--vzbOYE",
@@ -28317,8 +28332,13 @@
         "rankSource": "footage",
         "rankAt": 1690,
         "runeSource": "footage",
-        "runesAt": 30
-      }
+        "runesAt": 30,
+        "summonerSpellsAt": 102
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "la4tVlgCYXw",
@@ -28368,8 +28388,13 @@
         "rankSource": "footage",
         "rankAt": 962,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 86
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "Ucarc9K5ngw",
@@ -28409,8 +28434,13 @@
             "reason": "The opening and postgame show the scoreboard but no full rune overlay or readable rune page. The scoreboard exposes the keystone and secondary path only.",
             "source": "https://www.youtube.com/watch?v=Ucarc9K5ngw&t=5s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 87
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "mImVTyDzmGE",
@@ -28615,8 +28645,13 @@
         "rankSource": "footage",
         "rankAt": 1170,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 88
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "5_mvqRcOw-E",
@@ -28721,8 +28756,13 @@
         "rankSource": "footage",
         "rankAt": 1525,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 91
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "lZkJxnc6bM4",
@@ -29624,8 +29664,13 @@
         "rankSource": "footage",
         "rankAt": 1558,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 86
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "DDUncwI7pr0",
@@ -30190,8 +30235,13 @@
         "rankSource": "footage",
         "rankAt": 1619,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 71
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "k_TwNK4MNYY",
@@ -30245,8 +30295,13 @@
         "rankSource": "footage",
         "rankAt": 1626,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 86
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "lsc7ymFw46Q",
@@ -30346,8 +30401,13 @@
         "rankSource": "footage",
         "rankAt": 1641,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 11
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "ft_tFmF2GDE",
@@ -30400,8 +30460,13 @@
         "rankAt": 1621,
         "rankDivision": 2,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 86
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "4iQ-q2hpEsY",
@@ -31012,8 +31077,13 @@
         "rankAt": 1781,
         "rankDivision": 2,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 8
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "qJkK9wXimmI",
@@ -31168,8 +31238,13 @@
             "reason": "The opening through 0:24 shows gameplay without a complete rune page. The scoreboard exposes the keystone and secondary path only.",
             "source": "https://www.youtube.com/watch?v=JLySTqBrrZg&t=7s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 85
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "JLySTqBrrZg",
@@ -31208,8 +31283,13 @@
             "reason": "The opening of game two shows no complete rune page. The final scoreboard exposes the keystone and secondary path only, and the first game has no verified full page to reuse.",
             "source": "https://www.youtube.com/watch?v=JLySTqBrrZg&t=905s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 976
+      },
+      "summonerSpells": [
+        4,
+        1
+      ]
     },
     {
       "videoId": "VcMQy1y-Jhk",
@@ -31616,8 +31696,13 @@
         "rankSource": "footage",
         "rankAt": 1841,
         "runeSource": "footage",
-        "runesAt": 9
-      }
+        "runesAt": 9,
+        "summonerSpellsAt": 77
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "w6uO2N5eubQ",
@@ -32301,8 +32386,13 @@
         "rankSource": "footage",
         "rankAt": 1881,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 93
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "objyz7S1UdU",
@@ -32353,8 +32443,13 @@
         "rankSource": "footage",
         "rankAt": 934,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "objyz7S1UdU",
@@ -32394,8 +32489,13 @@
           }
         },
         "rankSource": "same-video",
-        "rankFromSeconds": 0
-      }
+        "rankFromSeconds": 0,
+        "summonerSpellsAt": 1034
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "2sWKrxdk6PE",
@@ -32684,8 +32784,13 @@
         "rankSource": "footage",
         "rankAt": 1947,
         "runeSource": "footage",
-        "runesAt": 6
-      }
+        "runesAt": 6,
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "aN35y_zx2Qo",
@@ -32738,8 +32843,13 @@
         "rankSource": "footage",
         "rankAt": 1965,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 74
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "TXCZP-czGbE",
@@ -33557,8 +33667,13 @@
         "rankSource": "footage",
         "rankAt": 866,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 66
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "h2USOJEkYS4",
@@ -33792,8 +33907,13 @@
         "rankSource": "footage",
         "rankAt": 2189,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        3
+      ]
     },
     {
       "videoId": "TDWwiGllwlY",
@@ -33909,8 +34029,13 @@
         "rankSource": "footage",
         "rankAt": 2210,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "pN3pqa8nBlc",
@@ -33965,8 +34090,13 @@
         "rankSource": "footage",
         "rankAt": 2196,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 77
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "6PQsuXSurSw",
@@ -34350,8 +34480,13 @@
             "source": "https://www.youtube.com/watch?v=lnb1qSEgPnk&t=8s"
           }
         },
-        "rankSource": "assumed-master"
-      }
+        "rankSource": "assumed-master",
+        "summonerSpellsAt": 80
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "s3MeJUvcse0",
@@ -34933,8 +35068,13 @@
         "rankSource": "footage",
         "rankAt": 2655,
         "runeSource": "footage",
-        "runesAt": 16
-      }
+        "runesAt": 16,
+        "summonerSpellsAt": 92
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "SYZ2s1umQUU",
@@ -35223,8 +35363,13 @@
         "rankSource": "footage",
         "rankAt": 2128,
         "runeSource": "footage",
-        "runesAt": 18
-      }
+        "runesAt": 18,
+        "summonerSpellsAt": 96
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "zQAi421-uCs",
@@ -35278,8 +35423,13 @@
         "rankSource": "footage",
         "rankAt": 1851,
         "runeSource": "footage",
-        "runesAt": 18
-      }
+        "runesAt": 18,
+        "summonerSpellsAt": 83
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "6QCaoWA5gYc",
@@ -35393,8 +35543,13 @@
         "rankSource": "footage",
         "rankAt": 1770,
         "runeSource": "footage",
-        "runesAt": 19
-      }
+        "runesAt": 19,
+        "summonerSpellsAt": 101
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "O8Ti7flqKrw",
@@ -35691,8 +35846,13 @@
         "rankSource": "footage",
         "rankAt": 2000,
         "runeSource": "footage",
-        "runesAt": 17
-      }
+        "runesAt": 17,
+        "summonerSpellsAt": 93
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "zFMJPahjFFU",
@@ -35979,8 +36139,13 @@
             "reason": "The scoreboard shows the six Classic item variants listed in the notes. Those versions are unavailable in the modern item-import catalog.",
             "source": "https://www.youtube.com/watch?v=9RGmipENklc&t=2200s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 84
+      },
+      "summonerSpells": [
+        74,
+        714
+      ]
     },
     {
       "videoId": "9RGmipENklc",
@@ -36022,8 +36187,13 @@
             "reason": "The scoreboard shows the six Classic item variants listed in the notes. Those versions are unavailable in the modern item-import catalog.",
             "source": "https://www.youtube.com/watch?v=9RGmipENklc&t=4001s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 2228
+      },
+      "summonerSpells": [
+        74,
+        714
+      ]
     },
     {
       "videoId": "98k61p0mZi0",
@@ -36079,8 +36249,13 @@
         "rankAt": 2382,
         "rankDivision": 1,
         "runeSource": "footage",
-        "runesAt": 24
-      }
+        "runesAt": 24,
+        "summonerSpellsAt": 101
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "sWOtHaQmocc",
@@ -36441,8 +36616,13 @@
         "rankSource": "footage",
         "rankAt": 2133,
         "runeSource": "footage",
-        "runesAt": 22
-      }
+        "runesAt": 22,
+        "summonerSpellsAt": 51
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "WaZwFQu9Fck",
@@ -36484,8 +36664,13 @@
             "reason": "The Classic opening footage does not show a complete legacy runes and masteries page, and Classic uses a different rune system from the modern client.",
             "source": "https://www.youtube.com/watch?v=WaZwFQu9Fck&t=34s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 113
+      },
+      "summonerSpells": [
+        74,
+        712
+      ]
     },
     {
       "videoId": "WaZwFQu9Fck",
@@ -36527,8 +36712,13 @@
             "reason": "The second match’s footage does not show the full legacy runes and masteries page, and Classic uses a different rune system from the modern client.",
             "source": "https://www.youtube.com/watch?v=WaZwFQu9Fck&t=1036s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 1107
+      },
+      "summonerSpells": [
+        74,
+        712
+      ]
     },
     {
       "videoId": "eOCjZ0dArkg",
@@ -36741,8 +36931,13 @@
             "reason": "No complete rune overlay appears in the checked opening. The final board shows Conqueror with Resolve, which differs from the first game’s Domination secondary.",
             "source": "https://www.youtube.com/watch?v=xoyB97bokA8&t=1531s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 1596
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "3hLvfMWcMBU",
@@ -36797,8 +36992,13 @@
         "rankSource": "footage",
         "rankAt": 1950,
         "runeSource": "footage",
-        "runesAt": 48
-      }
+        "runesAt": 48,
+        "summonerSpellsAt": 121
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "y1XnHq67WTQ",
@@ -36973,8 +37173,13 @@
         "rankSource": "footage",
         "rankAt": 2454,
         "runeSource": "footage",
-        "runesAt": 41
-      }
+        "runesAt": 41,
+        "summonerSpellsAt": 111
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "_6g2H1LL6Mw",
@@ -37057,8 +37262,13 @@
             "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
             "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=2042s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 83
+      },
+      "summonerSpells": [
+        74,
+        714
+      ]
     },
     {
       "videoId": "qXWTC_IXatA",
@@ -37100,8 +37310,13 @@
             "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
             "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=2919s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 2126
+      },
+      "summonerSpells": [
+        74,
+        71
+      ]
     },
     {
       "videoId": "qXWTC_IXatA",
@@ -37143,8 +37358,13 @@
             "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
             "source": "https://www.youtube.com/watch?v=qXWTC_IXatA&t=4615s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 3021
+      },
+      "summonerSpells": [
+        74,
+        714
+      ]
     },
     {
       "videoId": "axi7RjHYOKE",
@@ -37186,8 +37406,13 @@
             "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
             "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=1756s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 106
+      },
+      "summonerSpells": [
+        74,
+        721
+      ]
     },
     {
       "videoId": "axi7RjHYOKE",
@@ -37229,8 +37454,13 @@
             "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
             "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=3649s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 1839
+      },
+      "summonerSpells": [
+        74,
+        716
+      ]
     },
     {
       "videoId": "axi7RjHYOKE",
@@ -37272,8 +37502,13 @@
             "reason": "The final scoreboard shows the original League Classic items named in the notes. These historical variants are unavailable in the modern item-import catalog.",
             "source": "https://www.youtube.com/watch?v=axi7RjHYOKE&t=5839s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 3728
+      },
+      "summonerSpells": [
+        74,
+        714
+      ]
     },
     {
       "videoId": "6fbgKgny8Kk",
@@ -37899,8 +38134,13 @@
         "rankSource": "footage",
         "rankAt": 905,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 61
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "5rmfdMqUmhc",
@@ -37954,9 +38194,14 @@
         "rankSource": "footage",
         "rankAt": 3135,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1011,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "ECxYCXN95H8",
@@ -38117,8 +38362,13 @@
         "rankSource": "footage",
         "rankAt": 1144,
         "runeSource": "footage",
-        "runesAt": 8
-      }
+        "runesAt": 8,
+        "summonerSpellsAt": 80
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "0kvyxLoBq2E",
@@ -38171,9 +38421,14 @@
         "rankSource": "footage",
         "rankAt": 2842,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1263,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "g7F7AMxJ2wY",
@@ -38226,8 +38481,13 @@
         "rankSource": "footage",
         "rankAt": 1180,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "g7F7AMxJ2wY",
@@ -38550,8 +38810,13 @@
         "rankSource": "footage",
         "rankAt": 1194,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 53
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "8Dc5MCFqhMc",
@@ -38607,9 +38872,14 @@
         "runePageAbsent": true,
         "rankSource": "same-video",
         "rankFromSeconds": 0,
+        "summonerSpellsAt": 1271,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "6k8lXXAC-zs",
@@ -40031,8 +40301,13 @@
         "rankSource": "footage",
         "rankAt": 1416,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "llq6yNVEWIo",
@@ -40085,9 +40360,14 @@
         "rankSource": "footage",
         "rankAt": 3026,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1532,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "-7czLYTeZtw",
@@ -40140,8 +40420,13 @@
         "rankSource": "footage",
         "rankAt": 1446,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "-7czLYTeZtw",
@@ -40195,9 +40480,14 @@
         "rankSource": "footage",
         "rankAt": 3778,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1542,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "804sAgHHi1Y",
@@ -40250,8 +40540,13 @@
         "rankSource": "footage",
         "rankAt": 1401,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "804sAgHHi1Y",
@@ -40304,9 +40599,14 @@
         "rankSource": "footage",
         "rankAt": 2968,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1482,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "MSKmzdAN5vo",
@@ -40359,8 +40659,13 @@
         "rankSource": "footage",
         "rankAt": 1438,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "MSKmzdAN5vo",
@@ -40413,9 +40718,14 @@
         "runePageAbsent": true,
         "rankSource": "same-video",
         "rankFromSeconds": 0,
+        "summonerSpellsAt": 1527,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "v9REMDmb2cM",
@@ -40467,8 +40777,13 @@
         "runeSource": "footage",
         "runesAt": 4,
         "rankSource": "same-video",
-        "rankFromSeconds": 1449
-      }
+        "rankFromSeconds": 1449,
+        "summonerSpellsAt": 94
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "v9REMDmb2cM",
@@ -40522,9 +40837,14 @@
         "rankSource": "footage",
         "rankAt": 3560,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1531,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "56yH5YeWVyM",
@@ -41668,8 +41988,13 @@
             "reason": "No full rune page is shown in the second opening or results. The final scoreboard shows Lethal Tempo and a Sorcery secondary, so the first game’s Fleet Footwork page would misstate this build.",
             "source": "https://www.youtube.com/watch?v=RQNlrUzzVD0&t=2860s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 1583
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "VfBgnAMClUE",
@@ -42236,9 +42561,14 @@
         "rankSource": "footage",
         "rankAt": 3225,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1602,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "eqfXokoeZZ4",
@@ -42291,8 +42621,13 @@
         "rankSource": "footage",
         "rankAt": 1525,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 51
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "eqfXokoeZZ4",
@@ -42344,9 +42679,14 @@
         "rankSource": "footage",
         "rankAt": 3007,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1607,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "NKMQQiLwmvE",
@@ -42759,8 +43099,13 @@
         "rankSource": "footage",
         "rankAt": 1551,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "C5N4J2ehr6w",
@@ -42814,9 +43159,14 @@
         "rankSource": "footage",
         "rankAt": 4120,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1685,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "zJFA1XhOw3o",
@@ -42869,8 +43219,13 @@
         "rankSource": "footage",
         "rankAt": 1586,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 56
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "zJFA1XhOw3o",
@@ -42922,9 +43277,14 @@
         "rankSource": "footage",
         "rankAt": 2972,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1687,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "QfQBWoxouOQ",
@@ -43338,8 +43698,13 @@
         "rankSource": "footage",
         "rankAt": 1599,
         "runeSource": "footage",
-        "runesAt": 15
-      }
+        "runesAt": 15,
+        "summonerSpellsAt": 51
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "cfWhmnKF6AI",
@@ -43392,9 +43757,14 @@
         "rankSource": "footage",
         "rankAt": 3172,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1684,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "E1Q93OrGBU8",
@@ -43674,8 +44044,13 @@
         "rankSource": "footage",
         "rankAt": 1641,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 71
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "PfnpFhVyvRA",
@@ -43784,8 +44159,13 @@
         "rankSource": "footage",
         "rankAt": 1657,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 78
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "N6R__prHzbU",
@@ -43840,9 +44220,14 @@
         "rankSource": "footage",
         "rankAt": 3706,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1730,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "bQkF_hh-ZoI",
@@ -44386,8 +44771,13 @@
         "rankSource": "footage",
         "rankAt": 1567,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 33
+      },
+      "summonerSpells": [
+        4,
+        3
+      ]
     },
     {
       "videoId": "XFp3h0YN2vQ",
@@ -44750,8 +45140,13 @@
             "reason": "The second opening and the final scoreboard show no full rune page. The first game likewise has no full page available for inheritance.",
             "source": "https://www.youtube.com/watch?v=9iTouSQ2m_s&t=1708s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 1768
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "JKENxOr6TAY",
@@ -45420,9 +45815,14 @@
         "rankSource": "footage",
         "rankAt": 3446,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1876,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        3
+      ]
     },
     {
       "videoId": "rC2yzHLVVNM",
@@ -45524,8 +45924,13 @@
             "reason": "The opening and post-game footage show no full rune page. The scoreboard identifies Electrocute with Precision secondary, but the individual minor runes and shards are unavailable.",
             "source": "https://www.youtube.com/watch?v=hKPlRFS01ig&t=1717s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "hKPlRFS01ig",
@@ -45566,8 +45971,13 @@
           }
         },
         "rankSource": "same-video",
-        "rankFromSeconds": 0
-      }
+        "rankFromSeconds": 0,
+        "summonerSpellsAt": 1804
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "h8Zp0P5Vd_M",
@@ -45731,8 +46141,13 @@
         "runeSource": "footage",
         "runesAt": 5,
         "rankSource": "same-video",
-        "rankFromSeconds": 1759
-      }
+        "rankFromSeconds": 1759,
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "vwmCp1lxiLc",
@@ -45787,9 +46202,14 @@
         "rankSource": "footage",
         "rankAt": 3769,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1845,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "XwY_WzJ6bq4",
@@ -45902,8 +46322,13 @@
         "rankSource": "footage",
         "rankAt": 1772,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 51
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "UEfZYj8zqhQ",
@@ -45957,9 +46382,14 @@
         "rankSource": "footage",
         "rankAt": 3408,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1838,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        1
+      ]
     },
     {
       "videoId": "jN6RkPNVtJ8",
@@ -46013,8 +46443,13 @@
         "rankSource": "footage",
         "rankAt": 1791,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 51
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "jN6RkPNVtJ8",
@@ -46067,9 +46502,14 @@
         "runePageAbsent": true,
         "rankSource": "same-video",
         "rankFromSeconds": 0,
+        "summonerSpellsAt": 1850,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "AZQk29D6GAo",
@@ -47381,8 +47821,13 @@
         "rankSource": "footage",
         "rankAt": 1873,
         "runeSource": "footage",
-        "runesAt": 10
-      }
+        "runesAt": 10,
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "5OEcRtQH0lw",
@@ -47435,9 +47880,14 @@
         "rankSource": "footage",
         "rankAt": 3445,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1983,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "MfR-7YQ7oHc",
@@ -47666,9 +48116,14 @@
         "rankSource": "footage",
         "rankAt": 3118,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1931,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "X4EK0lEkmEE",
@@ -48065,8 +48520,13 @@
         "rankSource": "footage",
         "rankAt": 2337,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "mjHL6CVTarE",
@@ -48119,9 +48579,14 @@
         "rankSource": "footage",
         "rankAt": 3930,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2420,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "-TuT3ad9Suc",
@@ -48231,8 +48696,13 @@
         "rankSource": "footage",
         "rankAt": 2106,
         "runeSource": "footage",
-        "runesAt": 15
-      }
+        "runesAt": 15,
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "N6-otZhyrZg",
@@ -48284,9 +48754,14 @@
         "rankSource": "footage",
         "rankAt": 3356,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2189,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "Cethiw5HsQ0",
@@ -48562,8 +49037,13 @@
         "rankAt": 2069,
         "rankDivision": 2,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "DZfjnSomoRA",
@@ -48613,9 +49093,14 @@
         "rankSource": "footage",
         "rankAt": 2771,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2169,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "-97EE7Bb228",
@@ -48669,8 +49154,13 @@
         "rankSource": "footage",
         "rankAt": 2064,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 76
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "-97EE7Bb228",
@@ -48782,8 +49272,13 @@
         "rankSource": "footage",
         "rankAt": 2075,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 33
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "7aBcp8aXuwM",
@@ -49733,8 +50228,13 @@
             "reason": "No full opening rune overlay is shown. Game 2 uses Conqueror and Domination, with a different secondary path from the first game’s Resolve. The remaining runes and shards are not legible.",
             "source": "https://www.youtube.com/watch?v=UIrBeCouMQc&t=2477s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 2523
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "lbivjV7QB58",
@@ -49788,8 +50288,13 @@
         "notes": "Jhin plays mid against Galio. The final scoreboard shows six completed items, including Swiftmarch and the historical Stormrazor ID. The personal rank card stays blank before advanced details appear around 2454. Patch is inferred from the upload window.",
         "runeSource": "footage",
         "runesAt": 5,
-        "rankSource": "assumed-master"
-      }
+        "rankSource": "assumed-master",
+        "summonerSpellsAt": 51
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "lbivjV7QB58",
@@ -49841,9 +50346,14 @@
         "notes": "Jhin plays bot carry with Seraphine against Zeri and Sona. Boots of Swiftness appear in the separate bot quest slot. Fleet Footwork with Sorcery matches the first game without a full second overlay. The edit leaves the personal rank before it renders around 3815. Arena is shown at 3849 and 4642. Patch is inferred from the upload window.",
         "runePageAbsent": true,
         "rankSource": "assumed-master",
+        "summonerSpellsAt": 2534,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "q9G5zBCGeMw",
@@ -49898,8 +50408,13 @@
         "rankSource": "footage",
         "rankAt": 2563,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 51
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "q9G5zBCGeMw",
@@ -49953,9 +50468,14 @@
         "runePageAbsent": true,
         "rankSource": "same-video",
         "rankFromSeconds": 0,
+        "summonerSpellsAt": 2634,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "StLHqRES5kU",
@@ -50010,8 +50530,13 @@
         "runeSource": "footage",
         "runesAt": 5,
         "rankSource": "same-video",
-        "rankFromSeconds": 3142
-      }
+        "rankFromSeconds": 3142,
+        "summonerSpellsAt": 56
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "StLHqRES5kU",
@@ -50052,8 +50577,13 @@
             "reason": "The second opening lacks a complete page. The final scoreboard shows First Strike, which differs from the first game’s Dark Harvest. The full set of minor runes and shards is not visible.",
             "source": "https://www.youtube.com/watch?v=StLHqRES5kU&t=3151s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 3167
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "p3SGtFdMc4Q",
@@ -50567,8 +51097,13 @@
         "rankSource": "footage",
         "rankAt": 2054,
         "runeSource": "footage",
-        "runesAt": 24
-      }
+        "runesAt": 24,
+        "summonerSpellsAt": 81
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "UMp4KVFXkb8",
@@ -50621,9 +51156,14 @@
         "rankAt": 3184,
         "rankDivision": 1,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2137,
         "runeSource": "same-video",
         "runeFromSeconds": 20
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "1JAae45Ws0s",
@@ -50800,8 +51340,13 @@
         "rankSource": "footage",
         "rankAt": 2163,
         "runeSource": "footage",
-        "runesAt": 24
-      }
+        "runesAt": 24,
+        "summonerSpellsAt": 75
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "4UiSHSLzOVM",
@@ -50843,8 +51388,13 @@
             "reason": "No complete second overlay was visible in the opening. PekinWoof announces a change to Arcane Comet, mentions Cosmic Insight, and opens only a compact rune stats panel at 46:54. The stats panel does not show the full selected page and shards, so the Dark Harvest game-one page cannot be reused.",
             "source": "https://www.youtube.com/watch?v=4UiSHSLzOVM&t=2815s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 2245
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "v68ezKIF-SU",
@@ -50897,8 +51447,13 @@
         "rankSource": "footage",
         "rankAt": 1640,
         "runeSource": "footage",
-        "runesAt": 30
-      }
+        "runesAt": 30,
+        "summonerSpellsAt": 63
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "v68ezKIF-SU",
@@ -51321,8 +51876,13 @@
         "rankSource": "footage",
         "rankAt": 938,
         "runeSource": "footage",
-        "runesAt": 26
-      }
+        "runesAt": 26,
+        "summonerSpellsAt": 88
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "KU9nP2_LzBo",
@@ -51375,9 +51935,14 @@
         "rankSource": "footage",
         "rankAt": 2492,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1042,
         "runeSource": "same-video",
         "runeFromSeconds": 22
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "3h9Pbwc3fU8",
@@ -51549,8 +52114,13 @@
         "rankSource": "footage",
         "rankAt": 1668,
         "runeSource": "footage",
-        "runesAt": 26
-      }
+        "runesAt": 26,
+        "summonerSpellsAt": 87
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "O3uOfmA2yoc",
@@ -51604,9 +52174,14 @@
         "rankSource": "footage",
         "rankAt": 3628,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1767,
         "runeSource": "same-video",
         "runeFromSeconds": 21
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "DOhBfZe2VrI",
@@ -51773,8 +52348,13 @@
         "rankSource": "footage",
         "rankAt": 1935,
         "runeSource": "footage",
-        "runesAt": 25
-      }
+        "runesAt": 25,
+        "summonerSpellsAt": 86
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "LBeD7raqFGc",
@@ -51828,9 +52408,14 @@
         "rankSource": "footage",
         "rankAt": 3737,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2013,
         "runeSource": "same-video",
         "runeFromSeconds": 20
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "ry9A43TFolE",
@@ -51974,8 +52559,13 @@
         "rankSource": "footage",
         "rankAt": 1661,
         "runeSource": "footage",
-        "runesAt": 20
-      }
+        "runesAt": 20,
+        "summonerSpellsAt": 91
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "xkBtrDCsbMQ",
@@ -52027,9 +52617,14 @@
         "rankSource": "footage",
         "rankAt": 3087,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1778,
         "runeSource": "same-video",
         "runeFromSeconds": 15
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "4MyvcruYSbw",
@@ -52200,8 +52795,13 @@
         "rankSource": "footage",
         "rankAt": 1573,
         "runeSource": "footage",
-        "runesAt": 24
-      }
+        "runesAt": 24,
+        "summonerSpellsAt": 84
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "Qv7r-SqLiE8",
@@ -52256,9 +52856,14 @@
         "rankAt": 3773,
         "rankDivision": 1,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1656,
         "runeSource": "same-video",
         "runeFromSeconds": 19
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "YY3zQfbjSFE",
@@ -52425,8 +53030,13 @@
             "reason": "The pasted First Strike overlay conflicts with the actual Electrocute in-game and final scoreboard icons. PekinWoof specifically describes Electrocute and Sudden Impact and demonstrates Electrocute triggers in this game. The verified full actual page is not visible.",
             "source": "https://www.youtube.com/watch?v=iQM8IqRf0Ds&t=27s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 88
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "iQM8IqRf0Ds",
@@ -53262,9 +53872,14 @@
         "rankSource": "footage",
         "rankAt": 4169,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1881,
         "runeSource": "same-video",
         "runeFromSeconds": 12
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "AVs-B2x4f1A",
@@ -53438,8 +54053,13 @@
         "rankSource": "footage",
         "rankAt": 1169,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 86
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "kkrfRlq4qqU",
@@ -53491,9 +54111,14 @@
         "rankSource": "footage",
         "rankAt": 2044,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1272,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "kkrfRlq4qqU",
@@ -53547,9 +54172,14 @@
         "rankSource": "footage",
         "rankAt": 3969,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2169,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "KGMApoemtQI",
@@ -53810,8 +54440,13 @@
           }
         },
         "rankSource": "footage",
-        "rankAt": 2696
-      }
+        "rankAt": 2696,
+        "summonerSpellsAt": 1191
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "jdOvOS-5G0Q",
@@ -53854,8 +54489,13 @@
             "reason": "No complete third-game rune overlay is shown. The first two matches use a different champion and no full donor page exists.",
             "source": "https://www.youtube.com/watch?v=jdOvOS-5G0Q&t=2721s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 2806
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "23FZ0iDM--c",
@@ -54511,8 +55151,13 @@
         "rankSource": "footage",
         "rankAt": 1426,
         "runeSource": "footage",
-        "runesAt": 22
-      }
+        "runesAt": 22,
+        "summonerSpellsAt": 79
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "2spri9gyVn4",
@@ -54622,8 +55267,13 @@
         "rankSource": "footage",
         "rankAt": 1548,
         "runeSource": "footage",
-        "runesAt": 30
-      }
+        "runesAt": 30,
+        "summonerSpellsAt": 91
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "BJ-3E2wnqeY",
@@ -54675,9 +55325,14 @@
         "rankSource": "footage",
         "rankAt": 3261,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1626,
         "runeSource": "same-video",
         "runeFromSeconds": 26
-      }
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "BJ-3E2wnqeY",
@@ -54774,8 +55429,13 @@
             "reason": "The post-game Rune tab shows First Strike, Cash Back, Triple Tonic, Jack of All Trades, Manaflow Band, and Transcendence. The three stat shards are not present in that view and no edited full page is shown.",
             "source": "https://www.youtube.com/watch?v=EVl8eZYH3N4&t=1853s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 64
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "EVl8eZYH3N4",
@@ -54815,8 +55475,13 @@
             "reason": "No complete Lux rune overlay is shown, and her Arcane Comet/Domination choices visibly differ from the first game's First Strike/Sorcery.",
             "source": "https://www.youtube.com/watch?v=EVl8eZYH3N4&t=3402s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 1923
+      },
+      "summonerSpells": [
+        4,
+        21
+      ]
     },
     {
       "videoId": "2ten-BalOx4",
@@ -54869,8 +55534,13 @@
         "rankSource": "footage",
         "rankAt": 1685,
         "runeSource": "footage",
-        "runesAt": 6
-      }
+        "runesAt": 6,
+        "summonerSpellsAt": 66
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "2ten-BalOx4",
@@ -54922,9 +55592,14 @@
         "rankSource": "footage",
         "rankAt": 3224,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1778,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "2ten-BalOx4",
@@ -54976,9 +55651,14 @@
         "runePageAbsent": true,
         "rankSource": "same-video",
         "rankFromSeconds": 1715,
+        "summonerSpellsAt": 3306,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "8i_AP_x3T90",
@@ -55031,8 +55711,13 @@
         "rankSource": "footage",
         "rankAt": 1400,
         "runeSource": "footage",
-        "runesAt": 5
-      }
+        "runesAt": 5,
+        "summonerSpellsAt": 66
+      },
+      "summonerSpells": [
+        4,
+        6
+      ]
     },
     {
       "videoId": "8i_AP_x3T90",
@@ -55085,9 +55770,14 @@
         "rankSource": "footage",
         "rankAt": 2827,
         "runePageAbsent": true,
+        "summonerSpellsAt": 1474,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "fcZXIPQ9mqY",
@@ -55142,8 +55832,13 @@
         "rankSource": "footage",
         "rankAt": 1940,
         "runeSource": "footage",
-        "runesAt": 13
-      }
+        "runesAt": 13,
+        "summonerSpellsAt": 74
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "fcZXIPQ9mqY",
@@ -55186,8 +55881,13 @@
             "reason": "No complete second overlay appears. The early and final scoreboards still show Stormraider’s Surge but the secondary icon changes from Resolve to Precision, so the first complete page cannot be reused.",
             "source": "https://www.youtube.com/watch?v=fcZXIPQ9mqY&t=1985s"
           }
-        }
-      }
+        },
+        "summonerSpellsAt": 2041
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "m8ptCc0NO5U",
@@ -55573,8 +56273,13 @@
         "rankSource": "footage",
         "rankAt": 2153,
         "runeSource": "footage",
-        "runesAt": 4
-      }
+        "runesAt": 4,
+        "summonerSpellsAt": 85
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "libSQ77jidI",
@@ -55627,9 +56332,14 @@
         "rankSource": "footage",
         "rankAt": 4123,
         "runePageAbsent": true,
+        "summonerSpellsAt": 2261,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "libSQ77jidI",
@@ -55683,9 +56393,14 @@
         "runePageAbsent": true,
         "rankSource": "same-video",
         "rankFromSeconds": 2176,
+        "summonerSpellsAt": 4230,
         "runeSource": "same-video",
         "runeFromSeconds": 0
-      }
+      },
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "bxsrjnfSfOw",
