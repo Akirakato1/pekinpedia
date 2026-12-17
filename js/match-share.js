@@ -2,7 +2,7 @@
 const shareFont = 'Segoe UI, sans-serif';
 const brand = { name: 'Pekinpedia', icon: 'assets/channel-avatar.webp' };
 const color = {
-  text: '#f1efff', muted: '#b9b8d5', violet: '#b6a1ff', line: '#474467',
+  text: '#f1efff', muted: '#b9b8d5', line: '#474467',
   panel: '#1b1d33', backdrop: '#101123',
 };
 
@@ -41,17 +41,18 @@ function wrapTitle(ctx, title, width) {
 }
 
 export async function renderMatchImage(match) {
-  const runes = [...match.runePaths.flatMap(path => path.choices), ...match.shards];
+  const runeColumns = match.runeBoard ? [...match.runeBoard.paths, { rows: match.runeBoard.shards }] : [];
   const sources = new Set([
     brand, match.champion, match.opponent, match.role, match.rank, match.thumbnail,
-    ...match.spells, ...match.runePaths.map(path => path.path), ...runes, ...match.items,
+    ...match.spells, ...match.items,
+    ...runeColumns.flatMap(({ path, rows }) => [path, ...rows.flat().map(slot => slot.metadata)]),
   ].map(imageSource).filter(Boolean));
   const images = new Map(await Promise.all([...sources].map(async source => [source, await loadImage(source)])));
 
   const width = 768;
   const margin = 20;
   const panelGap = 10;
-  const runePanelWidth = 406;
+  const runePanelWidth = 448;
   const itemsX = margin + runePanelWidth + panelGap;
   const itemsPanelWidth = width - itemsX - margin;
   const frame = 3;
@@ -68,19 +69,18 @@ export async function renderMatchImage(match) {
   ctx.font = `700 ${previewTitleSize}px ${shareFont}`;
   const videoTitle = wrapTitle(ctx, match.videoTitle || 'YouTube video', previewWidth);
   const previewY = margin + videoTitle.length * previewTitleLine + 7;
-  const statsWidth = previewX - margin - panelGap;
+  const statsWidth = match.spells.length ? 202 : 322;
   const statsHeight = 34;
-  const statsY = Math.max(match.rank ? 159 : 140, previewY + previewHeight - statsHeight);
+  const statsY = match.rank ? 159 : 140;
   const buildY = statsY + statsHeight + 12;
-  const runeRows = Math.max(0, ...match.runePaths.map(path => path.choices.length));
-  const runeStep = 25;
-  const runeHeight = match.runePaths.length ? 63 + runeRows * runeStep : 62;
+  const itemsY = Math.max(buildY, previewY + previewHeight + 12);
+  const runeRows = Math.max(0, ...runeColumns.map(column => column.rows.length));
+  const runeStep = 31;
+  const runeHeight = runeRows ? 59 + runeRows * runeStep : 62;
   const itemRows = Math.ceil(match.items.length / 2);
   const itemStep = 26;
   const itemsHeight = itemRows ? 43 + itemRows * itemStep : 62;
-  const shardsHeight = match.shards.length ? 63 : 0;
-  const inventoryHeight = itemsHeight + (shardsHeight ? panelGap + shardsHeight : 0);
-  const height = buildY + Math.max(runeHeight, inventoryHeight) + margin;
+  const height = Math.max(buildY + runeHeight, itemsY + itemsHeight) + margin;
   canvas.width = width * 2;
   canvas.height = height * 2;
   ctx.scale(2, 2);
@@ -103,10 +103,10 @@ export async function renderMatchImage(match) {
     ctx.fillText(value ?? '', x, y, max);
   }
 
-  function glyph(asset, x, y, size, round = false) {
+  function glyph(asset, x, y, size, round = false, background = '#292b48') {
     const image = images.get(imageSource(asset));
     const radius = round ? size / 2 : 6;
-    box(x, y, size, size, '#292b48', radius);
+    box(x, y, size, size, background, radius);
     if (!image) {
       if (asset?.name) text(asset.name.slice(0, 1), x + size * .30, y + size * .18, size * .53, { weight: 650 });
       return;
@@ -122,6 +122,24 @@ export async function renderMatchImage(match) {
   function token(asset, x, y, max, size = 25) {
     glyph(asset, x, y, size);
     text(asset.name, x + size + 7, y + (size - 14) / 2, 13, { max: max - size - 7 });
+  }
+
+  function runeRow(row, center, y, size) {
+    const diameter = size + 4;
+    const step = diameter + 4;
+    const left = center - ((row.length - 1) * step + diameter) / 2;
+    row.forEach(({ metadata, active }, index) => {
+      const x = left + index * step;
+      ctx.save();
+      if (active) {
+        box(x, y, diameter, diameter, '#50412b', diameter / 2, '#d3bd82');
+      } else {
+        ctx.globalAlpha = .53;
+        ctx.filter = 'saturate(.5)';
+      }
+      glyph(metadata, x + 2, y + 2, size, true, '#121424');
+      ctx.restore();
+    });
   }
 
   const gradient = ctx.createLinearGradient(0, 0, width, height);
@@ -174,43 +192,52 @@ export async function renderMatchImage(match) {
   box(margin, statsY, statsWidth, statsHeight, color.panel, 8, color.line);
   text(match.kda ? `${match.kda.kills} / ${match.kda.deaths} / ${match.kda.assists} KDA` : 'KDA pending', margin + 12, statsY + 8, 16, { weight: 700, max: 116 });
   if (match.spells.length) {
-    text('Summoner spells', margin + 135, statsY + 10, 13, { ink: color.muted });
-    const spellWidth = (statsWidth - 252) / 2;
-    match.spells.forEach((spell, index) => token(spell, margin + 240 + index * spellWidth, statsY + 6, spellWidth - 6, 22));
+    match.spells.forEach((spell, index) => glyph(spell, margin + 133 + index * 29, statsY + 6, 22));
   } else {
-    text(match.spellNote, margin + 135, statsY + 10, 13, { ink: color.muted });
+    text(match.spellNote, margin + 135, statsY + 10, 13, { ink: color.muted, max: statsWidth - 147 });
   }
 
-  box(margin, buildY, runePanelWidth, runeHeight, color.panel, 10, color.line);
+  const runeBackground = ctx.createRadialGradient(margin + 85, buildY + 18, 4, margin + 85, buildY + 18, 306);
+  runeBackground.addColorStop(0, '#363041');
+  runeBackground.addColorStop(1, '#111423');
+  box(margin, buildY, runePanelWidth, runeHeight, runeBackground, 10, '#40384b');
   text('Rune page', margin + 12, buildY + 11, 16, { weight: 700 });
-  if (match.runePaths.length) {
-    const runeColumn = (runePanelWidth - 24) / match.runePaths.length;
-    match.runePaths.forEach(({ path, choices }, index) => {
-      const x = margin + 12 + index * runeColumn;
-      token(path, x, buildY + 34, runeColumn - 8, 20);
-      choices.forEach((choice, i) => token(choice, x, buildY + 59 + runeStep * i, runeColumn - 8, 22));
+  if (runeColumns.length) {
+    const shares = runeColumns.map(({ path, secondary }) => path ? (secondary ? 1 : 1.16) : .88);
+    const unit = (runePanelWidth - 24) / shares.reduce((sum, share) => sum + share, 0);
+    let x = margin + 12;
+    runeColumns.forEach(({ path, secondary, rows }, index) => {
+      const columnWidth = shares[index] * unit;
+      const headingX = x + (index ? 10 : 0);
+      if (index) {
+        ctx.fillStyle = '#454052';
+        ctx.fillRect(x, buildY + 32, 1, runeHeight - 44);
+      }
+      if (path) glyph(path, headingX, buildY + 32, 17, true, '#121424');
+      text(path?.name || 'Stat shards', headingX + (path ? 22 : 0), buildY + 34, 13, {
+        ink: '#e4d8af', weight: 700, max: x + columnWidth - headingX - (path ? 25 : 3),
+      });
+      rows.forEach((row, rowIndex) => {
+        const keystone = path && !secondary && rowIndex === 0;
+        const size = path ? (keystone ? 26 : row.length > 3 ? 22 : 24) : 18;
+        const y = buildY + 53 + rowIndex * runeStep + (runeStep - size - 4) / 2;
+        runeRow(row, x + columnWidth / 2, y, size);
+      });
+      x += columnWidth;
     });
   } else {
     text(match.runeNote, margin + 12, buildY + 36, 13, { ink: color.muted, max: runePanelWidth - 24 });
   }
 
-  box(itemsX, buildY, itemsPanelWidth, itemsHeight, color.panel, 10, color.line);
-  text('Finished items and boots', itemsX + 12, buildY + 11, 16, { weight: 700 });
+  box(itemsX, itemsY, itemsPanelWidth, itemsHeight, color.panel, 10, color.line);
+  text('Finished items and boots', itemsX + 12, itemsY + 11, 16, { weight: 700 });
   if (itemRows) {
     const itemColumn = (itemsPanelWidth - 24) / 2;
     match.items.forEach((item, index) => {
-      token(item, itemsX + 12 + index % 2 * itemColumn, buildY + 36 + Math.floor(index / 2) * itemStep, itemColumn - 5, 22);
+      token(item, itemsX + 12 + index % 2 * itemColumn, itemsY + 36 + Math.floor(index / 2) * itemStep, itemColumn - 5, 22);
     });
   } else {
-    text(match.itemNote, itemsX + 12, buildY + 36, 13, { ink: color.muted, max: itemsPanelWidth - 24 });
-  }
-
-  if (shardsHeight) {
-    const y = buildY + itemsHeight + panelGap;
-    box(itemsX, y, itemsPanelWidth, shardsHeight, color.panel, 10, color.line);
-    text('Stat shards', itemsX + 12, y + 9, 15, { ink: color.violet, weight: 700 });
-    const shardColumn = (itemsPanelWidth - 24) / match.shards.length;
-    match.shards.forEach((shard, index) => token(shard, itemsX + 12 + index * shardColumn, y + 33, shardColumn - 4, 18));
+    text(match.itemNote, itemsX + 12, itemsY + 36, 13, { ink: color.muted, max: itemsPanelWidth - 24 });
   }
 
   return new Promise((resolve, reject) => {

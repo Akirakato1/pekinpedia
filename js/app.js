@@ -1,6 +1,6 @@
 import { checkRunePage, copyItemSet, copyRunePage, createItemSet, downloadItemSet, formatRunePage } from './client-import.js';
 import { installGameTooltips } from './game-tooltips.js';
-import { copyMatchImage } from './match-share.js?v=compact-share';
+import { copyMatchImage } from './match-share.js?v=share-rune-board';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#champion-input');
@@ -181,34 +181,46 @@ function asClientRunes(runes) {
   return { primaryStyleId: runes.primaryStyle, subStyleId: runes.secondaryStyle, selectedPerkIds: [...runes.primary, ...runes.secondary, ...runes.shards] };
 }
 
-function runeBoard(runes, patch) {
+function runeBoardLayout(runes, patch) {
   const history = patch && assets.runeLayouts?.findLast(layout => comparePatch(layout.fromPatch, patch) <= 0);
   const shardSlots = history?.shardSlots || assets.shardSlots;
-  const pathBoard = (id, selected, secondary) => {
-    const path = assets.runePaths[id];
-    if (!path) return '';
-    const slots = history?.runePaths[id] || path.slots;
-    return `<div class="rune-path"><h4 class="rune-heading">${icon(path, 22, 'round-icon rune-icon', true)}${escape(path.name)}</h4>
-      ${slots.slice(secondary ? 1 : 0).map((row, index) => {
-        const keystone = !secondary && index === 0;
-        return runeRow(row, selected, assets.runes, keystone ? 38 : 33, 'runes', patch, keystone);
-      }).join('')}</div>`;
+  const rowSlots = (row, selected, lookup) => {
+    const selectedIds = selected.map(Number);
+    return row.map(id => ({ metadata: lookup[id], active: selectedIds.includes(Number(id)) }));
   };
+  const trees = [
+    { id: runes.primaryStyle, selected: runes.primary || [], secondary: false },
+    { id: runes.secondaryStyle, selected: runes.secondary || [], secondary: true },
+  ];
+  return {
+    paths: trees.flatMap(({ id, selected, secondary }) => {
+      const path = assets.runePaths[id];
+      if (!path) return [];
+      const slots = history?.runePaths[id] || path.slots;
+      const rows = slots.slice(secondary ? 1 : 0).map(row => rowSlots(row, selected, assets.runes));
+      return [{ path, secondary, rows }];
+    }),
+    shards: shardSlots.map((row, index) => rowSlots(row, [runes.shards?.[index]], assets.shards)),
+  };
+}
+
+function runeBoard(layout, patch) {
   return `<div class="rune-board"><div class="rune-grid">
-    ${pathBoard(runes.primaryStyle, runes.primary || [], false)}
-    ${pathBoard(runes.secondaryStyle, runes.secondary || [], true)}
+    ${layout.paths.map(({ path, rows, secondary }) => `<div class="rune-path"><h4 class="rune-heading">${icon(path, 22, 'round-icon rune-icon', true)}${escape(path.name)}</h4>
+      ${rows.map((row, index) => {
+        const keystone = !secondary && index === 0;
+        return runeRow(row, keystone ? 38 : 33, 'runes', patch, keystone);
+      }).join('')}</div>`).join('')}
     <section class="rune-shards"><h4 class="rune-heading">Stat shards</h4><div class="shard-rows">
-      ${shardSlots.map((row, index) => runeRow(row, [runes.shards?.[index]], assets.shards, 24, 'shards', patch)).join('')}
+      ${layout.shards.map(row => runeRow(row, 24, 'shards', patch)).join('')}
     </div></section>
   </div></div>`;
 }
 
-function runeRow(row, selected, lookup, size, kind, patch, keystone = false) {
-  const selectedIds = selected.map(Number);
-  return `<div class="rune-row${keystone ? ' rune-row-keystones' : ''}">${row.map(id => {
-    const active = selectedIds.includes(Number(id));
-    return `<span class="rune-slot${active ? ' active' : ''}">${tooltipIcon(lookup[id], size, kind, patch, 'round-icon rune-icon')}</span>`;
-  }).join('')}</div>`;
+function runeRow(row, size, kind, patch, keystone = false) {
+  return `<div class="rune-row${keystone ? ' rune-row-keystones' : ''}">${row.map(({ metadata, active }) =>
+    `<span class="rune-slot${active ? ' active' : ''}">${tooltipIcon(metadata, size, kind, patch, 'round-icon rune-icon')}</span>`
+  ).join('')}</div>`;
 }
 
 function notify(message) {
@@ -365,6 +377,7 @@ function matchDetails(game, video) {
   const missingSpells = evidence?.unavailable?.summonerSpells;
   const details = [patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
   const date = video.publishedAt || video.publishedTimestamp ? `Upload date · ${videoDate(video, true)}` : 'Upload date pending';
+  const runeLayout = runes && runeBoardLayout(runes, patch);
   const runeNote = evidence?.unavailable?.runes?.reason ?? 'Rune selections are pending review.';
   const itemNote = Array.isArray(items) ? 'The final inventory had no finished items or boots.'
     : evidence?.unavailable?.items?.reason ?? 'Finished items are pending review.';
@@ -374,11 +387,6 @@ function matchDetails(game, video) {
     if (!button || button.disabled) return;
     button.disabled = true;
     try {
-      const runesFor = (ids, lookup) => (ids ?? []).map(id => lookup[id]).filter(Boolean);
-      const runePaths = runes ? [
-        { path: assets.runePaths[runes.primaryStyle], choices: runesFor(runes.primary, assets.runes) },
-        { path: assets.runePaths[runes.secondaryStyle], choices: runesFor(runes.secondary, assets.runes) },
-      ].filter(tree => tree.path) : [];
       const position = gameRole(game);
       const rank = rankLabel(game, true);
       const outcome = await copyMatchImage({
@@ -386,7 +394,7 @@ function matchDetails(game, video) {
         role: roles[position] && { name: roles[position], icon: `assets/roles/${position}.svg` },
         rank: rank && { name: rank, icon: `assets/ranks/${game.rank}.webp` },
         date, patch, kda,
-        spells: summonerSpellEntries(game), runePaths, shards: runesFor(runes?.shards, assets.shards),
+        spells: summonerSpellEntries(game), runeBoard: runeLayout,
         items: (items || []).map(id => itemMeta(id, patch)),
         itemNote: itemReviewLabel(game),
         spellNote: missingSpells?.checked ? 'Summoner spells unavailable' : 'Summoner spells pending',
@@ -411,7 +419,7 @@ function matchDetails(game, video) {
         <div class="actions"><button type="button" class="action" data-action="${shareImage}">Copy image</button></div>
       </div>
     </div>
-    <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runes, patch) + runeActions(runes, champion) : `<p>${escape(runeNote)}</p>`}
+    <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runeLayout, patch) + runeActions(runes, champion) : `<p>${escape(runeNote)}</p>`}
     <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds), { showQuestUpgradeNote: false })}` : `<p>${escape(itemNote)}</p>`}
   </div>`, game);
 }
@@ -484,7 +492,7 @@ function championBuilds(champion, games) {
     const label = runeName(runes?.primary?.[0]) || (runes ? 'Partial rune page' : missingRuneLabel);
     const inheritedCount = group.filter(game => game.evidence?.runeSource === 'same-video').length;
     return `<details class="build-summary" ${index === 0 ? 'open' : ''}><summary>${runes?.primary?.[0] ? tooltipIcon(assets.runes[runes.primary[0]], 23, 'runes', patch, 'round-icon rune-icon') : ''}<strong>${escape(label)}</strong><span>${countText(group.length, 'game')} ▾</span></summary>
-      ${runes ? runeBoard(runes, patch) + runeActions(runes, champion) + (inheritedCount === group.length ? runeProvenance(representative) : inheritedCount ? `<p class="build-caption">${countText(inheritedCount, 'game')} ${inheritedCount === 1 ? 'uses' : 'use'} the first rune page from the same upload.</p>` : runeProvenance(representative)) : ''}
+      ${runes ? runeBoard(runeBoardLayout(runes, patch), patch) + runeActions(runes, champion) + (inheritedCount === group.length ? runeProvenance(representative) : inheritedCount ? `<p class="build-caption">${countText(inheritedCount, 'game')} ${inheritedCount === 1 ? 'uses' : 'use'} the first rune page from the same upload.</p>` : runeProvenance(representative)) : ''}
       <p class="build-caption">Finished items and boots</p><div class="build-variants">${variants}${itemNotes}</div></details>`;
   }).join('');
 }
