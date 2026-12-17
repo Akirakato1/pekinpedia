@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T22:23:20.838Z",
+  "updatedAt": "2026-12-17T22:28:39.480Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10954,7 +10954,7 @@
       "title": "This NEW ITEM gives DAMAGE based off MANA. Ryze is about to be so OP.",
       "publishedAt": "2025-12-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ryze"
       ],
@@ -10973,6 +10973,13 @@
           "seconds": 1725,
           "label": "Game 1"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 1726
+      },
+      "reviewedGameStarts": [
+        15,
+        1726
       ]
     },
     {
@@ -10980,7 +10987,7 @@
       "title": "I hate Akshan Mid and this is why (Literally strongest Mid in the game right now)",
       "publishedAt": "2025-12-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akshan"
       ],
@@ -10995,6 +11002,9 @@
           "seconds": 1657,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -11002,7 +11012,7 @@
       "title": "This is why Zoe is BROKEN and has been for a long time",
       "publishedAt": "2025-12-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -11021,6 +11031,9 @@
           "seconds": 1989,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        22
       ]
     },
     {
@@ -62581,6 +62594,223 @@
             "at": 1842,
             "reason": "The opening was checked from 30:36 through 31:29 and the available postgame client footage was inspected. The second scoreboard shows Electrocute, which differs from the first game’s Conqueror. The footage does not show the rest of this rune page or its shards.",
             "source": "https://www.youtube.com/watch?v=yRIRKolNf5M&t=1842s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "ovbC3cuFfZ8",
+      "startSeconds": 0,
+      "champion": "Akshan",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 4,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8401,
+          8444
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3176,
+        3087,
+        3033,
+        6676
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ovbC3cuFfZ8&t=1641s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1641,
+        "notes": "The opening HUD shows Flash and Ignite, and the edited overlay shows the full rune page. Akshan faces Vladimir in mid at 02:07 in game. The 27:18 Ranked Solo/Duo victory scoreboard confirms Shiba Inu's 16/4/12 and the finished inventory. Doran's Blade, B. F. Sword and Oracle Lens are excluded. Shiba Inu's postgame Progression screen shows Master 338 LP and client patch 25.24. The remaining chapter is Arena at its opening, middle and near the end.",
+        "summonerSpellsAt": 7,
+        "rankSource": "footage",
+        "rankAt": 1589,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "oSp9bqnPAAw",
+      "startSeconds": 22,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 4,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3041,
+        3175,
+        4645,
+        6655,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=oSp9bqnPAAw&t=1971s",
+        "gameplayAt": 22,
+        "laneAt": 65,
+        "scoreboardAt": 1971,
+        "finalHudAt": 1945,
+        "notes": "The opening Arena preview leads into Ranked Solo/Duo at 0:22. Zoe brings Flash and Ignite and lanes against Galio at 2:00 in game. The scoreboard confirms an 11/4/7 victory and the finished inventory. The Needlessly Large Rod and trinket are excluded. Postgame progression shows Master 198 LP for Goodras Hips. The remaining chapter shows Arena rounds at 33:27, 43:00 and 52:34.",
+        "summonerSpellsAt": 26,
+        "rankSource": "footage",
+        "rankAt": 1969,
+        "runeSource": "footage",
+        "runesAt": 26
+      }
+    },
+    {
+      "videoId": "X223b9BJq20",
+      "startSeconds": 15,
+      "champion": "Ryze",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zoe",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 21,
+        "deaths": 4,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        2522,
+        3173,
+        6657,
+        3040,
+        3089,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=X223b9BJq20&t=1725s",
+        "gameplayAt": 15,
+        "laneAt": 94,
+        "scoreboardAt": 1725,
+        "finalHudAt": 1707,
+        "notes": "The creator calls this Game 2 and places it first. The level-18 spoiler crossfades into the first match at 0:15. Ryze brings Flash and Teleport and faces Zoe in mid at in-game 1:59. The PBE 26.01 Normal Draft postgame Victory scoreboard confirms 21/4/5 and Actualizer, Chainlaced Crushers, Rod of Ages, Seraph’s Embrace, Rabadon’s Deathcap and Shadowflame. The postgame did not display a ranked account tier.",
+        "summonerSpellsAt": 25,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 45,
+            "reason": "Dense sampling from the cut through first-wave play shows only the chapter caption and HUD, with no full rune overlay. The postgame client showed Stats, Graphs, Progression and the Scoreboard without opening the rune page.",
+            "source": "https://www.youtube.com/watch?v=X223b9BJq20&t=45s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "X223b9BJq20",
+      "startSeconds": 1726,
+      "champion": "Ryze",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 11,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        3040,
+        2522,
+        6655,
+        3175,
+        3089,
+        3135
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=X223b9BJq20&t=3616s",
+        "gameplayAt": 1726,
+        "laneAt": 1807,
+        "scoreboardAt": 3616,
+        "notes": "The 28:45 Game 1 chapter marker still shows the previous scoreboard. The first clean level-one shot is at the 28:46 checkpoint. Ryze brings Flash and Teleport and faces Azir in mid at in-game 1:27. The PBE 26.01 Normal Draft Defeat scoreboard confirms 17/11/2 and Seraph’s Embrace, Actualizer, Luden’s Echo, Spellslinger’s Shoes, Rabadon’s Deathcap and Void Staff. The postgame did not display a ranked account tier.",
+        "summonerSpellsAt": 1751,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1807,
+            "reason": "Dense opening footage from the cut through the first mid wave shows no full rune overlay. The final client showed Graphs, Progression and the Scoreboard without opening the Runes page.",
+            "source": "https://www.youtube.com/watch?v=X223b9BJq20&t=1807s"
           }
         },
         "rankSource": "assumed-master"
