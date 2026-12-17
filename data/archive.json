@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T22:15:35.434Z",
+  "updatedAt": "2026-12-17T22:18:11.345Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10928,7 +10928,7 @@
       "title": "AKALI is getting GUNBLADE BACK. Now she can heal while splitting easily.",
       "publishedAt": "2025-12-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akali"
       ],
@@ -10943,6 +10943,10 @@
           "seconds": 1836,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1836
       ]
     },
     {
@@ -62420,6 +62424,102 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "yRIRKolNf5M",
+      "startSeconds": 0,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 6,
+        "assists": 6
+      },
+      "runes": null,
+      "items": [
+        3146,
+        3157,
+        3175,
+        3041,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=yRIRKolNf5M&t=1833s",
+        "gameplayAt": 3,
+        "laneAt": 78,
+        "scoreboardAt": 1833,
+        "finalHudAt": 1806,
+        "notes": "Akali starts with Flash and Ignite and faces Ryze in mid at 01:48 in game. The final in-game scoreboard and 30:44 victory scoreboard confirm 17/6/6 and the completed inventory. The separate trinket and role quest icon are excluded. The postgame client shows Summoner's Rift Normal Draft on PBE patch 26.01 and does not show the account tier.",
+        "summonerSpellsAt": 9,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 11,
+            "reason": "The opening was checked through 0:52 and the postgame graphs and scoreboard were inspected. The opening scoreboard shows Conqueror and the Resolve secondary path, but the remaining runes and shards are not visible.",
+            "source": "https://www.youtube.com/watch?v=yRIRKolNf5M&t=11s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "yRIRKolNf5M",
+      "startSeconds": 1836,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kaisa",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 26,
+        "deaths": 4,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        3146,
+        3157,
+        3089,
+        3041,
+        4645,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=yRIRKolNf5M&t=3677s",
+        "gameplayAt": 1836,
+        "laneAt": 1914,
+        "finalHudAt": 3677,
+        "notes": "Game 2 starts at the published chapter marker. The opening HUD shows Flash and Ignite, and Akali faces Kai’Sa in mid at 01:58 in game. The last HUD before the Nexus animation confirms 26/4/7 at 31:21 in game and the final inventory. Zhonya’s Hourglass is visible off cooldown at 1:00:02 in the upload and remains in the same inventory slot at the end. The separate trinket and role quest icon are excluded. The postgame details confirm a 31:25 Summoner's Rift Normal Draft victory on PBE patch 26.01 and do not show the account tier. The first game ends in the client before the second begins, and the upload ends on the second game's postgame details.",
+        "summonerSpellsAt": 1845,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1842,
+            "reason": "The opening was checked from 30:36 through 31:29 and the available postgame client footage was inspected. The second scoreboard shows Electrocute, which differs from the first game’s Conqueror. The footage does not show the rest of this rune page or its shards.",
+            "source": "https://www.youtube.com/watch?v=yRIRKolNf5M&t=1842s"
+          }
+        },
+        "rankSource": "assumed-master"
       }
     }
   ]
