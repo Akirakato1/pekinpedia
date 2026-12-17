@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T21:22:40.366Z",
+  "updatedAt": "2026-12-17T21:29:48.417Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10718,7 +10718,7 @@
       "title": "This is why Orianna Mid is always OP and picked by pros all the time",
       "publishedAt": "2025-12-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Orianna"
       ],
@@ -10733,6 +10733,9 @@
           "seconds": 1479,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -10740,7 +10743,7 @@
       "title": "HATE ZOE? MALZAHAR is INSANELY GOOD AT COUNTERING HER",
       "publishedAt": "2025-12-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Malzahar",
         "Zoe"
@@ -10756,6 +10759,9 @@
           "seconds": 1665,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -14569,48 +14575,124 @@
     {
       "id": "mEiClWWPw-U",
       "title": "When River Shen gets 4 kills in the first 4 minutes mentals will be broken",
-      "publishedAt": null,
+      "publishedAt": "2025-07-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Shen"
+      ],
+      "publishedTimestamp": "2025-07-09T01:17:55.000Z",
+      "durationSeconds": 4424,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Chat Preview"
+        },
+        {
+          "seconds": 14,
+          "label": "River Shen"
+        },
+        {
+          "seconds": 1490,
+          "label": "Anivia Mid but say \"You Shall Not Pass\" during influential walls"
+        },
+        {
+          "seconds": 2886,
+          "label": "Full Crit Kaisa ADC"
+        }
       ]
     },
     {
       "id": "SMBxUk4peXY",
       "title": "Warwick Top but I only build Healing Items | Leblanc Support, Hwei Mid, K'Sante Top vs Pro Top",
-      "publishedAt": null,
+      "publishedAt": "2025-07-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei",
         "KSante",
         "Leblanc",
         "Warwick"
+      ],
+      "publishedTimestamp": "2025-07-08T03:46:53.000Z",
+      "durationSeconds": 5523,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Warwick"
+        },
+        {
+          "seconds": 1837,
+          "label": "Leblanc \"Support\""
+        },
+        {
+          "seconds": 2729,
+          "label": "4 Lost Chapter Items Hwei Mid"
+        },
+        {
+          "seconds": 3826,
+          "label": "K'Sante Top vs MSI Pro Top"
+        }
       ]
     },
     {
       "id": "CBDXwxKwHjk",
       "title": "When Brand gets his Wet Dream teamfight everyone literally explodes",
-      "publishedAt": null,
+      "publishedAt": "2025-07-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Brand"
+      ],
+      "publishedTimestamp": "2025-07-07T00:46:33.000Z",
+      "durationSeconds": 4725,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "HUGE SPOILER BRAND GAME"
+        },
+        {
+          "seconds": 26,
+          "label": "Brand Mid"
+        },
+        {
+          "seconds": 1334,
+          "label": "Crit Viego Mid (Insane Pop Off)"
+        },
+        {
+          "seconds": 3001,
+          "label": "AP Shaco Jungle"
+        }
       ]
     },
     {
       "id": "79tyIbge9YA",
       "title": "Jayce but I only build Hammers so I can truly One-Shot Hammertime",
-      "publishedAt": null,
+      "publishedAt": "2025-07-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Jayce"
+      ],
+      "publishedTimestamp": "2025-07-06T02:49:03.000Z",
+      "durationSeconds": 5866,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER/PREVIEW"
+        },
+        {
+          "seconds": 12,
+          "label": "Hammertime Jayce"
+        },
+        {
+          "seconds": 1892,
+          "label": "AP Kogmaw but build Nashors Tooth"
+        },
+        {
+          "seconds": 3040,
+          "label": "Ahri Mid (Educational)"
+        }
       ]
     },
     {
@@ -61469,6 +61551,125 @@
             "source": "https://www.youtube.com/watch?v=r1knu88-Djw&t=1816s"
           }
         }
+      }
+    },
+    {
+      "videoId": "beUWxdR7qa8",
+      "startSeconds": 0,
+      "champion": "Malzahar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zoe",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8139,
+          8106
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        2503,
+        3175,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=beUWxdR7qa8&t=1635s",
+        "gameplayAt": 3,
+        "laneAt": 77,
+        "scoreboardAt": 1635,
+        "finalHudAt": 1613,
+        "notes": "The level-one HUD shows Flash and Teleport. A full rune overlay appears during Malzahar's recall after the opening invade. Malzahar faces Zoe in mid at 01:59 in game. The last in-game scoreboard and 27:38 victory scoreboard agree on 11/3/10 and the final inventory. Doran's Ring, Blasting Wand and the trinket are excluded. The postgame Progression screen shows Master 322 LP and client patch 25.24. The later chapter shows Arena at the opening, middle and end.",
+        "summonerSpellsAt": 9,
+        "rankSource": "footage",
+        "rankAt": 1630,
+        "runeSource": "footage",
+        "runesAt": 29
+      }
+    },
+    {
+      "videoId": "kx1J-l_CR2w",
+      "startSeconds": 0,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lux",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8226,
+          8234,
+          8236
+        ],
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        4628,
+        2503,
+        4646,
+        3171
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=kx1J-l_CR2w&t=1476s",
+        "gameplayAt": 5,
+        "laneAt": 59,
+        "scoreboardAt": 1476,
+        "notes": "Orianna takes Flash and Teleport and faces Lux mid. The opening overlay shows Arcane Comet, Manaflow Band, Celerity, Gathering Storm, Cash Back and Triple Tonic with Adaptive Force, Move Speed and Health Scaling. The ranked Victory scoreboard shows 9/4/6 and Horizon Focus, Blackfire Torch, Stormsurge and Crimson Lucidity. Dark Seal and the trinket are excluded. The client progression shows Master at 262 LP. The remaining chapter is a single Arena match, confirmed in rounds one, six and twelve.",
+        "summonerSpellsAt": 9,
+        "rankSource": "footage",
+        "rankAt": 1430,
+        "runeSource": "footage",
+        "runesAt": 5
       }
     }
   ]
