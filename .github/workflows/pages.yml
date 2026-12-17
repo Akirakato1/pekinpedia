@@ -42,7 +42,7 @@ jobs:
       - name: Assemble static site
         run: |
           mkdir public
-          cp index.html styles.css public/
+          cp index.html about.html styles.css public/
           cp -R assets data js public/
       - uses: actions/upload-pages-artifact@v4
         with:

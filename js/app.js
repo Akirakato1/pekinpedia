@@ -7,6 +7,7 @@ const dialog = $('#detail-dialog');
 const results = $('#results');
 const toast = $('#toast');
 const pageSize = 12;
+const favoritesStorageKey = 'pekinpedia:favorites';
 const roles = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot carry', support: 'Support' };
 const filterRoles = Object.keys(roles);
 const ranks = { unranked: 'Unranked', iron: 'Iron', bronze: 'Bronze', silver: 'Silver', gold: 'Gold', platinum: 'Platinum', emerald: 'Emerald', diamond: 'Diamond', master: 'Master', grandmaster: 'Grandmaster', challenger: 'Challenger' };
@@ -20,7 +21,19 @@ let championIds = [];
 let videoById = new Map();
 let matches = [];
 let highlight = -1;
-const state = { champions: new Set(), roles: new Set(), view: 'games', sort: 'newest', page: 1 };
+const params = new URLSearchParams(location.search);
+const requestedView = params.get('view');
+const state = { champions: new Set(), roles: new Set(), view: ['videos', 'favorites'].includes(requestedView) ? requestedView : 'games', sort: 'newest', page: 1 };
+const favorites = readFavorites();
+
+if (state.view === 'favorites') {
+  document.body.classList.add('favorites-view');
+  document.title = 'Favorites · Pekinpedia';
+  $('#archive-title').textContent = 'Favorites';
+  $('#history-title').classList.add('sr-only');
+  const link = $('#favorites-link');
+  link?.setAttribute('aria-current', 'page');
+}
 
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const normalize = value => String(value).normalize('NFKD').toLowerCase().replace(/[^a-z\d]/g, '');
@@ -163,11 +176,66 @@ function notify(message) {
   toastTimer = setTimeout(() => { toast.hidden = true; }, 3900);
 }
 
-function openDialog(title, markup) {
+function readFavorites() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(favoritesStorageKey));
+    return new Set(Array.isArray(stored) ? stored.filter(key => typeof key === 'string') : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function favoriteKey({ videoId, startSeconds }) {
+  return `${videoId}:${startSeconds}`;
+}
+
+function favoriteButton(game) {
+  const key = favoriteKey(game);
+  const saved = favorites.has(key);
+  const label = `Favorite ${championName(game.champion)} at ${timeLabel(game.startSeconds)}`;
+  return `<button class="match-favorite" type="button" data-favorite="${escape(key)}" aria-label="${escape(label)}" aria-pressed="${saved}" title="${saved ? 'Remove from favorites' : 'Add to favorites'}"><span aria-hidden="true">${saved ? '★' : '☆'}</span></button>`;
+}
+
+function toggleFavorite(button) {
+  const key = button.dataset.favorite;
+  const saved = !favorites.has(key);
+  if (saved) favorites.add(key);
+  else favorites.delete(key);
+
+  try {
+    localStorage.setItem(favoritesStorageKey, JSON.stringify([...favorites]));
+  } catch {
+    notify('Favorites could only be saved for this visit.');
+  }
+
+  if (state.view === 'favorites') {
+    const index = [...results.querySelectorAll('[data-favorite]')].indexOf(button);
+    render({ keepFilters: true });
+    if (index >= 0) {
+      const remaining = results.querySelectorAll('[data-favorite]');
+      const next = remaining[Math.min(index, remaining.length - 1)] || $('#archive-title');
+      if (!remaining.length) next.tabIndex = -1;
+      next.focus({ preventScroll: true });
+    }
+  }
+  for (const star of document.querySelectorAll('[data-favorite]')) {
+    if (star.dataset.favorite !== key) continue;
+    star.setAttribute('aria-pressed', saved);
+    star.title = saved ? 'Remove from favorites' : 'Add to favorites';
+    star.firstElementChild.textContent = saved ? '★' : '☆';
+  }
+}
+
+function openDialog(title, markup, game) {
   document.body.append(toast);
   toast.hidden = true;
   $('#dialog-title').textContent = title;
   $('#dialog-content').innerHTML = markup;
+  const favorite = $('#dialog-favorite');
+  if (favorite) {
+    favorite.innerHTML = game ? favoriteButton(game) : '';
+    favorite.hidden = !game;
+  }
   if (!dialog.open) dialog.showModal();
 }
 
@@ -275,7 +343,7 @@ function matchDetails(game, video) {
     <h3>${origin}</h3>${evidence?.notes ? `<p>${escape(evidence.notes)}</p>` : ''}
     ${timestamps.length ? `<p>${timestamps.join(' · ')}</p>` : sourceLink ? `<p><a href="${sourceLink}" ${external}>${escape(evidence.label || 'View video evidence')} ↗</a></p>` : ''}
     ${corroboration ? `<p><a href="${corroboration}" ${external}>View match history ↗</a></p>` : ''}
-  </div>`);
+  </div>`, game);
 }
 
 function matchRow(game) {
@@ -288,6 +356,7 @@ function matchRow(game) {
   const resultClass = ['win', 'loss'].includes(result) ? result : '';
   const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, roles[position], opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date, ...spells.map(([key, spell]) => `${key} ${spell.name}`)].filter(Boolean).join(', ');
   return `<article class="match ${resultClass}" data-action="${detail}">
+    ${favoriteButton(game)}
     <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">${icon(assets.champions[champion], 41, '', true)}<span><span class="match-name"><strong>${escape(championName(champion))}</strong>${roleIcon(position, true)}</span>${summonerSpellIcons(spells, 16)}<span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></button>
     <span class="match-body">${opponent ? `<span class="matchup"><span class="matchup-prefix">VS</span>${icon(assets.champions[opponent], 19, '', true)}<span>${escape(championName(opponent))}</span></span>` : '<span class="stat-label">Matchup pending</span>'}
       ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</span>
@@ -338,19 +407,88 @@ function championBuilds(champion, games) {
   }).join('');
 }
 
+let activeBuildChampion;
+const frequencyShare = new Intl.NumberFormat('en', { style: 'percent', maximumFractionDigits: 2 });
+
+function championFrequency(games, expanded) {
+  const counts = new Map();
+  let total = 0;
+  for (const { champion } of games) {
+    if (!Object.hasOwn(assets.champions, champion)) continue;
+    counts.set(champion, (counts.get(champion) ?? 0) + 1);
+    total += 1;
+  }
+  if (!total) return '<p class="empty">No games with a known champion match these filters.</p>';
+
+  const ranked = [...counts].sort(([a, aCount], [b, bCount]) => bCount - aCount || championName(a).localeCompare(championName(b)));
+  const maxCount = ranked[0][1];
+  const visibleCount = 20;
+  const list = entries => `<ol class="champion-frequency" role="list">${entries.map(([champion, count]) => `<li>
+    ${icon(assets.champions[champion], 23, '', true)}
+    <span class="champion-frequency-name">${escape(championName(champion))}</span>
+    <span class="champion-frequency-values">${countText(count, 'game')} <span>${frequencyShare.format(count / total)}</span></span>
+    <span class="champion-frequency-track" aria-hidden="true"><span style="width:${count / maxCount * 100}%"></span></span>
+  </li>`).join('')}</ol>`;
+  const remainder = ranked.slice(visibleCount);
+  const more = remainder.length ? `<details class="champion-frequency-more" ${expanded ? 'open' : ''}>
+    <summary><span>Show ${remainder.length} more</span><span>Show fewer champions</span></summary>${list(remainder)}</details>` : '';
+  return list(ranked.slice(0, visibleCount)) + more;
+}
+
+function renderBuildTabs(panel, champions, games) {
+  panel.innerHTML = `<div class="build-champion-tabs" role="tablist" aria-label="Champion builds">${champions.map((champion, index) => `
+    <button type="button" class="build-champion-tab" role="tab" id="build-tab-${index}" aria-controls="build-panel-${index}" aria-selected="false" tabindex="-1">
+      ${icon(assets.champions[champion], 19, '', true)}${escape(championName(champion))}</button>`).join('')}</div>
+    ${champions.map((_, index) => `<div class="build-champion-panel" id="build-panel-${index}" role="tabpanel" aria-labelledby="build-tab-${index}" tabindex="0" hidden></div>`).join('')}`;
+  const tabList = panel.querySelector('.build-champion-tabs');
+  const tabs = [...tabList.querySelectorAll('[role="tab"]')];
+  const panels = [...panel.querySelectorAll('[role="tabpanel"]')];
+
+  function activate(index, focus = false) {
+    activeBuildChampion = champions[index];
+    for (const [tabIndex, tab] of tabs.entries()) {
+      const selected = tabIndex === index;
+      tab.setAttribute('aria-selected', selected);
+      tab.tabIndex = selected ? 0 : -1;
+      panels[tabIndex].hidden = !selected;
+    }
+    const active = panels[index];
+    if (!active.hasChildNodes()) active.innerHTML = championBuilds(activeBuildChampion, games.filter(game => game.champion === activeBuildChampion));
+    if (focus) tabs[index].focus();
+  }
+
+  tabList.addEventListener('click', event => {
+    const index = tabs.indexOf(event.target.closest('[role="tab"]'));
+    if (index >= 0) activate(index, true);
+  });
+  tabList.addEventListener('keydown', event => {
+    const index = tabs.indexOf(event.target);
+    if (index === -1) return;
+    const next = new Map([
+      ['ArrowLeft', (index + tabs.length - 1) % tabs.length], ['ArrowRight', (index + 1) % tabs.length],
+      ['Home', 0], ['End', tabs.length - 1]
+    ]).get(event.key);
+    if (next === undefined) return;
+    event.preventDefault();
+    activate(next, true);
+  });
+  activate(Math.max(0, champions.indexOf(activeBuildChampion)));
+}
+
 function renderBuilds(games) {
   const panel = $('#build-results');
-  if (!state.champions.size) {
-    const example = games.find(game => game.runes && game.items?.length);
-    const openExample = example ? register(() => addChampion(example.champion, true)) : null;
-    panel.innerHTML = `<p class="empty">Choose a champion to see their recorded rune pages and builds.</p>${example ? `<div class="actions"><button type="button" class="action" data-action="${openExample}">View ${escape(championName(example.champion))} builds ↗</button></div>` : ''}`;
-    return;
+  const champions = [...state.champions];
+  $('#builds-title').textContent = champions.length ? 'Build overview' : 'Champion frequency';
+  $('.build-heading p').textContent = champions.length ? 'Rune pages and finished items' : 'Share of games with a known champion';
+  if (!champions.length) {
+    activeBuildChampion = undefined;
+    panel.innerHTML = championFrequency(games, panel.querySelector('.champion-frequency-more')?.open);
+  } else if (champions.length === 1) {
+    [activeBuildChampion] = champions;
+    panel.innerHTML = championBuilds(activeBuildChampion, games);
+  } else {
+    renderBuildTabs(panel, champions, games);
   }
-  panel.innerHTML = [...state.champions].map(champion => {
-    const builds = championBuilds(champion, games.filter(game => game.champion === champion));
-    if (state.champions.size === 1) return builds;
-    return `<section class="champion-builds"><h4>${icon(assets.champions[champion], 23, '', true)}${escape(championName(champion))}</h4>${builds}</section>`;
-  }).join('');
 }
 
 function renderFilters() {
@@ -369,37 +507,40 @@ function matchingVideos(games) {
 }
 
 function render({ keepFilters = false } = {}) {
-  actions.clear();
-  if (!keepFilters) renderFilters();
-  const games = matchingGames();
-  const videos = matchingVideos(games);
-  const total = state.view === 'games' ? games.length : videos.length;
+  const retainedActions = new Set(dialog.open ? [...dialog.querySelectorAll('[data-action]')].map(button => Number(button.dataset.action)) : []);
+  for (const id of actions.keys()) if (!retainedActions.has(id)) actions.delete(id);
+  const favoritesView = state.view === 'favorites';
+  if (!keepFilters && !favoritesView) renderFilters();
+  const games = favoritesView ? archive.games.filter(game => favorites.has(favoriteKey(game))) : matchingGames();
+  const videos = favoritesView ? [] : matchingVideos(games);
+  const showGames = state.view !== 'videos';
+  const total = showGames ? games.length : videos.length;
   const pages = Math.max(1, Math.ceil(total / pageSize));
   state.page = Math.min(state.page, pages);
   const pageStart = (state.page - 1) * pageSize;
   const direction = state.sort === 'oldest' ? -1 : 1;
-  const rows = state.view === 'games' ? games : videos;
+  const rows = showGames ? games : videos;
   const ordered = rows.toSorted((a, b) => {
     const aOrder = videoById.get(a.videoId || a.id).order;
     const bOrder = videoById.get(b.videoId || b.id).order;
     return direction * (aOrder - bOrder) || (a.startSeconds || 0) - (b.startSeconds || 0);
   });
   const display = ordered.slice(pageStart, pageStart + pageSize);
-  const champion = state.champions.size === 1 ? state.champions.values().next().value : null;
-  $('#history-title').textContent = champion ? `${championName(champion)} history` : 'Game history';
+  const champion = !favoritesView && state.champions.size === 1 ? state.champions.values().next().value : null;
+  $('#history-title').textContent = favoritesView ? 'Saved games' : champion ? `${championName(champion)} history` : 'Game history';
   $('#game-count').textContent = games.length.toLocaleString();
   $('#video-count').textContent = videos.length.toLocaleString();
   for (const button of document.querySelectorAll('[data-view]')) button.setAttribute('aria-pressed', button.dataset.view === state.view);
-  const empty = state.view === 'games'
-    ? (videos.length ? 'No timestamped games match these filters. Check the Guide videos tab.' : 'No games match these filters.')
+  const empty = favoritesView ? 'No favorite games yet. <a href="./">Browse the archive</a> and use a game’s star to save it.'
+    : showGames ? (videos.length ? 'No timestamped games match these filters. Check the Guide videos tab.' : 'No games match these filters.')
     : 'No uploads match these filters.';
-  results.innerHTML = display.length ? `<div class="rows">${display.map(state.view === 'games' ? matchRow : videoRow).join('')}</div>` : `<p class="empty">${empty}</p>`;
+  results.innerHTML = display.length ? `<div class="rows">${display.map(showGames ? matchRow : videoRow).join('')}</div>` : `<p class="empty">${empty}</p>`;
   results.setAttribute('aria-busy', 'false');
   const pagination = $('#pagination');
   pagination.hidden = pages < 2;
   pagination.innerHTML = `<button type="button" class="action" data-page="-1" ${state.page <= 1 ? 'disabled' : ''}>← Previous</button><span>Page ${state.page} of ${pages}</span><button type="button" class="action" data-page="1" ${state.page >= pages ? 'disabled' : ''}>Next →</button>`;
-  renderBuilds(games);
-  $('#announcement').textContent = `${countText(total, state.view === 'games' ? 'game' : 'guide video')}${champion ? ` for ${championName(champion)}` : ''}. Page ${state.page} of ${pages}.`;
+  if (!favoritesView) renderBuilds(games);
+  $('#announcement').textContent = `${countText(total, favoritesView ? 'favorite game' : showGames ? 'game' : 'guide video')}${champion ? ` for ${championName(champion)}` : ''}. Page ${state.page} of ${pages}.`;
 }
 
 function syncUrl() {
@@ -408,8 +549,8 @@ function syncUrl() {
   url.searchParams.delete('role');
   for (const champion of state.champions) url.searchParams.append('champion', champion);
   for (const role of state.roles) url.searchParams.append('role', role);
-  if (state.view === 'videos') url.searchParams.set('view', 'videos');
-  else url.searchParams.delete('view');
+  if (state.view === 'games') url.searchParams.delete('view');
+  else url.searchParams.set('view', state.view);
   history.replaceState(null, '', url);
 }
 
@@ -455,26 +596,14 @@ function suggest() {
   input.setAttribute('aria-expanded', 'true');
 }
 
-function coverage() {
-  if (!archive) return openDialog('Archive coverage', '<p>Archive data is loading.</p>');
-  const reviewed = archive.games.filter(game => evidenceLabel[game.evidence?.kind]).length;
-  const date = archive.updatedAt ? dateLabel.format(new Date(archive.updatedAt)) : '';
-  openDialog('Archive coverage', `<div class="dialog-copy"><p>The public guide archive starts in 2023 and follows PekinWoof’s main YouTube channel. It currently indexes ${countText(archive.videos.length, 'upload')} and ${countText(archive.games.length, 'timestamped game')}${date ? `, updated ${escape(date)}` : ''}.</p>
-  <ul><li><strong>Creator chapter.</strong> A timestamp listed by PekinWoof. The attached champion and lane may come from the title or description.</li><li><strong>Footage review.</strong> ${countText(reviewed, 'game')} with gameplay or final-score evidence. The details panel links to the footage and any corroboration.</li><li><strong>Guide videos.</strong> Indexed uploads. Champion suggestions use the title and known chapters. Some uploads include multiple game modes.</li></ul>
-  <p>Game dates use the YouTube upload date. A later game can use the opening game’s rune page when a reviewer confirms it has no separate page. Rank comes from footage, another game in the same upload, or a labeled Master assumption.</p>
-  <p>Build summaries include recorded finished items and boots. Missing selections, opponents, and KDA show as pending.</p>
-  <h3>Using builds in League</h3><p>For items, open Collection → Items → Import Item Sets and paste the copied set or open the downloaded JSON. For runes, open Collection → Runes and recreate the page using the copied selections.</p>
-  <p><a href="https://www.youtube.com/@PekinWoof/videos" ${external}>PekinWoof’s uploads ↗</a></p></div>`);
-}
-
 document.addEventListener('click', event => {
-  const help = event.target.closest('[data-help]');
-  if (help) return coverage();
   if (!archive) return;
   const option = event.target.closest('[data-suggestion]');
   if (option) return addChampion(option.dataset.suggestion);
   if (!event.target.closest('#search-form')) closeSuggestions();
   if (event.target.closest('a[href]')) return;
+  const favorite = event.target.closest('[data-favorite]');
+  if (favorite) return toggleFavorite(favorite);
   const action = event.target.closest('[data-action]');
   if (action) {
     if (action.classList.contains('match')) action.querySelector('.match-identity').focus({ preventScroll: true });
@@ -506,7 +635,7 @@ document.addEventListener('click', event => {
   if (page) {
     state.page += Number(page.dataset.page);
     render({ keepFilters: true });
-    const heading = $('#history-title');
+    const heading = state.view === 'favorites' ? $('#archive-title') : $('#history-title');
     heading.setAttribute('tabindex', '-1');
     heading.focus();
   }
@@ -546,7 +675,7 @@ input.addEventListener('keydown', event => {
   suggestions.children[highlight].scrollIntoView({ block: 'nearest' });
 });
 document.addEventListener('keydown', event => {
-  if (event.key !== '/' || event.altKey || event.ctrlKey || event.metaKey || dialog.open || event.target.closest('input, textarea, select, [contenteditable]')) return;
+  if (event.key !== '/' || event.altKey || event.ctrlKey || event.metaKey || dialog.open || state.view === 'favorites' || event.target.closest('input, textarea, select, [contenteditable]')) return;
   event.preventDefault();
   input.focus();
 });
@@ -561,14 +690,12 @@ try {
   [archive, assets] = await Promise.all([loadJson('data/archive.json', 'no-cache'), loadJson('data/game-assets.json')]);
   championIds = Object.keys(assets.champions).sort((a, b) => championName(a).localeCompare(championName(b)));
   videoById = new Map(archive.videos.map((video, order) => [video.id, { ...video, order }]));
-  const params = new URLSearchParams(location.search);
   for (const value of params.getAll('champion')) {
     const requested = normalize(value);
     const champion = championIds.find(id => normalize(id) === requested || normalize(championName(id)) === requested);
     if (champion) state.champions.add(champion);
   }
   for (const role of params.getAll('role')) if (filterRoles.includes(role)) state.roles.add(role);
-  state.view = params.get('view') === 'videos' ? 'videos' : 'games';
   render();
 } catch (error) {
   results.setAttribute('aria-busy', 'false');

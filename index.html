@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=match-previews">
-  <script type="module" src="js/app.js?v=match-previews"></script>
+  <link rel="stylesheet" href="styles.css?v=archive-navigation">
+  <script type="module" src="js/app.js?v=archive-navigation"></script>
   <script type="module" src="js/twitch-status.js"></script>
 </head>
 <body>
@@ -20,11 +20,11 @@
     <div class="shell masthead-inner">
       <a class="brand" href="./" aria-label="Pekinpedia home"><img src="assets/channel-avatar.webp" alt="" width="27" height="27"><span>Pekin<span>pedia</span></span></a>
       <nav aria-label="Main navigation">
-        <a class="nav-current" href="#archive">Archive</a>
-        <button class="text-button" type="button" data-help="coverage">Coverage</button>
+        <a id="favorites-link" href="./?view=favorites">Favorites</a>
+        <a href="./about.html">About</a>
       </nav>
       <div class="creator-links">
-        <a class="channel-link" href="https://www.youtube.com/@PekinWoof" target="_blank" rel="noopener noreferrer" aria-label="PekinWoof on YouTube"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg><span class="channel-label">YouTube</span><span class="channel-arrow" aria-hidden="true">↗</span></a>
+        <a class="channel-link" href="https://www.youtube.com/@PekinWoof" target="_blank" rel="noopener noreferrer" aria-label="PekinWoof on YouTube"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg><span class="channel-label">YouTube</span></a>
         <a class="channel-link twitch-link" id="twitch-link" href="https://www.twitch.tv/pekinwoof" target="_blank" rel="noopener noreferrer" aria-label="PekinWoof on Twitch"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h16v12l-5 5h-4l-3 3v-3H5zM11 8v5m5-5v5"/></svg><span class="channel-label">Twitch</span><span class="twitch-live-dot" aria-hidden="true" hidden></span></a>
       </div>
     </div>
@@ -50,7 +50,6 @@
     <section class="archive" id="archive" aria-labelledby="archive-title">
       <div class="archive-heading">
         <div><h2 id="archive-title">Explore the archive</h2><p id="archive-description">Browse games and guide uploads by champion and role.</p></div>
-        <button class="coverage-button" type="button" data-help="coverage"><span class="status-dot"></span><span id="coverage-summary">2023–present</span><span aria-hidden="true">ⓘ</span></button>
       </div>
       <div class="archive-filters">
         <div class="filter-row">
@@ -79,8 +78,8 @@
           <nav class="pagination" id="pagination" aria-label="Results pages" hidden></nav>
         </section>
         <aside class="builds" aria-labelledby="builds-title">
-          <div class="build-heading"><span class="build-symbol" aria-hidden="true">◇</span><div><h3 id="builds-title">Build overview</h3><p>Rune pages and finished items</p></div></div>
-          <div id="build-results"><p class="empty">Choose a champion to compare builds.</p></div>
+          <div class="build-heading"><span class="build-symbol" aria-hidden="true">◇</span><div><h3 id="builds-title">Champion frequency</h3><p>Share of archived games</p></div></div>
+          <div id="build-results"><p class="empty">Loading champion frequency…</p></div>
         </aside>
       </div>
       <p id="announcement" class="sr-only" aria-live="polite"></p>
@@ -88,7 +87,7 @@
   </main>
   <footer class="footer"><div class="shell footer-inner"><a class="brand footer-brand" href="./"><img src="assets/channel-avatar.webp" alt="" width="21" height="21"><span>Pekin<span>pedia</span></span></a><p>Fan project featuring PekinWoof’s videos and Riot Games game assets.</p><a href="https://github.com/Akirakato1/pekinpedia" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
   <dialog id="detail-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-heading"><h2 id="dialog-title"></h2><form method="dialog"><button class="close-dialog" aria-label="Close" type="submit">×</button></form></div>
+    <div class="dialog-heading"><div class="dialog-title-group"><span id="dialog-favorite" hidden></span><h2 id="dialog-title"></h2></div><form method="dialog"><button class="close-dialog" aria-label="Close" type="submit">×</button></form></div>
     <div id="dialog-content"></div>
   </dialog>
   <div id="toast" class="toast" role="status" hidden></div>
