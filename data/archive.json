@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T14:31:07.303Z",
+  "updatedAt": "2026-12-17T17:05:14.679Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10246,1472 +10246,3280 @@
     {
       "id": "4himuhfe0zE",
       "title": "I have an 80% Winrate on Zoe in High Elo. This is why she is S+ Tier",
-      "publishedAt": null,
+      "publishedAt": "2025-12-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
-      "publishedLabel": "11mo ago",
+      "status": "partial",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-12-31T02:58:26.000Z",
+      "durationSeconds": 4358,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1635,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2727,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "5TmkLCzzeY0",
       "title": "First Strike GOLD PRINTING AHRI MID is STRONG?! Here's how to DOMINATE with it.",
-      "publishedAt": null,
+      "publishedAt": "2025-12-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Ahri"
+      ],
+      "publishedTimestamp": "2025-12-30T04:10:37.000Z",
+      "durationSeconds": 4163,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler (Game 1)"
+        },
+        {
+          "seconds": 25,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1682,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2565,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "pHg__PfJ7qw",
       "title": "I HATE AKSHAN AND HIS STUPID OP KIT. Here's how to easily win on him.",
-      "publishedAt": null,
+      "publishedAt": "2025-12-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Akshan"
+      ],
+      "publishedTimestamp": "2025-12-29T03:23:18.000Z",
+      "durationSeconds": 4038,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 881,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2707,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "_LpUYxulTiU",
       "title": "When Jhin gets 26 STACKS of HUBRIS with AXIOM ARC",
-      "publishedAt": null,
+      "publishedAt": "2025-12-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Jhin"
+      ],
+      "publishedTimestamp": "2025-12-28T03:15:18.000Z",
+      "durationSeconds": 4807,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1692,
+          "label": "Game 2 (Jhin Mid)"
+        },
+        {
+          "seconds": 3442,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "83nQOB3VpFg",
       "title": "I hate how disgusting Akali's Kit is. Here's how I abuse it to dominate High Elo",
-      "publishedAt": null,
+      "publishedAt": "2025-12-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Akali"
+      ],
+      "publishedTimestamp": "2025-12-27T02:18:06.000Z",
+      "durationSeconds": 3879,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler (Game 2)"
+        },
+        {
+          "seconds": 12,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1557,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2630,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "3QcNhw7kDfw",
       "title": "RYLAIS FIRST BRAND MID is HIDDEN OP. No one plays him but he is CRAZY STRONG",
-      "publishedAt": null,
+      "publishedAt": "2025-12-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Brand"
+      ],
+      "publishedTimestamp": "2025-12-26T02:58:06.000Z",
+      "durationSeconds": 3999,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1732,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2586,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "p2xqSXKLvP8",
       "title": "BLUE CARD ONE-SHOT IS POSSIBLE. And with Cash Back buffs maybe strong again?!",
-      "publishedAt": null,
+      "publishedAt": "2025-12-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago"
+      "publishedTimestamp": "2025-12-25T03:53:15.000Z",
+      "durationSeconds": 3881,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 16,
+          "label": "Blue Card TF"
+        },
+        {
+          "seconds": 2280,
+          "label": "Arena TF"
+        }
+      ]
     },
     {
       "id": "updy1Eat_W4",
       "title": "Sylas Mid becomes an UNKILLABLE INSANE FIGHTER at 3 items. And that's just the beginning.",
-      "publishedAt": null,
+      "publishedAt": "2025-12-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Sylas"
+      ],
+      "publishedTimestamp": "2025-12-24T01:19:16.000Z",
+      "durationSeconds": 3056,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Sylas"
+        },
+        {
+          "seconds": 1751,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "2ERPK3welro",
       "title": "PRINTING GOLD LUX MID HAS NEVER BEEN STRONGER. +2500 Gold from Runes.",
-      "publishedAt": null,
+      "publishedAt": "2025-12-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Lux"
+      ],
+      "publishedTimestamp": "2025-12-23T03:52:06.000Z",
+      "durationSeconds": 6090,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler (Game 2)"
+        },
+        {
+          "seconds": 13,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2109,
+          "label": "Game 2 (2500 Gold from Runes Game)"
+        },
+        {
+          "seconds": 4683,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "75fJxGAhVO4",
       "title": "I took SHROOM TEEMO MID to HIGH ELO. And it works?!",
-      "publishedAt": null,
+      "publishedAt": "2025-12-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Teemo"
+      ],
+      "publishedTimestamp": "2025-12-22T02:59:25.000Z",
+      "durationSeconds": 4569,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2388,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3287,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "HjG4Zxc4xq8",
       "title": "Zoe is BROKEN, one of the BEST MIDS in the ENTIRE GAME",
-      "publishedAt": null,
+      "publishedAt": "2025-12-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-12-21T06:42:27.000Z",
+      "durationSeconds": 3182,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zoe"
+        },
+        {
+          "seconds": 1542,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "Os9WlGPUPkc",
       "title": "NEEKO MID is INSANE at SOLO KILLS. Just LAND ULT = KILL",
-      "publishedAt": null,
+      "publishedAt": "2025-12-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Neeko"
+      ],
+      "publishedTimestamp": "2025-12-20T03:05:10.000Z",
+      "durationSeconds": 2991,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Neeko"
+        },
+        {
+          "seconds": 1849,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "wFlPmGeFZnA",
       "title": "This is why Qiyana Mid is the BEST AD Assassin",
-      "publishedAt": null,
+      "publishedAt": "2025-12-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Qiyana"
+      ],
+      "publishedTimestamp": "2025-12-19T03:19:40.000Z",
+      "durationSeconds": 3095,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Qiyana"
+        },
+        {
+          "seconds": 1708,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "gmNrpOKS_SU",
       "title": "LUX MID got BUFFED so it's time to bring her to HIGH ELO",
-      "publishedAt": null,
+      "publishedAt": "2025-12-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Lux"
+      ],
+      "publishedTimestamp": "2025-12-18T04:12:54.000Z",
+      "durationSeconds": 3238,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Lux Mid"
+        },
+        {
+          "seconds": 1820,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "-kGf3DY1kIU",
       "title": "SWAIN MID has become S TIER after the BUFFS",
-      "publishedAt": null,
+      "publishedAt": "2025-12-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "11mo ago",
       "champions": [
         "Swain"
+      ],
+      "publishedTimestamp": "2025-12-17T03:19:17.000Z",
+      "durationSeconds": 3861,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Swain"
+        },
+        {
+          "seconds": 2272,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "r1knu88-Djw",
       "title": "When AP Twitch Mid gets 25 Kills and makes High Elo look bronze",
-      "publishedAt": null,
+      "publishedAt": "2025-12-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Twitch"
+      ],
+      "publishedTimestamp": "2025-12-16T04:00:59.000Z",
+      "durationSeconds": 5025,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1810,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 3596,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "kx1J-l_CR2w",
       "title": "This is why Orianna Mid is always OP and picked by pros all the time",
-      "publishedAt": null,
+      "publishedAt": "2025-12-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Orianna"
+      ],
+      "publishedTimestamp": "2025-12-15T04:13:47.000Z",
+      "durationSeconds": 2804,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Orianna"
+        },
+        {
+          "seconds": 1479,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "beUWxdR7qa8",
       "title": "HATE ZOE? MALZAHAR is INSANELY GOOD AT COUNTERING HER",
-      "publishedAt": null,
+      "publishedAt": "2025-12-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Malzahar",
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-12-14T04:14:00.000Z",
+      "durationSeconds": 3280,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Malz"
+        },
+        {
+          "seconds": 1665,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "H8OfcI4Hvh0",
       "title": "Not even CHALLENGERS know Miss Fortune Mid with Axiom is INSANELY STRONG",
-      "publishedAt": null,
+      "publishedAt": "2025-12-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "MissFortune"
+      ],
+      "publishedTimestamp": "2025-12-13T03:31:42.000Z",
+      "durationSeconds": 4443,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1572,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3241,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "i7v8YSe_ytU",
       "title": "No one in High Elo plays Kennen Mid. But I will because he's insane",
-      "publishedAt": null,
+      "publishedAt": "2025-12-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kennen"
+      ],
+      "publishedTimestamp": "2025-12-12T01:34:47.000Z",
+      "durationSeconds": 4938,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1736,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2998,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "udEfNDFj1ak",
       "title": "INFINITE STUN ZILEAN MID HAS A NEW ITEM. 30% FASTER COMBO PERMASTUN COMBO.",
-      "publishedAt": null,
+      "publishedAt": "2025-12-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zilean"
+      ],
+      "publishedTimestamp": "2025-12-11T04:33:07.000Z",
+      "durationSeconds": 5853,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1773,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 4408,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "WaxfyrmQd7k",
       "title": "How to play Leblanc like a Challenger",
-      "publishedAt": null,
+      "publishedAt": "2025-12-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
+      ],
+      "publishedTimestamp": "2025-12-10T03:50:56.000Z",
+      "durationSeconds": 4156,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1582,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2823,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "Sk3qYQHwfBA",
       "title": "No one expects Rylais first Fiddle Mid to be good. But it is.",
-      "publishedAt": null,
+      "publishedAt": "2025-12-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Fiddlesticks"
+      ],
+      "publishedTimestamp": "2025-12-09T04:00:36.000Z",
+      "durationSeconds": 4539,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 923,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3139,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "yRIRKolNf5M",
       "title": "AKALI is getting GUNBLADE BACK. Now she can heal while splitting easily.",
-      "publishedAt": null,
+      "publishedAt": "2025-12-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Akali"
+      ],
+      "publishedTimestamp": "2025-12-08T03:40:55.000Z",
+      "durationSeconds": 3695,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1836,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "X223b9BJq20",
       "title": "This NEW ITEM gives DAMAGE based off MANA. Ryze is about to be so OP.",
-      "publishedAt": null,
+      "publishedAt": "2025-12-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ryze"
+      ],
+      "publishedTimestamp": "2025-12-07T03:57:43.000Z",
+      "durationSeconds": 3619,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2 Spoiler"
+        },
+        {
+          "seconds": 15,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1725,
+          "label": "Game 1"
+        }
       ]
     },
     {
       "id": "ovbC3cuFfZ8",
       "title": "I hate Akshan Mid and this is why (Literally strongest Mid in the game right now)",
-      "publishedAt": null,
+      "publishedAt": "2025-12-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Akshan"
+      ],
+      "publishedTimestamp": "2025-12-06T02:54:01.000Z",
+      "durationSeconds": 3063,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Akshan"
+        },
+        {
+          "seconds": 1657,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "oSp9bqnPAAw",
       "title": "This is why Zoe is BROKEN and has been for a long time",
-      "publishedAt": null,
+      "publishedAt": "2025-12-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-12-05T03:35:45.000Z",
+      "durationSeconds": 3173,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Arena Preview"
+        },
+        {
+          "seconds": 22,
+          "label": "Masters Ranked"
+        },
+        {
+          "seconds": 1989,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "4eZXCt0-jRw",
       "title": "VIKTOR WAS BUFFED SO IT'S TIME TO BRING HIM TO HIGH ELO",
-      "publishedAt": null,
+      "publishedAt": "2025-12-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Viktor"
+      ],
+      "publishedTimestamp": "2025-12-04T05:22:59.000Z",
+      "durationSeconds": 4597,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2273,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3174,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "a5wp5RcQjo8",
       "title": "ORIANNA is the MOST PLAYED MID in HIGH ELO. Cuz she's OP and this is why.",
-      "publishedAt": null,
+      "publishedAt": "2025-12-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Orianna"
+      ],
+      "publishedTimestamp": "2025-12-03T04:25:12.000Z",
+      "durationSeconds": 4299,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1221,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2891,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "um2E7yJVV2s",
       "title": "AP Twitch Mid is absolutely INSANE once he gets 2 items. Thousands of true damage every fight",
-      "publishedAt": null,
+      "publishedAt": "2025-12-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Twitch"
+      ],
+      "publishedTimestamp": "2025-12-02T03:53:37.000Z",
+      "durationSeconds": 4317,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 902,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2714,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "x14dyEedzo8",
       "title": "Quinn Mid is INSANELY BROKEN for climbing. Kill in 2 Autos while moving at 1150 Move Speed",
-      "publishedAt": null,
+      "publishedAt": "2025-12-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Quinn"
+      ],
+      "publishedTimestamp": "2025-12-01T02:42:44.000Z",
+      "durationSeconds": 3163,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 12,
+          "label": "Quinn"
+        },
+        {
+          "seconds": 1651,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "fS-lmzh7btE",
       "title": "Figuring out the best way to Blue Card Twisted Fate in High Elo",
-      "publishedAt": null,
+      "publishedAt": "2025-11-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "TwistedFate"
+      ],
+      "publishedTimestamp": "2025-11-30T03:06:10.000Z",
+      "durationSeconds": 4964,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1736,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3483,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "4C0WkaQVioc",
       "title": "When my 10+ years of maining skillshot mids turns me into Godhand Blitzcrank",
-      "publishedAt": null,
+      "publishedAt": "2025-11-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Blitzcrank"
+      ],
+      "publishedTimestamp": "2025-11-29T03:33:23.000Z",
+      "durationSeconds": 3061,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Blitzcrank"
+        },
+        {
+          "seconds": 1773,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "MJOqCg3PYkE",
       "title": "Zoe is so broken that you normally win by 15 minutes if you're good at her",
-      "publishedAt": null,
+      "publishedAt": "2025-11-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-11-28T03:37:36.000Z",
+      "durationSeconds": 3101,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 920,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1818,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "tJTZLDeCNas",
       "title": "This is why Syndra is meta in High Elo for every single patch",
-      "publishedAt": null,
+      "publishedAt": "2025-11-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Syndra"
+      ],
+      "publishedTimestamp": "2025-11-27T03:59:09.000Z",
+      "durationSeconds": 4237,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1325,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2821,
+          "label": "Arena (Curse God Run)"
+        }
       ]
     },
     {
       "id": "Y66EYrs72_w",
       "title": "No one in High Elo knows how insane Swain Mid is. I decided to show them.",
-      "publishedAt": null,
+      "publishedAt": "2025-11-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Swain"
+      ],
+      "publishedTimestamp": "2025-11-26T03:49:17.000Z",
+      "durationSeconds": 4645,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1787,
+          "label": "Game 2 (really good for learning how to play from behind)"
+        },
+        {
+          "seconds": 3564,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "YBJpZ2w5ZiM",
       "title": "MEL MID is BACK TO BEING PICK OR BANNED EVERY GAME AFTER THOSE BUFFS...",
-      "publishedAt": null,
+      "publishedAt": "2025-11-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Mel"
+      ],
+      "publishedTimestamp": "2025-11-25T04:14:07.000Z",
+      "durationSeconds": 4871,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1632,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3377,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "PAXkeWNe2PM",
       "title": "WHY IS KATARINA S+ TIER STRONGEST MID?? Is she just BROKEN?!",
-      "publishedAt": null,
+      "publishedAt": "2025-11-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Katarina"
+      ],
+      "publishedTimestamp": "2025-11-24T03:19:34.000Z",
+      "durationSeconds": 5555,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1762,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2676,
+          "label": "Game 3"
+        },
+        {
+          "seconds": 4323,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "is5ys5e4if0",
       "title": "Velkoz Mid is much stronger than you think, here's why",
-      "publishedAt": null,
+      "publishedAt": "2025-11-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Velkoz"
+      ],
+      "publishedTimestamp": "2025-11-23T05:12:47.000Z",
+      "durationSeconds": 3277,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Velkoz"
+        },
+        {
+          "seconds": 1824,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "H1z-Wu3qHaE",
       "title": "I took Zaahen Mid to High Elo. This is how it went.",
-      "publishedAt": null,
+      "publishedAt": "2025-11-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zaahen"
+      ],
+      "publishedTimestamp": "2025-11-22T05:35:57.000Z",
+      "durationSeconds": 2976,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zaahen"
+        },
+        {
+          "seconds": 1722,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "pcjb_8RNsME",
       "title": "Teaching High Elo to be scared of Nidalee Mid. (1800 Damage Spears)",
-      "publishedAt": null,
+      "publishedAt": "2025-11-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nidalee"
+      ],
+      "publishedTimestamp": "2025-11-21T03:49:53.000Z",
+      "durationSeconds": 3392,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Nidalee"
+        },
+        {
+          "seconds": 1958,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "sjCvtFFxZk4",
       "title": "Riot BUFFED MEL DAMAGE. Time to bring her to High Elo.",
-      "publishedAt": null,
+      "publishedAt": "2025-11-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Mel"
+      ],
+      "publishedTimestamp": "2025-11-20T02:43:27.000Z",
+      "durationSeconds": 4475,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 907,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3021,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "PyI7zMlaWaE",
       "title": "This is why I consider Leblanc the best AP Assassin Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-11-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
+      ],
+      "publishedTimestamp": "2025-11-19T02:48:28.000Z",
+      "durationSeconds": 4070,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 923,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2842,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "18rhxLW9a-8",
       "title": "Kennen Mid is one of the HIGHEST WINRATES. Time to bring him to High Elo.",
-      "publishedAt": null,
+      "publishedAt": "2025-11-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kennen"
+      ],
+      "publishedTimestamp": "2025-11-18T03:15:59.000Z",
+      "durationSeconds": 3931,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Kennen Mid"
+        },
+        {
+          "seconds": 2244,
+          "label": "Arena Curse God Run"
+        }
       ]
     },
     {
       "id": "uQ_7q0_ml_A",
       "title": "This is why Akshan Mid is hated by so many people",
-      "publishedAt": null,
+      "publishedAt": "2025-11-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Akshan"
+      ],
+      "publishedTimestamp": "2025-11-17T04:49:08.000Z",
+      "durationSeconds": 3486,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Akshan"
+        },
+        {
+          "seconds": 2119,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "XChTOWBK_hw",
       "title": "Money Printing Ziggs Mid actually works insanely well. Easily get 2000+ Gold  from just runes",
-      "publishedAt": null,
+      "publishedAt": "2025-11-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ziggs"
+      ],
+      "publishedTimestamp": "2025-11-16T03:53:48.000Z",
+      "durationSeconds": 5014,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 21,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1730,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3524,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "oFyCBYbNBVE",
       "title": "It seems no one in High Elo can play against Teemo Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-11-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Teemo"
+      ],
+      "publishedTimestamp": "2025-11-15T06:09:21.000Z",
+      "durationSeconds": 3374,
+      "chapters": [
+        {
+          "seconds": 1205,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2276,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "NraWTRaUJxc",
       "title": "Bringing Ryze Mid back to High Elo to show why he is insane",
-      "publishedAt": null,
+      "publishedAt": "2025-11-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ryze"
+      ],
+      "publishedTimestamp": "2025-11-14T04:29:50.000Z",
+      "durationSeconds": 4185,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1341,
+          "label": "Game 2 (Better showcase game)"
+        },
+        {
+          "seconds": 2798,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "uZKIK-zn9mA",
       "title": "Rylais first Fiddlesticks Mid apparently destroys High Elo Mids",
-      "publishedAt": null,
+      "publishedAt": "2025-11-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Fiddlesticks"
+      ],
+      "publishedTimestamp": "2025-11-13T02:59:01.000Z",
+      "durationSeconds": 5219,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 909,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2565,
+          "label": "Arena 1"
+        },
+        {
+          "seconds": 3986,
+          "label": "Arena 2"
+        }
       ]
     },
     {
       "id": "4FNX81zwgLc",
       "title": "My first game of ZAAHEN. Easily get 850+ AD going BRUISER and he REVIVES? Yeah he's insane.",
-      "publishedAt": null,
+      "publishedAt": "2025-11-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zaahen"
+      ],
+      "publishedTimestamp": "2025-11-12T02:07:59.000Z",
+      "durationSeconds": 3434,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1370,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "16pKK5WZ4Ag",
       "title": "VEX is one of the EASIEST 100 to 0 BURST MAGES",
-      "publishedAt": null,
+      "publishedAt": "2025-11-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Vex"
+      ],
+      "publishedTimestamp": "2025-11-11T04:35:41.000Z",
+      "durationSeconds": 3573,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Vex"
+        },
+        {
+          "seconds": 1895,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "tGZAkp3Gd5U",
       "title": "This is why Zoe is S+ Tier",
-      "publishedAt": null,
+      "publishedAt": "2025-11-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-11-10T03:25:57.000Z",
+      "durationSeconds": 3977,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 879,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2643,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "ZA-16N-E0Uw",
       "title": "Dropping 20 Kills on Ahri in High Elo making it look like bronze",
-      "publishedAt": null,
+      "publishedAt": "2025-11-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ahri"
+      ],
+      "publishedTimestamp": "2025-11-09T02:26:27.000Z",
+      "durationSeconds": 3900,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Ahri"
+        },
+        {
+          "seconds": 2304,
+          "label": "Arena Ahri"
+        }
       ]
     },
     {
       "id": "bkAh6Z6GdJA",
       "title": "Making High Elo never forget Speed Jhin is never to be underestimated",
-      "publishedAt": null,
+      "publishedAt": "2025-11-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Jhin"
+      ],
+      "publishedTimestamp": "2025-11-08T04:13:23.000Z",
+      "durationSeconds": 2942,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Jhin"
+        },
+        {
+          "seconds": 1698,
+          "label": "Arena Jhin"
+        }
       ]
     },
     {
       "id": "NuxJ5Hmn7Dg",
       "title": "My team wanted to surrender but 1400 AP Veigar says winnable",
-      "publishedAt": null,
+      "publishedAt": "2025-11-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
+      ],
+      "publishedTimestamp": "2025-11-07T04:32:15.000Z",
+      "durationSeconds": 3832,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Veigar"
+        },
+        {
+          "seconds": 1861,
+          "label": "Arena Veigar"
+        }
       ]
     },
     {
       "id": "PdUTKplnIdo",
       "title": "AURELION SOL BUFFS MEANS WE'RE TAKING HIM TO HIGH ELO",
-      "publishedAt": null,
+      "publishedAt": "2025-11-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "AurelionSol"
+      ],
+      "publishedTimestamp": "2025-11-06T04:45:56.000Z",
+      "durationSeconds": 4132,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview Arena"
+        },
+        {
+          "seconds": 27,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1371,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2747,
+          "label": "Arena Asol"
+        }
       ]
     },
     {
       "id": "sQGpmEn5v-c",
       "title": "This is why Hwei Mid is broken. Insane Laning into Teamfight GOD.",
-      "publishedAt": null,
+      "publishedAt": "2025-11-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei"
+      ],
+      "publishedTimestamp": "2025-11-05T05:04:44.000Z",
+      "durationSeconds": 2981,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Hwei"
+        },
+        {
+          "seconds": 1565,
+          "label": "Arena Hwei"
+        }
       ]
     },
     {
       "id": "rBcPiP3lock",
       "title": "This is how I solo kill my lane every game on Zoe",
-      "publishedAt": null,
+      "publishedAt": "2025-11-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-11-04T03:40:00.000Z",
+      "durationSeconds": 3518,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zoe"
+        },
+        {
+          "seconds": 1931,
+          "label": "Arena Zoe"
+        }
       ]
     },
     {
       "id": "6f-uV7-uQMo",
       "title": "Why ORIANNA is ALWAYS BROKEN and played by PROS all the time",
-      "publishedAt": null,
+      "publishedAt": "2025-11-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Orianna"
+      ],
+      "publishedTimestamp": "2025-11-03T03:20:47.000Z",
+      "durationSeconds": 5503,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler (Game 2)"
+        },
+        {
+          "seconds": 7,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1839,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 4133,
+          "label": "Arena Orianna"
+        }
       ]
     },
     {
       "id": "zYMru-kAbeQ",
       "title": "When AP Chogath can Q into Ult and kill anyone with 1400 damage R",
-      "publishedAt": null,
+      "publishedAt": "2025-11-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Chogath"
+      ],
+      "publishedTimestamp": "2025-11-02T01:39:52.000Z",
+      "durationSeconds": 5117,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler (Game 2)"
+        },
+        {
+          "seconds": 6,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1345,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3328,
+          "label": "Arena God Run Chogath"
+        }
       ]
     },
     {
       "id": "-E_mXXVc_0k",
       "title": "This is why Taliyah Mid is popular with Pro Players",
-      "publishedAt": null,
+      "publishedAt": "2025-11-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Taliyah"
+      ],
+      "publishedTimestamp": "2025-11-01T02:54:19.000Z",
+      "durationSeconds": 2991,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Taliyah"
+        },
+        {
+          "seconds": 1638,
+          "label": "Arena Taliyah"
+        }
       ]
     },
     {
       "id": "zfPi59yjwHY",
       "title": "Rylais first Brand Mid is extremely goofy but also insane",
-      "publishedAt": null,
+      "publishedAt": "2025-10-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Brand"
+      ],
+      "publishedTimestamp": "2025-10-31T03:05:34.000Z",
+      "durationSeconds": 3509,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Brand"
+        },
+        {
+          "seconds": 2047,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "XG07QphDNdg",
       "title": "This is why everyone hates Yone Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-10-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Yone"
+      ],
+      "publishedTimestamp": "2025-10-30T02:14:30.000Z",
+      "durationSeconds": 4112,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 21,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1411,
+          "label": "Arena"
+        },
+        {
+          "seconds": 2523,
+          "label": "Game 2 (Scrapped Video)"
+        }
       ]
     },
     {
       "id": "deSQzg-Qgxg",
       "title": "When Twisted Fate gets 900 AP and throws the most insane Q you will ever see",
-      "publishedAt": null,
+      "publishedAt": "2025-10-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "TwistedFate"
+      ],
+      "publishedTimestamp": "2025-10-29T02:22:57.000Z",
+      "durationSeconds": 4617,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 20,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2857,
+          "label": "Game 2 (Scrapped video)"
+        }
       ]
     },
     {
       "id": "6nZI6KvDUs4",
       "title": "Kayle Mid is MUCH STRONGER than people would think.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kayle"
+      ],
+      "publishedTimestamp": "2025-10-28T03:23:18.000Z",
+      "durationSeconds": 3071,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1595,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "fj6pYu2yzrA",
       "title": "Miss Fortune Mid is SO UNDERRATED. Rush BT and become nearly unkillable in lane.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "MissFortune"
+      ],
+      "publishedTimestamp": "2025-10-27T04:05:01.000Z",
+      "durationSeconds": 3502,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Miss Fortune"
+        },
+        {
+          "seconds": 2205,
+          "label": "Arena MF"
+        }
       ]
     },
     {
       "id": "-EnAgQcrtTQ",
       "title": "This is why Zoe is S+ Tier in High Elo",
-      "publishedAt": null,
+      "publishedAt": "2025-10-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-10-26T02:21:33.000Z",
+      "durationSeconds": 3281,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zoe"
+        },
+        {
+          "seconds": 1780,
+          "label": "Arena Zoe"
+        }
       ]
     },
     {
       "id": "0fAVQkX9Wgc",
       "title": "How I make AP Twitch Mid look OP in High Elo",
-      "publishedAt": null,
+      "publishedAt": "2025-10-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Twitch"
+      ],
+      "publishedTimestamp": "2025-10-25T02:04:05.000Z",
+      "durationSeconds": 3265,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Twitch"
+        },
+        {
+          "seconds": 1705,
+          "label": "Arena Twitch"
+        }
       ]
     },
     {
       "id": "urwPKzGbwro",
       "title": "Teams losing hard? Nah, Lux Mid can make the comeback.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lux"
+      ],
+      "publishedTimestamp": "2025-10-24T01:41:49.000Z",
+      "durationSeconds": 3477,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Lux"
+        },
+        {
+          "seconds": 1812,
+          "label": "Arena Lux"
+        }
       ]
     },
     {
       "id": "RWprkaqoxok",
       "title": "Syndra is one of the STRONGEST MIDS right now",
-      "publishedAt": null,
+      "publishedAt": "2025-10-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Syndra"
-      ]
+      ],
+      "publishedTimestamp": "2025-10-23T02:56:08.000Z",
+      "durationSeconds": 3241
     },
     {
       "id": "JU_JixslMXc",
       "title": "When Briar Mid gets 25 Kills in 24 Minutes",
-      "publishedAt": null,
+      "publishedAt": "2025-10-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Briar"
+      ],
+      "publishedTimestamp": "2025-10-22T04:46:11.000Z",
+      "durationSeconds": 4003,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Briar"
+        },
+        {
+          "seconds": 2285,
+          "label": "Arena Briar"
+        }
       ]
     },
     {
       "id": "xbp5Tg4zurg",
       "title": "Akali Mid is stupid OP and I will show you why. Nearly 0 downside champion.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Akali"
+      ],
+      "publishedTimestamp": "2025-10-21T03:13:46.000Z",
+      "durationSeconds": 4323,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1508,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2862,
+          "label": "Arena Akali"
+        }
       ]
     },
     {
       "id": "voRbrZKbsLI",
       "title": "WTF IS AP KOGMAW DAMAGE NOW... Just QER 100 to 0's?!",
-      "publishedAt": null,
+      "publishedAt": "2025-10-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "KogMaw"
+      ],
+      "publishedTimestamp": "2025-10-20T01:10:58.000Z",
+      "durationSeconds": 4882,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler (Game 2)"
+        },
+        {
+          "seconds": 10,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1207,
+          "label": "Game 2 (Amazing Game - MUST WATCH IMO)"
+        },
+        {
+          "seconds": 3411,
+          "label": "Arena Kogmaw"
+        }
       ]
     },
     {
       "id": "pBUVjVmlY3M",
       "title": "Katarina is one of the strongest Mids in High Elo. This makes no sense to me.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Katarina"
-      ]
+      ],
+      "publishedTimestamp": "2025-10-19T02:46:57.000Z",
+      "durationSeconds": 3063
     },
     {
       "id": "pNE5KkYyQOM",
       "title": "This is why Morgana Mid is strong in High Elo now",
-      "publishedAt": null,
+      "publishedAt": "2025-10-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Morgana"
+      ],
+      "publishedTimestamp": "2025-10-18T01:32:15.000Z",
+      "durationSeconds": 4356,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1372,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3026,
+          "label": "Arena Morgana"
+        }
       ]
     },
     {
       "id": "ewoup1QLDIk",
       "title": "Kassadin is a \"win fast or you lose\" monster. Basically uncatchable late game.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kassadin"
+      ],
+      "publishedTimestamp": "2025-10-17T02:44:51.000Z",
+      "durationSeconds": 3082,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Kassadin"
+        },
+        {
+          "seconds": 1702,
+          "label": "Arena Kassadin"
+        }
       ]
     },
     {
       "id": "ROEyZ28T278",
       "title": "Deathcap first item Heimerdinger is a legitimate strategy",
-      "publishedAt": null,
+      "publishedAt": "2025-10-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Heimerdinger"
+      ],
+      "publishedTimestamp": "2025-10-16T01:02:33.000Z",
+      "durationSeconds": 3892,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1645,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3069,
+          "label": "Arena (Do not play Heimer in Arena)"
+        }
       ]
     },
     {
       "id": "ix-ZrYd9Byc",
       "title": "Teaching High Elo Mids to respect AP Nidalee Mid or else",
-      "publishedAt": null,
+      "publishedAt": "2025-10-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nidalee"
+      ],
+      "publishedTimestamp": "2025-10-15T03:54:55.000Z",
+      "durationSeconds": 3414,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Nidalee Mid"
+        },
+        {
+          "seconds": 2266,
+          "label": "Arena Nidalee"
+        }
       ]
     },
     {
       "id": "LLoGDWoqw_Y",
       "title": "No one plays Seraphine Mid in High Elo, but I will. She's an insane teamfighter.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Seraphine"
+      ],
+      "publishedTimestamp": "2025-10-14T03:12:09.000Z",
+      "durationSeconds": 3538,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Sera"
+        },
+        {
+          "seconds": 2018,
+          "label": "Arena Seraphine"
+        }
       ]
     },
     {
       "id": "pWlYgLzhKYw",
       "title": "Zoe is the BEST aggressive mid in the game. Even when behind.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-10-13T03:05:05.000Z",
+      "durationSeconds": 4347,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1518,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2919,
+          "label": "Arena Zoe"
+        }
       ]
     },
     {
       "id": "v79kc7nMdSY",
       "title": "When Veigar gets Deathcap first at 13 Minutes. 1450 AP Veigar in High Elo.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
+      ],
+      "publishedTimestamp": "2025-10-12T00:32:31.000Z",
+      "durationSeconds": 3340,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Veigar"
+        },
+        {
+          "seconds": 1746,
+          "label": "Arena Veigar"
+        }
       ]
     },
     {
       "id": "T2eUwgdoqkY",
       "title": "My Jungler said that AP Kogmaw can't carry. We'll see about that.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "KogMaw"
+      ],
+      "publishedTimestamp": "2025-10-11T01:37:09.000Z",
+      "durationSeconds": 3368,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Kogmaw"
+        },
+        {
+          "seconds": 1814,
+          "label": "Arena Kogmaw"
+        }
       ]
     },
     {
       "id": "Ip6V1Um_hm0",
       "title": "Behind 10k Gold? No problem, Ziggs Mid can carry this",
-      "publishedAt": null,
+      "publishedAt": "2025-10-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ziggs"
-      ]
+      ],
+      "publishedTimestamp": "2025-10-10T00:44:59.000Z",
+      "durationSeconds": 4319
     },
     {
       "id": "b8xACxxW03M",
       "title": "FIZZ MID got HUGE EARLY GAME BUFFS. Is he back in the Meta?!",
-      "publishedAt": null,
+      "publishedAt": "2025-10-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Fizz"
+      ],
+      "publishedTimestamp": "2025-10-09T00:46:16.000Z",
+      "durationSeconds": 5582,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1361,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2904,
+          "label": "Arena 1"
+        },
+        {
+          "seconds": 4336,
+          "label": "Arena 2"
+        }
       ]
     },
     {
       "id": "E0gGabFbT_g",
       "title": "Dropping 17 Kills on Hwei and hard carrying in High Elo",
-      "publishedAt": null,
+      "publishedAt": "2025-10-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei"
+      ],
+      "publishedTimestamp": "2025-10-08T03:24:06.000Z",
+      "durationSeconds": 3073,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Hwei"
+        },
+        {
+          "seconds": 1699,
+          "label": "Arena Hwei (Do not play Arena Hwei)"
+        }
       ]
     },
     {
       "id": "pjvkca0qljs",
       "title": "No one respects Viktor in High Elo anymore. Time to change that.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Viktor"
+      ],
+      "publishedTimestamp": "2025-10-07T04:02:00.000Z",
+      "durationSeconds": 2578,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Viktor"
+        },
+        {
+          "seconds": 1506,
+          "label": "Arena Viktor (Scuffed Laggy Game but kinda funny)"
+        }
       ]
     },
     {
       "id": "YYYRbdpWBGU",
       "title": "Quinn Mid is currently the MOST BROKEN MID in the game",
-      "publishedAt": null,
+      "publishedAt": "2025-10-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Quinn"
+      ],
+      "publishedTimestamp": "2025-10-06T02:20:21.000Z",
+      "durationSeconds": 3608,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1111,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1985,
+          "label": "Arena Quinn"
+        }
       ]
     },
     {
       "id": "DW0Ehpi1w70",
       "title": "Teaching High Elo to never disrespect Briar Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-10-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Briar"
+      ],
+      "publishedTimestamp": "2025-10-05T04:33:05.000Z",
+      "durationSeconds": 3830,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Briar"
+        },
+        {
+          "seconds": 2724,
+          "label": "Scuffed Arena Briar"
+        }
       ]
     },
     {
       "id": "qb9M_8YMABw",
       "title": "This is why Syndra Mid is picked by Challengers. Nearly 0 downside champion.",
-      "publishedAt": null,
+      "publishedAt": "2025-10-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Syndra"
+      ],
+      "publishedTimestamp": "2025-10-04T02:21:22.000Z",
+      "durationSeconds": 5086,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1348,
+          "label": "Game 2 (Good for learning how to play from behind)"
+        },
+        {
+          "seconds": 3571,
+          "label": "Arena Syndra"
+        }
       ]
     },
     {
       "id": "exhoEM2cdRQ",
       "title": "How I make Nidalee Mid look OP and unfair in High Elo",
-      "publishedAt": null,
+      "publishedAt": "2025-10-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nidalee"
+      ],
+      "publishedTimestamp": "2025-10-03T01:00:41.000Z",
+      "durationSeconds": 3436,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 6,
+          "label": "Nidalee Mid"
+        },
+        {
+          "seconds": 2014,
+          "label": "Arena Nidalee"
+        }
       ]
     },
     {
       "id": "ArmBlJrR6eQ",
       "title": "This is why Aurora is picked in Challenger Elo all the time",
-      "publishedAt": null,
+      "publishedAt": "2025-10-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Aurora"
+      ],
+      "publishedTimestamp": "2025-10-02T00:11:04.000Z",
+      "durationSeconds": 4942,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1613,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3580,
+          "label": "Arena Aurora"
+        }
       ]
     },
     {
       "id": "NxfPjfh9k84",
       "title": "Zilean Mid the hidden OP that no one likes facing",
-      "publishedAt": null,
+      "publishedAt": "2025-10-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zilean"
+      ],
+      "publishedTimestamp": "2025-10-01T03:17:14.000Z",
+      "durationSeconds": 4224,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1603,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2490,
+          "label": "Zilean Arena"
+        }
       ]
     },
     {
       "id": "hv25S4EDN2E",
       "title": "Why can Akali Mid dash in 1v4 and kill without dying. How is that fair?",
-      "publishedAt": null,
+      "publishedAt": "2025-09-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Akali"
+      ],
+      "publishedTimestamp": "2025-09-30T01:53:17.000Z",
+      "durationSeconds": 3416,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1208,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "bxcQ3RdQ740",
       "title": "This is how I make Lux Mid look braindead broken in High Elo",
-      "publishedAt": null,
+      "publishedAt": "2025-09-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lux"
+      ],
+      "publishedTimestamp": "2025-09-29T02:08:02.000Z",
+      "durationSeconds": 3053,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Lux"
+        },
+        {
+          "seconds": 1599,
+          "label": "Arena Lux"
+        }
       ]
     },
     {
       "id": "Nq4tEgY820A",
       "title": "These BRAND BUFFS feel SOOO STRONG. Teamfights you are BROKEN NOW.",
-      "publishedAt": null,
+      "publishedAt": "2025-09-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Brand"
+      ],
+      "publishedTimestamp": "2025-09-28T01:13:42.000Z",
+      "durationSeconds": 3109,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Brand Mid"
+        },
+        {
+          "seconds": 1556,
+          "label": "Arena Brand (INFINITE STUN RUN)"
+        }
       ]
     },
     {
       "id": "TQZM-HJRYxU",
       "title": "Ahri Buffs means it's time to abuse Ahri Mid for free LP",
-      "publishedAt": null,
+      "publishedAt": "2025-09-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ahri"
+      ],
+      "publishedTimestamp": "2025-09-27T03:30:38.000Z",
+      "durationSeconds": 4556,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Ahri"
+        },
+        {
+          "seconds": 1884,
+          "label": "Arena Ahri 1"
+        },
+        {
+          "seconds": 3304,
+          "label": "Arena Ahri 2"
+        }
       ]
     },
     {
       "id": "ikHnWW5AePc",
       "title": "I can't believe Leblanc was buffed. Here's how I destroy with her.",
-      "publishedAt": null,
+      "publishedAt": "2025-09-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
+      ],
+      "publishedTimestamp": "2025-09-26T01:12:43.000Z",
+      "durationSeconds": 3819,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 918,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2223,
+          "label": "Arena Leblanc"
+        }
       ]
     },
     {
       "id": "xRh9hjr5MiI",
       "title": "Yes, Caitlyn Mid can destroy High Elo so it looks like I'm in Bronze",
-      "publishedAt": null,
+      "publishedAt": "2025-09-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Caitlyn"
+      ],
+      "publishedTimestamp": "2025-09-25T01:18:16.000Z",
+      "durationSeconds": 3072,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 10,
+          "label": "Caitlyn Mid"
+        },
+        {
+          "seconds": 1833,
+          "label": "Arena Caitlyn"
+        }
       ]
     },
     {
       "id": "qbN0sFGEYVg",
       "title": "This is why people still HATE facing MEL MID.",
-      "publishedAt": null,
+      "publishedAt": "2025-09-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Mel"
+      ],
+      "publishedTimestamp": "2025-09-24T03:02:43.000Z",
+      "durationSeconds": 2826,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 11,
+          "label": "Mel Mid"
+        },
+        {
+          "seconds": 1312,
+          "label": "Arena Mel"
+        }
       ]
     },
     {
       "id": "O7yrq07OIsU",
       "title": "How to play Zoe like a God every game",
-      "publishedAt": null,
+      "publishedAt": "2025-09-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-09-23T01:38:07.000Z",
+      "durationSeconds": 3281,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 14,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1691,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2107,
+          "label": "Arena Zoe"
+        }
       ]
     },
     {
       "id": "wal4zMXobl8",
       "title": "Velkoz Mid makes tanks look like minions with how fast they die",
-      "publishedAt": null,
+      "publishedAt": "2025-09-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Velkoz"
+      ],
+      "publishedTimestamp": "2025-09-22T02:51:46.000Z",
+      "durationSeconds": 2967,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Velkoz"
+        },
+        {
+          "seconds": 1529,
+          "label": "Arena Velkoz"
+        }
       ]
     },
     {
       "id": "TPCpgvDKQpw",
       "title": "Orianna is so strong it makes the enemy want to report their own mid",
-      "publishedAt": null,
+      "publishedAt": "2025-09-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Orianna"
+      ],
+      "publishedTimestamp": "2025-09-21T02:53:35.000Z",
+      "durationSeconds": 2859,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Orianna"
+        },
+        {
+          "seconds": 1658,
+          "label": "Arena Orianna"
+        }
       ]
     },
     {
       "id": "ZSmzzsZyOTI",
       "title": "AP Kogmaw is so insane after the HUGE ULT BUFF",
-      "publishedAt": null,
+      "publishedAt": "2025-09-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "KogMaw"
+      ],
+      "publishedTimestamp": "2025-09-20T03:42:41.000Z",
+      "durationSeconds": 3067,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Kogmaw"
+        },
+        {
+          "seconds": 1452,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "Ox3BWqhmqPQ",
       "title": "It never gets old just One Shotting anyone with Veigar combo",
-      "publishedAt": null,
+      "publishedAt": "2025-09-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
+      ],
+      "publishedTimestamp": "2025-09-19T01:30:17.000Z",
+      "durationSeconds": 3608,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Masters/GM Rank"
+        },
+        {
+          "seconds": 1873,
+          "label": "Arena"
+        }
       ]
     },
     {
       "id": "6PWcLmp7Gfk",
       "title": "This is why Azir is VERY STRONG in the right hands",
-      "publishedAt": null,
+      "publishedAt": "2025-09-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Azir"
+      ],
+      "publishedTimestamp": "2025-09-18T03:12:15.000Z",
+      "durationSeconds": 2960,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Azir Mid"
+        },
+        {
+          "seconds": 1536,
+          "label": "2000 AP Arena Azir"
+        }
       ]
     },
     {
       "id": "0DL7hfr1Vdw",
       "title": "Fiddlesticks Mid is SO HIDDEN OP you can get CHALLENGER with it. Cuz someone did.",
-      "publishedAt": null,
+      "publishedAt": "2025-09-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Fiddlesticks"
+      ],
+      "publishedTimestamp": "2025-09-17T02:25:52.000Z",
+      "durationSeconds": 4311,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1593,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2832,
+          "label": "Arena Fiddle"
+        }
       ]
     },
     {
       "id": "L-9eKL_fH1E",
       "title": "BRIAR MID is SO BACK after the BUFFS!",
-      "publishedAt": null,
+      "publishedAt": "2025-09-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Briar"
+      ],
+      "publishedTimestamp": "2025-09-16T01:22:23.000Z",
+      "durationSeconds": 3049,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Briar Mid"
+        },
+        {
+          "seconds": 1536,
+          "label": "Arena Briar"
+        }
       ]
     },
     {
       "id": "LQU_RlurjMM",
       "title": "The most insane Hwei combo I have ever done",
-      "publishedAt": null,
+      "publishedAt": "2025-09-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei"
+      ],
+      "publishedTimestamp": "2025-09-15T01:12:50.000Z",
+      "durationSeconds": 3650,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 16,
+          "label": "Hwei Mid"
+        },
+        {
+          "seconds": 2222,
+          "label": "Arena Hwei"
+        }
       ]
     },
     {
       "id": "5Q0BdTjxIUY",
       "title": "AP Twitch Mid is SO GOOD for CARRYING. Even in LOSING GAMES...",
-      "publishedAt": null,
+      "publishedAt": "2025-09-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Twitch"
+      ],
+      "publishedTimestamp": "2025-09-14T03:14:40.000Z",
+      "durationSeconds": 5069,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1982,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3790,
+          "label": "Twitch Arena"
+        }
       ]
     },
     {
       "id": "xkD1PeZpP3s",
       "title": "This is how I make Lux Mid look OP and broken in High Elo",
-      "publishedAt": null,
+      "publishedAt": "2025-09-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lux"
+      ],
+      "publishedTimestamp": "2025-09-13T02:36:02.000Z",
+      "durationSeconds": 4984,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1631,
+          "label": "Game 2 (ft. Unhinged Warwick Top Teammate)"
+        },
+        {
+          "seconds": 3321,
+          "label": "Lux Arena"
+        }
       ]
     },
     {
       "id": "Oe91OsxpdfE",
       "title": "Making Masters look Bronze since Riot BUFFED HWEI...?! Now he's insane...",
-      "publishedAt": null,
+      "publishedAt": "2025-09-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei"
+      ],
+      "publishedTimestamp": "2025-09-12T00:52:42.000Z",
+      "durationSeconds": 3190,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Hwei"
+        },
+        {
+          "seconds": 1679,
+          "label": "Arena Hwei"
+        }
       ]
     },
     {
       "id": "PzaDnGpORXA",
       "title": "When AP Nidalee Mid gets 500 AP at 15 minutes",
-      "publishedAt": null,
+      "publishedAt": "2025-09-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nidalee"
+      ],
+      "publishedTimestamp": "2025-09-11T02:59:41.000Z",
+      "durationSeconds": 3869,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1068,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2522,
+          "label": "Nidalee Arena"
+        }
       ]
     },
     {
       "id": "4BQZJZoEKss",
       "title": "Teaching High Elo to never disrespect Caitlyn Mid again",
-      "publishedAt": null,
+      "publishedAt": "2025-09-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Caitlyn"
+      ],
+      "publishedTimestamp": "2025-09-10T02:25:44.000Z",
+      "durationSeconds": 3654,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Arena Preview"
+        },
+        {
+          "seconds": 9,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1330,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2169,
+          "label": "Infinite AD Caitlyn Arena"
+        }
       ]
     },
     {
       "id": "uT4J2b8_EQw",
       "title": "Lissandra but full burst so you 100 to 0 while they can't move at all",
-      "publishedAt": null,
+      "publishedAt": "2025-09-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lissandra"
+      ],
+      "publishedTimestamp": "2025-09-09T02:30:17.000Z",
+      "durationSeconds": 4685,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1821,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3124,
+          "label": "Lissandra Arena"
+        }
       ]
     },
     {
       "id": "2JVSO3cr1GQ",
       "title": "One Shotting if I land E? So fair. Ekko is not completely broken with an insane kit.",
-      "publishedAt": null,
+      "publishedAt": "2025-09-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ekko"
+      ],
+      "publishedTimestamp": "2025-09-08T02:04:10.000Z",
+      "durationSeconds": 5142,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 8,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1689,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3293,
+          "label": "Ekko Arena"
+        }
       ]
     },
     {
       "id": "seAis6fi_jg",
       "title": "Malzahar made the enemy mid so angry he added me to discuss my looks",
-      "publishedAt": null,
+      "publishedAt": "2025-09-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Malzahar"
+      ],
+      "publishedTimestamp": "2025-09-07T02:08:39.000Z",
+      "durationSeconds": 2919,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Chat Preview (Game 2)"
+        },
+        {
+          "seconds": 24,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1662,
+          "label": "Game 2 (Was not planning on uploading)"
+        },
+        {
+          "seconds": 2851,
+          "label": "Enemy Mid Adds Me To Chat"
+        }
       ]
     },
     {
       "id": "Yce_BnMpbz0",
       "title": "I AM ADDICTED TO SPEED JHIN. Let me show you why you NEED to play this",
-      "publishedAt": null,
+      "publishedAt": "2025-09-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Jhin"
+      ],
+      "publishedTimestamp": "2025-09-06T01:30:16.000Z",
+      "durationSeconds": 5222,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview of Speed Jhin"
+        },
+        {
+          "seconds": 25,
+          "label": "Jhin Bot"
+        },
+        {
+          "seconds": 1968,
+          "label": "Jhin Mid"
+        },
+        {
+          "seconds": 3663,
+          "label": "Jhin Arena"
+        }
       ]
     },
     {
       "id": "m7GAGsy8azQ",
       "title": "Riot buffed KASSADIN and now he's CRAZY AGAIN...",
-      "publishedAt": null,
+      "publishedAt": "2025-09-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kassadin"
+      ],
+      "publishedTimestamp": "2025-09-05T01:39:04.000Z",
+      "durationSeconds": 3226,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2 - Arena)"
+        },
+        {
+          "seconds": 22,
+          "label": "Kassadin"
+        },
+        {
+          "seconds": 1735,
+          "label": "2300 AP Kassadin (Arena)"
+        }
       ]
     },
     {
       "id": "NCtf7_tGA2Q",
       "title": "AP Janna Top is perfect if you want the enemy to never have fun for the entire game",
-      "publishedAt": null,
+      "publishedAt": "2025-09-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Janna"
+      ],
+      "publishedTimestamp": "2025-09-04T02:35:13.000Z",
+      "durationSeconds": 2990,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Janna Top"
+        },
+        {
+          "seconds": 1512,
+          "label": "Janna Arena"
+        }
       ]
     },
     {
       "id": "JXg_n5QvyWk",
       "title": "It's almost impossible to not get 10+ kills every game on Leblanc. She's that crazy.",
-      "publishedAt": null,
+      "publishedAt": "2025-09-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
+      ],
+      "publishedTimestamp": "2025-09-03T04:04:27.000Z",
+      "durationSeconds": 2921,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Leblanc"
+        },
+        {
+          "seconds": 1670,
+          "label": "Leblanc but Arena"
+        }
       ]
     },
     {
       "id": "S1BUMMK5o9c",
       "title": "AP NIDALEE MID ONE-SHOT with ONLY Q ACTUALLY WORKS?! (2000 Damage with 1 Spear)",
-      "publishedAt": null,
+      "publishedAt": "2025-09-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nidalee"
+      ],
+      "publishedTimestamp": "2025-09-02T03:01:38.000Z",
+      "durationSeconds": 3705,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 19,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1982,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "rxyT8KNY2TE",
       "title": "Teemo but I have 135 Shroom Haste so the entire map is a minefield",
-      "publishedAt": null,
+      "publishedAt": "2025-09-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Teemo"
+      ],
+      "publishedTimestamp": "2025-09-01T00:56:12.000Z",
+      "durationSeconds": 3354,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 22,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1675,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "9zBoDmEOPyk",
       "title": "IS AP IRELIA FINALLY GOOD AFTER THE HUGE BUFFS?!",
-      "publishedAt": null,
+      "publishedAt": "2025-08-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Irelia"
+      ],
+      "publishedTimestamp": "2025-08-31T00:46:47.000Z",
+      "durationSeconds": 3392,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Irelia"
+        },
+        {
+          "seconds": 2004,
+          "label": "Veigar (Bonus Game)"
+        }
       ]
     },
     {
       "id": "pLyhQKgustE",
       "title": "Vex is by far the EASIEST OP MAGE. Just Land R and they explode.",
-      "publishedAt": null,
+      "publishedAt": "2025-08-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Vex"
+      ],
+      "publishedTimestamp": "2025-08-30T01:17:54.000Z",
+      "durationSeconds": 2661,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1796,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "P1kl89mLg48",
       "title": "Taking the AP KOGMAW MID BUFFS to HIGH ELO",
-      "publishedAt": null,
+      "publishedAt": "2025-08-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "KogMaw"
+      ],
+      "publishedTimestamp": "2025-08-29T03:21:07.000Z",
+      "durationSeconds": 3354,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2295,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "LirUVtWpCfU",
       "title": "How I pop off and solo kill on Zoe in nearly every game I play on her",
-      "publishedAt": null,
+      "publishedAt": "2025-08-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-08-28T03:35:11.000Z",
+      "durationSeconds": 3317,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1835,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "0ZyNcwnP8Hc",
       "title": "Challenger tries WASD to find out if it's OP... And it AUTOS PEFECTLY FOR YOU??",
-      "publishedAt": null,
+      "publishedAt": "2025-08-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago"
+      "publishedTimestamp": "2025-08-27T01:15:11.000Z",
+      "durationSeconds": 3649,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zoe"
+        },
+        {
+          "seconds": 1365,
+          "label": "Kalista"
+        },
+        {
+          "seconds": 2451,
+          "label": "Caitlyn"
+        }
+      ]
     },
     {
       "id": "hoFX0ACpTGA",
       "title": "This Orianna is never going to disrespect Miss Fortune Mid damage again",
-      "publishedAt": null,
+      "publishedAt": "2025-08-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "MissFortune",
         "Orianna"
+      ],
+      "publishedTimestamp": "2025-08-26T01:38:59.000Z",
+      "durationSeconds": 3062,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1625,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "-NCbJ4e6jF4",
       "title": "Sorry Galio, I might only have 13 HP but I have Vamp Scepter on Irelia so I win.",
-      "publishedAt": null,
+      "publishedAt": "2025-08-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Galio",
         "Irelia"
+      ],
+      "publishedTimestamp": "2025-08-25T01:56:56.000Z",
+      "durationSeconds": 3349,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler (Game 2)"
+        },
+        {
+          "seconds": 28,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1554,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2692,
+          "label": "Game 3 (A person left)"
+        }
       ]
     },
     {
       "id": "JIVjsRhsV6E",
       "title": "Hwei is GOD TIER at DESTROYING LANE. Here's how I abuse it",
-      "publishedAt": null,
+      "publishedAt": "2025-08-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei"
+      ],
+      "publishedTimestamp": "2025-08-24T03:01:16.000Z",
+      "durationSeconds": 3166,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1642,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "6qdeOOYERFE",
       "title": "Once in a Lifetime AP Twitch teamfight. AP Twitch MID is SO BACK.",
-      "publishedAt": null,
+      "publishedAt": "2025-08-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Twitch"
+      ],
+      "publishedTimestamp": "2025-08-22T23:56:41.000Z",
+      "durationSeconds": 3097,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler (Game 3)"
+        },
+        {
+          "seconds": 41,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1565,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2199,
+          "label": "Game 3"
+        }
       ]
     },
     {
       "id": "tFJjQ28GqsE",
       "title": "How I win so hard on Lux Mid I become genuinely confused if my opponent is Masters or not",
-      "publishedAt": null,
+      "publishedAt": "2025-08-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lux"
+      ],
+      "publishedTimestamp": "2025-08-22T02:37:02.000Z",
+      "durationSeconds": 2597,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 18,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1409,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "XlOffsKA-ZA",
       "title": "Jinx but my W shoots nuclear bombs with no cooldown | League of Legends Arena",
-      "publishedAt": null,
+      "publishedAt": "2025-08-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Jinx"
+      ],
+      "publishedTimestamp": "2025-08-21T03:15:47.000Z",
+      "durationSeconds": 2892,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2)"
+        },
+        {
+          "seconds": 17,
+          "label": "Game 1 (Standard Jinx W Game)"
+        },
+        {
+          "seconds": 1476,
+          "label": "Game 2 (0.5 CD Jinx W Game)"
+        }
       ]
     },
     {
       "id": "a-CkVLI8LEw",
       "title": "No one expects Nidalee Mid One Shotting you till it happens",
-      "publishedAt": null,
+      "publishedAt": "2025-08-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nidalee"
+      ],
+      "publishedTimestamp": "2025-08-20T02:49:40.000Z",
+      "durationSeconds": 3146,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1445,
+          "label": "Game 2"
+        }
       ]
     },
     {
@@ -11728,12 +13536,23 @@
     {
       "id": "JHlDpGJdhCY",
       "title": "ZYRA BUFFS MEANS IT'S TIME FOR ZYRA MID",
-      "publishedAt": null,
+      "publishedAt": "2025-08-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zyra"
+      ],
+      "publishedTimestamp": "2025-08-18T02:02:17.000Z",
+      "durationSeconds": 2286,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zyra Mid"
+        },
+        {
+          "seconds": 1386,
+          "label": "Viego Mid"
+        }
       ]
     },
     {
@@ -11750,7 +13569,7 @@
     {
       "id": "JGnMUgH1sOI",
       "title": "I had NO IDEA that AD KATARINA was THIS INSANE?! | Viewer Picks to Challenger Climb",
-      "publishedAt": "2025-08-15",
+      "publishedAt": "2025-08-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -11770,7 +13589,9 @@
           "seconds": 1748,
           "label": "Full AP Diana Mid"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-08-16T01:49:15.000Z",
+      "durationSeconds": 3314
     },
     {
       "id": "KXgHJtj6d5I",
@@ -11783,12 +13604,27 @@
     {
       "id": "VWyfG-IMilU",
       "title": "Neeko but when ganking turn into Jungle Monsters for maximum confusion",
-      "publishedAt": null,
+      "publishedAt": "2025-08-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Neeko"
+      ],
+      "publishedTimestamp": "2025-08-14T03:08:08.000Z",
+      "durationSeconds": 3529,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 20,
+          "label": "Jungle Neeko"
+        },
+        {
+          "seconds": 1806,
+          "label": "Anivia Mid"
+        }
       ]
     },
     {
@@ -12384,7 +14220,7 @@
       "title": "Full AP Shotgun Sona returns | Viewer Picks to Challenger | One-Shot Syndra, AP Sejuani Mid",
       "publishedAt": "2025-06-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Sona",
         "Syndra",
@@ -12403,6 +14239,12 @@
           "seconds": 3680,
           "label": "AP Sejuani Mid"
         }
+      ],
+      "durationSeconds": 5541,
+      "reviewedGameStarts": [
+        0,
+        2327,
+        3680
       ]
     },
     {
@@ -25980,51 +27822,176 @@
       "startSeconds": 0,
       "champion": "Sona",
       "lane": "bot",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Tristana",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 8,
+        "assists": 23
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8128,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4628,
+        3100,
+        3089,
+        3175,
+        6655
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=-wpFol23oWY&t=0s",
-        "label": "Shotgun Sona APC",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=-wpFol23oWY&t=2322s",
+        "label": "Final scoreboard",
+        "notes": "Sona starts in the bot carry lane with Doran's Ring, alongside Senna and against Tristana and Milio; both lane opponents are visible at 00:30. The patch 25.12 client scoreboard confirms the ADC counterpart and 12/8/23 victory. The final inventory shows Horizon Focus, Lich Bane, Rabadon's Deathcap, Spellslinger's Shoes, Luden's Companion, and a Blasting Wand component. The inspected postgame honor, stats graph, and scoreboard do not show the account rank.",
+        "gameplayAt": 3,
+        "laneAt": 52,
+        "scoreboardAt": 2322,
+        "summonerSpellsAt": 13,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "assumed-master",
+        "finalHudAt": 2281
+      },
+      "role": "bot",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master"
     },
     {
       "videoId": "-wpFol23oWY",
       "startSeconds": 2327,
       "champion": "Syndra",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "mid",
+      "opponent": "Swain",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8014
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4646,
+        3020,
+        4645,
+        3041
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=-wpFol23oWY&t=2327s",
-        "label": "One-Shot Syndra (No Lost Chapter build)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=-wpFol23oWY&t=3676s",
+        "label": "Final scoreboard",
+        "notes": "The opening overlay shows the rune page and Flash/Teleport. Syndra trades with Swain in mid at 02:13 in game. The postgame screen confirms a ranked victory, 11/1/8, patch 25.12, and Stormsurge, Sorcerer's Shoes, Shadowflame and Mejai's Soulstealer with Doran's Ring excluded. No account rank is visible in the inspected postgame footage.",
+        "gameplayAt": 2328,
+        "laneAt": 2393,
+        "scoreboardAt": 3676,
+        "summonerSpellsAt": 2337,
+        "runeSource": "footage",
+        "runesAt": 2328,
+        "rankSource": "assumed-master"
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master"
     },
     {
       "videoId": "-wpFol23oWY",
       "startSeconds": 3680,
       "champion": "Sejuani",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Kennen",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 7,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8143,
+          8106
+        ],
+        "shards": [
+          5007,
+          5001,
+          5011
+        ]
+      },
+      "items": [
+        3152,
+        3157,
+        4629,
+        3171
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=-wpFol23oWY&t=3680s",
-        "label": "AP Sejuani Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=-wpFol23oWY&t=5538s",
+        "label": "Final scoreboard",
+        "notes": "Sejuani lanes mid against Kennen, confirmed by gameplay and the postgame scoreboard. The opening overlay shows Phase Rush and the full rune page. The final scoreboard shows 8/7/6 defeat and confirms Hextech Rocketbelt, Zhonya's Hourglass, Cosmic Drive and Crimson Lucidity. Doran's Ring and Fiendish Codex are excluded. The inspected honor and end screens show no readable account rank.",
+        "gameplayAt": 3683,
+        "laneAt": 3746,
+        "scoreboardAt": 5538,
+        "summonerSpellsAt": 3692,
+        "runeSource": "footage",
+        "runesAt": 3683,
+        "rankSource": "assumed-master"
+      },
+      "role": "mid",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master"
     },
     {
       "videoId": "bjADnuroiW0",
@@ -57469,6 +59436,74 @@
         4,
         12
       ]
+    },
+    {
+      "videoId": "4himuhfe0zE",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Swain",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 13
+      },
+      "runes": null,
+      "items": [
+        4645,
+        3020,
+        4628,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4himuhfe0zE&t=1632s",
+        "gameplayAt": 3,
+        "laneAt": 122,
+        "scoreboardAt": 1632,
+        "notes": "The early mid-lane footage and chat identify Swain. The opening rank overlay shows Grandmaster. The patch 25.24 client scoreboard shows a 6/1/13 win and the final items. Dark Seal and the trinket are excluded.",
+        "summonerSpellsAt": 11,
+        "rankSource": "footage",
+        "rankAt": 23
+      }
+    },
+    {
+      "videoId": "4himuhfe0zE",
+      "startSeconds": 1635,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Morgana",
+      "patch": "15.24.1",
+      "kda": null,
+      "runes": null,
+      "items": null,
+      "result": null,
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "video",
+        "label": "Gameplay evidence",
+        "source": "https://www.youtube.com/watch?v=4himuhfe0zE&t=1715s",
+        "gameplayAt": 1638,
+        "laneAt": 1715,
+        "notes": "The second chapter starts on a new team lineup. Zoe has Flash and Ignite; she and Morgana contest the first waves in mid.",
+        "summonerSpellsAt": 1644,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
+      }
     }
   ]
 }
