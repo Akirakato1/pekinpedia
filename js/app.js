@@ -1,5 +1,6 @@
 import { checkRunePage, copyItemSet, copyRunePage, createItemSet, downloadItemSet, formatRunePage } from './client-import.js';
 import { installGameTooltips } from './game-tooltips.js';
+import { copyMatchImage } from './match-share.js';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#champion-input');
@@ -9,6 +10,42 @@ const results = $('#results');
 const toast = $('#toast');
 const dismissGameTooltip = installGameTooltips(loadJson('data/game-tooltips.json').catch(() => null), comparePatch);
 dialog.addEventListener('close', dismissGameTooltip);
+
+let backdropPress;
+let backdropRelease = false;
+
+function isMatchBackdrop(event) {
+  if (event.target !== dialog || !dialog.classList.contains('match-dialog')) return false;
+  const { left, top, right, bottom } = dialog.getBoundingClientRect();
+  return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom;
+}
+
+function resetBackdropGesture() {
+  backdropPress = undefined;
+  backdropRelease = false;
+}
+
+dialog.addEventListener('pointerdown', event => {
+  if (!event.isPrimary) return;
+  resetBackdropGesture();
+  if (event.button === 0 && isMatchBackdrop(event)) backdropPress = event.pointerId;
+});
+
+dialog.addEventListener('pointerup', event => {
+  if (event.pointerId !== backdropPress) return;
+  backdropPress = undefined;
+  backdropRelease = isMatchBackdrop(event);
+});
+
+dialog.addEventListener('pointercancel', resetBackdropGesture);
+dialog.addEventListener('close', resetBackdropGesture);
+dialog.addEventListener('click', event => {
+  const dismiss = backdropRelease && isMatchBackdrop(event);
+  resetBackdropGesture();
+  if (dismiss) dialog.close();
+});
+
+
 const pageSize = 12;
 const favoritesStorageKey = 'pekinpedia:favorites';
 const roles = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot carry', support: 'Support' };
@@ -151,16 +188,24 @@ function runeBoard(runes, patch) {
     const path = assets.runePaths[id];
     if (!path) return '';
     const slots = history?.runePaths[id] || path.slots;
-    return `<div class="rune-path"><h5>${icon(path, 18, 'round-icon rune-icon', true)}${escape(path.name)}</h5>
-      ${slots.slice(secondary ? 1 : 0).map((row, index) => runeRow(row, selected, assets.runes, !secondary && index === 0 ? 22 : 18, 'runes', patch)).join('')}
-      ${secondary ? `<div class="shard-rows">${shardSlots.map((row, index) => runeRow(row, [runes.shards?.[index]], assets.shards, 14, 'shards', patch)).join('')}</div>` : ''}</div>`;
+    return `<div class="rune-path"><h4 class="rune-heading">${icon(path, 22, 'round-icon rune-icon', true)}${escape(path.name)}</h4>
+      ${slots.slice(secondary ? 1 : 0).map((row, index) => {
+        const keystone = !secondary && index === 0;
+        return runeRow(row, selected, assets.runes, keystone ? 38 : 33, 'runes', patch, keystone);
+      }).join('')}</div>`;
   };
-  return `<div class="rune-board">${pathBoard(runes.primaryStyle, runes.primary || [], false)}${pathBoard(runes.secondaryStyle, runes.secondary || [], true)}</div>`;
+  return `<div class="rune-board"><div class="rune-grid">
+    ${pathBoard(runes.primaryStyle, runes.primary || [], false)}
+    ${pathBoard(runes.secondaryStyle, runes.secondary || [], true)}
+    <section class="rune-shards"><h4 class="rune-heading">Stat shards</h4><div class="shard-rows">
+      ${shardSlots.map((row, index) => runeRow(row, [runes.shards?.[index]], assets.shards, 24, 'shards', patch)).join('')}
+    </div></section>
+  </div></div>`;
 }
 
-function runeRow(row, selected, lookup, size, kind, patch) {
+function runeRow(row, selected, lookup, size, kind, patch, keystone = false) {
   const selectedIds = selected.map(Number);
-  return `<div class="rune-row">${row.map(id => {
+  return `<div class="rune-row${keystone ? ' rune-row-keystones' : ''}">${row.map(id => {
     const active = selectedIds.includes(Number(id));
     return `<span class="rune-slot${active ? ' active' : ''}">${tooltipIcon(lookup[id], size, kind, patch, 'round-icon rune-icon')}</span>`;
   }).join('')}</div>`;
@@ -323,13 +368,47 @@ function matchDetails(game, video) {
   const runeNote = evidence?.unavailable?.runes?.reason ?? 'Rune selections are pending review.';
   const itemNote = Array.isArray(items) ? 'The final inventory had no finished items or boots.'
     : evidence?.unavailable?.items?.reason ?? 'Finished items are pending review.';
-  openDialog(`${championName(champion)}${matchup}`, `<div class="dialog-copy">
+  const title = `${championName(champion)}${matchup}`;
+  const shareImage = register(async () => {
+    const button = dialog.querySelector(`[data-action="${shareImage}"]`);
+    if (!button || button.disabled) return;
+    button.disabled = true;
+    try {
+      const runesFor = (ids, lookup) => (ids ?? []).map(id => lookup[id]).filter(Boolean);
+      const runePaths = runes ? [
+        { path: assets.runePaths[runes.primaryStyle], choices: runesFor(runes.primary, assets.runes) },
+        { path: assets.runePaths[runes.secondaryStyle], choices: runesFor(runes.secondary, assets.runes) },
+      ].filter(tree => tree.path) : [];
+      const position = gameRole(game);
+      const rank = rankLabel(game, true);
+      const outcome = await copyMatchImage({
+        title, champion: assets.champions[champion], opponent: assets.champions[opponent],
+        role: roles[position] && { name: roles[position], icon: `assets/roles/${position}.svg` },
+        rank: rank && { name: rank, icon: `assets/ranks/${game.rank}.webp` },
+        date, patch, kda, result: { win: 'Victory', loss: 'Defeat' }[game.result],
+        spells: summonerSpellEntries(game), runePaths, shards: runesFor(runes?.shards, assets.shards),
+        items: (items || []).map(id => itemMeta(id, patch)),
+        itemNote: itemReviewLabel(game),
+        spellNote: missingSpells?.checked ? 'Summoner spells unavailable' : 'Summoner spells pending',
+        runeNote: evidence?.unavailable?.runes?.checked ? 'Rune selections unavailable' : 'Rune selections pending',
+        thumbnail: { icon: `https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/mqdefault.jpg` },
+        url: youtube(video.id, game.startSeconds), timestamp: timeLabel(game.startSeconds),
+      });
+      notify(outcome === 'copied' ? 'Match image copied.' : 'Match image downloaded.');
+    } catch {
+      notify('Could not export the match image. Try again.');
+    } finally {
+      button.disabled = false;
+    }
+  });
+  openDialog(title, `<div class="dialog-copy">
     <div class="match-overview">
       ${thumbnail(video, game.startSeconds)}
       <div class="match-summary">
         ${role || details ? `<p class="match-context">${role}${details ? `<span>${escape(details)}</span>` : ''}</p>` : ''}
         ${spells ? `<p>${spells}</p>` : missingSpells?.checked ? `<p>${escape(missingSpells.reason || 'Summoner spells unavailable.')}</p>` : ''}
         <p class="match-meta">${escape(date)}${rankBadge(game, true)}</p>
+        <div class="actions"><button type="button" class="action" data-action="${shareImage}">Copy image</button></div>
       </div>
     </div>
     <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runes, patch) + runeActions(runes, champion) : `<p>${escape(runeNote)}</p>`}

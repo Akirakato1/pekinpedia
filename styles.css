@@ -168,14 +168,50 @@ button, select { color: inherit; }
 .build-variant { border: 1px solid var(--line); border-radius: 6px; padding: 8px; background: #191c32; }
 .build-variant .action { margin-top: 6px; }
 .build-variant .build-caption { margin-top: 0; }
-.rune-board { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 7px; background: radial-gradient(ellipse at 20% 8%, #363041, transparent 66%), #111423; border: 1px solid #40384b; border-radius: 8px; }
-.rune-path { min-width: 0; padding: 3px; }
-.rune-path > h5 { display: flex; min-height: 25px; align-items: center; gap: 4px; margin: 0 0 6px; color: #e4d8af; font-size: 11px; }
-.rune-row { display: flex; justify-content: center; margin-bottom: 5px; gap: 3px; }
+.rune-board { container-type: inline-size; padding: 10px; background: radial-gradient(ellipse at 20% 8%, #363041, transparent 66%), #111423; border: 1px solid #40384b; border-radius: 8px; }
+.rune-grid {
+  --rune-size: clamp(16px, 8.5cqi, 33px);
+  --keystone-size: clamp(17px, 9.8cqi, 38px);
+  --secondary-four-size: clamp(13px, 7cqi, 31px);
+  --shard-size: clamp(12px, 6.8cqi, 24px);
+  --rune-gap: clamp(2px, 1.1cqi, 7px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+  gap: 10px;
+}
+.rune-path, .rune-shards { min-width: 0; }
+.rune-path + .rune-path { border-inline-start: 1px solid #454052; padding-inline-start: 7px; }
+.rune-heading { display: flex; align-items: center; gap: 5px; min-height: 24px; margin: 0 0 7px; color: #e4d8af; font-size: clamp(11px, 3.4cqi, 14px); }
+.rune-heading .game-icon { width: 20px; height: 20px; }
+.rune-row { display: flex; justify-content: center; align-items: center; gap: var(--rune-gap); margin-bottom: var(--rune-gap); }
 .rune-row:last-child { margin-bottom: 0; }
-.rune-slot { display: inline-flex; border-radius: 50%; padding: 2px; border: 1px solid transparent; }
-.rune-slot.active { border-color: #c4b285; background: #4c402b; }
-.rune-slot:not(.active) { opacity: .38; filter: grayscale(.8); }
+.rune-row .game-icon { width: var(--rune-size); height: var(--rune-size); }
+.rune-path + .rune-path .rune-row:has(> .rune-slot:nth-child(4)) .game-icon { width: var(--secondary-four-size); height: var(--secondary-four-size); }
+.rune-row-keystones .game-icon { width: var(--keystone-size); height: var(--keystone-size); }
+.rune-slot { display: inline-flex; flex: none; border-radius: 50%; padding: 1px; border: 1px solid transparent; }
+.rune-slot.active { border-color: #d3bd82; background: #50412b; box-shadow: 0 0 6px #d3bd8233; }
+.rune-slot:not(.active) { opacity: .53; filter: saturate(.5); }
+.rune-shards { grid-column: 1 / -1; padding-top: 8px; border-top: 1px solid #454052; }
+.shard-rows { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+.shard-rows .rune-row { margin: 0; gap: min(var(--rune-gap), 4px); }
+.shard-rows .game-icon { width: var(--shard-size); height: var(--shard-size); }
+
+@container (min-width: 465px) {
+  .rune-grid {
+    --rune-size: clamp(31px, 6.8cqi, 39px);
+    --keystone-size: clamp(35px, 7.7cqi, 44px);
+    --secondary-four-size: clamp(21px, 5cqi, 32px);
+    --shard-size: clamp(23px, 5.1cqi, 29px);
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, .86fr);
+    gap: 13px;
+  }
+  .rune-path + .rune-path { padding-inline-start: 10px; }
+  .rune-heading { min-height: 27px; margin-bottom: 10px; }
+  .rune-heading .game-icon { width: 24px; height: 24px; }
+  .rune-shards { grid-column: auto; padding-top: 0; padding-inline-start: 10px; border-top: 0; border-inline-start: 1px solid #454052; }
+  .shard-rows { grid-template-columns: minmax(0, 1fr); gap: var(--rune-gap); }
+  .shard-rows .rune-row { gap: var(--rune-gap); }
+}
 
 .tooltip-icon { display: inline-flex; flex: none; border-radius: 5px; }
 .rune-slot:not(.active):is(:hover, :focus-within) { opacity: 1; filter: none; }
@@ -202,7 +238,6 @@ button, select { color: inherit; }
 .game-tooltip-description { white-space: pre-line; }
 .game-tooltip-description:not(:empty) { margin-top: 5px; }
 
-.shard-rows { padding-top: 6px; border-top: 1px solid #373444; margin-top: 6px; }
 
 .footer { margin-top: 47px; border-top: 1px solid var(--line); background: #101222; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 66px; color: var(--muted); font-size: 12px; }
@@ -246,7 +281,6 @@ dialog .toast { position: sticky; bottom: 0; margin-top: 10px; }
   .hero-portrait { right: 6%; width: 24%; opacity: .65; }
   .archive-columns { grid-template-columns: minmax(0, 1fr); }
   .builds { grid-row: 2; }
-  .rune-board { max-width: 360px; }
 }
 @media (max-width: 560px) {
   .shell { width: calc(100% - 24px); }
