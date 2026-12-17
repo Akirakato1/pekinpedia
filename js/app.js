@@ -105,6 +105,11 @@ function itemsRow(items, patch, size = 25) {
   return (items || []).map(id => icon(itemMeta(id, patch), size)).join('');
 }
 
+function itemReviewLabel({ items, evidence }) {
+  if (Array.isArray(items)) return 'No finished items or boots';
+  return evidence?.unavailable?.items?.checked ? 'Items unavailable' : 'Items pending';
+}
+
 function comparePatch(a, b) {
   const left = String(a).split('.').map(Number);
   const right = String(b).split('.').map(Number);
@@ -259,19 +264,17 @@ function matchDetails(game, video) {
 
 function matchRow(game) {
   const video = videoById.get(game.videoId);
-  const { champion, opponent, kda, items, runes, patch, result } = game;
+  const { champion, opponent, kda, items, patch, result } = game;
   const date = videoDate(video);
   const position = gameRole(game);
-  const keystone = runes?.primary?.[0];
   const detail = register(() => matchDetails(game, video));
-  const proof = evidenceLabel[game.evidence?.kind] || 'Creator chapter';
   const resultClass = ['win', 'loss'].includes(result) ? result : '';
   const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, roles[position], opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date].filter(Boolean).join(', ');
   return `<article class="match ${resultClass}" data-action="${detail}">
     <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">${icon(assets.champions[champion], 41, '', true)}<span><span class="match-name"><strong>${escape(championName(champion))}</strong>${roleIcon(position, true)}</span><span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></button>
     <span class="match-body">${opponent ? `<span class="matchup"><span class="matchup-prefix">VS</span>${icon(assets.champions[opponent], 19, '', true)}<span>${escape(championName(opponent))}</span></span>` : '<span class="stat-label">Matchup pending</span>'}
       ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</span>
-    <span class="match-items" aria-label="${items?.length ? 'Finished items' : keystone ? 'Keystone' : 'Review status'}">${items?.length ? itemsRow(items, patch, 22) : keystone ? icon(assets.runes[keystone], 22, 'round-icon rune-icon') : `<span class="stat-label">${proof}</span>`}</span>
+    <span class="match-items" role="group" aria-label="Finished items and boots">${items?.length ? itemsRow(items, patch, 22) : `<span class="stat-label">${itemReviewLabel(game)}</span>`}</span>
     ${thumbnail(video, game.startSeconds)}
   </article>`;
 }
@@ -306,13 +309,15 @@ function championBuilds(champion, games) {
     const { runes, patch, evidence } = group[0];
     const byItemSet = groupBy(group.filter(game => game.items?.length), game => JSON.stringify([...game.items].sort((a, b) => a - b)));
     const variants = byItemSet.map(games => `<div class="build-variant"><p class="build-caption">${countText(games.length, 'game')}</p><div class="match-items">${itemsRow(games[0].items, games[0].patch, 25)}</div>${itemActions(games[0].items, champion, runeName(runes?.primary?.[0]))}</div>`).join('');
+    const missingItemGroups = groupBy(group.filter(game => !game.items?.length), itemReviewLabel);
+    const itemNotes = missingItemGroups.map(games => `<p class="build-caption">${itemReviewLabel(games[0])} · ${countText(games.length, 'game')}</p>`).join('');
     const missingRuneLabel = evidence?.unavailable?.runes?.checked ? 'Rune page unavailable' : 'Rune page pending';
     const label = runeName(runes?.primary?.[0]) || (runes ? 'Partial rune page' : missingRuneLabel);
     const inheritedCount = group.filter(game => game.evidence?.runeSource === 'same-video').length;
     const observed = group.find(game => game.evidence?.runeSource !== 'same-video') ?? group[0];
     return `<details class="build-summary" ${index === 0 ? 'open' : ''}><summary>${runes?.primary?.[0] ? icon(assets.runes[runes.primary[0]], 23, 'round-icon rune-icon', true) : ''}<strong>${escape(label)}</strong><span>${countText(group.length, 'game')} ▾</span></summary>
       ${runes ? runeBoard(runes, patch) + runeActions(runes, champion) + (inheritedCount === group.length ? runeProvenance(observed) : inheritedCount ? `<p class="build-caption">${countText(inheritedCount, 'game')} ${inheritedCount === 1 ? 'uses' : 'use'} the first rune page from the same upload.</p>` : runeProvenance(observed)) : ''}
-      <p class="build-caption">Finished items and boots</p><div class="build-variants">${variants || '<p class="empty">Finished items are pending review.</p>'}</div></details>`;
+      <p class="build-caption">Finished items and boots</p><div class="build-variants">${variants}${itemNotes}</div></details>`;
   }).join('');
 }
 
