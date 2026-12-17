@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T20:53:14.804Z",
+  "updatedAt": "2026-12-17T21:06:19.023Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10560,7 +10560,7 @@
       "title": "Zoe is BROKEN, one of the BEST MIDS in the ENTIRE GAME",
       "publishedAt": "2025-12-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -10575,6 +10575,9 @@
           "seconds": 1542,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -10582,7 +10585,7 @@
       "title": "NEEKO MID is INSANE at SOLO KILLS. Just LAND ULT = KILL",
       "publishedAt": "2025-12-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Neeko"
       ],
@@ -10597,6 +10600,9 @@
           "seconds": 1849,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -14159,45 +14165,93 @@
     {
       "id": "n7shK336Wa8",
       "title": "Bringing back the Full AP Cho'gath 1000+ Damage ults for the climb",
-      "publishedAt": null,
+      "publishedAt": "2025-07-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Chogath"
+      ],
+      "publishedTimestamp": "2025-07-26T03:10:50.000Z",
+      "durationSeconds": 3413,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Chogath"
+        },
+        {
+          "seconds": 1629,
+          "label": "Lissandra"
+        }
       ]
     },
     {
       "id": "Q5UBzoxTG30",
       "title": "I made the ULTIMATE AP TWITCH MID BUILD that makes you SO INSANE LATE",
-      "publishedAt": null,
+      "publishedAt": "2025-07-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Twitch"
+      ],
+      "publishedTimestamp": "2025-07-25T04:02:05.000Z",
+      "durationSeconds": 3087,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Twitch"
+        },
+        {
+          "seconds": 1904,
+          "label": "Fiddle Mid"
+        }
       ]
     },
     {
       "id": "T1EEYiVl1tQ",
       "title": "When Blue Kayn gets 540 AD and the enemy clumps together...",
-      "publishedAt": null,
+      "publishedAt": "2025-07-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kayn"
+      ],
+      "publishedTimestamp": "2025-07-24T02:38:11.000Z",
+      "durationSeconds": 3988,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 20,
+          "label": "Blue Kayn but turn off the lights"
+        },
+        {
+          "seconds": 2067,
+          "label": "Sivir ADC"
+        }
       ]
     },
     {
       "id": "c-Rmj7xduQg",
       "title": "Forced to play Yunara Mid in High Elo because the comment told me to",
-      "publishedAt": null,
+      "publishedAt": "2025-07-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Yunara"
+      ],
+      "publishedTimestamp": "2025-07-23T01:30:42.000Z",
+      "durationSeconds": 2821,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "On-Hit Yunara"
+        },
+        {
+          "seconds": 1578,
+          "label": "Maximum Movement Speed Nunu Mid"
+        }
       ]
     },
     {
@@ -60836,6 +60890,113 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "HjG4Zxc4xq8",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Swain",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        4645,
+        6655,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=HjG4Zxc4xq8&t=1495s",
+        "gameplayAt": 3,
+        "laneAt": 75,
+        "notes": "Zoe opens with Flash and Ignite and faces Swain in mid. The final in-game scoreboard after the enemy surrender shows 11/3/8 and three completed items: Shadowflame, Luden’s Companion and Spellslinger’s Shoes. It also shows the Needlessly Large Rod, Doran’s Ring, Dark Seal and trinket that are excluded from the build. The client progression confirms a ranked Victory and Master at 380 LP. The upload continues in Arena through the ending.",
+        "summonerSpellsAt": 10,
+        "rankSource": "footage",
+        "rankAt": 1540,
+        "finalHudAt": 1495,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 85,
+            "reason": "The opening through the first waves has no edited rune page. The final client stays on Graphs then Progression before the Arena chapter and does not display a full rune page.",
+            "source": "https://www.youtube.com/watch?v=HjG4Zxc4xq8&t=85s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "Os9WlGPUPkc",
+      "startSeconds": 0,
+      "champion": "Neeko",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ziggs",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3157,
+        4645,
+        3041,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Os9WlGPUPkc&t=1790s",
+        "gameplayAt": 3,
+        "laneAt": 59,
+        "finalHudAt": 1781,
+        "notes": "The opening overlay shows the full rune page, and the level-one HUD shows Flash and Ignite. Neeko lanes mid against Ziggs at 01:55 in game. At 29:41 in the upload the HUD clearly shows Hextech Rocketbelt off cooldown and the other final items. The last live scoreboard shows the same six inventory slots including Doran's Ring, plus the trinket separately, and confirms 11/3/9. The postgame shows a 30:53 victory, Master 1 LP and client patch 25.24. The only later chapter shows Arena at its opening, middle and end.",
+        "summonerSpellsAt": 10,
+        "rankSource": "footage",
+        "rankAt": 1819,
+        "scoreboardAt": 1790,
+        "runeSource": "footage",
+        "runesAt": 8
       }
     }
   ]
