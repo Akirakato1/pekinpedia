@@ -122,10 +122,16 @@ const [versions, itemSheet, runeSheet, shardSheet] = await Promise.all([
 const patches = versions.filter((version) => version === '12.23.1' ||
   (/^\d+\.\d+\.\d+$/.test(version) && Number(version.split('.')[0]) >= 13));
 const currentPatch = patches[0];
-const championData = await fetchPatch(currentPatch, 'champion', `champions-${currentPatch}.json`);
+const [championData, spellData] = await Promise.all([
+  fetchPatch(currentPatch, 'champion', `champions-${currentPatch}.json`),
+  fetchPatch(currentPatch, 'summoner', `summoner-${currentPatch}.json`),
+]);
 const champions = Object.fromEntries(Object.values(championData.data).map(({ id, key, name, image }) => [
   id, { id, key: Number(key), name, icon: `${host}/cdn/${currentPatch}/img/champion/${image.full}` },
 ]));
+const summonerSpells = Object.fromEntries(Object.values(spellData.data)
+  .filter(({ modes }) => modes.includes('CLASSIC'))
+  .map(({ key, name, image }) => [key, { id: Number(key), name, icon: `${host}/cdn/${currentPatch}/img/spell/${image.full}` }]));
 const items = {};
 const itemHistory = {};
 const runePaths = {};
@@ -210,7 +216,7 @@ for (let start = 0; start < ascending.length; start += 3) {
 }
 
 const gameAssets = {
-  patch: currentPatch, champions, items, runePaths, runes, shards, shardSlots,
+  patch: currentPatch, champions, items, summonerSpells, runePaths, runes, shards, shardSlots,
   runeLayouts: runeLayouts.map(({ fromPatch, runePaths, shardSlots }) => ({ fromPatch, runePaths, shardSlots })),
   itemHistory: Object.fromEntries(Object.entries(itemHistory).filter(([, entries]) => entries.length > 1)),
 };

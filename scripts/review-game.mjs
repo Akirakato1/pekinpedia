@@ -10,7 +10,7 @@ const dividedRanks = new Set(['iron', 'bronze', 'silver', 'gold', 'platinum', 'e
 const footageKinds = new Set(['video', 'scoreboard', 'final-hud']);
 const finalKinds = new Set(['scoreboard', 'final-hud']);
 const requiredFields = ['lane', 'opponent', 'kda', 'runes', 'items'];
-const reviewableFields = new Set([...requiredFields, 'result']);
+const reviewableFields = new Set([...requiredFields, 'result', 'summonerSpells']);
 
 function requireValue(condition, message) {
   if (!condition) throw new Error(message);
@@ -128,7 +128,7 @@ function accounted(game) {
 function asReviewedGame(review, original = {}, assets, window) {
   requireValue(review.mode === 'summoners-rift', 'Confirm Summoner’s Rift with "mode": "summoners-rift".');
   const fields = { ...original, ...review };
-  const { champion, lane = null, opponent = null, patch = null, kda = null, items = null, result = null } = fields;
+  const { champion, lane = null, opponent = null, patch = null, kda = null, items = null, result = null, summonerSpells } = fields;
   const normalizedRole = typeof fields.role === 'string' ? fields.role.trim().toLowerCase() : fields.role;
   const role = normalizedRole === 'adc' ? 'bot' : normalizedRole;
   const observedRank = typeof review.rank === 'string' ? review.rank.toLowerCase().replace(/[\s-]+/g, '') : review.rank;
@@ -142,21 +142,32 @@ function asReviewedGame(review, original = {}, assets, window) {
   requireValue(kda === null || ['kills', 'deaths', 'assists'].every(key => isTimestamp(kda[key])), 'KDA requires nonnegative whole numbers for kills, deaths and assists.');
   requireValue(result === null || ['win', 'loss'].includes(result), 'Use win, loss, or null for result.');
   if (items !== null) validateItems(items, assets, patch, role);
+  requireValue(summonerSpells == null || (Array.isArray(summonerSpells) && summonerSpells.length === 2 &&
+    summonerSpells[0] !== summonerSpells[1] && summonerSpells.every(id => Number.isSafeInteger(id) && Object.hasOwn(assets.summonerSpells ?? {}, id))),
+  'List two distinct Summoner’s Rift spell IDs in the displayed D/F order.');
   requireValue(review.runePageAbsent === undefined || typeof review.runePageAbsent === 'boolean', 'runePageAbsent must be true or false.');
   const recordedRunes = review.runes ?? (original.evidence?.runeSource === 'same-video' ? null : original.runes);
   const runes = recordedRunes == null ? null : validateRunes(recordedRunes, assets, patch);
 
   const incoming = review.evidence ?? {};
   const previous = original.evidence ?? {};
-  const { gameplayAt, laneAt, runesAt, scoreboardAt, finalHudAt, rankAt, notes, matchId, matchSource } = { ...previous, ...incoming };
-  const duringGame = [incoming.gameplayAt, incoming.laneAt, incoming.scoreboardAt, incoming.finalHudAt].filter(time => time !== undefined);
+  const { gameplayAt, laneAt, runesAt, scoreboardAt, finalHudAt, rankAt, notes, matchId, matchSource, summonerSpellsAt: observedSpellsAt } = { ...previous, ...incoming };
+  const spellsFromMatch = incoming.summonerSpellsSource === 'match-record';
+  const summonerSpellsAt = summonerSpells == null || spellsFromMatch ? undefined : observedSpellsAt;
+  const duringGame = [incoming.gameplayAt, incoming.laneAt, incoming.scoreboardAt, incoming.finalHudAt, incoming.summonerSpellsAt].filter(time => time !== undefined);
   const pregame = [incoming.runesAt, incoming.rankAt].filter(time => time !== undefined);
-  const updatingChecks = Object.keys(incoming.unavailable ?? {}).length > 0 && footageKinds.has(previous.kind);
-  requireValue(duringGame.length + pregame.length > 0 || updatingChecks, 'Give at least one evidence timestamp in whole seconds from the start of the upload.');
+  const supplementingFootage = footageKinds.has(previous.kind) && (Object.keys(incoming.unavailable ?? {}).length > 0 || spellsFromMatch);
+  requireValue(duringGame.length + pregame.length > 0 || supplementingFootage, 'Give at least one evidence timestamp in whole seconds from the start of the upload.');
   const within = (time, earliest) => time === undefined || (isTimestamp(time, earliest) && time <= window.end);
-  requireValue([gameplayAt, laneAt, scoreboardAt, finalHudAt].every(time => within(time, review.startSeconds)) &&
+  requireValue([gameplayAt, laneAt, scoreboardAt, finalHudAt, summonerSpellsAt].every(time => within(time, review.startSeconds)) &&
     [runesAt, rankAt].every(time => within(time, window.pregameStart)), 'Evidence falls outside this game’s timestamp window. Check the upload seconds and neighboring game starts.');
   requireValue((review.runes != null) === (incoming.runesAt !== undefined), 'Give the full rune page and runesAt together. Use gameplayAt to link other footage.');
+  requireValue(incoming.summonerSpellsSource === undefined || spellsFromMatch, 'Use match-record for summonerSpellsSource, or supply a footage timestamp.');
+  requireValue((review.summonerSpells != null) === (incoming.summonerSpellsAt !== undefined || spellsFromMatch),
+    'Give the two starting summoner spells with summonerSpellsAt or exact match evidence.');
+  const exactMatchId = typeof matchId === 'string' && /^[A-Z]{2,4}\d?_\d+$/.test(matchId);
+  requireValue(!spellsFromMatch || (incoming.summonerSpellsAt === undefined && (exactMatchId || matchSource)),
+    'Match-record spells require a match ID or source link and must not claim a footage timestamp.');
   requireValue(!review.runePageAbsent || (!review.runes && previous.runeSource !== 'footage'), 'An absent rune page cannot also be visible in footage.');
   requireValue((observedRank != null) === (incoming.rankAt !== undefined), 'Give rank and rankAt together when the rank is visible in footage.');
   requireValue(incoming.rankDivision === undefined || (dividedRanks.has(observedRank) && Number.isInteger(incoming.rankDivision) && incoming.rankDivision >= 1 && incoming.rankDivision <= 4), 'Give rankDivision as 1–4 with an observed tier from Iron through Diamond.');
@@ -168,7 +179,7 @@ function asReviewedGame(review, original = {}, assets, window) {
 
   const evidence = { ...previous };
   const previousScoreboard = previous.kind === 'scoreboard' && scoreboardAt === undefined;
-  const sourceAt = scoreboardAt ?? finalHudAt ?? runesAt ?? laneAt ?? gameplayAt ?? rankAt;
+  const sourceAt = scoreboardAt ?? finalHudAt ?? runesAt ?? laneAt ?? gameplayAt ?? summonerSpellsAt ?? rankAt;
   const kind = scoreboardAt !== undefined || previousScoreboard ? 'scoreboard' : finalHudAt !== undefined ? 'final-hud' : 'video';
   const label = scoreboardAt !== undefined ? 'Final scoreboard' : previousScoreboard ? previous.label : finalHudAt !== undefined ? 'Final game HUD' : 'Gameplay evidence';
   Object.assign(evidence, {
@@ -177,6 +188,10 @@ function asReviewedGame(review, original = {}, assets, window) {
     ...(finalHudAt !== undefined && { finalHudAt }), ...(notes && { notes }),
     ...(matchId && { matchId }), ...(matchSource && { matchSource }),
   });
+  if (summonerSpells == null || spellsFromMatch) delete evidence.summonerSpellsAt;
+  else if (incoming.summonerSpellsAt !== undefined) evidence.summonerSpellsAt = summonerSpellsAt;
+  if (spellsFromMatch) evidence.summonerSpellsSource = 'match-record';
+  else if (summonerSpells == null || incoming.summonerSpellsAt !== undefined) delete evidence.summonerSpellsSource;
   if (observedRank != null) {
     evidence.rankSource = 'footage';
     evidence.rankAt = rankAt;
@@ -199,6 +214,7 @@ function asReviewedGame(review, original = {}, assets, window) {
   const game = {
     ...original, videoId: review.videoId, startSeconds: review.startSeconds,
     champion, lane, ...(role !== undefined && { role }), opponent, patch, kda, runes, items, result,
+    ...(summonerSpells !== undefined && { summonerSpells }),
     rank: observedRank ?? original.rank ?? null, evidence,
   };
   recordUnavailable(incoming.unavailable, previous.unavailable, game, window);
@@ -321,6 +337,10 @@ async function main() {
     const actual = updatedGames.map(game => game.startSeconds).toSorted((a, b) => a - b);
     if (review.videoComplete) {
       requireValue(allReviewed && JSON.stringify(expected) === JSON.stringify(actual), 'Finish reviewing every game and list all verified starts before marking the upload complete.');
+      if (video.status !== 'reviewed') {
+        requireValue(updatedGames.every(game => game.summonerSpells != null || game.evidence.unavailable?.summonerSpells?.checked),
+          'Check the starting D/F summoner spells for every game before marking a new review complete. Record a checked-unavailable field when the picks cannot be established.');
+      }
       video.reviewedGameStarts = actual;
     } else if (previous !== undefined && video.reviewedGameStarts?.includes(previous)) {
       video.reviewedGameStarts = video.reviewedGameStarts.map(time => time === previous ? review.startSeconds : time).toSorted((a, b) => a - b);

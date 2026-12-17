@@ -9,7 +9,7 @@ const divisions = ['iron', 'bronze', 'silver', 'gold', 'platinum', 'emerald', 'd
 const ranks = ['unranked', ...divisions, 'master', 'grandmaster', 'challenger'];
 const finished = ['complete', 'boots'];
 const requiredFields = ['lane', 'opponent', 'kda', 'runes', 'items'];
-const reviewableFields = new Set([...requiredFields, 'result']);
+const reviewableFields = new Set([...requiredFields, 'result', 'summonerSpells']);
 const segmentStart = /^(?:game\s+\d+\b|arena\b|aram\b|outro\b)/i;
 const gameKey = (id, time) => `${id}:${time}`;
 const whole = (number, min = 0) => Number.isSafeInteger(number) && number >= min;
@@ -95,7 +95,7 @@ function checkUnavailable(game, pregameStart, nextStart, check) {
 }
 
 function checkEvidence(game, getGame, firstGame, pregameStart, nextStart, check, warn) {
-  const { evidence, videoId, startSeconds, rank, runes, kda, items, result } = game;
+  const { evidence, videoId, startSeconds, rank, runes, kda, items, result, summonerSpells } = game;
   if (!check(evidence && evidenceKinds.includes(evidence.kind), 'missing or unrecognized evidence kind')) return;
   const time = sourceTime(evidence.source, videoId);
   check(time !== null, 'evidence needs a timestamped YouTube link to this video');
@@ -103,20 +103,32 @@ function checkEvidence(game, getGame, firstGame, pregameStart, nextStart, check,
     check(whole(time, startSeconds), 'final evidence link precedes the game start');
     check(nextStart === undefined || time <= nextStart, 'final evidence extends past the next known chapter or game');
   }
-  for (const key of ['gameplayAt', 'laneAt', 'scoreboardAt', 'finalHudAt', 'rankAt', 'runesAt']) {
-    const minimum = ['gameplayAt', 'laneAt', 'scoreboardAt', 'finalHudAt'].includes(key) ? startSeconds : 0;
+  for (const key of ['gameplayAt', 'laneAt', 'summonerSpellsAt', 'scoreboardAt', 'finalHudAt', 'rankAt', 'runesAt']) {
+    const minimum = ['gameplayAt', 'laneAt', 'summonerSpellsAt', 'scoreboardAt', 'finalHudAt'].includes(key) ? startSeconds : 0;
     const value = evidence[key];
     check(value === undefined || (whole(value, minimum) && value <= nextStart), `invalid or out-of-game ${key} timestamp`);
   }
-  for (const key of ['matchSource', 'inventorySource']) {
-    const url = evidence[key];
-    check(url === undefined || (typeof url === 'string' && URL.canParse(url) && new URL(url).protocol === 'https:'), `invalid ${key} link`);
-  }
+  const { matchSource, inventorySource, summonerSpellsSource, summonerSpellsAt } = evidence;
+  const matchRecordSpells = summonerSpellsSource === 'match-record';
+  const matchProtocol = typeof matchSource === 'string' && URL.canParse(matchSource) ? new URL(matchSource).protocol : null;
+  const hasMatchSource = matchProtocol === 'https:';
+  check(matchSource === undefined || hasMatchSource, 'invalid matchSource link');
+  check(inventorySource === undefined || (typeof inventorySource === 'string' && URL.canParse(inventorySource) &&
+    new URL(inventorySource).protocol === 'https:'), 'invalid inventorySource link');
   if (evidence.kind === 'scoreboard' && evidence.scoreboardAt === undefined && time !== null) warn('legacy scoreboard link has no scoreboardAt field');
   if (evidence.kind === 'final-hud') check(whole(evidence.finalHudAt, startSeconds), 'final HUD requires finalHudAt');
   const finalTime = evidence.kind === 'scoreboard' ? evidence.scoreboardAt : evidence.kind === 'final-hud' ? evidence.finalHudAt : undefined;
   if (finalTime !== undefined) check(time === finalTime, 'primary evidence link disagrees with the final checkpoint');
-  if (evidence.kind === 'video') check([evidence.gameplayAt, evidence.laneAt, evidence.runesAt, evidence.rankAt].some(checkpoint => checkpoint === time), 'gameplay evidence link has no matching visual checkpoint');
+  if (evidence.kind === 'video') check([evidence.gameplayAt, evidence.laneAt, summonerSpellsAt, evidence.runesAt, evidence.rankAt].some(checkpoint => checkpoint === time), 'gameplay evidence link has no matching visual checkpoint');
+  if (matchRecordSpells) {
+    const hasMatchId = typeof evidence.matchId === 'string' && /^[A-Z]{2,4}\d?_\d+$/.test(evidence.matchId);
+    check(summonerSpells != null && summonerSpellsAt === undefined && (hasMatchSource || hasMatchId),
+      'match-record summoner spells require selections and an exact match reference without a footage checkpoint');
+  } else {
+    check(summonerSpellsSource === undefined, 'unrecognized summoner spell evidence source');
+    check(summonerSpells == null ? summonerSpellsAt === undefined :
+      reviewKinds.has(evidence.kind) && summonerSpellsAt !== undefined, 'summoner spells require selections and a gameplay footage checkpoint');
+  }
   if (kda != null || items != null || result != null) check(finalKinds.has(evidence.kind), 'final KDA, inventory, or result lacks final-game evidence');
   checkUnavailable(game, pregameStart, nextStart, check);
   if (!reviewKinds.has(evidence.kind)) {
@@ -212,6 +224,9 @@ function audit(archive, assets) {
       issue([game.lane, game.role].every(value => value == null || lanes.includes(value)), 'invalid lane or role');
       issue(game.kda == null || ['kills', 'deaths', 'assists'].every(field => whole(game.kda[field])), 'invalid KDA');
       issue(game.result == null || ['win', 'loss'].includes(game.result), 'invalid result');
+      const spells = game.summonerSpells;
+      issue(spells == null || (Array.isArray(spells) && spells.length === 2 && spells[0] !== spells[1] &&
+        spells.every(id => whole(id, 1) && known(assets.summonerSpells ?? {}, id))), 'invalid summoner spell selections');
       if (chapters.size && ['chapter', 'chapter-context'].includes(game.evidence?.kind)) issue(chapters.has(game.startSeconds), 'chapter evidence does not match an indexed chapter timestamp');
       validateBuild(game, assets, issue, note);
       const prior = ordered[index - 1];
@@ -265,7 +280,7 @@ async function main() {
   for (const field of ['rankSource', 'runeSource']) {
     console.log(`${field}: ${Object.entries(breakdown(field)).map(([source, entries]) => `${source}=${entries.length}`).join(', ')}`);
   }
-  const populated = ['lane', 'opponent', 'kda', 'runes', 'items', 'rank', 'patch', 'result'];
+  const populated = ['lane', 'opponent', 'kda', 'runes', 'items', 'rank', 'patch', 'result', 'summonerSpells'];
   console.log(`Recorded fields: ${populated.map(field => `${field}=${archive.games.filter(game => game[field] != null).length}`).join(', ')}`);
   console.log(`Checked unavailable: ${[...reviewableFields].map(field => `${field}=${archive.games.filter(game => unavailable(game, field)).length}`).join(', ')}`);
   for (const warning of warnings) console.warn(`Warning: ${warning}`);

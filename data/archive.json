@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T11:10:30.334Z",
+  "updatedAt": "2026-12-17T11:17:28.718Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -23071,16 +23071,21 @@
         "laneAt": 85,
         "scoreboardAt": 1590,
         "matchId": "NA1_5695465649",
-        "matchSource": "https://laddereye.com/player/NA1/Lillia%20Hoof%20Pics-NA1",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5695465649",
         "rankSource": "footage",
         "rankAt": 1560,
         "gameplayAt": 0,
         "runeSource": "footage",
-        "runesAt": 5
+        "runesAt": 5,
+        "summonerSpellsSource": "match-record"
       },
       "result": "win",
       "rank": "master",
-      "role": "mid"
+      "role": "mid",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "UxKoAZ_EIGE",
@@ -23128,17 +23133,22 @@
         "laneAt": 1692,
         "scoreboardAt": 3572,
         "matchId": "NA1_5695493703",
-        "matchSource": "https://laddereye.com/player/NA1/Expired%20Twink-NA1",
+        "matchSource": "https://kpm.gg/lol/na/Expired%20Twink-NA1?match=NA1_5695493703",
         "rankSource": "same-video",
         "rankFromSeconds": 0,
         "gameplayAt": 1591,
         "runePageAbsent": true,
+        "summonerSpellsSource": "match-record",
         "runeSource": "same-video",
         "runeFromSeconds": 0
       },
       "result": "win",
       "rank": "master",
-      "role": "mid"
+      "role": "mid",
+      "summonerSpells": [
+        4,
+        14
+      ]
     },
     {
       "videoId": "L1lS8j82STM",
@@ -23193,10 +23203,15 @@
         "runeSource": "footage",
         "laneAt": 82,
         "rankAt": 2239,
-        "runesAt": 5
+        "runesAt": 5,
+        "summonerSpellsSource": "match-record"
       },
       "rank": "master",
-      "role": "mid"
+      "role": "mid",
+      "summonerSpells": [
+        12,
+        6
+      ]
     },
     {
       "videoId": "L1lS8j82STM",
@@ -23249,10 +23264,15 @@
         "runeSource": "match-record",
         "gameplayAt": 2283,
         "laneAt": 2369,
-        "rankAt": 3779
+        "rankAt": 3779,
+        "summonerSpellsSource": "match-record"
       },
       "rank": "master",
-      "role": "mid"
+      "role": "mid",
+      "summonerSpells": [
+        12,
+        6
+      ]
     },
     {
       "videoId": "7IWm8v2nQfk",
@@ -54563,8 +54583,13 @@
         "runeSource": "footage",
         "runesAt": 30,
         "rankSource": "assumed-master",
-        "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/GxPAupm-wDkUtBQGikueOk4FKhrtF88S8HIpuxmj1fM%3D/1797470546000"
-      }
+        "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/GxPAupm-wDkUtBQGikueOk4FKhrtF88S8HIpuxmj1fM%3D/1797470546000",
+        "summonerSpellsAt": 28
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     },
     {
       "videoId": "bxsrjnfSfOw",
@@ -54616,9 +54641,14 @@
         "runePageAbsent": true,
         "rankSource": "assumed-master",
         "matchSource": "https://op.gg/lol/summoners/na/ControlMageEGirl-NA1/matches/GxPAupm-wDn1A0HkrK_qlEuTMS2sb4WEwuyVHW2l0As%3D/1797475447000",
+        "summonerSpellsAt": 1379,
         "runeSource": "same-video",
         "runeFromSeconds": 28
-      }
+      },
+      "summonerSpells": [
+        4,
+        12
+      ]
     }
   ]
 }

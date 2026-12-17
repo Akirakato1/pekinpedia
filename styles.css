@@ -105,6 +105,11 @@ button, select { color: inherit; }
 .match-identity small, .match-body small, .stat-label, .video-row small { display: block; color: var(--muted); line-height: 1.35; font-size: 11px; margin-top: 3px; }
 .match-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; margin-top: 3px; }
 .match-meta small { margin: 0; }
+.match-spells { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.match-identity .match-spells { margin-top: 4px; }
+.match-spell { display: inline-flex; align-items: center; gap: 3px; }
+.match-spell kbd { color: var(--muted); font-size: 10px; font-weight: 700; line-height: 1; }
+.match-spell .game-icon { border-radius: 3px; }
 .rank-icon { flex: none; width: 26px; height: 26px; object-fit: contain; vertical-align: middle; }
 .match-body { min-width: 0; }
 .matchup { display: flex; align-items: center; gap: 5px; }

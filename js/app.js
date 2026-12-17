@@ -86,6 +86,19 @@ function roleIcon(role, decorative = false) {
   return `<img class="role-icon" src="assets/roles/${role}.svg" alt="${decorative ? '' : roles[role]}" title="${roles[role]}" width="18" height="18">`;
 }
 
+function summonerSpellEntries({ summonerSpells }) {
+  if (!Array.isArray(summonerSpells) || summonerSpells.length !== 2) return [];
+  const [d, f] = summonerSpells.map(id => assets.summonerSpells?.[id]);
+  return d && f ? [['D', d], ['F', f]] : [];
+}
+
+function summonerSpellIcons(spells, size, showNames = false) {
+  if (!spells.length) return '';
+  const group = showNames ? ' role="group" aria-label="Summoner spells"' : '';
+  const icons = spells.map(([key, spell]) => `<span class="match-spell" title="${escape(`${key} ${spell.name}`)}"><kbd>${key}</kbd>${icon(spell, size, '', true)}${showNames ? escape(spell.name) : ''}</span>`).join('');
+  return `<span class="match-spells"${group}>${icons}</span>`;
+}
+
 function register(action) {
   const id = ++nextAction;
   actions.set(id, action);
@@ -236,11 +249,13 @@ function matchDetails(game, video) {
   const matchup = opponent ? ` vs. ${championName(opponent)}` : '';
   const sourceLink = safeLink(evidence?.source);
   const corroboration = safeLink(evidence?.matchSource);
-  const timestamps = [['Rune page', evidence?.runesAt], ['Lane footage', evidence?.laneAt], ['Final HUD', evidence?.finalHudAt], ['Final scoreboard', evidence?.scoreboardAt], ['Rank shown', evidence?.rankAt]]
+  const timestamps = [['Rune page', evidence?.runesAt], ['Summoner spells', evidence?.summonerSpellsAt], ['Lane footage', evidence?.laneAt], ['Final HUD', evidence?.finalHudAt], ['Final scoreboard', evidence?.scoreboardAt], ['Rank shown', evidence?.rankAt]]
     .filter(([, seconds]) => Number.isInteger(seconds) && seconds >= 0)
     .map(([label, seconds]) => `<a href="${escape(youtube(video.id, seconds))}" ${external}>${label} · ${timeLabel(seconds)} ↗</a>`);
   const origin = evidenceLabel[evidence?.kind] || 'Creator chapter';
   const role = roleIcon(gameRole(game));
+  const spells = summonerSpellIcons(summonerSpellEntries(game), 20, true);
+  const missingSpells = evidence?.unavailable?.summonerSpells;
   const details = [patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
   const date = video.publishedAt || video.publishedTimestamp ? `Upload date · ${videoDate(video, true)}` : 'Upload date pending';
   const runeNote = evidence?.unavailable?.runes?.reason ?? 'Rune selections are pending review.';
@@ -251,6 +266,7 @@ function matchDetails(game, video) {
       ${thumbnail(video, game.startSeconds)}
       <div class="match-summary">
         ${role || details ? `<p class="match-context">${role}${details ? `<span>${escape(details)}</span>` : ''}</p>` : ''}
+        ${spells ? `<p>${spells}</p>` : missingSpells?.checked ? `<p>${escape(missingSpells.reason || 'Summoner spells unavailable.')}</p>` : ''}
         <p class="match-meta">${escape(date)}${rankBadge(game, true)}</p>
       </div>
     </div>
@@ -267,11 +283,12 @@ function matchRow(game) {
   const { champion, opponent, kda, items, patch, result } = game;
   const date = videoDate(video);
   const position = gameRole(game);
+  const spells = summonerSpellEntries(game);
   const detail = register(() => matchDetails(game, video));
   const resultClass = ['win', 'loss'].includes(result) ? result : '';
-  const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, roles[position], opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date].filter(Boolean).join(', ');
+  const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, roles[position], opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date, ...spells.map(([key, spell]) => `${key} ${spell.name}`)].filter(Boolean).join(', ');
   return `<article class="match ${resultClass}" data-action="${detail}">
-    <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">${icon(assets.champions[champion], 41, '', true)}<span><span class="match-name"><strong>${escape(championName(champion))}</strong>${roleIcon(position, true)}</span><span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></button>
+    <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">${icon(assets.champions[champion], 41, '', true)}<span><span class="match-name"><strong>${escape(championName(champion))}</strong>${roleIcon(position, true)}</span>${summonerSpellIcons(spells, 16)}<span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></button>
     <span class="match-body">${opponent ? `<span class="matchup"><span class="matchup-prefix">VS</span>${icon(assets.champions[opponent], 19, '', true)}<span>${escape(championName(opponent))}</span></span>` : '<span class="stat-label">Matchup pending</span>'}
       ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</span>
     <span class="match-items" role="group" aria-label="Finished items and boots">${items?.length ? itemsRow(items, patch, 22) : `<span class="stat-label">${itemReviewLabel(game)}</span>`}</span>
