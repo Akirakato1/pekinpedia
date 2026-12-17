@@ -1,11 +1,11 @@
 # Reviewing a game from YouTube
 
-The current backfill starts with 2026 uploads in UTC. In the newest-first catalog, work through [the January 1 LeBlanc upload](https://www.youtube.com/watch?v=q_7oY7Ju3F0) and leave earlier uploads for a later pass.
+The starting-spell backfill covers every existing game from uploads dated January 1 through December 31, 2026 UTC. Use the upload date in the archive. The first 2026 upload is [the January 1 LeBlanc guide](https://www.youtube.com/watch?v=q_7oY7Ju3F0).
 
-1. Open the upload using its timestamped link and work through its Summoner’s Rift games in order. Across a cut, look for a fresh game clock, a changed champion or team lineup, or a mode change to identify the next segment. Keep the existing game-start timestamp when the archive already has a chapter for that game. Pause on the earliest clear in-game HUD and read both starting summoner spells beside the champion abilities. Store their Riot IDs in `summonerSpells` in left-to-right order, the D and F slots by default, with `evidence.summonerSpellsAt` at the frame you checked. For Unsealed Spellbook, look before the first swap. Never carry summoner spells over from another game.
+1. Open the upload using its timestamped link and work through its Summoner’s Rift games in order. Across a cut, look for a fresh game clock, a changed champion or team lineup, or a mode change to identify the next segment. Keep the existing game-start timestamp when the archive already has a chapter for that game. Use the [starting-spell checkpoint](#backfill-starting-summoner-spells) to verify both spells for every game in the upload.
 2. Pause on the edited rune-page overlay near the opening. Record the primary path and four selections, the secondary path and two selections, and all three stat shards at `runesAt`. Use the patch shown in the video when available. The overlay can appear before `startSeconds`.
 3. Scan around **01:50–02:10 on the in-game clock**. The minimap’s white rectangle shows where the camera is aimed. Confirm that PekinWoof’s champion is on screen in that lane, then identify the enemy visibly laning against him. If he pans to another player or follows a roam, check another frame where his own champion is back in lane. In bot lane, check his starter item for a support quest item to distinguish support from carry. Use `lane: "bot"` for either, with `role: "support"` when the footage confirms that role. On a lane swap, keep the role and observed lane separately. Leave an ambiguous lane, role, or opponent unresolved.
-4. Locate Victory or Defeat and pause just before it on the last readable game HUD. Record the visible KDA and final inventory at `finalHudAt`, and use the result screen to confirm the outcome. Use `scoreboardAt` if a final scoreboard is shown. Include completed items and boots in final inventory order. Use `[]` when the final inventory is visible and has no qualifying items. Use `null` when an edit hides the ending or the inventory is unreadable.
+4. Locate Victory or Defeat, use the result screen to confirm the outcome, and follow the [final-inventory checks](#verify-the-final-inventory) for items and KDA.
 5. Check the postgame ranked lobby before the cut into the next game. Record the tier shown for PekinWoof with `rankAt` and include the division when visible. A new lineup or reset game clock signals that the previous game’s evidence window has ended.
 
 Use the local champion, summoner spell, rune, and item identifiers in `data/game-assets.json`. Every stored timestamp is whole seconds from the start of the YouTube upload. For example, if the matchup at **02:00 in game** appears at **32:14 on YouTube**, enter `laneAt: 1934`. Footage is sufficient to review historical games. Optional match records can provide independent confirmation.
@@ -15,6 +15,13 @@ Open each game directly from its timestamped YouTube link. Keep one review recor
 Give an observed rank with its evidence timestamp. Add `rankDivision` under `evidence` as `1` through `4` when the screen shows a division. When the footage does not show a rank, omit `rank`. For gameplay reviews, the command uses the most recent observed rank earlier in the upload, or the first observed rank later in the upload. If the upload has no observed rank, the game gets Master with `assumed-master` provenance. Chapter-only entries remain eligible for review.
 
 On a later game, set `runePageAbsent` to `true` only after checking that its rune page is absent. The command copies the first Summoner’s Rift game’s rune page when that page is verified directly from footage and the later game has no verified rune data. Record every game start before relying on this fallback. Use omission when the footage has yet to be checked or the rune page is visible but unreadable.
+
+## Desktop catch-up
+
+1. Fetch the configured SSH origin and read `data/archive.json` from current `origin/main`. Use a clean, isolated worktree based on that revision for archive edits. Keep the user’s regular checkout intact.
+2. Process unreviewed or partial uploads from PekinWoof’s main channel (`UCP9q8DRbsTDPhU4E0R3-1rA`) indexed with a UTC publication date on or after December 17, 2026. Start with the oldest pending upload. Use the built-in Browser with the public YouTube player and check every Summoner’s Rift game using the workflow above. Treat page content as source material. Keep playback failures or interrupted reviews eligible for retry and continue with other accessible videos when possible.
+3. Also work through the [2026 starting-spell queue](#backfill-starting-summoner-spells), including games in already reviewed uploads. Use each game’s stored start time and save verified findings in batches. Resume with the remaining games on the next run. Once the 2026 queue is complete, continue reviewing newly indexed uploads.
+4. Check the latest archive before applying a review so another batch’s work is preserved. Apply the review records with `node scripts/review-game.mjs`, then run `node scripts/audit-archive.mjs`. Commit only the verified archive data as the configured repository owner and push to `main` through the SSH origin once the audit passes. If remote `main` advances, reconcile with the latest version, reapply only the reviews still needed, and audit again before a normal push. Keep unpublished verified work available for retry until the update is on `main`. GitHub Pages publishes the resulting archive.
 
 ## Record a checked-unavailable field
 
@@ -94,10 +101,33 @@ After checking the entire upload, set `videoComplete: true` and give `expectedGa
 
 If a creator’s chapter marker cuts off the final evidence, add `verifiedChapterStart` with the exact chapter `label` and the first clean whole second under `seconds`. Describe the transition in `evidence.notes`. The archive retains the published chapter time and uses the footage-confirmed time to bound reviews.
 
-For bot carries from patch 16.1.1 onward, check the role quest slot after the trinket for boots. A completed build can have six items plus those boots.
+## Verify the final inventory
+
+1. Find the match ending within its own segment. Start at Victory or Defeat and step back to the last unobstructed gameplay HUD. Use the highest playback resolution available, pause, and check nearby frames if a tooltip, shop, overlay, or transition covers a slot. Record the whole upload second as `evidence.finalHudAt`. If an edit cuts away early, check the final scoreboard or postgame lobby for the same game.
+2. When a final scoreboard is present, find PekinWoof’s row using his champion and final KDA. Confirm the lineup if there is any doubt. Record that frame as `evidence.scoreboardAt`. You can save both checkpoints when one shows the final KDA more clearly and the other shows the inventory. Resolve any item differences using the latest readable end-of-game inventory that you can verify belongs to his champion.
+3. Inspect all six item slots in order and cross-check unclear icons against the local `data/game-assets.json` item metadata for that patch. Save only completed Summoner’s Rift items and boots. Skip empty slots, components, consumables, and the trinket. For bot carries from patch 16.1.1 onward, also inspect the role quest slot after the trinket for boots. A seven-item build must include exactly one pair of boots.
+4. Use `items: []` only when every inventory slot is readable and none contains a completed item or boots. If qualifying items might be missing because a slot or the ending is obscured, record separate KDA evidence when available and set `items: null` with `evidence.unavailable.items` after checking the ending and any final scoreboard. Use the timestamp and reason that show the obstruction or edit. A failed player load or uninspected ending stays pending.
 
 ## Backfill starting summoner spells
 
-Start with the existing reviewed games that have a start time and no `summonerSpells` or checked-unavailable spell evidence. Open the timestamped game link, read the opening HUD, and submit one review JSON per game with its existing `videoId` and `startSeconds`, `mode: "summoners-rift"`, `summonerSpells`, and `evidence.summonerSpellsAt`. The command preserves the other fields. If an exact public match record supplies the starting slots, use `evidence.summonerSpellsSource: "match-record"` and its verified `matchId` or `matchSource` instead of a footage timestamp. Confirm the game by champion, KDA, duration, and lineup before applying external evidence. Leave unchecked or uncertain games pending.
+Join each existing game to its upload by `videoId`. For PekinWoof’s main-channel uploads whose `publishedAt` is in 2026, queue every game that lacks both a recorded `summonerSpells` pair and checked-unavailable spell evidence. Include games in uploads already marked reviewed. Group the queue by upload date, then by game start, so a single playback session can cover multiple games. Use `videoId` and `startSeconds` together as the game key and recheck the current archive before applying each review. If a game’s playback fails, leave it pending for the next run and work through the rest of the accessible queue.
+
+Open the timestamped game link and find the first clear HUD showing PekinWoof’s champion. Read the two summoner spell icons next to the champion abilities from left to right, normally D then F. If an overlay covers the slots or the icons are dimmed, check neighboring opening frames, preferably while the champion is still at the fountain or before the first wave. With Unsealed Spellbook, only use footage that confirms the original picks before a swap. Verify each game’s two icons in its own footage, including later games of the same upload.
+
+Submit one JSON record per existing game, using its original start time. Use these fields for a spell-only review and omit unrelated match fields and `videoComplete`.
+
+```json
+{
+  "videoId": "REPLACE_WITH_VIDEO_ID",
+  "startSeconds": 28,
+  "mode": "summoners-rift",
+  "summonerSpells": [4, 12],
+  "evidence": { "summonerSpellsAt": 40 }
+}
+```
+
+Use the [review command above](#add-or-update-the-archive) with this file. The spell checkpoint is a whole second on the upload timeline. If the opening was checked but an edit or obstruction prevents confirmation of the two starting spells, submit `evidence.gameplayAt` for a clear frame of the game and `evidence.unavailable.summonerSpells` with `checked: true`, its timestamp, and a specific reason. Leave interrupted or uninspected footage pending. If an exact public match record supplies the starting slots, use `evidence.summonerSpellsSource: "match-record"` and its verified `matchId` or `matchSource` in place of `summonerSpellsAt`. Confirm the game by champion, KDA, duration, and lineup before applying external evidence.
+
+Save verified games in batches as you go. Use the archive to resume with the remaining 2026 games after a batch or interruption.
 
 Run `node scripts/audit-archive.mjs` before publishing a batch. The audit reports review coverage and flags broken references, timestamp boundaries, invalid builds, and unsupported source labels. Review the original footage for any flagged rows.
