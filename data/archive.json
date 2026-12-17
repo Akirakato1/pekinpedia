@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T20:30:01.322Z",
+  "updatedAt": "2026-12-17T20:35:21.155Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10439,7 +10439,7 @@
       "title": "BLUE CARD ONE-SHOT IS POSSIBLE. And with Cash Back buffs maybe strong again?!",
       "publishedAt": "2025-12-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-12-25T03:53:15.000Z",
       "durationSeconds": 3881,
       "chapters": [
@@ -10455,6 +10455,12 @@
           "seconds": 2280,
           "label": "Arena TF"
         }
+      ],
+      "champions": [
+        "TwistedFate"
+      ],
+      "reviewedGameStarts": [
+        16
       ]
     },
     {
@@ -10462,7 +10468,7 @@
       "title": "Sylas Mid becomes an UNKILLABLE INSANE FIGHTER at 3 items. And that's just the beginning.",
       "publishedAt": "2025-12-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Sylas"
       ],
@@ -10477,6 +10483,9 @@
           "seconds": 1751,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -60355,6 +60364,125 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 12
+      }
+    },
+    {
+      "videoId": "p2xqSXKLvP8",
+      "startSeconds": 16,
+      "champion": "TwistedFate",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vex",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 8,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3089,
+        3100,
+        3175,
+        4646,
+        4645
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=p2xqSXKLvP8&t=2278s",
+        "gameplayAt": 19,
+        "laneAt": 75,
+        "scoreboardAt": 2278,
+        "notes": "The opening overlay shows the full rune page and the early HUD shows Flash and Teleport. Twisted Fate faces Vex in mid at 01:58 on the game clock. The final ranked scoreboard shows defeat, 12/8/5, all six completed items, and client patch 25.24. The chapter beginning at 38:00 shows Arena at the opening, in the middle, and near the end.",
+        "summonerSpellsAt": 33,
+        "runeSource": "footage",
+        "runesAt": 19,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "updy1Eat_W4",
+      "startSeconds": 0,
+      "champion": "Sylas",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Irelia",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 4,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3152,
+        3157,
+        3171,
+        4633,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=updy1Eat_W4&t=1749s",
+        "gameplayAt": 3,
+        "laneAt": 59,
+        "scoreboardAt": 1749,
+        "notes": "Sylas faces Irelia in mid at 02:00 in game. The opening shows Flash, Teleport and the full rune page. The ranked scoreboard confirms the 15/4/13 win, final build and client patch 25.24. Dark Seal and the trinket are excluded. The postgame frames show the honor screen, graphs and scoreboard without a readable rank for Sylas. The final chapter shows Arena at the opening, middle and end.",
+        "summonerSpellsAt": 10,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "assumed-master"
       }
     }
   ]
