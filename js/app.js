@@ -1,4 +1,5 @@
 import { checkRunePage, copyItemSet, copyRunePage, createItemSet, downloadItemSet, formatRunePage } from './client-import.js';
+import { installGameTooltips } from './game-tooltips.js';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#champion-input');
@@ -6,6 +7,8 @@ const suggestions = $('#suggestions');
 const dialog = $('#detail-dialog');
 const results = $('#results');
 const toast = $('#toast');
+const dismissGameTooltip = installGameTooltips(loadJson('data/game-tooltips.json').catch(() => null), comparePatch);
+dialog.addEventListener('close', dismissGameTooltip);
 const pageSize = 12;
 const favoritesStorageKey = 'pekinpedia:favorites';
 const roles = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot carry', support: 'Support' };
@@ -84,6 +87,11 @@ function icon(metadata, size, variant = '', decorative = false) {
   return `<img class="${classes}" src="${escape(metadata.icon)}" alt="${decorative ? '' : escape(label)}" ${decorative ? '' : `title="${escape(label)}"`} style="${style}" width="${size}" height="${size}" decoding="async" loading="lazy">`;
 }
 
+function tooltipIcon(metadata, size, kind, patch, variant = '') {
+  if (!metadata?.id) return icon(metadata, size, variant);
+  return `<span class="tooltip-icon" role="img" aria-label="${escape(metadata.name)}" tabindex="0" data-tooltip-kind="${kind}" data-tooltip-id="${escape(metadata.id)}"${patch ? ` data-tooltip-patch="${escape(patch)}"` : ''}>${icon(metadata, size, variant, true)}</span>`;
+}
+
 function thumbnail(video, seconds) {
   const label = seconds == null ? video.title : `${video.title} at ${timeLabel(seconds)}`;
   return `<a class="thumbnail" href="${escape(youtube(video.id, seconds))}" ${external} aria-label="Watch ${escape(label)}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"><span class="thumbnail-play" aria-hidden="true"></span>${seconds == null ? '' : `<span class="timestamp" aria-hidden="true">${timeLabel(seconds)}</span>`}</a>`;
@@ -127,7 +135,7 @@ function itemMeta(id, patch) {
 }
 
 function itemsRow(items, patch, size = 25) {
-  return (items || []).map(id => icon(itemMeta(id, patch), size)).join('');
+  return (items || []).map(id => tooltipIcon(itemMeta(id, patch), size, 'items', patch)).join('');
 }
 
 function itemReviewLabel({ items, evidence }) {
@@ -154,16 +162,17 @@ function runeBoard(runes, patch) {
     if (!path) return '';
     const slots = history?.runePaths[id] || path.slots;
     return `<div class="rune-path"><h5>${icon(path, 18, 'round-icon rune-icon', true)}${escape(path.name)}</h5>
-      ${slots.slice(secondary ? 1 : 0).map((row, index) => runeRow(row, selected, assets.runes, !secondary && index === 0 ? 22 : 18)).join('')}
-      ${secondary ? `<div class="shard-rows">${shardSlots.map((row, index) => runeRow(row, [runes.shards?.[index]], assets.shards, 14)).join('')}</div>` : ''}</div>`;
+      ${slots.slice(secondary ? 1 : 0).map((row, index) => runeRow(row, selected, assets.runes, !secondary && index === 0 ? 22 : 18, 'runes', patch)).join('')}
+      ${secondary ? `<div class="shard-rows">${shardSlots.map((row, index) => runeRow(row, [runes.shards?.[index]], assets.shards, 14, 'shards', patch)).join('')}</div>` : ''}</div>`;
   };
   return `<div class="rune-board">${pathBoard(runes.primaryStyle, runes.primary || [], false)}${pathBoard(runes.secondaryStyle, runes.secondary || [], true)}</div>`;
 }
 
-function runeRow(row, selected, lookup, size) {
+function runeRow(row, selected, lookup, size, kind, patch) {
+  const selectedIds = selected.map(Number);
   return `<div class="rune-row">${row.map(id => {
-    const active = selected.map(Number).includes(Number(id));
-    return `<span class="rune-slot${active ? ' active' : ''}" ${active ? '' : 'aria-hidden="true"'}>${icon(lookup[id], size, 'round-icon rune-icon', !active)}</span>`;
+    const active = selectedIds.includes(Number(id));
+    return `<span class="rune-slot${active ? ' active' : ''}">${tooltipIcon(lookup[id], size, kind, patch, 'round-icon rune-icon')}</span>`;
   }).join('')}</div>`;
 }
 
@@ -226,6 +235,7 @@ function toggleFavorite(button) {
 }
 
 function openDialog(title, markup, game) {
+  dismissGameTooltip();
   document.body.append(toast);
   toast.hidden = true;
   $('#dialog-title').textContent = title;
@@ -356,9 +366,10 @@ function matchRow(game) {
   const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, roles[position], opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date, ...spells.map(spell => spell.name)].filter(Boolean).join(', ');
   return `<article class="match ${resultClass}" data-action="${detail}">
     ${favoriteButton(game)}
-    <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">${icon(assets.champions[champion], 41, '', true)}<span><span class="match-name"><strong>${escape(championName(champion))}</strong>${roleIcon(position, true)}</span>${summonerSpellIcons(spells, 16)}<span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></button>
+    <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">${icon(assets.champions[champion], 41, '', true)}<span><span class="match-name"><strong>${escape(championName(champion))}</strong>${roleIcon(position, true)}</span><span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></button>
     <span class="match-body">${opponent ? `<span class="matchup"><span class="matchup-prefix">VS</span>${icon(assets.champions[opponent], 19, '', true)}<span>${escape(championName(opponent))}</span></span>` : '<span class="stat-label">Matchup pending</span>'}
       ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</span>
+    <span class="match-summoners">${summonerSpellIcons(spells, 18)}</span>
     <span class="match-items" role="group" aria-label="Finished items and boots">${items?.length ? itemsRow(items, patch, 22) : `<span class="stat-label">${itemReviewLabel(game)}</span>`}</span>
     ${thumbnail(video, game.startSeconds)}
   </article>`;
@@ -400,7 +411,7 @@ function championBuilds(champion, games) {
     const label = runeName(runes?.primary?.[0]) || (runes ? 'Partial rune page' : missingRuneLabel);
     const inheritedCount = group.filter(game => game.evidence?.runeSource === 'same-video').length;
     const observed = group.find(game => game.evidence?.runeSource !== 'same-video') ?? group[0];
-    return `<details class="build-summary" ${index === 0 ? 'open' : ''}><summary>${runes?.primary?.[0] ? icon(assets.runes[runes.primary[0]], 23, 'round-icon rune-icon', true) : ''}<strong>${escape(label)}</strong><span>${countText(group.length, 'game')} ▾</span></summary>
+    return `<details class="build-summary" ${index === 0 ? 'open' : ''}><summary>${runes?.primary?.[0] ? tooltipIcon(assets.runes[runes.primary[0]], 23, 'runes', patch, 'round-icon rune-icon') : ''}<strong>${escape(label)}</strong><span>${countText(group.length, 'game')} ▾</span></summary>
       ${runes ? runeBoard(runes, patch) + runeActions(runes, champion) + (inheritedCount === group.length ? runeProvenance(observed) : inheritedCount ? `<p class="build-caption">${countText(inheritedCount, 'game')} ${inheritedCount === 1 ? 'uses' : 'use'} the first rune page from the same upload.</p>` : runeProvenance(observed)) : ''}
       <p class="build-caption">Finished items and boots</p><div class="build-variants">${variants}${itemNotes}</div></details>`;
   }).join('');
@@ -506,6 +517,7 @@ function matchingVideos(games) {
 }
 
 function render({ keepFilters = false } = {}) {
+  dismissGameTooltip();
   const retainedActions = new Set(dialog.open ? [...dialog.querySelectorAll('[data-action]')].map(button => Number(button.dataset.action)) : []);
   for (const id of actions.keys()) if (!retainedActions.has(id)) actions.delete(id);
   const favoritesView = state.view === 'favorites';

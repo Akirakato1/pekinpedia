@@ -14,6 +14,57 @@ const shardIconNames = {
   5011: 'HealthPlus', 5013: 'Tenacity',
 };
 
+// Stat shard descriptions follow the archived client tooltips, including the 14.2 and 25.22 changes.
+const statShardTooltips = {
+  5001: [
+    { fromPatch: '12.23.1', description: '+15-140 Health (based on level)' },
+    { fromPatch: '14.2.1', description: '+10-180 Health (based on level)' },
+  ],
+  5002: [{ fromPatch: '12.23.1', description: '+6 Armor' }],
+  5003: [{ fromPatch: '12.23.1', description: '+8 Magic Resist' }],
+  5005: [{ fromPatch: '12.23.1', description: '+10% Attack Speed' }],
+  5007: [{ fromPatch: '12.23.1', description: '+8 Ability Haste' }],
+  5008: [{ fromPatch: '12.23.1', description: '+9 Adaptive Force' }],
+  5010: [
+    { fromPatch: '14.2.1', description: '+2% Move Speed' },
+    { fromPatch: '15.22.1', description: '+2.5% Move Speed' },
+  ],
+  5011: [{ fromPatch: '14.2.1', description: '+65 Health' }],
+  5013: [
+    { fromPatch: '14.2.1', description: '+10% Tenacity and Slow Resist' },
+    { fromPatch: '15.22.1', description: '+15% Tenacity and Slow Resist' },
+  ],
+};
+
+const tooltipEntities = {
+  amp: '&', apos: "'", gt: '>', lt: '<', nbsp: ' ', quot: '"', ndash: '–', mdash: '—',
+};
+
+function tooltipText(value = '') {
+  return value
+    .replace(/<br\s*\/?>|<\/(?:li|p)>/gi, '\n')
+    .replace(/<hr\s*\/?>/gi, '\n\n')
+    .replace(/<li\b[^>]*>/gi, '• ')
+    .replace(/<\/?[a-z][^>]*>/gi, '')
+    .replace(/&([a-z]+|#\d+|#x[a-f\d]+);/gi, (entity, code) => {
+      const key = code.toLowerCase();
+      if (key[0] !== '#') return Object.hasOwn(tooltipEntities, key) ? tooltipEntities[key] : entity;
+      const point = Number(key.replace(/^#x/, '0x').replace(/^#/, ''));
+      return point > 0 && point <= 0x10ffff ? String.fromCodePoint(point) : entity;
+    })
+    .replace(/[ \t]+/g, ' ')
+    .replace(/ *\n */g, '\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
+function recordTooltip(catalog, id, fromPatch, details, summary) {
+  const description = tooltipText(details) || tooltipText(summary);
+  if (!description) return;
+  const history = catalog[id] ??= [];
+  if (history.at(-1)?.description !== description) history.push({ fromPatch, description });
+}
+
 async function fetchJson(url, file, refresh = false) {
   const local = join(source, file);
   if (!refresh) {
@@ -140,6 +191,7 @@ const summonerSpells = Object.fromEntries([
 ].flatMap(([patch, { data }, mode]) => Object.values(data)
   .filter(({ modes }) => modes.includes(mode))
   .map(({ key, name, image }) => [key, { id: Number(key), name, icon: `${host}/cdn/${patch}/img/spell/${image.full}` }])));
+const tooltips = { items: {}, runes: {}, shards: statShardTooltips };
 const items = {};
 const itemHistory = {};
 const runePaths = {};
@@ -161,6 +213,7 @@ function recordItems({ patch, items: patchItems }) {
     const kind = classifyItem(item, id, patchItems, itemSheet);
     const entry = itemSheet.items[id];
     const eligible = id < 100_000 && ['boots', 'complete'].includes(kind);
+    if (eligible && item.maps?.[11]) recordTooltip(tooltips.items, id, patch, item.description, item.plaintext);
     const exportable = eligible && isPurchasable(item);
     const purchaseId = item.maps?.[11] ? purchaseRecipe(item, patchItems) : null;
     const inRift = Boolean(item.maps?.[11] && ((item.gold.purchasable && item.inStore !== false) || purchaseId));
@@ -195,7 +248,8 @@ function recordRunes({ patch, runes: paths }) {
     };
 
     slots.forEach(({ runes: rowRunes }, row) => {
-      for (const { id, name: runeName, icon: runeIcon } of rowRunes) {
+      for (const { id, name: runeName, icon: runeIcon, longDesc, shortDesc } of rowRunes) {
+        recordTooltip(tooltips.runes, id, patch, longDesc, shortDesc);
         const runeEntry = runeSheet.runes[id];
         runes[id] = {
           id, name: runeName, icon: perkIcon({ icon: runeIcon }), path, row,
@@ -228,5 +282,8 @@ const gameAssets = {
   runeLayouts: runeLayouts.map(({ fromPatch, runePaths, shardSlots }) => ({ fromPatch, runePaths, shardSlots })),
   itemHistory: Object.fromEntries(Object.entries(itemHistory).filter(([, entries]) => entries.length > 1)),
 };
-await writeFile(new URL('data/game-assets.json', root), `${JSON.stringify(gameAssets)}\n`);
+await Promise.all([
+  writeFile(new URL('data/game-assets.json', root), `${JSON.stringify(gameAssets)}\n`),
+  writeFile(new URL('data/game-tooltips.json', root), `${JSON.stringify(tooltips)}\n`),
+]);
 console.log(`Wrote ${Object.keys(champions).length} champions, ${Object.keys(items).length} items and ${Object.keys(runes).length} runes across ${patches.length} Data Dragon versions.`);
