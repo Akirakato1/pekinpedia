@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T21:06:19.023Z",
+  "updatedAt": "2026-12-17T21:11:41.451Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10610,7 +10610,7 @@
       "title": "This is why Qiyana Mid is the BEST AD Assassin",
       "publishedAt": "2025-12-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Qiyana"
       ],
@@ -10625,6 +10625,9 @@
           "seconds": 1708,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -10632,7 +10635,7 @@
       "title": "LUX MID got BUFFED so it's time to bring her to HIGH ELO",
       "publishedAt": "2025-12-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -10647,6 +10650,9 @@
           "seconds": 1820,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -14257,45 +14263,105 @@
     {
       "id": "hesu3hU_VfA",
       "title": "PEKIN ON KATARINA?! Nah... Unless?",
-      "publishedAt": null,
+      "publishedAt": "2025-07-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Katarina"
+      ],
+      "publishedTimestamp": "2025-07-22T04:26:38.000Z",
+      "durationSeconds": 3171,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Katarina"
+        },
+        {
+          "seconds": 1659,
+          "label": "Maximum Lux Mid R Build (19 Second CD)"
+        }
       ]
     },
     {
       "id": "EQDE09lozj4",
       "title": "LETHALITY VAYNE MID IS BACK. NEARLY ONE-SHOT EACH TUMBLE.",
-      "publishedAt": null,
+      "publishedAt": "2025-07-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Vayne"
+      ],
+      "publishedTimestamp": "2025-07-21T04:13:49.000Z",
+      "durationSeconds": 4024,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 21,
+          "label": "Lethality Vayne (Q One-Shot build)"
+        },
+        {
+          "seconds": 1346,
+          "label": "Morgana Jungle (I dislike Morgana)"
+        },
+        {
+          "seconds": 2956,
+          "label": "Guinsoos Warwick Top"
+        }
       ]
     },
     {
       "id": "D8KvtbdV9-M",
       "title": "AP Gangplank makes his Ult able to solo carry fights with 2500+ AOE Damage every R",
-      "publishedAt": null,
+      "publishedAt": "2025-07-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Gangplank"
+      ],
+      "publishedTimestamp": "2025-07-20T00:33:35.000Z",
+      "durationSeconds": 4130,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP GP"
+        },
+        {
+          "seconds": 1921,
+          "label": "Senna Top"
+        }
       ]
     },
     {
       "id": "Oi4q-UIwucE",
       "title": "LETHALITY JINX MID shoots NUKES every 2.5 seconds. HIT 1 W and EASILY CHAIN WITH THE SLOW.",
-      "publishedAt": null,
+      "publishedAt": "2025-07-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Jinx"
+      ],
+      "publishedTimestamp": "2025-07-18T03:27:37.000Z",
+      "durationSeconds": 5388,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 16,
+          "label": "Lethality Jinx"
+        },
+        {
+          "seconds": 1280,
+          "label": "Kalista Mid"
+        },
+        {
+          "seconds": 3281,
+          "label": "One-Shot Diana Mid"
+        }
       ]
     },
     {
@@ -60997,6 +61063,128 @@
         "scoreboardAt": 1790,
         "runeSource": "footage",
         "runesAt": 8
+      }
+    },
+    {
+      "videoId": "wFlPmGeFZnA",
+      "startSeconds": 0,
+      "champion": "Qiyana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 4,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8100,
+        "primary": [
+          8010,
+          8009,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8143,
+          8135
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6694,
+        6701,
+        3814,
+        3158,
+        6696
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wFlPmGeFZnA&t=1706s",
+        "gameplayAt": 3,
+        "laneAt": 42,
+        "scoreboardAt": 1706,
+        "finalHudAt": 1664,
+        "notes": "The opening overlay displays Conqueror, Presence of Mind, Legend: Alacrity, Last Stand, Sudden Impact, Treasure Hunter and two Adaptive Force shards with flat Health. Qiyana takes Flash and Ignite and faces Vladimir in mid at 1:58 in game. The ranked Victory scoreboard shows 13/4/8 and Serylda’s Grudge, Opportunity, Edge of Night, Ionian Boots of Lucidity and Axiom Arc. The component Brutalizer and the trinket are excluded. The progression panel shows Master at 127 LP. The second chapter is Arena.",
+        "summonerSpellsAt": 6,
+        "rankSource": "footage",
+        "rankAt": 1690,
+        "runeSource": "footage",
+        "runesAt": 6
+      }
+    },
+    {
+      "videoId": "gmNrpOKS_SU",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8100,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3118,
+        3089,
+        3020,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=gmNrpOKS_SU&t=1802s",
+        "gameplayAt": 3,
+        "laneAt": 59,
+        "scoreboardAt": 1802,
+        "finalHudAt": 1768,
+        "notes": "The opening shows Flash, Barrier and the full rune page including shards. The postgame rune report confirms the selected runes. Lux lanes against Twisted Fate in mid at 01:55 in game. The final HUD and victory scoreboard confirm 11/1/18 and the final inventory. The client shows patch 25.24. Dark Seal and the trinket are excluded. The Arena chapter is visible at its opening, middle and end. The ranked Progression screen shows Master 332 LP.",
+        "summonerSpellsAt": 9,
+        "rankSource": "footage",
+        "rankAt": 1783,
+        "runeSource": "footage",
+        "runesAt": 3
       }
     }
   ]
