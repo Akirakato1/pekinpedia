@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T18:18:36.004Z",
+  "updatedAt": "2026-12-17T20:30:01.322Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10375,7 +10375,7 @@
       "title": "I hate how disgusting Akali's Kit is. Here's how I abuse it to dominate High Elo",
       "publishedAt": "2025-12-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akali"
       ],
@@ -10398,6 +10398,10 @@
           "seconds": 2630,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        12,
+        1557
       ]
     },
     {
@@ -10405,7 +10409,7 @@
       "title": "RYLAIS FIRST BRAND MID is HIDDEN OP. No one plays him but he is CRAZY STRONG",
       "publishedAt": "2025-12-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Brand"
       ],
@@ -10424,6 +10428,10 @@
           "seconds": 2586,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1732
       ]
     },
     {
@@ -13794,68 +13802,150 @@
     {
       "id": "P317W_xYgj4",
       "title": "Brand Mid but I permanently slow enemies while speeding myself up so I can kite forever",
-      "publishedAt": null,
+      "publishedAt": "2025-08-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Brand"
+      ],
+      "publishedTimestamp": "2025-08-09T03:32:54.000Z",
+      "durationSeconds": 3686,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 21,
+          "label": "Speed Demon Brand"
+        },
+        {
+          "seconds": 1495,
+          "label": "Zyra Support"
+        }
       ]
     },
     {
       "id": "DBUNR56V_2k",
       "title": "1000 MOVESPEED QUINN MID WILL OUTRUN YOUR HEXGATE. NO ESCAPE.",
-      "publishedAt": null,
+      "publishedAt": "2025-08-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Quinn"
+      ],
+      "publishedTimestamp": "2025-08-08T03:21:35.000Z",
+      "durationSeconds": 3782,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 24,
+          "label": "Quinn"
+        },
+        {
+          "seconds": 1656,
+          "label": "Tank Chogath with strange teammates"
+        }
       ]
     },
     {
       "id": "mmr2qh3xPho",
       "title": "Embarrassing Yone all game with Velkoz Mid by solo killing him over and over",
-      "publishedAt": null,
+      "publishedAt": "2025-08-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Velkoz",
         "Yone"
+      ],
+      "publishedTimestamp": "2025-08-07T02:11:06.000Z",
+      "durationSeconds": 2523,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Velkoz"
+        },
+        {
+          "seconds": 1615,
+          "label": "Leblanc"
+        }
       ]
     },
     {
       "id": "pFzYkWL4fHg",
       "title": "HOW COME NO ONE IS PLAYING CASSIOPEIA MID ANYMORE?!",
-      "publishedAt": null,
+      "publishedAt": "2025-08-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Cassiopeia"
+      ],
+      "publishedTimestamp": "2025-08-06T01:12:30.000Z",
+      "durationSeconds": 2832,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Cassio"
+        },
+        {
+          "seconds": 1453,
+          "label": "Kayle"
+        }
       ]
     },
     {
       "id": "UEixizrWttk",
       "title": "TANK VEIGAR can ONE-SHOT with NO DAMAGE ITEMS?!",
-      "publishedAt": null,
+      "publishedAt": "2025-08-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
+      ],
+      "publishedTimestamp": "2025-08-05T01:05:33.000Z",
+      "durationSeconds": 2887,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 22,
+          "label": "Tankgar"
+        },
+        {
+          "seconds": 1274,
+          "label": "Kayle Top"
+        }
       ]
     },
     {
       "id": "tw6TWNslWW8",
       "title": "PERMASTUN ZILEAN IS SO FUN TO PLAY",
-      "publishedAt": null,
+      "publishedAt": "2025-08-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zilean"
+      ],
+      "publishedTimestamp": "2025-08-03T23:36:00.000Z",
+      "durationSeconds": 3175,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER"
+        },
+        {
+          "seconds": 20,
+          "label": "Zilean"
+        },
+        {
+          "seconds": 1536,
+          "label": "Alistar Mid"
+        }
       ]
     },
     {
@@ -60030,6 +60120,241 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "3QcNhw7kDfw",
+      "startSeconds": 0,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 4,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8321,
+          8410
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        6653,
+        2503,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3QcNhw7kDfw&t=1728s",
+        "gameplayAt": 4,
+        "laneAt": 55,
+        "scoreboardAt": 1728,
+        "notes": "Brand faces Twisted Fate in mid at 01:55 in game. The opening shows Flash, Ghost and the full rune board. The final scoreboard shows an 8/4/11 victory and client patch 25.24. Doran’s Ring, Dark Seal and the trinket are excluded from the completed inventory.",
+        "summonerSpellsAt": 7,
+        "runeSource": "footage",
+        "runesAt": 4,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "3QcNhw7kDfw",
+      "startSeconds": 1732,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Briar",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8321,
+          8410
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3QcNhw7kDfw&t=2582s",
+        "gameplayAt": 1735,
+        "laneAt": 1758,
+        "scoreboardAt": 2582,
+        "finalHudAt": 2556,
+        "notes": "Brand faces Briar in mid. The early HUD shows Flash and Ghost, and the in-game scoreboard shows Arcane Comet and Inspiration. The continuous opening through the first waves shows no second rune page. The final HUD after enemy surrender shows 6/2/1, and the scoreboard confirms victory and the completed items. Doran’s Ring, Fated Ashes and the trinket are excluded from the completed inventory. Both ranked postgame segments move to graphs and scoreboards without showing a readable rank. The final chapter is Arena.",
+        "summonerSpellsAt": 1735,
+        "rankSource": "assumed-master",
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "83nQOB3VpFg",
+      "startSeconds": 12,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Anivia",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8400,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        4646,
+        3175,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=83nQOB3VpFg&t=1553s",
+        "gameplayAt": 16,
+        "laneAt": 88,
+        "scoreboardAt": 1553,
+        "notes": "Akali faces Anivia in mid. The opening overlay shows the full Domination and Resolve rune page. The completed final items are Zhonya’s Hourglass, Stormsurge, Spellslinger’s Shoes and Rabadon’s Deathcap. The final ranked scoreboard shows 13/1/7 and Victory.",
+        "summonerSpellsAt": 24,
+        "runeSource": "footage",
+        "runesAt": 33,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1557
+      }
+    },
+    {
+      "videoId": "83nQOB3VpFg",
+      "startSeconds": 1557,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8400,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        4646,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=83nQOB3VpFg&t=2622s",
+        "gameplayAt": 1560,
+        "laneAt": 1612,
+        "notes": "Akali opens with Flash and Teleport and faces Ryze in mid. The opening through the first wave contains no separate rune page. The final in-game scoreboard after surrender shows Shadowflame, Stormsurge and Sorcerer’s Shoes. Doran’s Ring, Amplifying Tome, Dark Seal and the trinket are excluded. The client Stats table confirms 10/2/4 and Victory, and the progression screen shows Master at 217 LP. The 43:50 chapter is Arena through the end of the upload.",
+        "summonerSpellsAt": 1563,
+        "rankSource": "footage",
+        "finalHudAt": 2607,
+        "scoreboardAt": 2622,
+        "rankAt": 2628,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 12
       }
     }
   ]
