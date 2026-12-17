@@ -129,9 +129,17 @@ const [championData, spellData] = await Promise.all([
 const champions = Object.fromEntries(Object.values(championData.data).map(({ id, key, name, image }) => [
   id, { id, key: Number(key), name, icon: `${host}/cdn/${currentPatch}/img/champion/${image.full}` },
 ]));
-const summonerSpells = Object.fromEntries(Object.values(spellData.data)
-  .filter(({ modes }) => modes.includes('CLASSIC'))
-  .map(({ key, name, image }) => [key, { id: Number(key), name, icon: `${host}/cdn/${currentPatch}/img/spell/${image.full}` }]));
+// Keep the archived client’s Classic artwork available after the mode rotates out.
+const classicSpellPatch = '16.24.1';
+const classicSpellData = currentPatch === classicSpellPatch
+  ? spellData
+  : await fetchPatch(classicSpellPatch, 'summoner', `summoner-${classicSpellPatch}.json`);
+const summonerSpells = Object.fromEntries([
+  [currentPatch, spellData, 'CLASSIC'],
+  [classicSpellPatch, classicSpellData, 'JADE'],
+].flatMap(([patch, { data }, mode]) => Object.values(data)
+  .filter(({ modes }) => modes.includes(mode))
+  .map(({ key, name, image }) => [key, { id: Number(key), name, icon: `${host}/cdn/${patch}/img/spell/${image.full}` }])));
 const items = {};
 const itemHistory = {};
 const runePaths = {};
