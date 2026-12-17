@@ -101,15 +101,14 @@ function roleIcon(role, decorative = false) {
 
 function summonerSpellEntries({ summonerSpells }) {
   if (!Array.isArray(summonerSpells) || summonerSpells.length !== 2) return [];
-  const [d, f] = summonerSpells.map(id => assets.summonerSpells?.[id]);
-  return d && f ? [['D', d], ['F', f]] : [];
+  const spells = summonerSpells.map(id => assets.summonerSpells?.[id]);
+  return spells.every(Boolean) ? spells : [];
 }
 
-function summonerSpellIcons(spells, size, showNames = false) {
+function summonerSpellIcons(spells, size) {
   if (!spells.length) return '';
-  const group = showNames ? ' role="group" aria-label="Summoner spells"' : '';
-  const icons = spells.map(([key, spell]) => `<span class="match-spell" title="${escape(`${key} ${spell.name}`)}"><kbd>${key}</kbd>${icon(spell, size, '', true)}${showNames ? escape(spell.name) : ''}</span>`).join('');
-  return `<span class="match-spells"${group}>${icons}</span>`;
+  const icons = spells.map(spell => icon(spell, size)).join('');
+  return `<span class="match-spells" role="group" aria-label="Summoner spells">${icons}</span>`;
 }
 
 function register(action) {
@@ -322,7 +321,7 @@ function matchDetails(game, video) {
     .map(([label, seconds]) => `<a href="${escape(youtube(video.id, seconds))}" ${external}>${label} · ${timeLabel(seconds)} ↗</a>`);
   const origin = evidenceLabel[evidence?.kind] || 'Creator chapter';
   const role = roleIcon(gameRole(game));
-  const spells = summonerSpellIcons(summonerSpellEntries(game), 20, true);
+  const spells = summonerSpellIcons(summonerSpellEntries(game), 20);
   const missingSpells = evidence?.unavailable?.summonerSpells;
   const details = [patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
   const date = video.publishedAt || video.publishedTimestamp ? `Upload date · ${videoDate(video, true)}` : 'Upload date pending';
@@ -354,7 +353,7 @@ function matchRow(game) {
   const spells = summonerSpellEntries(game);
   const detail = register(() => matchDetails(game, video));
   const resultClass = ['win', 'loss'].includes(result) ? result : '';
-  const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, roles[position], opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date, ...spells.map(([key, spell]) => `${key} ${spell.name}`)].filter(Boolean).join(', ');
+  const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, roles[position], opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date, ...spells.map(spell => spell.name)].filter(Boolean).join(', ');
   return `<article class="match ${resultClass}" data-action="${detail}">
     ${favoriteButton(game)}
     <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">${icon(assets.champions[champion], 41, '', true)}<span><span class="match-name"><strong>${escape(championName(champion))}</strong>${roleIcon(position, true)}</span>${summonerSpellIcons(spells, 16)}<span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></button>
