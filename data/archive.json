@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T21:29:48.417Z",
+  "updatedAt": "2026-12-17T21:39:58.474Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10769,7 +10769,7 @@
       "title": "Not even CHALLENGERS know Miss Fortune Mid with Axiom is INSANELY STRONG",
       "publishedAt": "2025-12-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "MissFortune"
       ],
@@ -10788,6 +10788,10 @@
           "seconds": 3241,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1572
       ]
     },
     {
@@ -10795,7 +10799,7 @@
       "title": "No one in High Elo plays Kennen Mid. But I will because he's insane",
       "publishedAt": "2025-12-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kennen"
       ],
@@ -10814,6 +10818,13 @@
           "seconds": 2998,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1737
+      },
+      "reviewedGameStarts": [
+        0,
+        1737
       ]
     },
     {
@@ -14698,49 +14709,113 @@
     {
       "id": "AT422QTO3w8",
       "title": "Fizz but I have to all chat to annoy the enemy when i get away | Karthus Bot & Nasus Top",
-      "publishedAt": null,
+      "publishedAt": "2025-07-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Fizz",
         "Karthus",
         "Nasus"
+      ],
+      "publishedTimestamp": "2025-07-05T02:17:51.000Z",
+      "durationSeconds": 5709,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Fizz"
+        },
+        {
+          "seconds": 1909,
+          "label": "Karthus Bot"
+        },
+        {
+          "seconds": 3040,
+          "label": "Pick the worst winrate into opponent Top (Shen) - Nasus was worst Winrate"
+        }
       ]
     },
     {
       "id": "ZJAy8-kYkXs",
       "title": "I hope I don't get banned for doing this. All Chatting the enemy their mistakes Zoe | Aurora & Riven",
-      "publishedAt": null,
+      "publishedAt": "2025-07-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Aurora",
         "Riven",
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-07-04T03:41:47.000Z",
+      "durationSeconds": 4319,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zoe but all chat their mistakes after kills"
+        },
+        {
+          "seconds": 1698,
+          "label": "Aurora but zoom in each time permanently after each kill"
+        },
+        {
+          "seconds": 2889,
+          "label": "Riven Mid"
+        }
       ]
     },
     {
       "id": "oZGrGcn1Niw",
       "title": "Lethality Kled melts anything he touches. Walk near me and you will die",
-      "publishedAt": null,
+      "publishedAt": "2025-07-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kled"
+      ],
+      "publishedTimestamp": "2025-07-03T04:43:43.000Z",
+      "durationSeconds": 4693,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Lethality Kled"
+        },
+        {
+          "seconds": 1610,
+          "label": "Smolder AD (Ft. The Most Useless Alistar Support)"
+        },
+        {
+          "seconds": 3049,
+          "label": "Viktor Bot"
+        }
       ]
     },
     {
       "id": "9ihuSNxSrro",
       "title": "Teemo but the enemy never can win because I counter her completely. If Jungle ganks I'll just 1v2",
-      "publishedAt": null,
+      "publishedAt": "2025-07-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Teemo"
+      ],
+      "publishedTimestamp": "2025-07-02T02:48:11.000Z",
+      "durationSeconds": 4138,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "SPOILER FOR TEEMO GAME"
+        },
+        {
+          "seconds": 17,
+          "label": "Counterpick Teemo Top"
+        },
+        {
+          "seconds": 1160,
+          "label": "Heartsteel Tank Morde (Actually INSANE Game)"
+        },
+        {
+          "seconds": 3245,
+          "label": "Zoe Support"
+        }
       ]
     },
     {
@@ -61670,6 +61745,248 @@
         "rankAt": 1430,
         "runeSource": "footage",
         "runesAt": 5
+      }
+    },
+    {
+      "videoId": "H8OfcI4Hvh0",
+      "startSeconds": 0,
+      "champion": "MissFortune",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6696,
+        3170,
+        6676,
+        3031,
+        3033
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=H8OfcI4Hvh0&t=1551s",
+        "gameplayAt": 4,
+        "laneAt": 59,
+        "scoreboardAt": 1551,
+        "finalHudAt": 1520,
+        "notes": "Miss Fortune opens with Flash and Barrier and faces Taliyah mid. The opening overlay shows First Strike, Cash Back, Biscuit Delivery, Jack of All Trades, Manaflow Band and Gathering Storm with two Adaptive Force shards and flat Health. The ranked Victory scoreboard shows 16/3/11 and Axiom Arc, Swiftmarch, The Collector, Infinity Edge and Mortal Reminder. Doran’s Blade and the trinket are excluded. PekinWoof’s progression panel shows Master at 120 LP.",
+        "summonerSpellsAt": 6,
+        "runeSource": "footage",
+        "runesAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1549
+      }
+    },
+    {
+      "videoId": "H8OfcI4Hvh0",
+      "startSeconds": 1572,
+      "champion": "MissFortune",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 6,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6676,
+        3036,
+        6696,
+        3031,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=H8OfcI4Hvh0&t=3238s",
+        "gameplayAt": 1572,
+        "laneAt": 1631,
+        "scoreboardAt": 3238,
+        "finalHudAt": 3211,
+        "notes": "Miss Fortune opens with Flash and Barrier and faces Azir mid. The ranked Victory scoreboard shows 12/6/12 and The Collector, Lord Dominik’s Regards, Axiom Arc, Infinity Edge and Boots of Swiftness. Rectrix and the trinket are excluded. The progression screen shows Master at 150 LP. The final chapter is Arena, verified in rounds one, six and eleven. Dense sampling from the game cut through the opening waves shows no rune board. The same First Strike and Manaflow Band HUD icons are visible.",
+        "summonerSpellsAt": 1578,
+        "rankSource": "footage",
+        "rankAt": 3232,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "i7v8YSe_ytU",
+      "startSeconds": 0,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Swain",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3157,
+        3135,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=i7v8YSe_ytU&t=1686s",
+        "gameplayAt": 3,
+        "laneAt": 59,
+        "finalHudAt": 1686,
+        "notes": "The opening shows Flash and Ignite and the full rune page. Kennen faces Swain in mid at 01:55 in game. The last HUD before the Nexus animation shows 10/5/13 at 29:02 in game. The final inventory includes Hextech Rocketbelt, visible off cooldown at 27:28 in the upload and in the same slot in the final HUD. Dark Seal, Needlessly Large Rod and the trinket are excluded. The postgame Progression screen shows a 29:06 victory, Master 7 LP and client patch 25.24.",
+        "summonerSpellsAt": 6,
+        "rankSource": "footage",
+        "rankAt": 1715,
+        "runeSource": "footage",
+        "runesAt": 12
+      }
+    },
+    {
+      "videoId": "i7v8YSe_ytU",
+      "startSeconds": 1737,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 0,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3020,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=i7v8YSe_ytU&t=2977s",
+        "gameplayAt": 1737,
+        "laneAt": 1796,
+        "scoreboardAt": 2977,
+        "finalHudAt": 2946,
+        "notes": "The creator marks Game 2 at 28:56. The previous game's overview is still visible at that marker, and the new lineup and game clock appear at 28:57. The level-one HUD shows Flash and Ignite. Kennen faces Akshan in mid at 02:01 in game. The final scoreboard confirms a 21:20 surrender victory and 7/0/6. Doran's Blade, Dark Seal, Amplifying Tome and the trinket are excluded. The new gameplay segment has no full rune overlay from its start through the first waves, and the visible rune icons and level-one stats agree with the first game. The reviewed postgame does not show a second rank. Both games use the same account. The last chapter is Arena.",
+        "summonerSpellsAt": 1739,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
