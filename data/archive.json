@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T17:38:02.223Z",
+  "updatedAt": "2026-12-17T18:10:09.613Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10248,7 +10248,7 @@
       "title": "I have an 80% Winrate on Zoe in High Elo. This is why she is S+ Tier",
       "publishedAt": "2025-12-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -10267,6 +10267,10 @@
           "seconds": 2727,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1635
       ]
     },
     {
@@ -10274,7 +10278,7 @@
       "title": "First Strike GOLD PRINTING AHRI MID is STRONG?! Here's how to DOMINATE with it.",
       "publishedAt": "2025-12-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ahri"
       ],
@@ -10297,6 +10301,10 @@
           "seconds": 2565,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        25,
+        1682
       ]
     },
     {
@@ -13525,12 +13533,27 @@
     {
       "id": "KJi8FB-cK5c",
       "title": "This is why SYLAS MID is ALWAYS META. (INSANELY BUSTED KIT)",
-      "publishedAt": null,
+      "publishedAt": "2025-08-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Sylas"
+      ],
+      "publishedTimestamp": "2025-08-19T02:23:35.000Z",
+      "durationSeconds": 3725,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 15,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1760,
+          "label": "Game 2"
+        }
       ]
     },
     {
@@ -13558,12 +13581,27 @@
     {
       "id": "IGLeQsx5p8Q",
       "title": "RIOT WHAT HAVE YOU DONE... QIYANA IS OP NOW",
-      "publishedAt": null,
+      "publishedAt": "2025-08-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Qiyana"
+      ],
+      "publishedTimestamp": "2025-08-16T23:29:47.000Z",
+      "durationSeconds": 3175,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler/Preview"
+        },
+        {
+          "seconds": 17,
+          "label": "Qiyana Game 1"
+        },
+        {
+          "seconds": 954,
+          "label": "Qiyana Game 2"
+        }
       ]
     },
     {
@@ -13596,10 +13634,21 @@
     {
       "id": "KXgHJtj6d5I",
       "title": "INFINITY EDGE JARVAN MID ACTUALLY WORKS?!",
-      "publishedAt": null,
+      "publishedAt": "2025-08-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago"
+      "publishedTimestamp": "2025-08-15T00:43:29.000Z",
+      "durationSeconds": 3643,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Crit Jarvan Mid"
+        },
+        {
+          "seconds": 1863,
+          "label": "AD Morde"
+        }
+      ]
     },
     {
       "id": "VWyfG-IMilU",
@@ -59450,7 +59499,25 @@
         "deaths": 1,
         "assists": 13
       },
-      "runes": null,
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
       "items": [
         4645,
         3020,
@@ -59470,10 +59537,12 @@
         "gameplayAt": 3,
         "laneAt": 122,
         "scoreboardAt": 1632,
-        "notes": "The early mid-lane footage and chat identify Swain. The opening rank overlay shows Grandmaster. The patch 25.24 client scoreboard shows a 6/1/13 win and the final items. Dark Seal and the trinket are excluded.",
+        "notes": "The opening rune overlay shows Electrocute with Precision secondary. The early mid-lane footage and chat identify Swain. The opening rank overlay shows Grandmaster. The patch 25.24 client scoreboard shows a 6/1/13 win and the final items. Dark Seal and the trinket are excluded.",
         "summonerSpellsAt": 11,
         "rankSource": "footage",
-        "rankAt": 23
+        "rankAt": 23,
+        "runeSource": "footage",
+        "runesAt": 7
       }
     },
     {
@@ -59489,7 +59558,25 @@
         "deaths": 1,
         "assists": 6
       },
-      "runes": null,
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
       "items": [
         3175,
         6655,
@@ -59505,14 +59592,135 @@
         "kind": "scoreboard",
         "label": "Final scoreboard",
         "source": "https://www.youtube.com/watch?v=4himuhfe0zE&t=2726s",
-        "gameplayAt": 1638,
+        "gameplayAt": 1636,
         "laneAt": 1715,
-        "notes": "Zoe started mid against Morgana with Flash and Ignite. The final scoreboard shows a 6/1/6 win and the final completed inventory: Spellslinger’s Shoes, Luden’s Companion and Mejai’s Soulstealer. Doran’s Ring, Seeker’s Armguard and the trinket are excluded.",
+        "notes": "The second ranked game opens with a new lineup and Flash and Ignite. Zoe lanes mid against Morgana. The opening through the first waves shows no separate rune page, and the final scoreboard shows Electrocute and Precision. The scoreboard confirms a 6/1/6 win with Spellslinger’s Shoes, Luden’s Companion and Mejai’s Soulstealer. The final chapter begins in Arena and ends on an Arena scoreboard.",
         "summonerSpellsAt": 1644,
         "rankSource": "same-video",
         "rankFromSeconds": 0,
         "scoreboardAt": 2726,
-        "finalHudAt": 2685
+        "finalHudAt": 2685,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "5TmkLCzzeY0",
+      "startSeconds": 25,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 4,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3157,
+        3171,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5TmkLCzzeY0&t=1679s",
+        "gameplayAt": 26,
+        "laneAt": 106,
+        "scoreboardAt": 1679,
+        "notes": "The opening overlay shows the full First Strike page. Ahri and Akali face each other in mid and the honor screen also identifies Akali as the opposing mid. The postgame client shows Master and a 7/4/12 victory. The scoreboard shows Blackfire Torch, Zhonya’s Hourglass, Crimson Lucidity and Horizon Focus. Dark Seal, Needlessly Large Rod and the trinket are excluded.",
+        "summonerSpellsAt": 30,
+        "rankSource": "footage",
+        "rankAt": 1675,
+        "runeSource": "footage",
+        "runesAt": 30
+      }
+    },
+    {
+      "videoId": "5TmkLCzzeY0",
+      "startSeconds": 1682,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Twitch",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 0,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        3158,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5TmkLCzzeY0&t=2552s",
+        "gameplayAt": 1683,
+        "laneAt": 1728,
+        "notes": "Ahri faces Twitch in mid. The opening through first waves has no separate rune page and shows the same First Strike and Manaflow Band HUD icons as Game 1. The ranked progression screen shows Master. The final scoreboard confirms a 4/0/3 victory with Malignance, Ionian Boots of Lucidity and Mejai’s Soulstealer. Doran’s Ring, Amplifying Tome and the trinket are excluded. The chapter beginning at 42:45 is Arena through the end of the upload.",
+        "summonerSpellsAt": 1687,
+        "rankSource": "footage",
+        "rankAt": 2550,
+        "runePageAbsent": true,
+        "scoreboardAt": 2552,
+        "runeSource": "same-video",
+        "runeFromSeconds": 25
       }
     }
   ]
