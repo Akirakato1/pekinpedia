@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T23:27:50.161Z",
+  "updatedAt": "2026-12-17T23:41:12.087Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11648,7 +11648,7 @@
       "title": "Bringing Ryze Mid back to High Elo to show why he is insane",
       "publishedAt": "2025-11-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ryze"
       ],
@@ -11667,6 +11667,10 @@
           "seconds": 2798,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1341
       ]
     },
     {
@@ -11674,7 +11678,7 @@
       "title": "Rylais first Fiddlesticks Mid apparently destroys High Elo Mids",
       "publishedAt": "2025-11-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fiddlesticks"
       ],
@@ -11697,6 +11701,13 @@
           "seconds": 3986,
           "label": "Arena 2"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 910
+      },
+      "reviewedGameStarts": [
+        0,
+        910
       ]
     },
     {
@@ -11704,7 +11715,7 @@
       "title": "My first game of ZAAHEN. Easily get 850+ AD going BRUISER and he REVIVES? Yeah he's insane.",
       "publishedAt": "2025-11-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zaahen"
       ],
@@ -11719,6 +11730,13 @@
           "seconds": 1370,
           "label": "Game 2"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1371
+      },
+      "reviewedGameStarts": [
+        0,
+        1371
       ]
     },
     {
@@ -11726,7 +11744,7 @@
       "title": "VEX is one of the EASIEST 100 to 0 BURST MAGES",
       "publishedAt": "2025-11-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Vex"
       ],
@@ -11741,6 +11759,9 @@
           "seconds": 1895,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -15650,54 +15671,126 @@
     {
       "id": "aHNeI2OM65M",
       "title": "MOVEMENT SPEED JHIN ACTUALLY MADE THE ENEMY MAD... lol | Kayn Mid, Zoe Mid, Yasuo Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-06-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Jhin",
         "Kayn",
         "Yasuo",
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-06-07T02:01:22.000Z",
+      "durationSeconds": 6490,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 8,
+          "label": "Movement Speed Jhin"
+        },
+        {
+          "seconds": 1479,
+          "label": "Blue Kayn Mid"
+        },
+        {
+          "seconds": 2846,
+          "label": "Zoe but pop off"
+        },
+        {
+          "seconds": 4695,
+          "label": "Yasuo but don't int"
+        }
       ]
     },
     {
       "id": "DK0tqJHp5U4",
       "title": "I did not think AD Bruiser Sylas would be this insane | ADC Leblanc, Senna Mid, Brand with burn puns",
-      "publishedAt": null,
+      "publishedAt": "2025-06-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Brand",
         "Leblanc",
         "Senna",
         "Sylas"
+      ],
+      "publishedTimestamp": "2025-06-06T03:13:38.000Z",
+      "durationSeconds": 5932,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Bruiser Sylas Top"
+        },
+        {
+          "seconds": 1888,
+          "label": "ADC Leblanc"
+        },
+        {
+          "seconds": 3161,
+          "label": "Attack Speed Senna Mid"
+        },
+        {
+          "seconds": 5025,
+          "label": "Brand Mid but make burn puns on kills"
+        }
       ]
     },
     {
       "id": "CfbnhoeN4Fo",
       "title": "BRINGING BACK BLUE EZREAL but I'm reported?! | Gragas Mid, Lissandra Jungle",
-      "publishedAt": null,
+      "publishedAt": "2025-06-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ezreal",
         "Gragas",
         "Lissandra"
+      ],
+      "publishedTimestamp": "2025-06-05T01:09:03.000Z",
+      "durationSeconds": 5599,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Blue Ezreal"
+        },
+        {
+          "seconds": 2119,
+          "label": "Gragas Mid but take a shot every kill"
+        },
+        {
+          "seconds": 3868,
+          "label": "Lissandra Jungle"
+        }
       ]
     },
     {
       "id": "nOSo77G8ID4",
       "title": "Mastery of Lux means Mastery of her Ult Ratio | Lux Mid, Tank Ryze Top, Baus Lethality Jarvan Top",
-      "publishedAt": null,
+      "publishedAt": "2025-06-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lux",
         "Ryze"
+      ],
+      "publishedTimestamp": "2025-06-04T02:46:29.000Z",
+      "durationSeconds": 5339,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Lux Mid"
+        },
+        {
+          "seconds": 1710,
+          "label": "Tank Ryze Top"
+        },
+        {
+          "seconds": 3349,
+          "label": "Baus Lethality Jarvan Top"
+        }
       ]
     },
     {
@@ -65127,6 +65220,361 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "NraWTRaUJxc",
+      "startSeconds": 0,
+      "champion": "Ryze",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 3,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        3040,
+        3173,
+        6657
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=NraWTRaUJxc&t=1323s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1323,
+        "notes": "The opening shows a level-one river fight and Flash with Teleport. Ryze and Sylas meet in mid with their first waves at 01:35 in game. The 21:59 Ranked Solo/Duo victory scoreboard confirms Shiba Inu's 4/3/8 and finished items. Refillable Potion and Stealth Ward are excluded. The postgame Progression screen shows Master 55 LP and client patch 25.22.",
+        "summonerSpellsAt": 8,
+        "rankSource": "footage",
+        "rankAt": 1304,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 30,
+            "reason": "The opening was checked through the first wave at 0:58 and the postgame client was inspected. The scoreboard shows the small keystone and secondary path indicators. The full rune selections and shards remain unreadable.",
+            "source": "https://www.youtube.com/watch?v=NraWTRaUJxc&t=30s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "NraWTRaUJxc",
+      "startSeconds": 1341,
+      "champion": "Ryze",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Irelia",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 6
+      },
+      "runes": null,
+      "items": [
+        3040,
+        3157,
+        3009,
+        6657
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=NraWTRaUJxc&t=2797s",
+        "gameplayAt": 1341,
+        "laneAt": 1388,
+        "scoreboardAt": 2797,
+        "notes": "The published chapter marker opens Game 2 with a new lineup and game clock. The starting HUD shows Flash with Teleport, and Ryze faces Irelia in mid at 02:01 in game. The 23:51 Ranked Solo/Duo victory scoreboard confirms ControlMageEGirl's 10/2/6 and finished items. Dark Seal and Stealth Ward are excluded. The Progression screen shows Master 30 LP and client patch 25.22. The final chapter shows Arena in its first round, midpoint and closing rounds.",
+        "summonerSpellsAt": 1346,
+        "rankSource": "footage",
+        "rankAt": 2787,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1346,
+            "reason": "The opening through 23:10 and the postgame client were inspected. The scoreboard shows the small keystone and secondary path indicators. Ryze has 9 ability power and 340 movement speed here versus 0 ability power and 349 movement speed in Game 1 with the same starting items. The full rune selections and shards remain unreadable.",
+            "source": "https://www.youtube.com/watch?v=NraWTRaUJxc&t=1346s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "uZKIK-zn9mA",
+      "startSeconds": 0,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=uZKIK-zn9mA&t=906s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 906,
+        "notes": "Fiddlesticks starts with Flash and Teleport and faces Zed in mid at in-game 2:10. The 25.22 Ranked Solo/Duo postgame shows Master 14 LP, a victory at 15:13, and 6/0/2. The finished inventory is Rylai's Crystal Scepter and Sorcerer's Shoes. Doran's Ring, Haunting Guise and Scarecrow Effigy are excluded under the finished-build rule.",
+        "summonerSpellsAt": 15,
+        "rankSource": "footage",
+        "rankAt": 865,
+        "runeSource": "footage",
+        "runesAt": 15
+      }
+    },
+    {
+      "videoId": "uZKIK-zn9mA",
+      "startSeconds": 910,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        3175,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=uZKIK-zn9mA&t=2533s",
+        "gameplayAt": 910,
+        "laneAt": 967,
+        "scoreboardAt": 2533,
+        "finalHudAt": 2507,
+        "notes": "The 15:09 chapter marker still shows the first game's scoreboard. Level-one gameplay resumes at 15:10 with Flash and Teleport. Fiddlesticks faces Akshan in mid at in-game 2:08. The opening through the first waves shows no complete rune overlay, and its Arcane Comet and starting stats agree with the first game, whose page is used under the same-video fallback. The 25.22 Ranked Solo/Duo postgame shows Master 162 LP, a victory at 27:52, and 6/2/11. The finished inventory is Rylai's Crystal Scepter, Spellslinger's Shoes and Liandry's Torment. Arena 1 opens with augments at 43:03 and shows Round 7 at 54:35. Arena 2 opens with a separate augment selection at 1:06:44 and shows Round 11 at 1:26:40.",
+        "summonerSpellsAt": 910,
+        "rankSource": "footage",
+        "rankAt": 2526,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "4FNX81zwgLc",
+      "startSeconds": 0,
+      "champion": "Zaahen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 23,
+        "deaths": 3,
+        "assists": 6
+      },
+      "runes": null,
+      "items": [
+        3053,
+        6692,
+        3173,
+        3161
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4FNX81zwgLc&t=1362s",
+        "gameplayAt": 0,
+        "laneAt": 72,
+        "scoreboardAt": 1362,
+        "notes": "The footage starts on Summoner’s Rift with level-one Zaahen carrying Flash and Teleport. Aurora trades with him mid. The 23:08 victory scoreboard identifies a PBE custom game and confirms 23/3/6. Sterak’s Gage, Eclipse, Chainlaced Crushers and Spear of Shojin are the finished items. Doran’s Blade and Ruby Crystal are excluded. The client footer displays patch 25.23.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 1362,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 72,
+            "reason": "Checked the opening through the first wave and the closing client screens. The footage shows gameplay, the scoreboard and individual tooltips, with no complete rune page and stat shards.",
+            "source": "https://www.youtube.com/watch?v=4FNX81zwgLc&t=72s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "4FNX81zwgLc",
+      "startSeconds": 1371,
+      "champion": "Zaahen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 7,
+        "assists": 14
+      },
+      "runes": null,
+      "items": [
+        2501,
+        6333,
+        3071,
+        6692,
+        3111
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4FNX81zwgLc&t=3412s",
+        "gameplayAt": 1371,
+        "laneAt": 1419,
+        "scoreboardAt": 3412,
+        "finalHudAt": 3407,
+        "notes": "The first scoreboard still appears at the chapter boundary. By 22:51 a new level-one Zaahen with Flash and Teleport is returning to fountain. He trades with Akali mid. The in-game scoreboard one second before the end shows his five finished items, a Tunneler component, and the PBE account tag. The game’s 35:09 victory Stats page identifies the PBE custom match and confirms 20/7/14 on client patch 25.23. The upload ends on this match’s postgame graphs.",
+        "summonerSpellsAt": 1371,
+        "rankSource": "footage",
+        "rankAt": 3412,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1419,
+            "reason": "Checked the opening through the first wave and the closing stats and graphs. No complete rune page or stat shards are visible for this game, and the first game has no verified page to inherit.",
+            "source": "https://www.youtube.com/watch?v=4FNX81zwgLc&t=1419s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "16pKK5WZ4Ag",
+      "startSeconds": 0,
+      "champion": "Vex",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ekko",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 10,
+        "assists": 13
+      },
+      "runes": null,
+      "items": [
+        6655,
+        3157,
+        3175,
+        4645,
+        3089
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=16pKK5WZ4Ag&t=1881s",
+        "gameplayAt": 0,
+        "laneAt": 81,
+        "scoreboardAt": 1881,
+        "notes": "The upload opens in the live level-one invade with Flash and Ignite. Vex faces Ekko mid at exactly 2:00 in-game. The recorded own progression shows Master, and the postgame scoreboard shows 19/10/13 defeat after 31:44 with the final inventory. The client in the footage shows patch 25.21. The following chapter shows Arena setup and combat rounds.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 1877,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 35,
+            "reason": "The full page is absent from the sampled opening through t=83. The footage shows individual scoreboard tooltips and the postgame Stats, Graphs and Overview tabs without opening the full Runes tab. This upload contains only one Rift game.",
+            "source": "https://www.youtube.com/watch?v=16pKK5WZ4Ag&t=35s"
+          }
+        }
       }
     }
   ]
