@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T21:39:58.474Z",
+  "updatedAt": "2026-12-17T21:51:05.261Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10832,7 +10832,7 @@
       "title": "INFINITE STUN ZILEAN MID HAS A NEW ITEM. 30% FASTER COMBO PERMASTUN COMBO.",
       "publishedAt": "2025-12-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zilean"
       ],
@@ -10851,6 +10851,13 @@
           "seconds": 4408,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 17
+      },
+      "reviewedGameStarts": [
+        17,
+        1773
       ]
     },
     {
@@ -10858,7 +10865,7 @@
       "title": "How to play Leblanc like a Challenger",
       "publishedAt": "2025-12-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -10877,6 +10884,13 @@
           "seconds": 2823,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1583
+      },
+      "reviewedGameStarts": [
+        0,
+        1583
       ]
     },
     {
@@ -14821,46 +14835,102 @@
     {
       "id": "XVGAWqiviqQ",
       "title": "No one melts entire teams faster than Zeri with her OP Runaan Ult combo",
-      "publishedAt": null,
+      "publishedAt": "2025-07-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zeri"
+      ],
+      "publishedTimestamp": "2025-07-01T02:37:45.000Z",
+      "durationSeconds": 4572,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zeri AD"
+        },
+        {
+          "seconds": 1299,
+          "label": "Q Max Runaans Fast Auto Ashe"
+        },
+        {
+          "seconds": 3001,
+          "label": "Riven Top"
+        }
       ]
     },
     {
       "id": "GUZ5XRo4t1w",
       "title": "Never walk near a fed Aphelios Mid. You'll instantly explode.",
-      "publishedAt": null,
+      "publishedAt": "2025-06-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Aphelios"
+      ],
+      "publishedTimestamp": "2025-06-30T03:10:21.000Z",
+      "durationSeconds": 5430,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Aphelios Mid"
+        },
+        {
+          "seconds": 1861,
+          "label": "Yone Mid"
+        },
+        {
+          "seconds": 3474,
+          "label": "PTA Rocketbelt Korean Build Lux Mid"
+        }
       ]
     },
     {
       "id": "FBePXHsdTu4",
       "title": "Who wins? 1 Million Mastery Fiora or some guy on AP Janna Top",
-      "publishedAt": null,
+      "publishedAt": "2025-06-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Fiora",
         "Janna"
+      ],
+      "publishedTimestamp": "2025-06-29T03:23:50.000Z",
+      "durationSeconds": 3470,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Janna Top"
+        },
+        {
+          "seconds": 1659,
+          "label": "100% Crit Graves Top (1k Autos)"
+        }
       ]
     },
     {
       "id": "v00ijEFJCG4",
       "title": "AD AKALI is EVEN MORE ANNOYING TO FACE THAN AP. Now I have healing and shielding!",
-      "publishedAt": null,
+      "publishedAt": "2025-06-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Akali"
+      ],
+      "publishedTimestamp": "2025-06-28T02:40:19.000Z",
+      "durationSeconds": 4752,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AD Akali Top"
+        },
+        {
+          "seconds": 1663,
+          "label": "Lethality Goomba Volibear"
+        },
+        {
+          "seconds": 3174,
+          "label": "AP Ezreal Mid"
+        }
       ]
     },
     {
@@ -61984,6 +62054,246 @@
         "summonerSpellsAt": 1739,
         "rankSource": "same-video",
         "rankFromSeconds": 0,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "udEfNDFj1ak",
+      "startSeconds": 17,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 6,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2522,
+        4629,
+        3040,
+        4628,
+        3171
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=udEfNDFj1ak&t=1755s",
+        "gameplayAt": 17,
+        "laneAt": 77,
+        "finalHudAt": 1755,
+        "notes": "The opening level-16 teaser is still showing near 0:16. The first clean level-one gameplay checkpoint is 0:17. Zilean brings Flash and Teleport and faces Viktor in mid. The opening overlay shows Summon Aery, Manaflow Band, Transcendence, Scorch, Presence of Mind and Legend: Haste, with Ability Haste, Adaptive Force and Health Scaling shards. The final in-game scoreboard and HUD show 16/6/17 with Actualizer, Cosmic Drive, Seraph’s Embrace, Horizon Focus and Crimson Lucidity. Amplifying Tome and the trinket are excluded. At 29:29 the PBE 26.01 client confirms a Normal Draft victory without displaying a ranked tier.",
+        "summonerSpellsAt": 17,
+        "runeSource": "footage",
+        "runesAt": 18,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "udEfNDFj1ak",
+      "startSeconds": 1773,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Jax",
+      "patch": "16.1.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 28
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3040,
+        2522,
+        3175,
+        2503,
+        4629,
+        3137
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=udEfNDFj1ak&t=4396s",
+        "gameplayAt": 1774,
+        "laneAt": 1833,
+        "scoreboardAt": 4396,
+        "finalHudAt": 4378,
+        "notes": "The second game begins at the 29:33 chapter. Zilean brings Flash and Teleport and faces Jax mid. The opening through the first wave has no edited rune overlay. Summon Aery and Manaflow Band are visible in the HUD, with the same level-one 9 AP, 8 Ability Haste and 584 maximum health as game one. The final scoreboard shows 8/6/28 and Seraph’s Embrace, Actualizer, Spellslinger’s Shoes, Blackfire Torch, Cosmic Drive and Cryptbloom. The PBE 26.01 scoreboard confirms a Normal Draft defeat without displaying a ranked tier. The remaining Arena chapter is visible in rounds one, six and twelve.",
+        "summonerSpellsAt": 1778,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 17
+      }
+    },
+    {
+      "videoId": "WaxfyrmQd7k",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Diana",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 5,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        3102,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=WaxfyrmQd7k&t=1580s",
+        "gameplayAt": 3,
+        "laneAt": 59,
+        "scoreboardAt": 1580,
+        "finalHudAt": 1538,
+        "notes": "The opening shows Flash and Ignite and the full rune page. LeBlanc faces Diana in mid at 01:59 in game. The 26:50 victory scoreboard confirms 12/5/5 and the final inventory, including Banshee's Veil, whose cooldown obscures its icon in the final HUD. Needlessly Large Rod, Shattered Armguard, Dark Seal and the trinket are excluded. The postgame shows Master 187 LP and client patch 25.24.",
+        "summonerSpellsAt": 6,
+        "rankSource": "footage",
+        "rankAt": 1573,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "WaxfyrmQd7k",
+      "startSeconds": 1583,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3020,
+        3135
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=WaxfyrmQd7k&t=2797s",
+        "gameplayAt": 1583,
+        "laneAt": 1643,
+        "scoreboardAt": 2797,
+        "finalHudAt": 2771,
+        "notes": "The creator marks Game 2 at 26:22. The previous victory scoreboard is visible at that marker, and the new lineup and game clock appear at 26:23. The opening HUD shows Flash and Ignite. LeBlanc faces Galio in mid at 02:04 in game. The final HUD and 20:57 victory scoreboard confirm 6/1/3 and the final inventory. Doran's Ring, Dark Seal and the trinket are excluded. The rank Progression screen shows Master 193 LP. No full second rune page appears from the edit to the first waves, and the visible rune icons and opening HUD stats agree with the first game. The last chapter shows Arena at the opening, middle and end.",
+        "summonerSpellsAt": 1587,
+        "rankSource": "footage",
+        "rankAt": 2796,
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
