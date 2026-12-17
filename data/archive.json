@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T23:41:12.087Z",
+  "updatedAt": "2026-12-17T23:51:25.288Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11769,7 +11769,7 @@
       "title": "This is why Zoe is S+ Tier",
       "publishedAt": "2025-11-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -11788,6 +11788,13 @@
           "seconds": 2643,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 880
+      },
+      "reviewedGameStarts": [
+        0,
+        880
       ]
     },
     {
@@ -11795,7 +11802,7 @@
       "title": "Dropping 20 Kills on Ahri in High Elo making it look like bronze",
       "publishedAt": "2025-11-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ahri"
       ],
@@ -11810,6 +11817,12 @@
           "seconds": 2304,
           "label": "Arena Ahri"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Ahri": 14
+      },
+      "reviewedGameStarts": [
+        14
       ]
     },
     {
@@ -11817,7 +11830,7 @@
       "title": "Making High Elo never forget Speed Jhin is never to be underestimated",
       "publishedAt": "2025-11-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Jhin"
       ],
@@ -11832,6 +11845,12 @@
           "seconds": 1698,
           "label": "Arena Jhin"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Jhin": 13
+      },
+      "reviewedGameStarts": [
+        13
       ]
     },
     {
@@ -11839,7 +11858,7 @@
       "title": "My team wanted to surrender but 1400 AP Veigar says winnable",
       "publishedAt": "2025-11-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -11854,6 +11873,12 @@
           "seconds": 1861,
           "label": "Arena Veigar"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Veigar": 26
+      },
+      "reviewedGameStarts": [
+        26
       ]
     },
     {
@@ -15796,33 +15821,67 @@
     {
       "id": "nz8y930aPgw",
       "title": "DEATHCAP FIRST AP MILIO THROWS NUKES EVERY Q | AP Varus Top, Evelynn Mid, Bruiser Qiyana",
-      "publishedAt": null,
+      "publishedAt": "2025-06-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Evelynn",
         "Milio",
         "Qiyana",
         "Varus"
+      ],
+      "publishedTimestamp": "2025-06-03T00:11:52.000Z",
+      "durationSeconds": 8245,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Deathcap First AP Milio"
+        },
+        {
+          "seconds": 1624,
+          "label": "AP Varus Top"
+        },
+        {
+          "seconds": 3500,
+          "label": "Evelynn Mid"
+        },
+        {
+          "seconds": 5164,
+          "label": "Bruiser Qiyana Mid"
+        }
       ]
     },
     {
       "id": "lXRrM7rdaIE",
       "title": "The viability of these picks will surprise you | Trinity Force Zoe, Triple Burn AP GP, Braum Top",
-      "publishedAt": null,
+      "publishedAt": "2025-06-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Braum",
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-06-02T00:11:45.000Z",
+      "durationSeconds": 5894,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Attack Speed/Bruiser Zoe"
+        },
+        {
+          "seconds": 2297,
+          "label": "Triple AP Burn Gangplank"
+        },
+        {
+          "seconds": 4211,
+          "label": "Bruiser Braum Top"
+        }
       ]
     },
     {
       "id": "P1tNb0RMxOI",
       "title": "INFINITY EDGE NEEKO ACTUALLY FEELS CRAZY... | Viewer Picks to Challenger | Yone Mid, Leona Top",
-      "publishedAt": "2025-05-31",
+      "publishedAt": "2025-06-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -15843,20 +15902,41 @@
           "seconds": 3437,
           "label": "Bruiser Leona Top (Went Tank cuz Gwen AP Matchup)"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-06-01T03:57:39.000Z",
+      "durationSeconds": 5482
     },
     {
       "id": "_m7QbVjLVks",
       "title": "AP Irelia Mid is gonna get me banned.. | Tank Veigar Top, Bruiser Kindred Top, Moody Vex Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-05-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Irelia",
         "Kindred",
         "Veigar",
         "Vex"
+      ],
+      "publishedTimestamp": "2025-05-31T03:27:53.000Z",
+      "durationSeconds": 7947,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Irelia Mid"
+        },
+        {
+          "seconds": 1798,
+          "label": "Tank Veigar Top"
+        },
+        {
+          "seconds": 3818,
+          "label": "Bruiser Kindred Top and each mark I get I show my dogs"
+        },
+        {
+          "seconds": 6029,
+          "label": "Vex Mid but channel her sad personality all game"
+        }
       ]
     },
     {
@@ -65575,6 +65655,303 @@
             "source": "https://www.youtube.com/watch?v=16pKK5WZ4Ag&t=35s"
           }
         }
+      }
+    },
+    {
+      "videoId": "ZA-16N-E0Uw",
+      "startSeconds": 14,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 4,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3100,
+        3089,
+        3175,
+        6655,
+        3157
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ZA-16N-E0Uw&t=2286s",
+        "gameplayAt": 14,
+        "laneAt": 58,
+        "scoreboardAt": 2286,
+        "notes": "An edited level-ten teaser precedes the first level-one gameplay at 0:14. Ahri brings Flash and Ignite and faces Hwei in mid at in-game 1:56. The 25.22 Ranked Solo/Duo postgame confirms a victory at 38:41, 20/4/15, and promotion to Master. The finished inventory is Shadowflame, Lich Bane, Rabadon's Deathcap, Spellslinger's Shoes, Luden's Companion and Zhonya's Hourglass. Arena begins in the next chapter, with Round 1 at 38:42 and the placement screen at 1:04:41.",
+        "summonerSpellsAt": 17,
+        "rankSource": "footage",
+        "rankAt": 2277,
+        "runeSource": "footage",
+        "runesAt": 17
+      }
+    },
+    {
+      "videoId": "tGZAkp3Gd5U",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ekko",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 0,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tGZAkp3Gd5U&t=875s",
+        "gameplayAt": 0,
+        "laneAt": 34,
+        "scoreboardAt": 875,
+        "finalHudAt": 814,
+        "notes": "The opening starts with Zoe approaching the first mid wave. The edited overlay shows the full rune page, and the starting HUD shows Flash and Ignite. Zoe faces Ekko in mid at 01:57 in game. The late HUD and 15:11 Ranked Solo/Duo victory scoreboard confirm Pekin Woof's 7/0/3 and the final finished inventory. Doran's Ring, both Amplifying Tomes, Dark Seal and Stealth Ward are excluded. The postgame client shows patch 25.22. A targeted review of the postgame footage showed Ekko's rank screen and no readable tier for Zoe's account.",
+        "summonerSpellsAt": 8,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "tGZAkp3Gd5U",
+      "startSeconds": 880,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 4,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        4645,
+        3175,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tGZAkp3Gd5U&t=2616s",
+        "gameplayAt": 880,
+        "laneAt": 929,
+        "scoreboardAt": 2616,
+        "notes": "The client scoreboard is still visible at the published 14:39 chapter marker. The next whole second is the first clean gameplay for Game 2, with a fresh clock, new starting conditions and a different lineup. Zoe starts with Flash and Ignite and faces Akali in mid at 02:00 in game. The 29:50 Ranked Solo/Duo victory scoreboard verifies Goodras Hips' 16/4/14 and final finished items. Amplifying Tome, Dark Seal and Farsight Alteration are excluded. The postgame client shows patch 25.22. Arena was verified near its opening, midpoint and ending. The second opening was checked through the first waves at 15:30. The scoreboard shows Electrocute and Precision, and both level-one HUDs have 785 maximum health, 27 ability power, 0.72 attack speed and 340 movement speed with the same starting items. Game 2 uses the same-video rune fallback. The postgame profile shows Akali's rank and no readable tier for Zoe's account.",
+        "summonerSpellsAt": 881,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "bkAh6Z6GdJA",
+      "startSeconds": 13,
+      "champion": "Jhin",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Kaisa",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 2,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8021,
+          8009,
+          9103,
+          8014
+        ],
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3033,
+        3032,
+        3046,
+        3172
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=bkAh6Z6GdJA&t=1639s",
+        "gameplayAt": 13,
+        "laneAt": 58,
+        "finalHudAt": 1639,
+        "notes": "The edited highlight crossfades at 0:12. The first clean level-one gameplay is at 0:13. Jhin opens with Flash and Barrier. His full rune card appears at 0:15. At 2:03 on the game clock he lanes as the bot carry against Kai’Sa, with Sona as his support. The Ranked Solo/Duo victory lasted 28:27 and the client shows patch 25.22. The final in-game scoreboard before the nexus falls shows 14/2/10, Mortal Reminder, Yun Tal Wildarrows, Phantom Dancer and Gunmetal Greaves. The tooltip identifies the Ornn-upgraded Yun Tal as a Masterwork. The archive uses the matching base item ID. Doran's Blade, Refillable Potion and the trinket are excluded. Jhin's own progression shows Master at 35 LP. Arena is confirmed by the opening shop, round six and the final ceremony.",
+        "summonerSpellsAt": 13,
+        "rankSource": "footage",
+        "rankAt": 1655,
+        "runeSource": "footage",
+        "runesAt": 15
+      }
+    },
+    {
+      "videoId": "NuxJ5Hmn7Dg",
+      "startSeconds": 26,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4646,
+        3041,
+        3020,
+        3089,
+        3135,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=NuxJ5Hmn7Dg&t=1841s",
+        "gameplayAt": 26,
+        "laneAt": 76,
+        "scoreboardAt": 1841,
+        "notes": "The surrender teaser fades into the live level-one game. The first clean opening is t=26. The full rune overlay appears at t=34 and the named runes are corroborated in the recorded Runes tab. Veigar faces Sylas mid at exactly 2:00 in-game. Own progression shows Master. The postgame Runes header shows the 16/3/9 victory after 30:57 and final items on client patch 25.22. The following chapter shows Arena augments and combat rounds.",
+        "summonerSpellsAt": 34,
+        "rankSource": "footage",
+        "rankAt": 1825,
+        "runeSource": "footage",
+        "runesAt": 34
       }
     }
   ]
