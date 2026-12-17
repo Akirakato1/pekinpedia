@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T22:49:20.558Z",
+  "updatedAt": "2026-12-17T22:54:19.043Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11169,7 +11169,7 @@
       "title": "Figuring out the best way to Blue Card Twisted Fate in High Elo",
       "publishedAt": "2025-11-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "TwistedFate"
       ],
@@ -11188,6 +11188,13 @@
           "seconds": 3483,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1737
+      },
+      "reviewedGameStarts": [
+        0,
+        1737
       ]
     },
     {
@@ -11195,7 +11202,7 @@
       "title": "When my 10+ years of maining skillshot mids turns me into Godhand Blitzcrank",
       "publishedAt": "2025-11-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Blitzcrank"
       ],
@@ -11210,6 +11217,9 @@
           "seconds": 1773,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -11217,7 +11227,7 @@
       "title": "Zoe is so broken that you normally win by 15 minutes if you're good at her",
       "publishedAt": "2025-11-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -11236,6 +11246,13 @@
           "seconds": 1818,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 921
+      },
+      "reviewedGameStarts": [
+        0,
+        921
       ]
     },
     {
@@ -11243,7 +11260,7 @@
       "title": "This is why Syndra is meta in High Elo for every single patch",
       "publishedAt": "2025-11-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Syndra"
       ],
@@ -11262,6 +11279,13 @@
           "seconds": 2821,
           "label": "Arena (Curse God Run)"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1326
+      },
+      "reviewedGameStarts": [
+        0,
+        1326
       ]
     },
     {
@@ -63284,6 +63308,424 @@
         "runeSource": "footage",
         "runesAt": 15,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "fS-lmzh7btE",
+      "startSeconds": 0,
+      "champion": "TwistedFate",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 1,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3100,
+        3175,
+        3089,
+        3041,
+        3135
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=fS-lmzh7btE&t=1714s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1714,
+        "notes": "The edited rune overlay and postgame rune report agree, and the opening HUD shows Flash and Teleport. Twisted Fate faces Katarina in mid at 01:55 in game. The 29:04 Ranked Solo/Duo victory scoreboard confirms kirby with hair's 10/1/12 and final inventory. Stealth Ward is excluded. The Progression screen shows Master 159 LP and patch 25.23. The scoreboard is still visible at the published second marker, 28:56. The new matchup and clock appear by 28:57.",
+        "summonerSpellsAt": 7,
+        "rankSource": "footage",
+        "rankAt": 1712,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "fS-lmzh7btE",
+      "startSeconds": 1737,
+      "champion": "TwistedFate",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 7,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3135,
+        3100,
+        3152,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=fS-lmzh7btE&t=3464s",
+        "gameplayAt": 1737,
+        "laneAt": 1812,
+        "scoreboardAt": 3464,
+        "finalHudAt": 3463,
+        "notes": "Game 1's scoreboard is still visible at the published 28:56 marker. Game 2 gameplay begins by 28:57. The opening HUD shows Flash and Teleport, and Twisted Fate faces Zed in mid at 01:59 in game. The opening through the first waves shows First Strike and Sorcery with the same visible level-one stats as Game 1. The first game's rune page supplies the selections and shards. The last HUD and in-game scoreboard show 11/7/16 and the final inventory before the Nexus animation. Needlessly Large Rod and Farsight Alteration are excluded. Shiba Inu's postgame Progression screen confirms a 29:34 Ranked Solo/Duo victory, Master 370 LP and patch 25.23. The remaining chapter is Arena at its opening, midpoint and end.",
+        "summonerSpellsAt": 1740,
+        "rankSource": "footage",
+        "rankAt": 3476,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "4C0WkaQVioc",
+      "startSeconds": 0,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Braum",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 4,
+        "assists": 19
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8300,
+        "primary": [
+          8439,
+          8446,
+          8429,
+          8451
+        ],
+        "secondary": [
+          8345,
+          8347
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3107,
+        3869,
+        3176,
+        3110
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4C0WkaQVioc&t=1768s",
+        "gameplayAt": 0,
+        "laneAt": 94,
+        "scoreboardAt": 1768,
+        "finalHudAt": 1729,
+        "notes": "Blitzcrank starts with World Atlas, Flash and Ignite. At in-game 2:13 he is supporting Tristana in bot lane against Braum and Seraphine. The 25.23 Ranked Solo/Duo postgame shows Master 33 LP, a victory at 29:35, and 5/4/19. His final finished items are Redemption, Celestial Opposition, Forever Forward and Frozen Heart. The following Arena chapter shows its first augment selection at 29:51 and Round 7 at 40:16.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1765,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "MJOqCg3PYkE",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Leblanc",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=MJOqCg3PYkE&t=916s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 916,
+        "finalHudAt": 855,
+        "notes": "Zoe brings Flash and Ignite and lanes against LeBlanc at 1:50 in game. The final Ranked Solo/Duo scoreboard confirms a 5/1/3 victory with Luden's Companion and Sorcerer's Shoes. Doran's Ring, Amplifying Tome, Dark Seal and the trinket are excluded. The progression screen for Shiba Inu shows Master 322 LP.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 876,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "tJTZLDeCNas",
+      "startSeconds": 0,
+      "champion": "Syndra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 3,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3041,
+        3170,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tJTZLDeCNas&t=1324s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1324,
+        "notes": "Syndra faces Kayle mid at 2:03 in-game. The account progression shows Master +21 LP at t=1280. The featured scoreboard shows a 14/3/3 victory after 22:13 and the complete items and Swiftmarch. The client briefly displays an unrelated remake in the opposing Kayle account history after the featured game.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1280,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "tJTZLDeCNas",
+      "startSeconds": 1326,
+      "champion": "Syndra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8347
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3170,
+        4629,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tJTZLDeCNas&t=2816s",
+        "gameplayAt": 1326,
+        "laneAt": 1383,
+        "scoreboardAt": 2816,
+        "notes": "The game 1 scoreboard is still visible at t=1325. The level-one cut for game 2 starts at t=1326, with no new full rune page in the opening. Syndra faces Orianna mid at 2:02 in-game. The account progression shows Master +24 LP at t=2793, and the scoreboard shows the final 10/4/7 victory after 25:11. The later opponent rank pop-up is separate. The final chapter shows Arena augments, rounds and postgame.",
+        "summonerSpellsAt": 1330,
+        "rankSource": "footage",
+        "rankAt": 2793,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "MJOqCg3PYkE",
+      "startSeconds": 921,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Varus",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=MJOqCg3PYkE&t=1817s",
+        "gameplayAt": 921,
+        "laneAt": 973,
+        "scoreboardAt": 1817,
+        "notes": "The creator marker at 15:20 still shows the preceding scoreboard. Game 2 opens at 15:21. Zoe brings Flash and Ignite and lanes against Varus at 2:00. Later mid footage at 18:05 shows Varus and Neeko as separate enemies together. The scoreboard lists Neeko as the assigned mid, and Varus is the opponent who plays the opening lane. The full opening through the first waves has no edited rune overlay. The opening HUD and scoreboard show the same visible rune paths and level-one stats as the first game. Final score is a 6/2/1 victory with Luden's Companion and Sorcerer's Shoes. The Shiba Inu account's Master rank is visible in Game 1. Arena rounds one, six and twelve confirm the remaining mode.",
+        "summonerSpellsAt": 922,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
