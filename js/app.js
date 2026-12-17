@@ -1,6 +1,6 @@
 import { checkRunePage, copyItemSet, copyRunePage, createItemSet, downloadItemSet, formatRunePage } from './client-import.js';
 import { installGameTooltips } from './game-tooltips.js';
-import { copyMatchImage } from './match-share.js?v=share-thumbnail';
+import { copyMatchImage } from './match-share.js?v=compact-share';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#champion-input');
@@ -385,7 +385,7 @@ function matchDetails(game, video) {
         title, champion: assets.champions[champion], opponent: assets.champions[opponent],
         role: roles[position] && { name: roles[position], icon: `assets/roles/${position}.svg` },
         rank: rank && { name: rank, icon: `assets/ranks/${game.rank}.webp` },
-        date, patch, kda, result: { win: 'Victory', loss: 'Defeat' }[game.result],
+        date, patch, kda,
         spells: summonerSpellEntries(game), runePaths, shards: runesFor(runes?.shards, assets.shards),
         items: (items || []).map(id => itemMeta(id, patch)),
         itemNote: itemReviewLabel(game),

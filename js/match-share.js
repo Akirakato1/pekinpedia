@@ -48,33 +48,39 @@ export async function renderMatchImage(match) {
   ].map(imageSource).filter(Boolean));
   const images = new Map(await Promise.all([...sources].map(async source => [source, await loadImage(source)])));
 
-  const width = 960;
-  const margin = 30;
-  const leftPanelWidth = 536;
-  const panelGap = 16;
-  const rightPanelWidth = width - margin * 2 - leftPanelWidth - panelGap;
-  const frame = 4;
-  const thumbnailWidth = 242;
-  const thumbnailHeight = 136;
+  const width = 768;
+  const margin = 20;
+  const panelGap = 10;
+  const runePanelWidth = 406;
+  const itemsX = margin + runePanelWidth + panelGap;
+  const itemsPanelWidth = width - itemsX - margin;
+  const frame = 3;
+  const thumbnailWidth = 204;
+  const thumbnailHeight = 115;
+  const thumbnail = images.get(imageSource(match.thumbnail));
   const previewWidth = thumbnailWidth + 2 * frame;
-  const previewHeight = thumbnailHeight + 2 * frame;
+  const previewHeight = thumbnail ? thumbnailHeight + 2 * frame : 42;
   const previewX = width - margin - previewWidth;
-  const previewTitleY = 24;
-  const previewTitleSize = 15;
-  const previewTitleLine = 19;
+  const previewTitleSize = 14;
+  const previewTitleLine = 17;
   const canvas = document.createElement('canvas');
   const ctx = canvas.getContext('2d');
   ctx.font = `700 ${previewTitleSize}px ${shareFont}`;
   const videoTitle = wrapTitle(ctx, match.videoTitle || 'YouTube video', previewWidth);
-  const previewY = previewTitleY + videoTitle.length * previewTitleLine + 8;
-  const statsY = Math.max(202, previewY + previewHeight + 20);
-  const buildY = statsY + 71;
+  const previewY = margin + videoTitle.length * previewTitleLine + 7;
+  const statsWidth = previewX - margin - panelGap;
+  const statsHeight = 34;
+  const statsY = Math.max(match.rank ? 159 : 140, previewY + previewHeight - statsHeight);
+  const buildY = statsY + statsHeight + 12;
   const runeRows = Math.max(0, ...match.runePaths.map(path => path.choices.length));
-  const hasRunes = runeRows || match.shards.length;
-  const runeHeight = hasRunes ? 80 + runeRows * 33 + (match.shards.length ? 66 : 0) : 88;
-  const itemHeight = 54 + Math.max(1, Math.ceil(match.items.length / 2)) * 46;
-  const buildHeight = Math.max(runeHeight, itemHeight);
-  const height = buildY + buildHeight + margin;
+  const runeStep = 25;
+  const runeHeight = match.runePaths.length ? 63 + runeRows * runeStep : 62;
+  const itemRows = Math.ceil(match.items.length / 2);
+  const itemStep = 26;
+  const itemsHeight = itemRows ? 43 + itemRows * itemStep : 62;
+  const shardsHeight = match.shards.length ? 63 : 0;
+  const inventoryHeight = itemsHeight + (shardsHeight ? panelGap + shardsHeight : 0);
+  const height = buildY + Math.max(runeHeight, inventoryHeight) + margin;
   canvas.width = width * 2;
   canvas.height = height * 2;
   ctx.scale(2, 2);
@@ -126,86 +132,85 @@ export async function renderMatchImage(match) {
   ctx.fillRect(0, 0, width, height);
   ctx.fillStyle = '#9b78fa';
   ctx.fillRect(0, 0, width, 4);
-  glyph(brand, 30, 24, 36, true);
-  text('Pekinpedia', 78, 27, 24, { weight: 700 });
+  glyph(brand, margin, margin, 28, true);
+  text(brand.name, margin + 37, margin + 3, 21, { weight: 700 });
 
-  glyph(match.champion, 30, 89, 68, true);
+  glyph(match.champion, margin, 62, 48, true);
   if (match.opponent) {
-    glyph(match.opponent, 109, 100, 47, true);
-    box(88, 115, 27, 20, '#383052', 5);
-    text('VS', 94, 118, 11, { weight: 700 });
+    glyph(match.opponent, margin + 55, 68, 36, true);
+    box(margin + 41, 78, 23, 17, '#383052', 5);
+    text('VS', margin + 46, 81, 10, { weight: 700 });
   }
-  const titleX = match.opponent ? 170 : 114;
-  text(match.title, titleX, 85, 34, { weight: 750, max: 665 - titleX });
+  const titleX = margin + (match.opponent ? 105 : 58);
+  const detailsRight = previewX - panelGap;
+  text(match.title, titleX, 57, 28, { weight: 750, max: detailsRight - titleX });
   let metaX = titleX;
   if (match.role) {
-    glyph(match.role, metaX, 129, 20);
-    metaX += 25;
+    glyph(match.role, metaX, 94, 17);
+    metaX += 22;
   }
-  text([match.role?.name, match.patch && `Patch ${match.patch}`].filter(Boolean).join('  ·  '), metaX, 130, 14, { ink: color.muted, max: 670 - metaX });
+  text([match.role?.name, match.patch && `Patch ${match.patch}`].filter(Boolean).join('  ·  '), metaX, 95, 13, { ink: color.muted, max: detailsRight - metaX });
   if (match.rank) {
-    glyph(match.rank, titleX, 152, 19);
-    text(match.rank.name, titleX + 25, 154, 14, { ink: color.muted, max: 665 - titleX - 25 });
+    glyph(match.rank, titleX, 113, 17);
+    text(match.rank.name, titleX + 22, 115, 13, { ink: color.muted, max: detailsRight - titleX - 22 });
   }
-  text(match.date || '', titleX, match.rank ? 176 : 154, 13, { ink: color.muted, max: 665 - titleX });
+  text(match.date, titleX, match.rank ? 135 : 115, 12, { ink: color.muted, max: detailsRight - titleX });
 
   videoTitle.forEach((line, index) => {
-    text(line, previewX, previewTitleY + index * previewTitleLine, previewTitleSize, { weight: 700, max: previewWidth });
+    text(line, previewX, margin + index * previewTitleLine, previewTitleSize, { weight: 700, max: previewWidth });
   });
-  box(previewX, previewY, previewWidth, previewHeight, '#3b3352', 11, '#766593');
-  const thumbnail = images.get(imageSource(match.thumbnail));
+  box(previewX, previewY, previewWidth, previewHeight, '#3b3352', 10, '#766593');
   if (thumbnail) {
     ctx.save();
     ctx.beginPath();
-    ctx.roundRect(previewX + frame, previewY + frame, thumbnailWidth, thumbnailHeight, 8);
+    ctx.roundRect(previewX + frame, previewY + frame, thumbnailWidth, thumbnailHeight, 7);
     ctx.clip();
     ctx.drawImage(thumbnail, previewX + frame, previewY + frame, thumbnailWidth, thumbnailHeight);
     ctx.restore();
   } else {
-    text('Thumbnail unavailable', previewX + 14, previewY + 18, 14, { ink: color.muted });
+    text('Thumbnail unavailable', previewX + 10, previewY + 13, 13, { ink: color.muted });
   }
 
-  box(margin, statsY, width - margin * 2, 54, color.panel, 9, color.line);
-  const resultInk = match.result === 'Victory' ? '#90dec3' : match.result === 'Defeat' ? '#f3a5bb' : color.muted;
-  text(match.kda ? `${match.kda.kills} / ${match.kda.deaths} / ${match.kda.assists} KDA` : 'KDA pending', 46, statsY + 17, 20, { weight: 700 });
-  if (match.result) text(match.result, 224, statsY + 19, 16, { ink: resultInk, weight: 700 });
+  box(margin, statsY, statsWidth, statsHeight, color.panel, 8, color.line);
+  text(match.kda ? `${match.kda.kills} / ${match.kda.deaths} / ${match.kda.assists} KDA` : 'KDA pending', margin + 12, statsY + 8, 16, { weight: 700, max: 116 });
   if (match.spells.length) {
-    text('Summoner spells', 396, statsY + 19, 15, { ink: color.muted });
-    match.spells.forEach((spell, index) => token(spell, 538 + index * 164, statsY + 13, 156, 28));
+    text('Summoner spells', margin + 135, statsY + 10, 13, { ink: color.muted });
+    const spellWidth = (statsWidth - 252) / 2;
+    match.spells.forEach((spell, index) => token(spell, margin + 240 + index * spellWidth, statsY + 6, spellWidth - 6, 22));
   } else {
-    text(match.spellNote, 396, statsY + 19, 15, { ink: color.muted });
+    text(match.spellNote, margin + 135, statsY + 10, 13, { ink: color.muted });
   }
 
-  box(margin, buildY, leftPanelWidth, buildHeight, color.panel, 12, color.line);
-  text('Rune page', 47, buildY + 15, 19, { weight: 700 });
-  if (hasRunes) {
-    const treeY = buildY + 45;
+  box(margin, buildY, runePanelWidth, runeHeight, color.panel, 10, color.line);
+  text('Rune page', margin + 12, buildY + 11, 16, { weight: 700 });
+  if (match.runePaths.length) {
+    const runeColumn = (runePanelWidth - 24) / match.runePaths.length;
     match.runePaths.forEach(({ path, choices }, index) => {
-      const x = 48 + 253 * index;
-      token(path, x, treeY, 238, 23);
-      choices.forEach((choice, i) => token(choice, x, treeY + 34 + 33 * i, 238));
+      const x = margin + 12 + index * runeColumn;
+      token(path, x, buildY + 34, runeColumn - 8, 20);
+      choices.forEach((choice, i) => token(choice, x, buildY + 59 + runeStep * i, runeColumn - 8, 22));
     });
-    if (match.shards.length) {
-      const y = treeY + 38 + runeRows * 33;
-      ctx.fillStyle = color.line;
-      ctx.fillRect(48, y, leftPanelWidth - 36, 1);
-      text('Stat shards', 48, y + 12, 13, { ink: color.violet, weight: 700 });
-      match.shards.forEach((shard, index) => token(shard, 48 + index * 166, y + 31, 156, 23));
-    }
   } else {
-    text(match.runeNote, 47, buildY + 49, 15, { ink: color.muted, max: leftPanelWidth - 34 });
+    text(match.runeNote, margin + 12, buildY + 36, 13, { ink: color.muted, max: runePanelWidth - 24 });
   }
 
-  const itemsX = margin + leftPanelWidth + panelGap;
-  box(itemsX, buildY, rightPanelWidth, buildHeight, color.panel, 12, color.line);
-  text('Finished items and boots', itemsX + 16, buildY + 15, 19, { weight: 700 });
-  if (match.items.length) {
-    const itemColumn = (rightPanelWidth - 30) / 2;
+  box(itemsX, buildY, itemsPanelWidth, itemsHeight, color.panel, 10, color.line);
+  text('Finished items and boots', itemsX + 12, buildY + 11, 16, { weight: 700 });
+  if (itemRows) {
+    const itemColumn = (itemsPanelWidth - 24) / 2;
     match.items.forEach((item, index) => {
-      token(item, itemsX + 16 + index % 2 * itemColumn, buildY + 48 + Math.floor(index / 2) * 46, itemColumn - 7, 30);
+      token(item, itemsX + 12 + index % 2 * itemColumn, buildY + 36 + Math.floor(index / 2) * itemStep, itemColumn - 5, 22);
     });
   } else {
-    text(match.itemNote, itemsX + 16, buildY + 49, 15, { ink: color.muted, max: rightPanelWidth - 30 });
+    text(match.itemNote, itemsX + 12, buildY + 36, 13, { ink: color.muted, max: itemsPanelWidth - 24 });
+  }
+
+  if (shardsHeight) {
+    const y = buildY + itemsHeight + panelGap;
+    box(itemsX, y, itemsPanelWidth, shardsHeight, color.panel, 10, color.line);
+    text('Stat shards', itemsX + 12, y + 9, 15, { ink: color.violet, weight: 700 });
+    const shardColumn = (itemsPanelWidth - 24) / match.shards.length;
+    match.shards.forEach((shard, index) => token(shard, itemsX + 12 + index * shardColumn, y + 33, shardColumn - 4, 18));
   }
 
   return new Promise((resolve, reject) => {
