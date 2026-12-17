@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T22:54:19.043Z",
+  "updatedAt": "2026-12-17T23:07:05.620Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11293,7 +11293,7 @@
       "title": "No one in High Elo knows how insane Swain Mid is. I decided to show them.",
       "publishedAt": "2025-11-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Swain"
       ],
@@ -11312,6 +11312,13 @@
           "seconds": 3564,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 33
+      },
+      "reviewedGameStarts": [
+        33,
+        1787
       ]
     },
     {
@@ -11319,7 +11326,7 @@
       "title": "MEL MID is BACK TO BEING PICK OR BANNED EVERY GAME AFTER THOSE BUFFS...",
       "publishedAt": "2025-11-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Mel"
       ],
@@ -11338,6 +11345,10 @@
           "seconds": 3377,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1632
       ]
     },
     {
@@ -11345,7 +11356,7 @@
       "title": "WHY IS KATARINA S+ TIER STRONGEST MID?? Is she just BROKEN?!",
       "publishedAt": "2025-11-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Katarina"
       ],
@@ -11368,6 +11379,14 @@
           "seconds": 4323,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1763
+      },
+      "reviewedGameStarts": [
+        0,
+        1763,
+        2676
       ]
     },
     {
@@ -11375,7 +11394,7 @@
       "title": "Velkoz Mid is much stronger than you think, here's why",
       "publishedAt": "2025-11-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Velkoz"
       ],
@@ -11390,6 +11409,9 @@
           "seconds": 1824,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -15216,53 +15238,121 @@
     {
       "id": "rzDBeG7jcOY",
       "title": "AD UDYR is a ONE-SHOT MACHINE | Teemo Support, Enchanter E Max Nidalee Support",
-      "publishedAt": null,
+      "publishedAt": "2025-06-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nidalee",
         "Teemo",
         "Udyr"
+      ],
+      "publishedTimestamp": "2025-06-19T01:39:58.000Z",
+      "durationSeconds": 5252,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Udyr Spoiler/Preview"
+        },
+        {
+          "seconds": 14,
+          "label": "Assassin One-Shot Udyr Top"
+        },
+        {
+          "seconds": 1680,
+          "label": "Teemo Support but type Teemo quotes in all chat after impactful kills"
+        },
+        {
+          "seconds": 3802,
+          "label": "Enchanter E Max Nidalee Support"
+        }
       ]
     },
     {
       "id": "ZpKrn2Veoyk",
       "title": "AP AKSHAN is HIDDEN STRONG OFF-META PICK | Lethal Tempo Tahm Kench, Shroom Teemo Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-06-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Akshan",
         "TahmKench",
         "Teemo"
+      ],
+      "publishedTimestamp": "2025-06-18T01:18:18.000Z",
+      "durationSeconds": 4469,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Akshan Mid"
+        },
+        {
+          "seconds": 1695,
+          "label": "Lethal Tempo Tahm Kench"
+        },
+        {
+          "seconds": 2871,
+          "label": "Shroom Teemo Mid"
+        }
       ]
     },
     {
       "id": "Xd23VzBa9mo",
       "title": "MAX HP VLADIMIR MID HEALS FOR 1400+ ON Q | Topturne Nocturne, Tank Katarina",
-      "publishedAt": null,
+      "publishedAt": "2025-06-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Katarina",
         "Nocturne",
         "Vladimir"
+      ],
+      "publishedTimestamp": "2025-06-17T01:01:55.000Z",
+      "durationSeconds": 5729,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "HP Vladimir"
+        },
+        {
+          "seconds": 1683,
+          "label": "Topturne (Top Nocturne)"
+        },
+        {
+          "seconds": 3795,
+          "label": "Tank Katarina"
+        }
       ]
     },
     {
       "id": "P2KcK_waF-U",
       "title": "AP Ivern Mid but make Daisy be able to Solo Kill shocked my team | AP Kai'sa Mid, Pyke Support",
-      "publishedAt": null,
+      "publishedAt": "2025-06-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ivern",
         "Kaisa",
         "Pyke"
+      ],
+      "publishedTimestamp": "2025-06-15T23:28:14.000Z",
+      "durationSeconds": 5867,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Ivern Spoiler/Preview"
+        },
+        {
+          "seconds": 33,
+          "label": "Mid Ivern make Daisy Strong Build"
+        },
+        {
+          "seconds": 1627,
+          "label": "AP Kai'sa Mid (With Annoying Teammate)"
+        },
+        {
+          "seconds": 3434,
+          "label": "Pyke but buy for vision clear (Against Annoying Teammate from Previous Game)"
+        }
       ]
     },
     {
@@ -63726,6 +63816,446 @@
         "rankFromSeconds": 0,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "Y66EYrs72_w",
+      "startSeconds": 33,
+      "champion": "Swain",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 5,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        6653,
+        3174,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Y66EYrs72_w&t=1760s",
+        "gameplayAt": 33,
+        "laneAt": 92,
+        "scoreboardAt": 1760,
+        "notes": "The upload begins with a labeled Game 2 spoiler and crosses into Game 1 over the 0:32 marker. The first clean whole second is 0:33. The edited rune overlay and starting HUD show the full rune page and Flash with Ghost. Swain faces Katarina in mid at 02:00 in game. The 29:14 Ranked Solo/Duo victory scoreboard confirms kirby with hair's 8/5/10 and final completed items. Seeker's Armguard and Stealth Ward are excluded. The Progression screen confirms Master 22 LP and client patch 25.23.",
+        "summonerSpellsAt": 34,
+        "rankSource": "footage",
+        "rankAt": 1737,
+        "runeSource": "footage",
+        "runesAt": 34
+      }
+    },
+    {
+      "videoId": "YBJpZ2w5ZiM",
+      "startSeconds": 0,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8304,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        3157,
+        3041,
+        2503,
+        3020,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=YBJpZ2w5ZiM&t=1624s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1624,
+        "notes": "Mel starts with Flash and Teleport and faces Viktor in mid at in-game 1:53. The opening rune overlay shows the complete page including shards, and the postgame Runes tab confirms the six main runes. The 25.23 Ranked Solo/Duo postgame shows Master 285 LP, a victory at 27:24, and 13/2/8. The finished inventory is Zhonya's Hourglass, Mejai's Soulstealer, Blackfire Torch, Sorcerer's Shoes and Cosmic Drive.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1619,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "YBJpZ2w5ZiM",
+      "startSeconds": 1632,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 16
+      },
+      "runes": null,
+      "items": [
+        4629,
+        3175,
+        3089,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=YBJpZ2w5ZiM&t=3366s",
+        "gameplayAt": 1632,
+        "laneAt": 1690,
+        "scoreboardAt": 3366,
+        "notes": "The Game 2 chapter cuts from the previous scoreboard to level-one gameplay. Mel starts with Flash and Teleport and faces Yasuo in mid at in-game 1:46. The 25.23 Ranked Solo/Duo postgame shows Master 9 LP, a victory at 29:23, and 10/2/16. The finished inventory is Cosmic Drive, Spellslinger's Shoes, Rabadon's Deathcap and Blackfire Torch. Blighting Jewel and Dark Seal are excluded under the finished-build rule. The following Arena chapter shows Round 6 at 1:08:43 and Round 13 at 1:20:52.",
+        "summonerSpellsAt": 1632,
+        "rankSource": "footage",
+        "rankAt": 3358,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1690,
+            "reason": "The opening from the cut through the first mid wave and both postgame stat views show no complete second rune page. The two games show different level-one max health despite starting with Doran's Ring on the same patch, so the first game's full page cannot establish the second page.",
+            "source": "https://www.youtube.com/watch?v=YBJpZ2w5ZiM&t=1690s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "Y66EYrs72_w",
+      "startSeconds": 1787,
+      "champion": "Swain",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 4,
+        "assists": 15
+      },
+      "runes": null,
+      "items": [
+        3116,
+        2503,
+        3111,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Y66EYrs72_w&t=3542s",
+        "gameplayAt": 1787,
+        "laneAt": 1845,
+        "scoreboardAt": 3542,
+        "notes": "The new lineup and clock confirm Game 2 at the published marker. Swain starts with Flash and Ghost and faces Taliyah in mid at 01:51 in game. The 29:38 Ranked Solo/Duo victory scoreboard confirms kirby with hair's 9/4/15 and final completed items. Shattered Armguard, Needlessly Large Rod and Stealth Ward are excluded. The Progression screen shows Master 48 LP and patch 25.23. The remaining chapter shows Arena at its opening, middle and near the end.",
+        "summonerSpellsAt": 1790,
+        "rankSource": "footage",
+        "rankAt": 3540,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1841,
+            "reason": "The second opening was checked from the 29:47 cut through the first waves at 30:41, along with the postgame client. The visible keystone and secondary path match Game 1, while the level-one HUD shows 330 movement speed here and 338 in Game 1 with the same starting items. The remaining rune selections and shards are unreadable.",
+            "source": "https://www.youtube.com/watch?v=Y66EYrs72_w&t=1841s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "PAXkeWNe2PM",
+      "startSeconds": 0,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lissandra",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9111,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        4645,
+        3100,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=PAXkeWNe2PM&t=1735s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1735,
+        "notes": "The full edited rune overlay appears in the opening. Katarina starts with Flash and Teleport and faces Lissandra in mid at 01:55 in game. The 29:33 Ranked Solo/Duo victory scoreboard shows kirby with hair's 8/6/8 and final completed items. Dark Seal and Oracle Lens are excluded. The account's Progression screen shows Master 26 LP and client patch 25.23.",
+        "summonerSpellsAt": 8,
+        "rankSource": "footage",
+        "rankAt": 1730,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "PAXkeWNe2PM",
+      "startSeconds": 1763,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9111,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3041,
+        3175,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=PAXkeWNe2PM&t=2653s",
+        "gameplayAt": 1763,
+        "laneAt": 1844,
+        "scoreboardAt": 2653,
+        "finalHudAt": 2632,
+        "notes": "The 29:22 chapter marker still shows the previous scoreboard, and the 29:23 checkpoint opens into the level-one fight with Flash and Ignite. Katarina faces Taliyah in mid at in-game 1:59. The checked opening through the first waves and the postgame views show no complete second rune page, so the first game's page is used under the same-video fallback. The 25.23 Ranked Solo/Duo postgame shows Master 227 LP, a victory at 15:13, and 9/2/2. The finished inventory is Mejai's Soulstealer, Spellslinger's Shoes and Lich Bane.",
+        "summonerSpellsAt": 1763,
+        "rankSource": "footage",
+        "rankAt": 2647,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "PAXkeWNe2PM",
+      "startSeconds": 2676,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 11,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9111,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        3100,
+        3175,
+        4645
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=PAXkeWNe2PM&t=4298s",
+        "gameplayAt": 2676,
+        "laneAt": 2747,
+        "finalHudAt": 4298,
+        "notes": "Game 3 opens during a level-one invade. Katarina brings Flash and Ignite, then faces Akali in mid at in-game 1:59. The checked opening through first-wave laning shows no full rune overlay and the visible level-one stats and rune paths agree with Game 1. The final HUD shows 9/11/12 and the four finished items. Dark Seal and the trinket are excluded. The defeat progression screen shows Master 5 LP. The final chapter displays Arena rounds 1, 6 and 13.",
+        "summonerSpellsAt": 2677,
+        "rankSource": "footage",
+        "rankAt": 4318,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "is5ys5e4if0",
+      "startSeconds": 0,
+      "champion": "Velkoz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Morgana",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 7,
+        "assists": 10
+      },
+      "runes": null,
+      "items": [
+        4628,
+        3089,
+        6655,
+        3020
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=is5ys5e4if0&t=1821s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1821,
+        "notes": "The upload opens with live level-one gameplay. A picture-in-picture level-one recap covers part of the early game. Velkoz faces Morgana mid at 1:57 in-game. The Goodras Hips profile confirms Master at t=1806. Its history at t=1808 and the scoreboard at t=1821 agree on the 9/7/10 defeat after 30:58 and the final inventory on client patch 25.23. The final chapter shows the Arena shop and early and late Arena rounds.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 1806,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 35,
+            "reason": "The full page is absent in the sampled opening from 0:00 through 0:58, including after the level-one recap. The postgame displays scoreboard, graphs and overview without opening the Runes tab before Arena. This upload has only one Rift game.",
+            "source": "https://www.youtube.com/watch?v=is5ys5e4if0&t=35s"
+          }
+        }
       }
     }
   ]
