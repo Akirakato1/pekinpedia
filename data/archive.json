@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T23:17:11.447Z",
+  "updatedAt": "2026-12-17T23:27:50.161Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11532,7 +11532,7 @@
       "title": "Kennen Mid is one of the HIGHEST WINRATES. Time to bring him to High Elo.",
       "publishedAt": "2025-11-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kennen"
       ],
@@ -11547,6 +11547,9 @@
           "seconds": 2244,
           "label": "Arena Curse God Run"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -11554,7 +11557,7 @@
       "title": "This is why Akshan Mid is hated by so many people",
       "publishedAt": "2025-11-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akshan"
       ],
@@ -11569,6 +11572,9 @@
           "seconds": 2119,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -11576,7 +11582,7 @@
       "title": "Money Printing Ziggs Mid actually works insanely well. Easily get 2000+ Gold  from just runes",
       "publishedAt": "2025-11-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ziggs"
       ],
@@ -11599,6 +11605,13 @@
           "seconds": 3524,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1731
+      },
+      "reviewedGameStarts": [
+        21,
+        1731
       ]
     },
     {
@@ -11606,7 +11619,7 @@
       "title": "It seems no one in High Elo can play against Teemo Mid",
       "publishedAt": "2025-11-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Teemo"
       ],
@@ -11621,6 +11634,13 @@
           "seconds": 2276,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1206
+      },
+      "reviewedGameStarts": [
+        0,
+        1206
       ]
     },
     {
@@ -15501,33 +15521,75 @@
     {
       "id": "kd9h0dLBvVI",
       "title": "26 KILLS in 25 MINUTES WARWICK. Enemy Jungle called me old and bald | Trundle Top, Wukong Top, Neeko",
-      "publishedAt": null,
+      "publishedAt": "2025-06-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "MonkeyKing",
         "Neeko",
         "Trundle",
         "Warwick"
+      ],
+      "publishedTimestamp": "2025-06-11T01:07:16.000Z",
+      "durationSeconds": 7145,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Warwick Chat Preview"
+        },
+        {
+          "seconds": 17,
+          "label": "Warwick"
+        },
+        {
+          "seconds": 1533,
+          "label": "Trundle Top"
+        },
+        {
+          "seconds": 3329,
+          "label": "Wukong Top"
+        },
+        {
+          "seconds": 4846,
+          "label": "Neeko Jungle"
+        }
       ]
     },
     {
       "id": "ssAghB9-01Q",
       "title": "I FOUND TYLER1. WHO WILL CARRY? ME OR HIM. | Tahm Top, Miss Fortune Mid, Diana Jungle",
-      "publishedAt": null,
+      "publishedAt": "2025-06-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Diana",
         "MissFortune"
+      ],
+      "publishedTimestamp": "2025-06-10T01:02:51.000Z",
+      "durationSeconds": 5021,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2 Preview (Miss Fortune Mid)"
+        },
+        {
+          "seconds": 25,
+          "label": "Tahm Kench Top (With Tyler1)"
+        },
+        {
+          "seconds": 2150,
+          "label": "Miss Fortune Mid"
+        },
+        {
+          "seconds": 3597,
+          "label": "Diana Jungle"
+        }
       ]
     },
     {
       "id": "bjADnuroiW0",
       "title": "TRIPLE CULL URGOT SECRET SUSTAIN TECH | Vayne Top, Zed Jungle, Mel Top | Viewer Picks to Challenger",
-      "publishedAt": "2025-06-08",
+      "publishedAt": "2025-06-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -15553,19 +15615,36 @@
           "seconds": 4326,
           "label": "Mel Top"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-06-09T01:21:10.000Z",
+      "durationSeconds": 5994
     },
     {
       "id": "pLbA4NouZf0",
       "title": "AD CRIT AHRI is INSANE. Charm into Crits then chase with ult | Azir Top, Bel'veth Support",
-      "publishedAt": null,
+      "publishedAt": "2025-06-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ahri",
         "Azir",
         "Belveth"
+      ],
+      "publishedTimestamp": "2025-06-08T01:08:01.000Z",
+      "durationSeconds": 4533,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AD Ahri"
+        },
+        {
+          "seconds": 1945,
+          "label": "Azir Top"
+        },
+        {
+          "seconds": 2881,
+          "label": "Belveth Support"
+        }
       ]
     },
     {
@@ -64686,6 +64765,365 @@
         "summonerSpellsAt": 924,
         "rankSource": "footage",
         "rankAt": 2831,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "18rhxLW9a-8",
+      "startSeconds": 0,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Anivia",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        4645,
+        3089,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=18rhxLW9a-8&t=2233s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 2233,
+        "notes": "The opening shows Flash and Ignite and the complete edited rune page. Kennen faces Anivia in mid at 02:06 in game. The 37:54 Ranked Solo/Duo victory scoreboard confirms Shiba Inu's 14/6/8 and completed inventory. Shattered Armguard, Dark Seal and Oracle Lens are excluded. The Progression screen shows Master 126 LP and client patch 25.22. The remaining chapter shows Arena at its opening, middle and final results.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 2219,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "uQ_7q0_ml_A",
+      "startSeconds": 0,
+      "champion": "Akshan",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Karma",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 10,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3033,
+        3087,
+        6676,
+        3031,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=uQ_7q0_ml_A&t=2100s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 2100,
+        "finalHudAt": 2054,
+        "notes": "Akshan starts with Flash and Ignite and faces Karma in mid at in-game 1:54. The 25.22 Ranked Solo/Duo postgame scoreboard confirms a victory at 35:23 and 14/10/11. His own on-screen profile directly afterward shows Solo/Duo Master. The finished inventory is Mortal Reminder, Statikk Shiv, The Collector, Infinity Edge and Boots of Swiftness. Zeal and Farsight Alteration are excluded. The following Arena chapter shows Round 6 at 46:41 and Round 12 at 57:47.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 2102,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "XChTOWBK_hw",
+      "startSeconds": 21,
+      "champion": "Ziggs",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Karthus",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        3175,
+        4628,
+        4646,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XChTOWBK_hw&t=1703s",
+        "gameplayAt": 21,
+        "laneAt": 79,
+        "scoreboardAt": 1703,
+        "notes": "The opening highlight is marked as a spoiler. Fresh level-one Ziggs footage starts at 0:21 with Flash and Teleport. The full rune overlay is visible at 0:32. Ziggs faces Karthus mid at 1:59 in game. The 28:34 victory scoreboard confirms 18/3/13 and all six completed inventory items. The own ranked progression screen shows Master at 94 LP.",
+        "summonerSpellsAt": 21,
+        "rankSource": "footage",
+        "rankAt": 1694,
+        "runeSource": "footage",
+        "runesAt": 32
+      }
+    },
+    {
+      "videoId": "XChTOWBK_hw",
+      "startSeconds": 1731,
+      "champion": "Ziggs",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        6655,
+        3041,
+        4628,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XChTOWBK_hw&t=3501s",
+        "gameplayAt": 1732,
+        "laneAt": 1788,
+        "scoreboardAt": 3501,
+        "notes": "The first scoreboard persists into the 28:50 chapter marker. The first clean whole second of game two is 28:51. Ziggs starts Flash and Teleport, and faces Mel mid at 2:00 in game. The player’s own Master progression and the 30:15 victory scoreboard confirm 11/4/6, five finished items and a Needlessly Large Rod component. Round 1, Round 6 and Round 13 in the final chapter establish Arena. The opening through the first wave shows no separate rune overlay. The verified first-game rune page is carried over.",
+        "summonerSpellsAt": 1732,
+        "rankSource": "footage",
+        "rankAt": 3498,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 21
+      }
+    },
+    {
+      "videoId": "oFyCBYbNBVE",
+      "startSeconds": 0,
+      "champion": "Teemo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 3,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8128,
+          8126,
+          8141,
+          8106
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        3175,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=oFyCBYbNBVE&t=1196s",
+        "gameplayAt": 0,
+        "laneAt": 55,
+        "scoreboardAt": 1196,
+        "notes": "The upload opens with level-one Teemo approaching the first mid wave. Teemo faces Talon mid at 2:01 in-game. Own progression shows Master, and the postgame scoreboard shows a 7/3/4 victory after 20:23 with the final inventory on client patch 25.22.",
+        "summonerSpellsAt": 9,
+        "rankSource": "footage",
+        "rankAt": 1173,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "oFyCBYbNBVE",
+      "startSeconds": 1206,
+      "champion": "Teemo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Jayce",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 4,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8128,
+          8126,
+          8141,
+          8106
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        3020,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=oFyCBYbNBVE&t=2270s",
+        "gameplayAt": 1206,
+        "laneAt": 1263,
+        "scoreboardAt": 2270,
+        "notes": "The final scoreboard from game 1 remains visible through the frame around t=1205. The new level-one game is visible at t=1206. No separate full rune overlay is shown in the sampled second-game opening through t=1263. Teemo faces Jayce mid at 2:01 in-game. Own progression shows Master and the scoreboard confirms a 2/4/4 victory after 18:31 on client patch 25.22. The Arena chapter shows the initial augment selection and later Arena rounds.",
+        "summonerSpellsAt": 1209,
+        "rankSource": "footage",
+        "rankAt": 2267,
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
