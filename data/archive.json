@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T23:07:05.620Z",
+  "updatedAt": "2026-12-17T23:17:11.447Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11419,7 +11419,7 @@
       "title": "I took Zaahen Mid to High Elo. This is how it went.",
       "publishedAt": "2025-11-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zaahen"
       ],
@@ -11434,6 +11434,9 @@
           "seconds": 1722,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -11441,7 +11444,7 @@
       "title": "Teaching High Elo to be scared of Nidalee Mid. (1800 Damage Spears)",
       "publishedAt": "2025-11-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nidalee"
       ],
@@ -11456,6 +11459,9 @@
           "seconds": 1958,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -11463,7 +11469,7 @@
       "title": "Riot BUFFED MEL DAMAGE. Time to bring her to High Elo.",
       "publishedAt": "2025-11-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Mel"
       ],
@@ -11482,6 +11488,13 @@
           "seconds": 3021,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 908
+      },
+      "reviewedGameStarts": [
+        0,
+        908
       ]
     },
     {
@@ -11489,7 +11502,7 @@
       "title": "This is why I consider Leblanc the best AP Assassin Mid",
       "publishedAt": "2025-11-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -11508,6 +11521,10 @@
           "seconds": 2842,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        923
       ]
     },
     {
@@ -15358,55 +15375,127 @@
     {
       "id": "YDj6rGetxsU",
       "title": "I first timed Crit Belveth in Masters and dropped 24 Kills | AP Malphite Mid, Assassin Pantheon Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-06-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Belveth",
         "Malphite",
         "Pantheon"
+      ],
+      "publishedTimestamp": "2025-06-15T02:08:23.000Z",
+      "durationSeconds": 4059,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Full Crit Bel'Veth"
+        },
+        {
+          "seconds": 1691,
+          "label": "AP Malphite Mid"
+        },
+        {
+          "seconds": 3143,
+          "label": "Electrocute Assassin Pantheon Mid"
+        }
       ]
     },
     {
       "id": "BMJF21XDShE",
       "title": "AP CDR ALISTAR TOP can BEAT FIORA 1v1. It's also very goofy | Lux Mid, Attack Speed Teemo Top",
-      "publishedAt": null,
+      "publishedAt": "2025-06-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Alistar",
         "Fiora",
         "Lux",
         "Teemo"
+      ],
+      "publishedTimestamp": "2025-06-14T03:36:25.000Z",
+      "durationSeconds": 4958,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "PREVIEW/BIG SPOILER AP ALI"
+        },
+        {
+          "seconds": 41,
+          "label": "AP CDR Alistar Top"
+        },
+        {
+          "seconds": 1833,
+          "label": "3 Lost Chapter Lux Mid"
+        },
+        {
+          "seconds": 3345,
+          "label": "On-Hit Max Attack Speed Teemo Top"
+        }
       ]
     },
     {
       "id": "roLySDSA-u0",
       "title": "ONE WIN FROM MASTERS AND THIS HAPPENS... | No Cooldown Max CDR Ashe, Quinn Mid, Veigar Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-06-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ashe",
         "Quinn",
         "Veigar"
+      ],
+      "publishedTimestamp": "2025-06-13T03:11:02.000Z",
+      "durationSeconds": 4869,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Intro"
+        },
+        {
+          "seconds": 56,
+          "label": "CDR Ashe (If I win I am Master Tier)"
+        },
+        {
+          "seconds": 1652,
+          "label": "Quinn Mid with Toxic Teammate"
+        },
+        {
+          "seconds": 3391,
+          "label": "Veigar Mid but do Veigar quotes each kill"
+        }
       ]
     },
     {
       "id": "thqJRqeLunE",
       "title": "MAX CDR 5 BOMB 6 SECOND STUN Zilean Technology | Heimerdinger Jungle, Caitlyn Mid, Thresh top",
-      "publishedAt": null,
+      "publishedAt": "2025-06-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Caitlyn",
         "Heimerdinger",
         "Thresh",
         "Zilean"
+      ],
+      "publishedTimestamp": "2025-06-12T01:16:55.000Z",
+      "durationSeconds": 6450,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Penta-Bomb Zilean"
+        },
+        {
+          "seconds": 1737,
+          "label": "Heimerdinger Jungle"
+        },
+        {
+          "seconds": 3376,
+          "label": "Caitlyn Mid"
+        },
+        {
+          "seconds": 4746,
+          "label": "Thresh Top"
+        }
       ]
     },
     {
@@ -64256,6 +64345,350 @@
             "source": "https://www.youtube.com/watch?v=is5ys5e4if0&t=35s"
           }
         }
+      }
+    },
+    {
+      "videoId": "sjCvtFFxZk4",
+      "startSeconds": 0,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 0,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sjCvtFFxZk4&t=906s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 906,
+        "notes": "Mel starts with Flash and Teleport. The edited rune overlay is visible at 0:14, then Mel faces Akshan mid at 2:07 on the game clock. The 15:22 victory scoreboard shows final 10/0/0, Blackfire Torch and Sorcerer’s Shoes. The remaining four inventory slots are starter or component items. The account’s own progress screen shows Master.",
+        "summonerSpellsAt": 7,
+        "rankSource": "footage",
+        "rankAt": 891,
+        "runeSource": "footage",
+        "runesAt": 14
+      }
+    },
+    {
+      "videoId": "sjCvtFFxZk4",
+      "startSeconds": 908,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Xerath",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 5,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        2503,
+        3135,
+        3175,
+        4628,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sjCvtFFxZk4&t=3016s",
+        "gameplayAt": 909,
+        "laneAt": 965,
+        "scoreboardAt": 3016,
+        "notes": "The first game scoreboard remains at 15:07 before the cut. The first clean whole second of the second game is 15:08. Mel starts with Flash and Teleport and faces Xerath mid at 2:01 in game. The opening from the cut to the first wave shows no new rune page, so the first game's verified page is carried over. The 35:32 victory scoreboard confirms 20/5/9 and all six completed inventory slots. The account's own progression panel shows Master. The remaining chapter shows Arena rounds and the client transition.",
+        "summonerSpellsAt": 909,
+        "rankSource": "footage",
+        "rankAt": 3001,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "H1z-Wu3qHaE",
+      "startSeconds": 0,
+      "champion": "Zaahen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 6,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        6333,
+        3078,
+        3047,
+        3161
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=H1z-Wu3qHaE&t=1720s",
+        "gameplayAt": 0,
+        "laneAt": 83,
+        "scoreboardAt": 1720,
+        "finalHudAt": 1690,
+        "notes": "The initial game clock and lineup continue across the facecam transition. The opening HUD shows Flash and Teleport, and Zaahen faces Yasuo in mid at 02:01 in game. The 28:53 Ranked Solo/Duo victory scoreboard confirms Pekin Woof's 13/6/5 and patch 25.23. The ending HUD and scoreboard agree on the finished inventory. Doran's Blade, Pickaxe and Stealth Ward are excluded. The postgame screens leave the account tier unreadable. The remaining chapter shows Arena at its opening, middle and near the end.",
+        "summonerSpellsAt": 31,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 46,
+            "reason": "The opening was checked through 1:23 in the upload and the postgame client was inspected. The in-game scoreboard shows the small Precision and Resolve indicators. The remaining rune choices and shards are unreadable.",
+            "source": "https://www.youtube.com/watch?v=H1z-Wu3qHaE&t=46s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "pcjb_8RNsME",
+      "startSeconds": 0,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        3175,
+        4628,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pcjb_8RNsME&t=1951s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1951,
+        "notes": "Nidalee starts with Doran's Ring, Flash and Ignite and faces Akali in mid at in-game 2:03. Pekin Woof's profile shown in the client immediately after the match reads Solo/Duo Master. The 25.23 Ranked Solo/Duo results shown in the footage confirm a victory at 32:31 and 15/6/8. The finished inventory is Rabadon's Deathcap, Luden's Companion, Spellslinger's Shoes, Horizon Focus and Stormsurge. Dark Seal and Farsight Alteration are excluded. The following Arena chapter shows Round 6 at 44:34 and Round 13 at 56:13.",
+        "summonerSpellsAt": 20,
+        "rankSource": "footage",
+        "rankAt": 1917,
+        "runeSource": "footage",
+        "runesAt": 20
+      }
+    },
+    {
+      "videoId": "PyI7zMlaWaE",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sett",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": {
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8210,
+          8236
+        ],
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ]
+      },
+      "items": [
+        6655,
+        3041,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=PyI7zMlaWaE&t=915s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 915,
+        "notes": "The upload opens with live level-one footage and later shows a picture-in-picture replay of the same invade. The full rune page appears at t=45 after the recap. LeBlanc faces Sett mid at 1:50 in-game. The account progression shows Master and the 15:23 victory scoreboard shows 11/2/5 and the final inventory on client patch 25.22.",
+        "summonerSpellsAt": 9,
+        "rankSource": "footage",
+        "rankAt": 886,
+        "runeSource": "footage",
+        "runesAt": 45
+      }
+    },
+    {
+      "videoId": "PyI7zMlaWaE",
+      "startSeconds": 923,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "AurelionSol",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8210,
+          8236
+        ],
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ]
+      },
+      "items": [
+        3135,
+        4646,
+        3118,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=PyI7zMlaWaE&t=2832s",
+        "gameplayAt": 924,
+        "laneAt": 957,
+        "scoreboardAt": 2832,
+        "notes": "Game 2 starts at the chapter cut. Sampling from the cut through t=981 found no new full rune overlay. LeBlanc faces Aurelion Sol mid at 1:56 in-game. The account progression shows Master at t=2831 and the scoreboard records a 7/2/8 victory after 32:54 on client patch 25.22. The final chapter shows Arena setup and early and late rounds.",
+        "summonerSpellsAt": 924,
+        "rankSource": "footage",
+        "rankAt": 2831,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
