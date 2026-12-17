@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T22:28:39.480Z",
+  "updatedAt": "2026-12-17T22:41:35.994Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11041,7 +11041,7 @@
       "title": "VIKTOR WAS BUFFED SO IT'S TIME TO BRING HIM TO HIGH ELO",
       "publishedAt": "2025-12-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Viktor"
       ],
@@ -11060,6 +11060,13 @@
           "seconds": 3174,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 2274
+      },
+      "reviewedGameStarts": [
+        0,
+        2274
       ]
     },
     {
@@ -11067,7 +11074,7 @@
       "title": "ORIANNA is the MOST PLAYED MID in HIGH ELO. Cuz she's OP and this is why.",
       "publishedAt": "2025-12-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Orianna"
       ],
@@ -11086,6 +11093,13 @@
           "seconds": 2891,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1222
+      },
+      "reviewedGameStarts": [
+        0,
+        1222
       ]
     },
     {
@@ -11093,7 +11107,7 @@
       "title": "AP Twitch Mid is absolutely INSANE once he gets 2 items. Thousands of true damage every fight",
       "publishedAt": "2025-12-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Twitch"
       ],
@@ -11112,6 +11126,13 @@
           "seconds": 2714,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 903
+      },
+      "reviewedGameStarts": [
+        0,
+        903
       ]
     },
     {
@@ -15063,38 +15084,79 @@
     {
       "id": "a4jkJiqFeHA",
       "title": "When AP Lulu Top gets 950 Gold before minions spawn",
-      "publishedAt": null,
+      "publishedAt": "2025-06-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lulu"
+      ],
+      "publishedTimestamp": "2025-06-23T00:36:41.000Z",
+      "durationSeconds": 5894,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "AP Lulu Top"
+        },
+        {
+          "seconds": 2344,
+          "label": "AP Twitch Mid (Occasional Micky Mouse impersonation voice)"
+        },
+        {
+          "seconds": 4103,
+          "label": "Karthus Mid"
+        }
       ]
     },
     {
       "id": "B6KDEq2TUgk",
       "title": "Why on earth is this pick ACTUALLY GOOD...",
-      "publishedAt": null,
+      "publishedAt": "2025-06-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago"
+      "publishedTimestamp": "2025-06-22T02:07:36.000Z",
+      "durationSeconds": 4306,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Twisted Fate Jungle"
+        },
+        {
+          "seconds": 1331,
+          "label": "INSANE AP MALPH GAME (SERIOUS)"
+        },
+        {
+          "seconds": 2686,
+          "label": "Dark Harvest Burst Seraphine Mid"
+        }
+      ]
     },
     {
       "id": "ciRpnFI0lyQ",
       "title": "My team was raging at my only Stacking Nasus Jungle but I'll show them why I was busy. | Aatrox Top",
-      "publishedAt": null,
+      "publishedAt": "2025-06-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Aatrox",
         "Nasus"
+      ],
+      "publishedTimestamp": "2025-06-21T03:54:30.000Z",
+      "durationSeconds": 3565,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Nasus Jungle"
+        },
+        {
+          "seconds": 2289,
+          "label": "Aatrox Top"
+        }
       ]
     },
     {
       "id": "-wpFol23oWY",
       "title": "Full AP Shotgun Sona returns | Viewer Picks to Challenger | One-Shot Syndra, AP Sejuani Mid",
-      "publishedAt": "2025-06-19",
+      "publishedAt": "2025-06-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "reviewed",
       "champions": [
@@ -15116,12 +15178,13 @@
           "label": "AP Sejuani Mid"
         }
       ],
-      "durationSeconds": 5541,
+      "durationSeconds": 5542,
       "reviewedGameStarts": [
         0,
         2327,
         3680
-      ]
+      ],
+      "publishedTimestamp": "2025-06-20T02:47:58.000Z"
     },
     {
       "id": "rzDBeG7jcOY",
@@ -62814,6 +62877,349 @@
           }
         },
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "4eZXCt0-jRw",
+      "startSeconds": 0,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.24.1",
+      "kda": {
+        "deaths": 5,
+        "assists": 17,
+        "kills": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8234,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3157,
+        3020,
+        4628,
+        3089,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4eZXCt0-jRw&t=2273s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 2273,
+        "notes": "The edited opening overlay shows the full rune page, the HUD shows Flash and Teleport, and Viktor faces Akali in mid at 02:02 in game. The 38:34 Ranked Solo/Duo victory scoreboard confirms Pekin Woof's 10/5/17 and six completed inventory slots. Farsight Alteration is excluded. The Progression screen shows Master 51 LP and client patch 25.24. The creator's Game 2 marker at 37:53 still shows this game's scoreboard. The new lineup and game clock appear by 37:54.",
+        "summonerSpellsAt": 8,
+        "rankSource": "footage",
+        "rankAt": 2271,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "4eZXCt0-jRw",
+      "startSeconds": 2274,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.24.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 0,
+        "assists": 4
+      },
+      "runes": null,
+      "items": [
+        2503,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4eZXCt0-jRw&t=3169s",
+        "gameplayAt": 2274,
+        "laneAt": 2331,
+        "scoreboardAt": 3169,
+        "notes": "The creator marks Game 2 at 37:53, where Game 1's scoreboard is still visible. The new lineup and game clock appear by 37:54. Viktor starts with Flash and Teleport and faces Vladimir in mid at 02:02 in game. The 15:47 Ranked Solo/Duo victory scoreboard shows Shiba Inu's 4/0/4, Blackfire Torch and Sorcerer's Shoes. Doran's Ring, both copies of Fiendish Codex, Oblivion Orb and Stealth Ward are excluded. Shiba Inu's Progression screen shows Master 343 LP and client patch 25.24. The remaining chapter shows Arena at 53:12, 1:04:44 and 1:16:18.",
+        "summonerSpellsAt": 2286,
+        "rankSource": "footage",
+        "rankAt": 3168,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2292,
+            "reason": "The opening was checked from 37:54 through 38:46, and the postgame graphs, progression and scoreboard were inspected. The second scoreboard shows Arcane Comet and the Precision secondary path. The remaining selections and shards are unreadable. Viktor's level-one HUD shows 347 movement speed in this game and 343 in the first with the same starting items.",
+            "source": "https://www.youtube.com/watch?v=4eZXCt0-jRw&t=2292s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "a5wp5RcQjo8",
+      "startSeconds": 0,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Draven",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 5,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        2503,
+        3020,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=a5wp5RcQjo8&t=1219s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1219,
+        "notes": "Orianna starts mid with Flash and Teleport and faces Draven at in-game 2:03. The 25.23 Ranked Solo/Duo postgame shows Master 337 LP, a victory at 20:55, and 8/5/9. The finished inventory is Blackfire Torch, Sorcerer's Shoes and Horizon Focus. Doran's Ring, Dark Seal and Needlessly Large Rod are excluded under the finished-build rule.",
+        "summonerSpellsAt": 6,
+        "rankSource": "footage",
+        "rankAt": 1212,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "a5wp5RcQjo8",
+      "startSeconds": 1222,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 5,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        4628,
+        3158,
+        2503
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=a5wp5RcQjo8&t=2886s",
+        "gameplayAt": 1222,
+        "laneAt": 1303,
+        "scoreboardAt": 2886,
+        "notes": "The Game 2 chapter marker at 20:21 still shows the previous scoreboard, and the 20:22 checkpoint opens into level-one gameplay. Orianna brings Flash and Teleport and faces Sylas in mid at in-game 2:06. The 25.23 Ranked Solo/Duo postgame shows Master 174 LP, a defeat at 27:53, and 8/5/5. The finished inventory is Rabadon's Deathcap, Horizon Focus, Ionian Boots of Lucidity and Blackfire Torch. Dark Seal, Oblivion Orb and Farsight Alteration are excluded under the finished-build rule. The full rune page was absent in the checked opening through the first wave and in the postgame client views. The first game's runes are used under the same-video fallback. The following chapter shows Arena rounds at 48:26 and 59:54 and returns to the client near the upload's end.",
+        "summonerSpellsAt": 1222,
+        "rankSource": "footage",
+        "rankAt": 2871,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "um2E7yJVV2s",
+      "startSeconds": 0,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 0,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3041,
+        3009,
+        3115
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=um2E7yJVV2s&t=882s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 882,
+        "notes": "The edited opening overlay shows the full rune page. The opening HUD shows Flash and Ignite, and Twitch faces Kayle in mid at 02:03 in game. The 15:21 Ranked Solo/Duo victory scoreboard confirms kirby with hair's 8/0/3 and the completed inventory. Doran's Ring, Needlessly Large Rod and Stealth Ward are excluded. The account's postgame Progression screen shows Master 135 LP and client patch 25.23.",
+        "summonerSpellsAt": 8,
+        "rankSource": "footage",
+        "rankAt": 865,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "um2E7yJVV2s",
+      "startSeconds": 903,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ekko",
+      "patch": "15.23.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 8,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        3102,
+        3115,
+        3171
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=um2E7yJVV2s&t=2679s",
+        "gameplayAt": 903,
+        "laneAt": 951,
+        "scoreboardAt": 2679,
+        "finalHudAt": 2679,
+        "notes": "The creator's 15:02 marker still shows the previous scoreboard. The first clean next-game checkpoint is 15:03. Twitch brings Flash and Ignite and lanes against Ekko at 2:00 in game. The checked opening through the first waves shows no edited rune overlay. Visible paths and level-one stats agree with the first game. The final in-game scoreboard shows 13/8/8 and the finished build. The Doran's Ring, Dark Seal and trinket are excluded. Ranked Solo/Duo ends in victory and the progression screen for Lillia Hoof Pics shows Master 271 LP. Arena rounds one, eight and sixteen confirm the remaining chapter is Arena.",
+        "summonerSpellsAt": 906,
+        "rankSource": "footage",
+        "rankAt": 2706,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
