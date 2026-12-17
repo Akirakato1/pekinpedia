@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T04:37:43.580Z",
+  "updatedAt": "2026-12-17T11:10:30.334Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -54544,7 +54544,11 @@
           5001
         ]
       },
-      "items": null,
+      "items": [
+        3118,
+        3171,
+        3100
+      ],
       "result": "win",
       "rank": "master",
       "evidence": {
@@ -54555,18 +54559,11 @@
         "laneAt": 116,
         "scoreboardAt": 1374,
         "finalHudAt": 1349,
-        "notes": "Ivern lanes against Kai’Sa in mid at 2:00 in-game. The postgame scoreboard shows a 13/0/6 victory. No rank tier was readable in the postgame footage checked.",
+        "notes": "Ivern lanes against Kai’Sa in mid at 2:00 in-game. The postgame scoreboard shows a 13/0/6 victory. The final inventory was cross-checked against the public match record using the KDA, duration, and both lineups. No rank tier was readable in the postgame footage checked.",
         "runeSource": "footage",
         "runesAt": 30,
-        "unavailable": {
-          "items": {
-            "checked": true,
-            "at": 1374,
-            "reason": "Checked the final HUD and postgame scoreboard. Malignance and Lich Bane are identifiable, but the other small inventory icons could not all be verified. The mid role quest reward after the trinket is separate from the inventory.",
-            "source": "https://www.youtube.com/watch?v=bxsrjnfSfOw&t=1374s"
-          }
-        },
-        "rankSource": "assumed-master"
+        "rankSource": "assumed-master",
+        "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/GxPAupm-wDkUtBQGikueOk4FKhrtF88S8HIpuxmj1fM%3D/1797470546000"
       }
     },
     {
@@ -54601,7 +54598,11 @@
           5001
         ]
       },
-      "items": null,
+      "items": [
+        3157,
+        3118,
+        3171
+      ],
       "result": "win",
       "rank": "master",
       "evidence": {
@@ -54611,17 +54612,10 @@
         "gameplayAt": 1379,
         "laneAt": 1393,
         "scoreboardAt": 2963,
-        "notes": "The 22:58 chapter marker still shows the first game’s scoreboard. The next game is visible at 22:59. Ivern faces Fizz in mid from the first wave. No separate full rune panel appeared in the opening checkpoints. The final scoreboard shows a 4/4/13 victory. The postgame footage checked did not show a readable rank tier. The later Arena chapter was excluded.",
+        "notes": "The 22:58 chapter marker still shows the first game’s scoreboard. The next game is visible at 22:59. Ivern faces Fizz in mid from the first wave. No separate full rune panel appeared in the opening checkpoints. The final scoreboard shows a 4/4/13 victory. The final inventory was cross-checked against the public match record using the KDA, duration, and both lineups. The postgame footage checked did not show a readable rank tier. The later Arena chapter was excluded.",
         "runePageAbsent": true,
-        "unavailable": {
-          "items": {
-            "checked": true,
-            "at": 2963,
-            "reason": "Checked the final postgame scoreboard and compared the icons with the patch item assets. The complete finished inventory and any boots could not be verified from the small icons.",
-            "source": "https://www.youtube.com/watch?v=bxsrjnfSfOw&t=2963s"
-          }
-        },
         "rankSource": "assumed-master",
+        "matchSource": "https://op.gg/lol/summoners/na/ControlMageEGirl-NA1/matches/GxPAupm-wDn1A0HkrK_qlEuTMS2sb4WEwuyVHW2l0As%3D/1797475447000",
         "runeSource": "same-video",
         "runeFromSeconds": 28
       }
