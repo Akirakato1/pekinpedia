@@ -9,6 +9,7 @@ const toast = $('#toast');
 const pageSize = 12;
 const lanes = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot', adc: 'Bot', support: 'Bot' };
 const roles = { ...lanes, bot: 'Bot carry', adc: 'Bot carry', support: 'Support' };
+const filterRoles = ['top', 'jungle', 'mid', 'bot', 'support'];
 const ranks = { unranked: 'Unranked', iron: 'Iron', bronze: 'Bronze', silver: 'Silver', gold: 'Gold', platinum: 'Platinum', emerald: 'Emerald', diamond: 'Diamond', master: 'Master', grandmaster: 'Grandmaster', challenger: 'Challenger' };
 const divisions = ['I', 'II', 'III', 'IV'];
 const evidenceLabel = { scoreboard: 'Scoreboard checked', 'final-hud': 'Final HUD checked', video: 'Footage checked' };
@@ -20,7 +21,7 @@ let championIds = [];
 let videoById = new Map();
 let matches = [];
 let highlight = -1;
-let state = { champion: '', view: 'games', sort: 'newest', page: 1 };
+const state = { champions: new Set(), roles: new Set(), view: 'games', sort: 'newest', page: 1 };
 
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const normalize = value => String(value).normalize('NFKD').toLowerCase().replace(/[^a-z\d]/g, '');
@@ -71,9 +72,11 @@ function icon(metadata, size, variant = '', decorative = false) {
   return `<img class="${classes}" src="${escape(metadata.icon)}" alt="${decorative ? '' : escape(label)}" ${decorative ? '' : `title="${escape(label)}"`} style="${style}" width="${size}" height="${size}" decoding="async" loading="lazy">`;
 }
 
-function thumbnail(video, seconds) {
+function thumbnail(video, seconds, interactive = true) {
+  const preview = `<img src="https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">`;
+  if (!interactive) return `<span class="thumbnail" aria-hidden="true">${preview}<span class="timestamp">${timeLabel(seconds)}</span></span>`;
   const label = seconds == null ? video.title : `${video.title} at ${timeLabel(seconds)}`;
-  return `<a class="thumbnail" href="${escape(youtube(video.id, seconds))}" ${external} aria-label="Watch ${escape(label)}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"><span class="timestamp">${seconds == null ? '▶' : `▶ ${timeLabel(seconds)}`}</span></a>`;
+  return `<a class="thumbnail" href="${escape(youtube(video.id, seconds))}" ${external} aria-label="Watch ${escape(label)}">${preview}<span class="timestamp">${seconds == null ? '▶' : `▶ ${timeLabel(seconds)}`}</span></a>`;
 }
 
 function register(action) {
@@ -200,6 +203,11 @@ function rankLabel(game, detail = false) {
   return rank;
 }
 
+function rankBadge(game, detail = false) {
+  const label = rankLabel(game, detail);
+  return label ? `<img class="rank-icon" src="assets/ranks/${game.rank}.webp" alt="${escape(label)}" title="${escape(label)}" width="26" height="26" loading="lazy" decoding="async">` : '';
+}
+
 function runeProvenance(game) {
   const { evidence, videoId } = game;
   if (evidence?.runeSource === 'same-video') {
@@ -224,7 +232,6 @@ function matchDetails(game, video) {
   const playedLane = lanes[lane];
   const position = playedLane && playedLane !== 'Jungle' ? `${playedLane} lane` : playedLane;
   const details = [role !== playedLane && role, position, patch && `Patch ${patch}`, kda && `${kda.kills} / ${kda.deaths} / ${kda.assists} KDA`].filter(Boolean).join(' · ');
-  const rank = rankLabel(game, true);
   const date = video.publishedAt || video.publishedTimestamp ? `Upload date · ${videoDate(video, true)}` : 'Upload date pending';
   const runeNote = evidence?.unavailable?.runes?.reason ?? 'Rune selections are pending review.';
   const itemNote = Array.isArray(items) ? 'The final inventory had no finished items or boots.'
@@ -232,7 +239,7 @@ function matchDetails(game, video) {
   openDialog(`${championName(champion)}${matchup}`, `<div class="dialog-copy">
     <p><a href="${escape(youtube(video.id, game.startSeconds))}" ${external}>Watch ${escape(video.title)} at ${timeLabel(game.startSeconds)} ↗</a></p>
     ${details ? `<p>${escape(details)}</p>` : ''}
-    <p>${escape(date)}${rank ? ` · ${escape(rank)}` : ''}</p>
+    <p class="match-meta">${escape(date)}${rankBadge(game, true)}</p>
     <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runes, patch) + runeActions(runes, champion) : `<p>${escape(runeNote)}</p>`}
     <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds))}` : `<p>${escape(itemNote)}</p>`}
     <h3>${origin}</h3>${evidence?.notes ? `<p>${escape(evidence.notes)}</p>` : ''}
@@ -245,20 +252,19 @@ function matchRow(game) {
   const video = videoById.get(game.videoId);
   const { champion, opponent, lane, kda, items, runes, patch, result } = game;
   const date = videoDate(video);
-  const rank = rankLabel(game);
   const role = roles[game.role || lane];
   const keystone = runes?.primary?.[0];
   const detail = register(() => matchDetails(game, video));
   const proof = evidenceLabel[game.evidence?.kind] || 'Creator chapter';
   const resultClass = ['win', 'loss'].includes(result) ? result : '';
-  return `<article class="match ${resultClass}">
-    <div class="match-identity">${icon(assets.champions[champion], 41, '', true)}<div><strong>${escape(championName(champion))}${role ? ` · ${role}` : ''}</strong><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rank ? `<small>${escape(rank)}</small>` : ''}</div></div>
-    <div class="match-body">${opponent ? `<span>${icon(assets.champions[opponent], 19, '', true)} vs. ${escape(championName(opponent))}</span>` : '<span class="stat-label">Matchup pending</span>'}
-      ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</div>
-    <div class="match-items" aria-label="${items?.length ? 'Finished items' : keystone ? 'Keystone' : 'Review status'}">${items?.length ? itemsRow(items, patch, 22) : keystone ? icon(assets.runes[keystone], 22, 'round-icon rune-icon') : `<span class="stat-label">${proof}</span>`}</div>
-    ${thumbnail(video, game.startSeconds)}
-    <button class="icon-button" type="button" data-action="${detail}" aria-label="Details for ${escape(championName(champion))} at ${timeLabel(game.startSeconds)}">›</button>
-  </article>`;
+  const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, role, opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date].filter(Boolean).join(', ');
+  return `<button class="match ${resultClass}" type="button" data-action="${detail}" aria-haspopup="dialog" aria-label="${escape(label)}">
+    <span class="match-identity">${icon(assets.champions[champion], 41, '', true)}<span><strong>${escape(championName(champion))}${role ? ` · ${role}` : ''}</strong><span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></span>
+    <span class="match-body">${opponent ? `<span class="matchup"><span class="matchup-prefix">VS</span>${icon(assets.champions[opponent], 19, '', true)}<span>${escape(championName(opponent))}</span></span>` : '<span class="stat-label">Matchup pending</span>'}
+      ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</span>
+    <span class="match-items" aria-label="${items?.length ? 'Finished items' : keystone ? 'Keystone' : 'Review status'}">${items?.length ? itemsRow(items, patch, 22) : keystone ? icon(assets.runes[keystone], 22, 'round-icon rune-icon') : `<span class="stat-label">${proof}</span>`}</span>
+    ${thumbnail(video, game.startSeconds, false)}
+  </button>`;
 }
 
 function videoRow(video) {
@@ -278,50 +284,67 @@ function groupBy(values, getKey) {
   return [...groups.values()].sort((a, b) => b.length - a.length);
 }
 
-function renderBuilds(games) {
-  if (!state.champion) {
-    const example = archive.games.find(game => game.runes && game.items?.length);
-    const openExample = example ? register(() => chooseChampion(example.champion, true)) : null;
-    $('#build-results').innerHTML = `<p class="empty">Choose a champion to see the rune pages and finished builds recorded for their games.</p>${example ? `<div class="actions"><button type="button" class="action" data-action="${openExample}">View ${escape(championName(example.champion))} builds ↗</button></div>` : ''}`;
-    return;
-  }
+function championBuilds(champion, games) {
   const eligible = games.filter(game => game.runes || game.items?.length);
-  if (!eligible.length) {
-    $('#build-results').innerHTML = `<p class="empty">Builds for ${escape(championName(state.champion))} are pending review. Check the game’s timestamp to see the original footage.</p>`;
-    return;
-  }
+  if (!games.length) return '<p class="empty">No games match these filters.</p>';
+  if (!eligible.length) return '<p class="empty">Build details are pending review. Open a game for its footage.</p>';
   const buildGroups = groupBy(eligible, ({ runes, evidence }) => {
     if (!runes) return evidence?.unavailable?.runes?.checked ? 'unavailable' : 'pending';
     return JSON.stringify([runes.primaryStyle, runes.secondaryStyle, runes.primary, [...(runes.secondary || [])].sort((a, b) => a - b), runes.shards]);
   });
   const header = `<p class="build-caption">${countText(eligible.length, 'game')} with build details out of ${games.length.toLocaleString()} indexed.</p>`;
-  $('#build-results').innerHTML = header + buildGroups.map((group, index) => {
+  return header + buildGroups.map((group, index) => {
     const { runes, patch, evidence } = group[0];
     const byItemSet = groupBy(group.filter(game => game.items?.length), game => JSON.stringify([...game.items].sort((a, b) => a - b)));
-    const variants = byItemSet.map(games => `<div class="build-variant"><p class="build-caption">${countText(games.length, 'game')}</p><div class="match-items">${itemsRow(games[0].items, games[0].patch, 25)}</div>${itemActions(games[0].items, state.champion, runeName(runes?.primary?.[0]))}</div>`).join('');
+    const variants = byItemSet.map(games => `<div class="build-variant"><p class="build-caption">${countText(games.length, 'game')}</p><div class="match-items">${itemsRow(games[0].items, games[0].patch, 25)}</div>${itemActions(games[0].items, champion, runeName(runes?.primary?.[0]))}</div>`).join('');
     const missingRuneLabel = evidence?.unavailable?.runes?.checked ? 'Rune page unavailable' : 'Rune page pending';
     const label = runeName(runes?.primary?.[0]) || (runes ? 'Partial rune page' : missingRuneLabel);
     const inheritedCount = group.filter(game => game.evidence?.runeSource === 'same-video').length;
     const observed = group.find(game => game.evidence?.runeSource !== 'same-video') ?? group[0];
     return `<details class="build-summary" ${index === 0 ? 'open' : ''}><summary>${runes?.primary?.[0] ? icon(assets.runes[runes.primary[0]], 23, 'round-icon rune-icon', true) : ''}<strong>${escape(label)}</strong><span>${countText(group.length, 'game')} ▾</span></summary>
-      ${runes ? runeBoard(runes, patch) + runeActions(runes, state.champion) + (inheritedCount === group.length ? runeProvenance(observed) : inheritedCount ? `<p class="build-caption">${countText(inheritedCount, 'game')} ${inheritedCount === 1 ? 'uses' : 'use'} the first rune page from the same upload.</p>` : runeProvenance(observed)) : ''}
+      ${runes ? runeBoard(runes, patch) + runeActions(runes, champion) + (inheritedCount === group.length ? runeProvenance(observed) : inheritedCount ? `<p class="build-caption">${countText(inheritedCount, 'game')} ${inheritedCount === 1 ? 'uses' : 'use'} the first rune page from the same upload.</p>` : runeProvenance(observed)) : ''}
       <p class="build-caption">Finished items and boots</p><div class="build-variants">${variants || '<p class="empty">Finished items are pending review.</p>'}</div></details>`;
   }).join('');
 }
 
-function renderChips() {
-  const featured = ['Sion', 'Zoe', 'Ezreal', 'Veigar', 'Neeko', 'Hwei', 'Lux'].filter(id => assets.champions[id]);
-  if (state.champion && !featured.includes(state.champion)) featured.push(state.champion);
-  const chip = id => `<button type="button" class="champion-chip" data-champion="${escape(id)}" aria-pressed="${id === state.champion}">${id ? icon(assets.champions[id], 24, '', true) + escape(championName(id)) : 'All champions'}</button>`;
-  $('#champion-strip').innerHTML = ['', ...featured].map(chip).join('');
+function renderBuilds(games) {
+  const panel = $('#build-results');
+  if (!state.champions.size) {
+    const example = games.find(game => game.runes && game.items?.length);
+    const openExample = example ? register(() => addChampion(example.champion, true)) : null;
+    panel.innerHTML = `<p class="empty">Choose a champion to see their recorded rune pages and builds.</p>${example ? `<div class="actions"><button type="button" class="action" data-action="${openExample}">View ${escape(championName(example.champion))} builds ↗</button></div>` : ''}`;
+    return;
+  }
+  panel.innerHTML = [...state.champions].map(champion => {
+    const builds = championBuilds(champion, games.filter(game => game.champion === champion));
+    if (state.champions.size === 1) return builds;
+    return `<section class="champion-builds"><h4>${icon(assets.champions[champion], 23, '', true)}${escape(championName(champion))}</h4>${builds}</section>`;
+  }).join('');
 }
 
-function render({ keepChips = false } = {}) {
-  actions.clear();
-  if (!keepChips) renderChips();
-  const games = archive.games.filter(game => !state.champion || game.champion === state.champion);
+function renderFilters() {
+  for (const button of document.querySelectorAll('[data-role]')) button.setAttribute('aria-pressed', state.roles.has(button.dataset.role));
+  $('#champion-filters').hidden = !state.champions.size;
+  $('#champion-strip').innerHTML = [...state.champions].map(id => `<button type="button" class="filter-chip champion-chip" data-champion="${escape(id)}" aria-label="Remove ${escape(championName(id))} filter">${icon(assets.champions[id], 23, '', true)}${escape(championName(id))}<span class="chip-remove" aria-hidden="true">×</span></button>`).join('');
+}
+
+function matchingGames() {
+  return archive.games.filter(game => {
+    const role = game.role || game.lane;
+    return (!state.champions.size || state.champions.has(game.champion)) && (!state.roles.size || state.roles.has(role === 'adc' ? 'bot' : role));
+  });
+}
+
+function matchingVideos(games) {
   const withGames = new Set(games.map(game => game.videoId));
-  const videos = archive.videos.filter(video => video.status !== 'excluded' && (!state.champion || withGames.has(video.id) || video.champions?.includes(state.champion)));
+  return archive.videos.filter(video => video.status !== 'excluded' && (withGames.has(video.id) || (!state.roles.size && (!state.champions.size || video.champions?.some(id => state.champions.has(id))))));
+}
+
+function render({ keepFilters = false } = {}) {
+  actions.clear();
+  if (!keepFilters) renderFilters();
+  const games = matchingGames();
+  const videos = matchingVideos(games);
   const total = state.view === 'games' ? games.length : videos.length;
   const pages = Math.max(1, Math.ceil(total / pageSize));
   state.page = Math.min(state.page, pages);
@@ -334,56 +357,72 @@ function render({ keepChips = false } = {}) {
     return direction * (aOrder - bOrder) || (a.startSeconds || 0) - (b.startSeconds || 0);
   });
   const display = ordered.slice(pageStart, pageStart + pageSize);
-  $('#history-title').textContent = state.champion ? `${championName(state.champion)} history` : 'Game history';
+  const champion = state.champions.size === 1 ? state.champions.values().next().value : null;
+  $('#history-title').textContent = champion ? `${championName(champion)} history` : 'Game history';
   $('#game-count').textContent = games.length.toLocaleString();
   $('#video-count').textContent = videos.length.toLocaleString();
   for (const button of document.querySelectorAll('[data-view]')) button.setAttribute('aria-pressed', button.dataset.view === state.view);
-  const empty = state.view === 'games' && videos.length ? 'No timestamped games have been indexed for this selection yet. Check the Guide videos tab.' : 'No uploads match this selection.';
+  const empty = state.view === 'games'
+    ? (videos.length ? 'No timestamped games match these filters. Check the Guide videos tab.' : 'No games match these filters.')
+    : 'No uploads match these filters.';
   results.innerHTML = display.length ? `<div class="rows">${display.map(state.view === 'games' ? matchRow : videoRow).join('')}</div>` : `<p class="empty">${empty}</p>`;
   results.setAttribute('aria-busy', 'false');
   const pagination = $('#pagination');
   pagination.hidden = pages < 2;
   pagination.innerHTML = `<button type="button" class="action" data-page="-1" ${state.page <= 1 ? 'disabled' : ''}>← Previous</button><span>Page ${state.page} of ${pages}</span><button type="button" class="action" data-page="1" ${state.page >= pages ? 'disabled' : ''}>Next →</button>`;
   renderBuilds(games);
-  $('#announcement').textContent = `${countText(total, state.view === 'games' ? 'game' : 'guide video')}${state.champion ? ` for ${championName(state.champion)}` : ''}. Page ${state.page} of ${pages}.`;
+  $('#announcement').textContent = `${countText(total, state.view === 'games' ? 'game' : 'guide video')}${champion ? ` for ${championName(champion)}` : ''}. Page ${state.page} of ${pages}.`;
 }
 
 function syncUrl() {
   const url = new URL(location.href);
-  if (state.champion) url.searchParams.set('champion', state.champion);
-  else url.searchParams.delete('champion');
+  url.searchParams.delete('champion');
+  url.searchParams.delete('role');
+  for (const champion of state.champions) url.searchParams.append('champion', champion);
+  for (const role of state.roles) url.searchParams.append('role', role);
   if (state.view === 'videos') url.searchParams.set('view', 'videos');
   else url.searchParams.delete('view');
   history.replaceState(null, '', url);
 }
 
-function chooseChampion(champion, scroll = false) {
-  state.champion = champion;
+function applyFilters() {
   state.page = 1;
-  if (champion && !archive.games.some(game => game.champion === champion) && archive.videos.some(video => video.champions?.includes(champion))) state.view = 'videos';
-  else state.view = 'games';
-  input.value = champion ? championName(champion) : '';
-  input.setCustomValidity('');
-  closeSuggestions();
   syncUrl();
   render();
-  if (scroll) $('#archive').scrollIntoView({ block: 'start' });
+}
+
+function addChampion(champion, showArchive = false) {
+  state.champions.add(champion);
+  const games = matchingGames();
+  state.view = !games.length && matchingVideos(games).length ? 'videos' : 'games';
+  input.value = '';
+  input.setCustomValidity('');
+  closeSuggestions();
+  applyFilters();
+  if (showArchive) $('#archive').scrollIntoView({ block: 'start' });
+  else input.focus({ preventScroll: true });
 }
 
 function closeSuggestions() {
   suggestions.hidden = true;
   input.setAttribute('aria-expanded', 'false');
   input.removeAttribute('aria-activedescendant');
+  matches = [];
   highlight = -1;
 }
 
+function searchMatches(query) {
+  if (!query) return [];
+  return championIds.filter(id => [id, championName(id)].some(text => normalize(text).includes(query)))
+    .sort((a, b) => Number(normalize(championName(b)).startsWith(query)) - Number(normalize(championName(a)).startsWith(query))).slice(0, 8);
+}
+
 function suggest() {
-  const query = normalize(input.value);
-  matches = query ? championIds.filter(id => [id, championName(id)].some(text => normalize(text).includes(query))).sort((a, b) => Number(normalize(championName(b)).startsWith(query)) - Number(normalize(championName(a)).startsWith(query))).slice(0, 8) : [];
+  matches = searchMatches(normalize(input.value));
   if (!matches.length) return closeSuggestions();
   highlight = -1;
   input.removeAttribute('aria-activedescendant');
-  suggestions.innerHTML = matches.map((id, index) => `<li role="option" id="suggestion-${index}" data-suggestion="${escape(id)}" aria-selected="false">${icon(assets.champions[id], 23, '', true)}${escape(championName(id))}<span>${countText(archive.games.filter(game => game.champion === id).length, 'game')}</span></li>`).join('');
+  suggestions.innerHTML = matches.map((id, index) => `<li role="option" id="suggestion-${index}" data-suggestion="${escape(id)}" aria-selected="false">${icon(assets.champions[id], 23, '', true)}${escape(championName(id))}<span>${state.champions.has(id) ? 'Selected' : countText(archive.games.filter(game => game.champion === id).length, 'game')}</span></li>`).join('');
   suggestions.hidden = false;
   input.setAttribute('aria-expanded', 'true');
 }
@@ -404,48 +443,58 @@ document.addEventListener('click', event => {
   const help = event.target.closest('[data-help]');
   if (help) return coverage();
   if (!archive) return;
+  const option = event.target.closest('[data-suggestion]');
+  if (option) return addChampion(option.dataset.suggestion);
+  if (!event.target.closest('#search-form')) closeSuggestions();
   const action = event.target.closest('[data-action]');
   if (action) return actions.get(Number(action.dataset.action))?.();
   const chip = event.target.closest('[data-champion]');
   if (chip) {
-    chooseChampion(chip.dataset.champion);
-    [...document.querySelectorAll('[data-champion]')].find(button => button.dataset.champion === state.champion)?.focus();
+    const next = (chip.nextElementSibling || chip.previousElementSibling)?.dataset.champion;
+    state.champions.delete(chip.dataset.champion);
+    applyFilters();
+    const focus = [...document.querySelectorAll('[data-champion]')].find(button => button.dataset.champion === next) || input;
+    focus.focus({ preventScroll: true });
     return;
   }
-  const option = event.target.closest('[data-suggestion]');
-  if (option) return chooseChampion(option.dataset.suggestion, true);
+  const role = event.target.closest('[data-role]')?.dataset.role;
+  if (role) {
+    if (state.roles.has(role)) state.roles.delete(role);
+    else state.roles.add(role);
+    return applyFilters();
+  }
   const tab = event.target.closest('[data-view]');
   if (tab) {
     state.view = tab.dataset.view;
     state.page = 1;
     syncUrl();
-    return render({ keepChips: true });
+    return render({ keepFilters: true });
   }
   const page = event.target.closest('[data-page]');
   if (page) {
     state.page += Number(page.dataset.page);
-    render({ keepChips: true });
+    render({ keepFilters: true });
     const heading = $('#history-title');
     heading.setAttribute('tabindex', '-1');
     heading.focus();
   }
-  if (!event.target.closest('#search-form')) closeSuggestions();
 });
 
 $('#sort').addEventListener('change', event => {
   if (!archive) return;
   state.sort = event.target.value;
   state.page = 1;
-  render({ keepChips: true });
+  render({ keepFilters: true });
 });
 
 $('#search-form').addEventListener('submit', event => {
   event.preventDefault();
   if (!archive) return;
   const query = normalize(input.value);
+  if (!query) return closeSuggestions();
   const exact = championIds.find(id => normalize(id) === query || normalize(championName(id)) === query);
-  const selected = matches[highlight] || exact || matches[0];
-  if (!query || selected) return chooseChampion(query ? selected : '', true);
+  const selected = matches[highlight] || exact || searchMatches(query)[0];
+  if (selected) return addChampion(selected);
   input.setCustomValidity('Choose a League champion by name.');
   input.reportValidity();
 });
@@ -481,10 +530,13 @@ try {
   championIds = Object.keys(assets.champions).sort((a, b) => championName(a).localeCompare(championName(b)));
   videoById = new Map(archive.videos.map((video, order) => [video.id, { ...video, order }]));
   const params = new URLSearchParams(location.search);
-  const requested = normalize(params.get('champion') || '');
-  state.champion = championIds.find(id => normalize(id) === requested || normalize(championName(id)) === requested) || '';
+  for (const value of params.getAll('champion')) {
+    const requested = normalize(value);
+    const champion = championIds.find(id => normalize(id) === requested || normalize(championName(id)) === requested);
+    if (champion) state.champions.add(champion);
+  }
+  for (const role of params.getAll('role')) if (filterRoles.includes(role)) state.roles.add(role);
   state.view = params.get('view') === 'videos' ? 'videos' : 'games';
-  if (state.champion) input.value = championName(state.champion);
   render();
 } catch (error) {
   results.setAttribute('aria-busy', 'false');
