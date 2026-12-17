@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-16T23:07:18.740Z",
+  "updatedAt": "2026-12-17T04:37:43.580Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,43 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "bxsrjnfSfOw",
+      "title": "IVERN MID got BUFFED. Time to take it to High Elo. Just send Daisy out and she'll do the work",
+      "publishedAt": "2026-12-17",
+      "publishedTimestamp": "2026-12-17T04:25:21.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 28,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1378,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2966,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Ivern"
+      ],
+      "durationSeconds": 4528,
+      "verifiedChapterStarts": {
+        "Game 2": 1379
+      },
+      "reviewedGameStarts": [
+        28,
+        1379
+      ]
+    },
     {
       "status": "reviewed",
       "id": "2lRTBqeZArs",
@@ -54473,6 +54510,120 @@
         "rankFromSeconds": 2176,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "bxsrjnfSfOw",
+      "startSeconds": 28,
+      "champion": "Ivern",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kaisa",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 0,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": null,
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=bxsrjnfSfOw&t=1374s",
+        "gameplayAt": 28,
+        "laneAt": 116,
+        "scoreboardAt": 1374,
+        "finalHudAt": 1349,
+        "notes": "Ivern lanes against Kai’Sa in mid at 2:00 in-game. The postgame scoreboard shows a 13/0/6 victory. No rank tier was readable in the postgame footage checked.",
+        "runeSource": "footage",
+        "runesAt": 30,
+        "unavailable": {
+          "items": {
+            "checked": true,
+            "at": 1374,
+            "reason": "Checked the final HUD and postgame scoreboard. Malignance and Lich Bane are identifiable, but the other small inventory icons could not all be verified. The mid role quest reward after the trinket is separate from the inventory.",
+            "source": "https://www.youtube.com/watch?v=bxsrjnfSfOw&t=1374s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "bxsrjnfSfOw",
+      "startSeconds": 1379,
+      "champion": "Ivern",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Fizz",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 4,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": null,
+      "result": "win",
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=bxsrjnfSfOw&t=2963s",
+        "gameplayAt": 1379,
+        "laneAt": 1393,
+        "scoreboardAt": 2963,
+        "notes": "The 22:58 chapter marker still shows the first game’s scoreboard. The next game is visible at 22:59. Ivern faces Fizz in mid from the first wave. No separate full rune panel appeared in the opening checkpoints. The final scoreboard shows a 4/4/13 victory. The postgame footage checked did not show a readable rank tier. The later Arena chapter was excluded.",
+        "runePageAbsent": true,
+        "unavailable": {
+          "items": {
+            "checked": true,
+            "at": 2963,
+            "reason": "Checked the final postgame scoreboard and compared the icons with the patch item assets. The complete finished inventory and any boots could not be verified from the small icons.",
+            "source": "https://www.youtube.com/watch?v=bxsrjnfSfOw&t=2963s"
+          }
+        },
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 28
       }
     }
   ]
