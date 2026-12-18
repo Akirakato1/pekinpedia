@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:21:11.895Z",
+  "updatedAt": "2026-12-18T16:23:39.721Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14580,10 +14580,11 @@
       "title": "Embarrassing Yone all game with Velkoz Mid by solo killing him over and over",
       "publishedAt": "2025-08-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Velkoz",
-        "Yone"
+        "Yone",
+        "Leblanc"
       ],
       "publishedTimestamp": "2025-08-07T02:11:06.000Z",
       "durationSeconds": 2523,
@@ -14596,6 +14597,13 @@
           "seconds": 1615,
           "label": "Leblanc"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Leblanc": 1612
+      },
+      "reviewedGameStarts": [
+        0,
+        1612
       ]
     },
     {
@@ -67212,6 +67220,123 @@
             "source": "https://www.youtube.com/watch?v=DBUNR56V_2k&t=1689s"
           }
         }
+      }
+    },
+    {
+      "videoId": "mmr2qh3xPho",
+      "startSeconds": 0,
+      "champion": "Velkoz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 0,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        4645,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=mmr2qh3xPho&t=1610s",
+        "gameplayAt": 4,
+        "laneAt": 58,
+        "scoreboardAt": 1610,
+        "notes": "Beginning rune overlay and Flash/Barrier confirmed. Yone directly lanes against Vel'Koz at 2:11 and appears on honor screen. Final scoreboard confirms victory, KDA and full items and boots; own rank Master 29 LP.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1608,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "mmr2qh3xPho",
+      "startSeconds": 1612,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        4645,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=mmr2qh3xPho&t=2519s",
+        "gameplayAt": 1612,
+        "laneAt": 1673,
+        "scoreboardAt": 2519,
+        "notes": "Previous scoreboard remains at 1611, and clean LeBlanc opening with full rune overlay begins at 1612, three seconds ahead of the posted chapter. Ahri is directly in mid at 2:17. Final own scoreboard confirms win, KDA and completed items and boots. Own rank Master.",
+        "summonerSpellsAt": 1612,
+        "rankSource": "footage",
+        "rankAt": 2513,
+        "runeSource": "footage",
+        "runesAt": 1612
       }
     }
   ]
