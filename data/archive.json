@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T00:45:12.878Z",
+  "updatedAt": "2026-12-18T00:51:25.141Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -12460,7 +12460,7 @@
       "title": "Kassadin is a \"win fast or you lose\" monster. Basically uncatchable late game.",
       "publishedAt": "2025-10-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kassadin"
       ],
@@ -12475,6 +12475,12 @@
           "seconds": 1702,
           "label": "Arena Kassadin"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Kassadin": 0
+      },
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12482,7 +12488,7 @@
       "title": "Deathcap first item Heimerdinger is a legitimate strategy",
       "publishedAt": "2025-10-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Heimerdinger"
       ],
@@ -12501,6 +12507,13 @@
           "seconds": 3069,
           "label": "Arena (Do not play Heimer in Arena)"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1646
+      },
+      "reviewedGameStarts": [
+        0,
+        1646
       ]
     },
     {
@@ -12508,7 +12521,7 @@
       "title": "Teaching High Elo Mids to respect AP Nidalee Mid or else",
       "publishedAt": "2025-10-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nidalee"
       ],
@@ -12523,6 +12536,9 @@
           "seconds": 2266,
           "label": "Arena Nidalee"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12530,7 +12546,7 @@
       "title": "No one plays Seraphine Mid in High Elo, but I will. She's an insane teamfighter.",
       "publishedAt": "2025-10-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Seraphine"
       ],
@@ -12545,6 +12561,9 @@
           "seconds": 2018,
           "label": "Arena Seraphine"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -67859,6 +67878,283 @@
             "source": "https://www.youtube.com/watch?v=voRbrZKbsLI&t=1264s"
           }
         }
+      }
+    },
+    {
+      "videoId": "ewoup1QLDIk",
+      "startSeconds": 0,
+      "champion": "Kassadin",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kled",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3041,
+        3157,
+        3040,
+        3020,
+        6657
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=ewoup1QLDIk&t=1663s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "finalHudAt": 1663,
+        "notes": "The upload opens on live Rift gameplay with Kassadin level one. The full rune overlay and starting Flash/Teleport are directly visible at t=4. Kassadin faces Kled in mid at in-game 2:08. The clean final pre-Nexus HUD at t=1637 shows Mejai’s Soulstealer, Zhonya’s Hourglass, Seraph’s Embrace, Sorcerer’s Shoes and fully stacked Rod of Ages. The final Tab at t=1663 independently confirms the five items and 9/2/8, immediately before the Nexus destruction animation at t=1664. The postgame progression confirms Master and victory at 28:53 on client patch 25.20. Arena is separately confirmed at t=1720 and t=3063.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1690,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "ix-ZrYd9Byc",
+      "startSeconds": 0,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 5,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3020,
+        3135,
+        6655,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ix-ZrYd9Byc&t=2252s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 2252,
+        "finalHudAt": 2222,
+        "notes": "The upload opens in the Summoner's Rift mid lane before the first wave. The edited rune overlay shows the full page, and the starting HUD shows Flash and Ignite. Nidalee faces Hwei at 2:06. The final ranked victory is 38:19, 9/5/9, with the same completed items and boots confirmed by the player's postgame match list in the footage. Dark Seal and the trinket are excluded. The postgame progression screen shows Diamond I 74 LP and patch 25.20. The remaining chapter shows Arena staging and combat.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 2247,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "ROEyZ28T278",
+      "startSeconds": 0,
+      "champion": "Heimerdinger",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        3157,
+        3089,
+        3020,
+        3041
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ROEyZ28T278&t=1645s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1645,
+        "notes": "Heimerdinger starts with Flash and Barrier and faces Sylas in mid at 2:05 in-game. The 25.20 Ranked Solo/Duo scoreboard shows an 11/2/5 defeat at 28:03. His finished item tray includes Zhonya's Hourglass, Rabadon's Deathcap, Sorcerer's Shoes and Mejai's Soulstealer. Oblivion Orb, Amplifying Tome and Oracle Lens are excluded. The ControlMageEGirl progression screen shows Master 370 LP. The opening from the video cut through in-game 2:06 and the client review show no complete rune-page card.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1641,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 59,
+            "reason": "Reviewed the opening from 0:00 through 0:59 and the postgame client. The full rune page was not displayed, and the visible keystone and secondary-path icon alone do not establish every selected rune or shard.",
+            "source": "https://www.youtube.com/watch?v=ROEyZ28T278&t=59s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "ROEyZ28T278",
+      "startSeconds": 1646,
+      "champion": "Heimerdinger",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        3157,
+        3175,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ROEyZ28T278&t=3068s",
+        "gameplayAt": 1646,
+        "laneAt": 1703,
+        "scoreboardAt": 3068,
+        "notes": "The first game's client remains visible at 27:24, and actual second game gameplay is visible at 27:26. Heimerdinger starts with Flash and Barrier and faces Akali in mid at 2:10 in-game. The 25.20 Ranked Solo/Duo scoreboard shows a 5/2/8 victory at 24:29, with Zhonya's Hourglass, Spellslinger's Shoes and Blackfire Torch. Doran's Ring, Dark Seal, Needlessly Large Rod and Oracle Lens are excluded. The Goodras Hips client progression shows Master 79 LP. The final chapter shows Arena Round 1 at 51:27, Round 4 at 57:59 and the Arena 8th place scoreboard at 1:04:33. The second game's opening through in-game 2:10 does not display a complete rune page either.",
+        "summonerSpellsAt": 1647,
+        "rankSource": "footage",
+        "rankAt": 3063,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1703,
+            "reason": "Reviewed the actual second game cut at 27:26 through 28:23 and its postgame client. No complete rune page was displayed. Game 1 also has no confirmed complete rune page to inherit.",
+            "source": "https://www.youtube.com/watch?v=ROEyZ28T278&t=1703s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "LLoGDWoqw_Y",
+      "startSeconds": 0,
+      "champion": "Seraphine",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Nautilus",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 4,
+        "assists": 22
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3135,
+        3040,
+        3158,
+        3116,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=LLoGDWoqw_Y&t=1992s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1992,
+        "notes": "The upload begins with Seraphine in Summoner's Rift before the first mid wave. The full edited rune page and the Flash/Teleport starting HUD are visible. Seraphine faces Nautilus in mid at 02:07 in game. The 34:00 Ranked Solo/Duo victory scoreboard confirms ControlMageEGirl's 8/4/22 and the completed inventory. Needlessly Large Rod and Farsight Alteration are excluded. The same account's postgame client profile shows Master and patch 25.20. The later chapter shows Arena in its first round, at its midpoint and in late combat.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1995,
+        "runeSource": "footage",
+        "runesAt": 3
       }
     }
   ]
