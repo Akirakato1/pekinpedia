@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T01:46:43.684Z",
+  "updatedAt": "2026-12-18T01:54:36.739Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13269,7 +13269,7 @@
       "title": "It never gets old just One Shotting anyone with Veigar combo",
       "publishedAt": "2025-09-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -13284,6 +13284,12 @@
           "seconds": 1873,
           "label": "Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Masters/GM Rank": 0
+      },
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -13291,7 +13297,7 @@
       "title": "This is why Azir is VERY STRONG in the right hands",
       "publishedAt": "2025-09-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Azir"
       ],
@@ -13306,6 +13312,9 @@
           "seconds": 1536,
           "label": "2000 AP Arena Azir"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -13313,7 +13322,7 @@
       "title": "Fiddlesticks Mid is SO HIDDEN OP you can get CHALLENGER with it. Cuz someone did.",
       "publishedAt": "2025-09-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fiddlesticks"
       ],
@@ -13332,6 +13341,10 @@
           "seconds": 2832,
           "label": "Arena Fiddle"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1593
       ]
     },
     {
@@ -13339,7 +13352,7 @@
       "title": "BRIAR MID is SO BACK after the BUFFS!",
       "publishedAt": "2025-09-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Briar"
       ],
@@ -13354,6 +13367,9 @@
           "seconds": 1536,
           "label": "Arena Briar"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -17347,45 +17363,101 @@
     {
       "id": "k85DQayLdNU",
       "title": "NUNU MID is NEVER EXPECTED in HIGH ELO. BUT HERE I AM.",
-      "publishedAt": null,
+      "publishedAt": "2025-04-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nunu"
+      ],
+      "publishedTimestamp": "2025-04-19T00:09:44.000Z",
+      "durationSeconds": 4955,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2 (Most Clean)"
+        },
+        {
+          "seconds": 1707,
+          "label": "Game 1 (Most Detailed of how Nunu Mid works)"
+        },
+        {
+          "seconds": 3131,
+          "label": "Game 3 (Highest Elo - Almost full GM Lobby)"
+        }
       ]
     },
     {
       "id": "DN3ngRh_1fU",
       "title": "Qiyana is the most OP assassin and I'll show you why",
-      "publishedAt": null,
+      "publishedAt": "2025-04-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Qiyana"
+      ],
+      "publishedTimestamp": "2025-04-18T02:58:38.000Z",
+      "durationSeconds": 3476,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 22,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1662,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "63ERdUVVmPU",
       "title": "Riot BUFFED HWEI and he is a MONSTER for CARRYING AGAIN",
-      "publishedAt": null,
+      "publishedAt": "2025-04-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei"
+      ],
+      "publishedTimestamp": "2025-04-17T02:55:38.000Z",
+      "durationSeconds": 3274,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1635,
+          "label": "Game 1"
+        }
       ]
     },
     {
       "id": "EG0q_uNIkPY",
       "title": "I brought BARD MID to HIGH ELO. It actually works.",
-      "publishedAt": null,
+      "publishedAt": "2025-04-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Bard"
+      ],
+      "publishedTimestamp": "2025-04-16T04:01:40.000Z",
+      "durationSeconds": 3296,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1474,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2827,
+          "label": "I got griefed by jg this game"
+        }
       ]
     },
     {
@@ -70388,6 +70460,287 @@
         "rankAt": 1657,
         "runeSource": "footage",
         "runesAt": 3
+      }
+    },
+    {
+      "videoId": "0DL7hfr1Vdw",
+      "startSeconds": 0,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 3,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8140,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3175,
+        6653,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0DL7hfr1Vdw&t=1570s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1570,
+        "notes": "The upload starts in a live Summoner's Rift mid lane with a full Comet edited rune page and Flash/Ignite. Fiddlesticks lanes against Orianna at in-game 2:06. The 26:30 ranked victory scoreboard shows 8/3/6 and the completed boots, Liandry's and Stormsurge. Doran's Ring, Dark Seal, Hextech Alternator and trinket are excluded. Client patch 25.18 confirmed. The player progression screen shows Diamond III 50 LP directly.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1559,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "0DL7hfr1Vdw",
+      "startSeconds": 1593,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Jayce",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        6653,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0DL7hfr1Vdw&t=2808s",
+        "gameplayAt": 1593,
+        "laneAt": 1644,
+        "scoreboardAt": 2808,
+        "finalHudAt": 2808,
+        "notes": "The previous game's scoreboard ends before t1593, when a new level-one live game appears. Fiddlesticks faces Jayce in mid with Flash and Ignite. The enemy surrenders at game clock 21:24, and the final scoreboard shows 5/1/2 and two completed items/boots. Needlessly Large Rod, Doran's Ring, both Amplifying Tomes and trinket are excluded. The ranked victory client confirms 21:33 and patch 25.18. The following Arena chapter is confirmed in its opening, middle and final combat. Jayce is directly visible at in-game 2:04. The extended opening contains no complete rune page, and the postgame was checked. The ranked progression shows Master 26 LP directly.",
+        "summonerSpellsAt": 1594,
+        "rankSource": "footage",
+        "rankAt": 2831,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1650,
+            "reason": "The second game opening and postgame screens have no complete rune card. Its Electrocute HUD and 750 maximum health with Doran's Ring conflict with game one's Comet and 805 maximum health, so the first rune page cannot be used.",
+            "source": "https://www.youtube.com/watch?v=0DL7hfr1Vdw&t=1650s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "Ox3BWqhmqPQ",
+      "startSeconds": 0,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3137,
+        4646,
+        6655,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=Ox3BWqhmqPQ&t=1856s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "finalHudAt": 1856,
+        "notes": "The upload opens directly on level-one Rift gameplay and shows the full rune overlay and Flash/Teleport at t=3. Veigar faces Vladimir in mid at in-game 2:11. The final Tab at t=1856 shows 10/5/6 and the final inventory immediately before the Nexus destruction. Five completed items are independently confirmed by clear icons at t=1808 and the final Tab, with Verdant Barrier excluded as a component. The player's own progression shows Master, and the postgame confirms the 32:10 victory on client patch 25.18. The remaining chapter is Arena, directly checked at t=1891, t=2739 and t=3589.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1871,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "6PWcLmp7Gfk",
+      "startSeconds": 0,
+      "champion": "Azir",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        3116,
+        3115
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6PWcLmp7Gfk&t=1532s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1532,
+        "notes": "The opening edited rune page shows Lethal Tempo, Presence of Mind, Legend: Alacrity and Cut Down with Manaflow Band and Gathering Storm. The selected shards are Attack Speed, Adaptive Force and scaling Health. Flash and Teleport are visible on the starting HUD. Zed is directly opposing Azir in mid at 2:07 in-game. The 25.18 Ranked Solo/Duo client shows a 6/2/10 victory after 26:06. The finished inventory is Sorcerer's Shoes, Rylai's Crystal Scepter and Nashor's Tooth. Doran's Ring, Shattered Armguard and the ward trinket are excluded. The Goodras Hips progression screen shows Master at 16 LP. The subsequent creator chapter is Arena, confirmed by Round 1 at 26:00, Round 6 at 37:27 and Round 13 at 49:01.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1520,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "L-9eKL_fH1E",
+      "startSeconds": 0,
+      "champion": "Briar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 7,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          9101,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8429,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        6610,
+        3071,
+        3174
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=L-9eKL_fH1E&t=1505s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1505,
+        "notes": "The video starts on Summoner's Rift with a fresh scoreboard, then the edited rune overlay and HUD show the full rune page and Flash/Ignite. Briar faces Qiyana in mid at 02:09 in game. The recovered scoreboard at 25:05 video time appears as the Nexus is destroyed and shows Briar's 14/7/18 with Titanic Hydra, Sundered Sky, Black Cleaver and Armored Advance. Doran's Blade, Cloth Armor and the ward are excluded. The 26:16 Ranked Solo/Duo victory header confirms the result and client patch 25.18. The account's Progression page is briefly blank before the creator switches to advanced graphs, which remain through the Arena cut. Its own tier is unreadable, so the agreed assumed-Master fallback applies. The remaining Arena chapter is confirmed in early, middle and late footage.",
+        "summonerSpellsAt": 4,
+        "runeSource": "footage",
+        "runesAt": 4,
+        "rankSource": "assumed-master"
       }
     }
   ]
