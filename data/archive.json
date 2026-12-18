@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:45:10.672Z",
+  "updatedAt": "2026-12-18T22:47:00.131Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17897,7 +17897,7 @@
       "title": "Riot keeps buffing Shen so it's time to bring him Mid",
       "publishedAt": "2025-05-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Shen"
       ],
@@ -17912,6 +17912,10 @@
           "seconds": 1610,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1610
       ]
     },
     {
@@ -83022,6 +83026,99 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "3jDybUB4cBc",
+      "startSeconds": 0,
+      "champion": "Shen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": null,
+      "items": [
+        2502,
+        3173,
+        3742,
+        6664
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3jDybUB4cBc&t=1609s",
+        "gameplayAt": 18,
+        "laneAt": 58,
+        "scoreboardAt": 1609,
+        "notes": "Flash/Teleport, actual mid lane against Viktor at 1:52 game time and final scoreboard. The profile shown at 1594 is the opponent; own rank inherited from second game.",
+        "summonerSpellsAt": 18,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 58,
+            "reason": "Opening gameplay, scoreboard and first wave checked. Grasp is visible, but there is no full rune-page overlay.",
+            "source": "https://www.youtube.com/watch?v=3jDybUB4cBc&t=58s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankFromSeconds": 1610
+      }
+    },
+    {
+      "videoId": "3jDybUB4cBc",
+      "startSeconds": 1610,
+      "champion": "Shen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 6,
+        "assists": 14
+      },
+      "runes": null,
+      "items": [
+        3748,
+        3084,
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3jDybUB4cBc&t=3046s",
+        "gameplayAt": 1612,
+        "laneAt": 1668,
+        "scoreboardAt": 3046,
+        "notes": "Flash/Ignite, mid lane against Yasuo at 1:59 game time, full final client scoreboard and Master rank shown in progression.",
+        "summonerSpellsAt": 1634,
+        "rankSource": "footage",
+        "rankAt": 3042,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1668,
+            "reason": "Opening through first wave and final scoreboard checked. The full rune page is absent, and the first game did not supply a complete page.",
+            "source": "https://www.youtube.com/watch?v=3jDybUB4cBc&t=1668s"
+          }
+        }
       }
     }
   ]
