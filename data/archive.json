@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:09:32.257Z",
+  "updatedAt": "2026-12-18T14:11:50.929Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17748,44 +17748,100 @@
     {
       "id": "q5axOvFr2s0",
       "title": "Fatherless Mid teaches you how to get validation and praise to fill the void of having no dad",
-      "publishedAt": null,
+      "publishedAt": "2025-04-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-04-02T02:09:59.000Z",
+      "durationSeconds": 2575,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1637,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "Ocs5na3cO1Y",
       "title": "Kennen Mid is Hidden OP. He even has one of the best \"R and Win\" ultimates",
-      "publishedAt": null,
+      "publishedAt": "2025-04-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kennen"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-04-01T03:58:36.000Z",
+      "durationSeconds": 4145,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2268,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "b7D4yx2xSXM",
       "title": "The SINGED BUFFS are SO CRAZY for MID. Never miss last hits ever again.",
-      "publishedAt": null,
+      "publishedAt": "2025-03-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Singed"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-31T01:12:28.000Z",
+      "durationSeconds": 4710,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 3)"
+        },
+        {
+          "seconds": 26,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1273,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3465,
+          "label": "Game 3"
+        }
+      ]
     },
     {
       "id": "6n9QQiFt008",
       "title": "1.5 Hours of PekinWoof destoying High Elo to sleep to",
-      "publishedAt": null,
+      "publishedAt": "2025-03-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-30T05:07:09.000Z",
+      "durationSeconds": 5679,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Zoe"
+        },
+        {
+          "seconds": 2085,
+          "label": "Naafiri"
+        },
+        {
+          "seconds": 4063,
+          "label": "Ezreal AD Stomp"
+        },
+        {
+          "seconds": 4821,
+          "label": "Veigar Stomp"
+        }
+      ]
     },
     {
       "id": "XIZ7O6sZraA",
