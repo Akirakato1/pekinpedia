@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:09:27.826Z",
+  "updatedAt": "2026-12-18T15:16:06.909Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14125,7 +14125,7 @@
       "title": "How I win so hard on Lux Mid I become genuinely confused if my opponent is Masters or not",
       "publishedAt": "2025-08-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -14144,6 +14144,13 @@
           "seconds": 1409,
           "label": "Game 2"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1420
+      },
+      "reviewedGameStarts": [
+        18,
+        1420
       ]
     },
     {
@@ -65426,6 +65433,113 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 41
+      }
+    },
+    {
+      "videoId": "tFJjQ28GqsE",
+      "startSeconds": 18,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 0,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3041,
+        3118,
+        3175,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tFJjQ28GqsE&t=1404s",
+        "gameplayAt": 18,
+        "laneAt": 76,
+        "scoreboardAt": 1404,
+        "notes": "The initial 18 seconds are an explicitly marked highlight spoiler. Game one opening rune card shows Arcane Comet, Manaflow Band, Transcendence, Scorch, Cheap Shot, Ultimate Hunter, two adaptive force shards and scaling health. Flash and Barrier are visible at the start. Lux lanes mid against Akali, confirmed by first-wave footage and final scoreboard. The 24:01 Ranked Solo/Duo victory scoreboard shows ControlMageEGirl's 10/0/6 with Mejai's Soulstealer, Malignance, Spellslinger's Shoes and Stormsurge; Needlessly Large Rod, Amplifying Tome and trinket are excluded. Own progression shows Diamond I 48 LP and patch 25.16.",
+        "summonerSpellsAt": 20,
+        "rankSource": "footage",
+        "rankAt": 1398,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 20
+      }
+    },
+    {
+      "videoId": "tFJjQ28GqsE",
+      "startSeconds": 1420,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Diana",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        4646,
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tFJjQ28GqsE&t=2564s",
+        "gameplayAt": 1420,
+        "laneAt": 1496,
+        "scoreboardAt": 2564,
+        "notes": "Published chapter Game 2 at 23:29 still shows game one's postgame lobby through 23:38. The video cuts to a fresh Lux match by 23:39; use 23:40 for the first clean whole-second link. Lux lanes mid against Diana nearly two minutes in; her mid role is confirmed by the honor screen. Flash and Barrier visible in the opening. The last in-game scoreboard before Nexus destruction confirms 8/1/5 with Stormsurge, Luden's Companion and Sorcerer's Shoes; Doran's Ring, Dark Seal and trinket are excluded. The 19:52 Ranked Solo/Duo victory and ControlMageEGirl's own promotion to Diamond I 15 LP are confirmed on patch 25.16. Both actual Rift matches accounted for.",
+        "summonerSpellsAt": 1420,
+        "rankSource": "footage",
+        "rankAt": 2594,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2564,
+            "reason": "The opening after the delayed chapter transition through first-wave combat and the postgame stats/graphs have no full rune card. The final scoreboard shows a Domination keystone and Sorcery secondary, conflicting with the first game's Sorcery primary page, so the agreed first-game fallback cannot be applied.",
+            "source": "https://www.youtube.com/watch?v=tFJjQ28GqsE&t=2564s"
+          }
+        }
       }
     }
   ]
