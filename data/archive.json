@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:04:50.680Z",
+  "updatedAt": "2026-12-18T18:07:55.901Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15270,9 +15270,10 @@
       "title": "TANK AURELION SOL actually WORKS?! Scale Damage with STARDUST while being UNKILLABLE",
       "publishedAt": "2025-07-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "AurelionSol"
+        "AurelionSol",
+        "Chogath"
       ],
       "publishedTimestamp": "2025-07-14T01:44:00.000Z",
       "durationSeconds": 3203,
@@ -15285,6 +15286,10 @@
           "seconds": 1761,
           "label": "Lichbane/Nashors HOB Chogath Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1761
       ]
     },
     {
@@ -70235,6 +70240,123 @@
         "rankAt": 2865,
         "runeSource": "footage",
         "runesAt": 1506
+      }
+    },
+    {
+      "videoId": "lOl_Wm3KUrw",
+      "startSeconds": 0,
+      "champion": "AurelionSol",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kennen",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 4,
+        "kills": 11,
+        "assists": 15
+      },
+      "runes": {
+        "secondaryStyle": 8400,
+        "secondary": [
+          8429,
+          8451
+        ],
+        "primaryStyle": 8200,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8236
+        ]
+      },
+      "items": [
+        3110,
+        6664,
+        3742,
+        3047
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=lOl_Wm3KUrw&t=1760s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1760,
+        "notes": "Opening full page Flash/Teleport, Kennen mid. Client scoreboard 11/4/15 and four qualifying items. Negatron Cloak and Giants Belt excluded. Tier unavailable at sampled postgame points; same-video observed Master fallback.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1761
+      }
+    },
+    {
+      "videoId": "lOl_Wm3KUrw",
+      "startSeconds": 1761,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 2,
+        "kills": 10,
+        "assists": 6
+      },
+      "runes": {
+        "secondaryStyle": 8200,
+        "secondary": [
+          8224,
+          8234
+        ],
+        "primaryStyle": 8100,
+        "shards": [
+          5008,
+          5010,
+          5001
+        ],
+        "primary": [
+          9923,
+          8126,
+          8140,
+          8106
+        ]
+      },
+      "items": [
+        3115,
+        3020,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=lOl_Wm3KUrw&t=3201s",
+        "gameplayAt": 1763,
+        "laneAt": 1819,
+        "scoreboardAt": 3201,
+        "notes": "Opening rune overlay Flash Ignite. Orianna mid confirmed by lane and honor card. Victory final scoreboard 10/2/6 and three qualifying items; Aether Wisp, Alternator and Dark Seal excluded. Master progression 3200.",
+        "summonerSpellsAt": 1763,
+        "rankSource": "footage",
+        "rankAt": 3200,
+        "runeSource": "footage",
+        "runesAt": 1763
       }
     }
   ]
