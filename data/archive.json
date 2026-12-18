@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:33:01.846Z",
+  "updatedAt": "2026-12-18T21:35:45.281Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17147,7 +17147,7 @@
       "title": "I can't believe these picks actually work | Viewer Picks to Challenger | AS Ori, Blitz Mid, Nami Mid",
       "publishedAt": "2025-05-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Orianna",
         "Blitzcrank",
@@ -17173,7 +17173,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-22T00:42:40.000Z",
-      "durationSeconds": 5493
+      "durationSeconds": 5493,
+      "reviewedGameStarts": [
+        0,
+        956,
+        2655,
+        3541
+      ]
     },
     {
       "id": "hBqZZhZvc80",
@@ -25205,69 +25211,238 @@
       "videoId": "MNx5tRRal_k",
       "startSeconds": 0,
       "champion": "Orianna",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "mid",
+      "opponent": "Yone",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 0,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3124,
+        3115,
+        3009
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=MNx5tRRal_k&t=0s",
-        "label": "Attack Speed Orianna",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=MNx5tRRal_k&t=955s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune page and spells; mid Yone; final victory scoreboard confirms 9/0/3 and items. Same-video Diamond fallback.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 955,
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 956
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "MNx5tRRal_k",
       "startSeconds": 956,
       "champion": "Blitzcrank",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Vladimir",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 7,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8306,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3118,
+        4646,
+        3175
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=MNx5tRRal_k&t=956s",
-        "label": "AP Blitzcrank Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=MNx5tRRal_k&t=2654s",
+        "label": "Final scoreboard",
+        "notes": "Opening overlay and viewer rune text at 968 support rune selections; Vladimir mid. Postgame progression shows Diamond III and scoreboard confirms items and KDA.",
+        "gameplayAt": 958,
+        "laneAt": 1014,
+        "scoreboardAt": 2654,
+        "summonerSpellsAt": 958,
+        "rankSource": "footage",
+        "rankAt": 2639,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 958
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "MNx5tRRal_k",
       "startSeconds": 2655,
       "champion": "Kennen",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Sona",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8137,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3869,
+        1001
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=MNx5tRRal_k&t=2655s",
-        "label": "Kennen Support",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=MNx5tRRal_k&t=3540s",
+        "label": "Final scoreboard",
+        "notes": "Opening runes and starter support item, bot vs Sona with allied Senna, victory scoreboard confirms final inventory and 2/1/5. Same-video Diamond fallback.",
+        "gameplayAt": 2657,
+        "laneAt": 2713,
+        "scoreboardAt": 3540,
+        "summonerSpellsAt": 2660,
+        "runeSource": "footage",
+        "runesAt": 2660,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 956
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "MNx5tRRal_k",
       "startSeconds": 3541,
       "champion": "Nami",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Ahri",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 6,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8233,
+          8236
+        ],
+        "secondary": [
+          8009,
+          9104
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        4645,
+        3020,
+        3089
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=MNx5tRRal_k&t=3541s",
-        "label": "AP Nami Mid but occasionally ASMR speak",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "final-hud",
+        "source": "https://www.youtube.com/watch?v=MNx5tRRal_k&t=5451s",
+        "label": "Final game HUD",
+        "notes": "Opening overlay shows spell pair and runes; Ahri in mid. Final HUD while dead at 32:42 shows 5/6/4 and six inventory slots. Cross-checked the visible portions of the item icons against local sprites where the player bar crosses the upper slots. Defeat confirmed in match overview at 5476. Same-video Diamond fallback.",
+        "gameplayAt": 3543,
+        "laneAt": 3599,
+        "finalHudAt": 5451,
+        "summonerSpellsAt": 3546,
+        "runeSource": "footage",
+        "runesAt": 3546,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 956
+      },
+      "role": "mid",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "hBqZZhZvc80",
