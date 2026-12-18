@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:32:37.099Z",
+  "updatedAt": "2026-12-18T23:36:45.533Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18438,7 +18438,7 @@
       "title": "I brought Ivern Mid to High Elo... I dropped 20 KILLS. Ivern was even buffed!",
       "publishedAt": "2025-04-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ivern"
       ],
@@ -18457,6 +18457,10 @@
           "seconds": 1573,
           "label": "Game 2 (It was not fun)"
         }
+      ],
+      "reviewedGameStarts": [
+        15,
+        1573
       ]
     },
     {
@@ -85346,6 +85350,129 @@
         "rankFromSeconds": 0,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "WOZo9CzBthY",
+      "startSeconds": 15,
+      "champion": "Ivern",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Smolder",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 0,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        3118,
+        3171,
+        6653,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=WOZo9CzBthY&t=1572s",
+        "gameplayAt": 17,
+        "laneAt": 73,
+        "scoreboardAt": 1572,
+        "notes": "Preview is a highlight of game 1. Opening overlay confirms Aery, Axiom, Transcendence, Scorch, Cheap Shot and Ultimate Hunter. Smolder opposite in mid and named on scoreboard. Final inventory and 20/0/11 confirmed. Progression shows Diamond II 50 LP.",
+        "summonerSpellsAt": 20,
+        "rankSource": "footage",
+        "rankAt": 1564,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 20
+      }
+    },
+    {
+      "videoId": "WOZo9CzBthY",
+      "startSeconds": 1573,
+      "champion": "Ivern",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3116,
+        3118,
+        3158,
+        3041
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=WOZo9CzBthY&t=3475s",
+        "gameplayAt": 1575,
+        "laneAt": 1631,
+        "scoreboardAt": 3475,
+        "notes": "Ryze in mid, identified on the honor screen. Same Aery/Domination paths and absent full overlay in opening checks. Final defeat scoreboard shows 10/4/4 and five finished items. Own tier not shown; same-video fallback.",
+        "summonerSpellsAt": 1631,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 15,
+        "runeSource": "same-video",
+        "runeFromSeconds": 15
       }
     }
   ]
