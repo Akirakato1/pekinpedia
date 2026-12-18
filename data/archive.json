@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:32:01.239Z",
+  "updatedAt": "2026-12-18T22:33:07.743Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17740,7 +17740,7 @@
       "title": "Viewer Picks to Challenger are getting a little crazy | On-Hit Neeko ADC, Nami Mid, On-Hit Taric Top",
       "publishedAt": "2025-05-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Neeko",
         "Nami",
@@ -17761,7 +17761,12 @@
         }
       ],
       "publishedTimestamp": "2025-05-06T23:56:37.000Z",
-      "durationSeconds": 5088
+      "durationSeconds": 5088,
+      "reviewedGameStarts": [
+        0,
+        1092,
+        2697
+      ]
     },
     {
       "id": "K0qarXdBmQo",
@@ -28446,51 +28451,178 @@
       "startSeconds": 0,
       "champion": "Neeko",
       "lane": "bot",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Jhin",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8005,
+          9101,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3006,
+        3124
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hhm1kf36piU&t=0s",
-        "label": "ADC On-Hit Neeko",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hhm1kf36piU&t=1091s",
+        "label": "Final scoreboard",
+        "notes": "Edited rune page and Flash/Heal opening, actual bot carry against Jhin, final client scoreboard. Promoted to Gold III.",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1091,
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1091,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 5
+      },
+      "role": "bot",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "gold"
     },
     {
       "videoId": "hhm1kf36piU",
       "startSeconds": 1092,
       "champion": "Nami",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Yone",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 1,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8214,
+          8226,
+          8233,
+          8236
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3020,
+        4628
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hhm1kf36piU&t=1092s",
-        "label": "Nami Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hhm1kf36piU&t=2696s",
+        "label": "Final scoreboard",
+        "notes": "Edited rune page, Flash/Teleport and mid lane against Yone. Final client scoreboard; rank inherited from verified earlier progression.",
+        "gameplayAt": 1094,
+        "laneAt": 1150,
+        "scoreboardAt": 2696,
+        "summonerSpellsAt": 1094,
+        "runeSource": "footage",
+        "runesAt": 1094,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "gold"
     },
     {
       "videoId": "hhm1kf36piU",
       "startSeconds": 2697,
       "champion": "Taric",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Irelia",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 10,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "primary": [
+          8437,
+          8401,
+          8473,
+          8453
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3042,
+        6675,
+        6662,
+        3047,
+        6672,
+        3075
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hhm1kf36piU&t=2697s",
-        "label": "Top On-Hit Taric",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hhm1kf36piU&t=5086s",
+        "label": "Final scoreboard",
+        "notes": "Edited rune page, starting Teleport/Ghost, top lane against Irelia, full final client scoreboard and own Gold rank crest in progression (division concealed by loss-mitigation overlay).",
+        "gameplayAt": 2699,
+        "laneAt": 2755,
+        "scoreboardAt": 5086,
+        "summonerSpellsAt": 2755,
+        "rankSource": "footage",
+        "rankAt": 5082,
+        "runeSource": "footage",
+        "runesAt": 2699
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        12,
+        6
+      ],
+      "rank": "gold"
     },
     {
       "videoId": "K0qarXdBmQo",
