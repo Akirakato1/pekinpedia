@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:22:48.325Z",
+  "updatedAt": "2026-12-18T21:26:04.106Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17024,7 +17024,7 @@
       "title": "A viewer asked to return to Blue Card TF | Viewer Picks to Challenger | Zeri Mid, Rell Top, RPG Sion",
       "publishedAt": "2025-05-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "TwistedFate",
         "Zeri",
@@ -17050,7 +17050,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-25T01:25:23.000Z",
-      "durationSeconds": 7032
+      "durationSeconds": 7032,
+      "reviewedGameStarts": [
+        0,
+        1559,
+        3174,
+        5017
+      ]
     },
     {
       "id": "B8RY6forbPU",
@@ -24370,69 +24376,242 @@
       "videoId": "C_it92eZ4eI",
       "startSeconds": 0,
       "champion": "TwistedFate",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "mid",
+      "opponent": "Singed",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 3,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        3175,
+        3100
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=C_it92eZ4eI&t=0s",
-        "label": "Blue Card Twisted Fate",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=C_it92eZ4eI&t=1558s",
+        "label": "Final scoreboard",
+        "notes": "Opening full rune image, Singed mid and final client scoreboard. Promoted to Diamond II.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1558,
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1558,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 2
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "C_it92eZ4eI",
       "startSeconds": 1559,
       "champion": "Zeri",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Zed",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8304,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3042,
+        1001,
+        3814,
+        3031
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=C_it92eZ4eI&t=1559s",
-        "label": "Lethality W Max Zeri Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=C_it92eZ4eI&t=3173s",
+        "label": "Final scoreboard",
+        "notes": "Full rune overlay, Zed mid and final client scoreboard. Slightly Magical Footwear is represented by its basic Boots equivalent because the archive catalog cannot import the rune-granted variant. Own rank not readable on ending frames.",
+        "gameplayAt": 1561,
+        "laneAt": 1617,
+        "scoreboardAt": 3173,
+        "summonerSpellsAt": 1561,
+        "runeSource": "footage",
+        "runesAt": 1561,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "C_it92eZ4eI",
       "startSeconds": 3174,
       "champion": "Rell",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Gragas",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 10,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8100,
+        "primary": [
+          8437,
+          8401,
+          8429,
+          8453
+        ],
+        "secondary": [
+          8143,
+          8106
+        ],
+        "shards": [
+          5007,
+          5001,
+          5013
+        ]
+      },
+      "items": [
+        3143,
+        3173,
+        2502,
+        6664
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=C_it92eZ4eI&t=3174s",
-        "label": "Rell Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=C_it92eZ4eI&t=5016s",
+        "label": "Final scoreboard",
+        "notes": "Opening full rune graphic, Gragas top, own final client scoreboard and demotion to Diamond III.",
+        "gameplayAt": 3176,
+        "laneAt": 3232,
+        "scoreboardAt": 5016,
+        "summonerSpellsAt": 3176,
+        "rankSource": "footage",
+        "rankAt": 5016,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 3176
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "C_it92eZ4eI",
       "startSeconds": 5017,
       "champion": "Sion",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Poppy",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 11,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8000,
+        "primary": [
+          8437,
+          8446,
+          8429,
+          8451
+        ],
+        "secondary": [
+          9111,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        3084,
+        2502,
+        3009
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=C_it92eZ4eI&t=5017s",
-        "label": "RPG Sion Top (Build like RPG Character)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=C_it92eZ4eI&t=7005s",
+        "label": "Final scoreboard",
+        "notes": "Complete rune overlay and Poppy top matchup. Final in-game scoreboard and last HUD confirm 2/11/3 and finished items; game ends in defeat. Own Diamond II rank screen visible.",
+        "gameplayAt": 5019,
+        "laneAt": 5075,
+        "scoreboardAt": 7005,
+        "finalHudAt": 7015,
+        "summonerSpellsAt": 5019,
+        "rankSource": "footage",
+        "rankAt": 7030,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 5019
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "B8RY6forbPU",
