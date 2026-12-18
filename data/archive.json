@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:13:38.650Z",
+  "updatedAt": "2026-12-18T20:17:14.269Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16349,7 +16349,7 @@
       "title": "MAX CDR 5 BOMB 6 SECOND STUN Zilean Technology | Heimerdinger Jungle, Caitlyn Mid, Thresh top",
       "publishedAt": "2025-06-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Caitlyn",
         "Heimerdinger",
@@ -16375,6 +16375,12 @@
           "seconds": 4746,
           "label": "Thresh Top"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1737,
+        3376,
+        4746
       ]
     },
     {
@@ -75755,6 +75761,245 @@
         "rankAt": 4863,
         "runeSource": "footage",
         "runesAt": 3393
+      }
+    },
+    {
+      "videoId": "thqJRqeLunE",
+      "startSeconds": 0,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.11.1",
+      "kda": {
+        "assists": 15,
+        "kills": 13,
+        "deaths": 2
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "primaryStyle": 8200,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3158,
+        3040,
+        2503,
+        4629,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=thqJRqeLunE&t=1736s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1736,
+        "notes": "Opening rune page, Vladimir mid matchup and final victory scoreboard verified. Client version 25.11 is visible. Rank was not readable in the sampled postgame screens.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 3376
+      }
+    },
+    {
+      "videoId": "thqJRqeLunE",
+      "startSeconds": 1737,
+      "champion": "Heimerdinger",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Shaco",
+      "patch": "15.12.1",
+      "kda": {
+        "assists": 7,
+        "kills": 6,
+        "deaths": 1
+      },
+      "runes": {
+        "secondaryStyle": 8300,
+        "primaryStyle": 8200,
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8304,
+          8347
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        6653,
+        3175,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=thqJRqeLunE&t=3375s",
+        "gameplayAt": 1739,
+        "laneAt": 1795,
+        "scoreboardAt": 3375,
+        "notes": "Opening rune page and jungle camp checked against the Shaco matchup and victory scoreboard. Opponent profile appears in later footage; the own rank tier is not readable.",
+        "summonerSpellsAt": 1742,
+        "runeSource": "footage",
+        "runesAt": 1742,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 3376
+      }
+    },
+    {
+      "videoId": "thqJRqeLunE",
+      "startSeconds": 3376,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.12.1",
+      "kda": {
+        "assists": 9,
+        "kills": 6,
+        "deaths": 3
+      },
+      "runes": {
+        "secondaryStyle": 8200,
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8304,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6676,
+        3032,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=thqJRqeLunE&t=4745s",
+        "gameplayAt": 3378,
+        "laneAt": 3434,
+        "scoreboardAt": 4745,
+        "notes": "Rune overlay appears after the opening fight. Viktor mid and the final win scoreboard confirmed. Diamond I 40 LP shown.",
+        "summonerSpellsAt": 3378,
+        "rankSource": "footage",
+        "rankAt": 4738,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 3400
+      }
+    },
+    {
+      "videoId": "thqJRqeLunE",
+      "startSeconds": 4746,
+      "champion": "Thresh",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Illaoi",
+      "patch": "15.12.1",
+      "kda": {
+        "assists": 16,
+        "kills": 2,
+        "deaths": 5
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "primaryStyle": 8400,
+        "primary": [
+          8437,
+          8446,
+          8429,
+          8451
+        ],
+        "secondary": [
+          9111,
+          9104
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        3111,
+        6665
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=thqJRqeLunE&t=6448s",
+        "gameplayAt": 4748,
+        "laneAt": 4804,
+        "scoreboardAt": 6448,
+        "notes": "Opening rune page and Illaoi top lane checked. The final victory scoreboard confirms 2/5/16 and completed items. Rank was not readable on the sampled postgame screens.",
+        "summonerSpellsAt": 4751,
+        "runeSource": "footage",
+        "runesAt": 4751,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 3376
       }
     }
   ]
