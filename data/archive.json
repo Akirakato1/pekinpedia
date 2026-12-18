@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:17:14.269Z",
+  "updatedAt": "2026-12-18T20:21:56.107Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16388,7 +16388,7 @@
       "title": "26 KILLS in 25 MINUTES WARWICK. Enemy Jungle called me old and bald | Trundle Top, Wukong Top, Neeko",
       "publishedAt": "2025-06-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "MonkeyKing",
         "Neeko",
@@ -16418,6 +16418,12 @@
           "seconds": 4846,
           "label": "Neeko Jungle"
         }
+      ],
+      "reviewedGameStarts": [
+        17,
+        1533,
+        3329,
+        4846
       ]
     },
     {
@@ -76000,6 +76006,248 @@
         "rankSource": "same-video",
         "rankDivision": 1,
         "rankFromSeconds": 3376
+      }
+    },
+    {
+      "videoId": "kd9h0dLBvVI",
+      "startSeconds": 17,
+      "champion": "Warwick",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "LeeSin",
+      "patch": "15.11.1",
+      "kda": {
+        "assists": 10,
+        "kills": 26,
+        "deaths": 5
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8410
+        ],
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8299
+        ]
+      },
+      "items": [
+        6631,
+        3153,
+        3009,
+        3053,
+        3181
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=kd9h0dLBvVI&t=1532s",
+        "gameplayAt": 19,
+        "laneAt": 75,
+        "scoreboardAt": 1532,
+        "notes": "The first 17 seconds are a replay preview. Rune overlay appears after invade while taking blue buff. Lee Sin jungle and final victory scoreboard checked. No own rank tier was visible in sampled postgame panels.",
+        "summonerSpellsAt": 22,
+        "runeSource": "footage",
+        "runesAt": 52,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 3329
+      }
+    },
+    {
+      "videoId": "kd9h0dLBvVI",
+      "startSeconds": 1533,
+      "champion": "Trundle",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Yone",
+      "patch": "15.11.1",
+      "kda": {
+        "assists": 4,
+        "kills": 14,
+        "deaths": 7
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "secondary": [
+          8446,
+          8473
+        ],
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8299
+        ]
+      },
+      "items": [
+        3074,
+        3111,
+        3153,
+        3181,
+        3078
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=kd9h0dLBvVI&t=3308s",
+        "gameplayAt": 1535,
+        "laneAt": 1591,
+        "scoreboardAt": 3308,
+        "notes": "Delayed rune overlay after opening river fight. Yone top and final victory match-history scoreboard confirmed. Tunneler excluded. No own rank tier was visible in sampled postgame footage.",
+        "summonerSpellsAt": 1535,
+        "runeSource": "footage",
+        "runesAt": 1578,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 3329
+      }
+    },
+    {
+      "videoId": "kd9h0dLBvVI",
+      "startSeconds": 3329,
+      "champion": "MonkeyKing",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Volibear",
+      "patch": "15.11.1",
+      "kda": {
+        "assists": 9,
+        "kills": 4,
+        "deaths": 6
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "secondary": [
+          8473,
+          8242
+        ],
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8299
+        ]
+      },
+      "items": [
+        3078,
+        6610,
+        3047
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=kd9h0dLBvVI&t=4811s",
+        "gameplayAt": 3331,
+        "laneAt": 3387,
+        "scoreboardAt": 4811,
+        "notes": "Opening rune page and Volibear top matchup checked. Final scoreboard after enemy surrender confirms 4/6/9, and postgame progression shows Diamond I 40 LP.",
+        "summonerSpellsAt": 3331,
+        "rankSource": "footage",
+        "rankAt": 4845,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 3331
+      }
+    },
+    {
+      "videoId": "kd9h0dLBvVI",
+      "startSeconds": 4846,
+      "champion": "Neeko",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Graves",
+      "patch": "15.11.1",
+      "kda": {
+        "assists": 13,
+        "kills": 11,
+        "deaths": 7
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "secondary": [
+          8224,
+          8233
+        ],
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8135
+        ]
+      },
+      "items": [
+        4645,
+        4646,
+        3135,
+        3020,
+        3102
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=kd9h0dLBvVI&t=7143s",
+        "gameplayAt": 4848,
+        "laneAt": 4904,
+        "scoreboardAt": 7143,
+        "notes": "Opening rune page and jungle clear checked against Graves. The final scoreboard shows 11/7/13 and demoted to Diamond II. Dark Seal excluded.",
+        "summonerSpellsAt": 4848,
+        "rankSource": "footage",
+        "rankAt": 7143,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 4848
       }
     }
   ]
