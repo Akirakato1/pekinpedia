@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:11:50.929Z",
+  "updatedAt": "2026-12-18T14:15:52.023Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13890,7 +13890,7 @@
       "title": "Vex is by far the EASIEST OP MAGE. Just Land R and they explode.",
       "publishedAt": "2025-08-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Vex"
       ],
@@ -13905,6 +13905,10 @@
           "seconds": 1796,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1796
       ]
     },
     {
@@ -64282,6 +64286,125 @@
             "source": "https://www.youtube.com/watch?v=9zBoDmEOPyk&t=3382s"
           }
         }
+      }
+    },
+    {
+      "videoId": "pLyhQKgustE",
+      "startSeconds": 0,
+      "champion": "Vex",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 3,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        4645,
+        3041,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pLyhQKgustE&t=1789s",
+        "gameplayAt": 0,
+        "laneAt": 26,
+        "scoreboardAt": 1789,
+        "notes": "Opening edited rune card shows Electrocute, Cheap Shot, Grisly Mementos, Ultimate Hunter, Manaflow Band, Scorch, attack speed, adaptive force and scaling health. Opening HUD confirms Flash and Ignite. Vex faces Hwei in mid at 01:57 in game, with enemy target portrait and the mid-role row confirming his identity. The final 30:36 Ranked Solo/Duo Victory scoreboard shows Pekin Woof's 7/3/8, Luden's Companion, Shadowflame, Mejai's Soulstealer and Spellslinger's Shoes. Aether Wisp, Hextech Alternator and trinket are excluded. The own progression shows Diamond I 77 LP and client patch 25.17.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1782,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "pLyhQKgustE",
+      "startSeconds": 1796,
+      "champion": "Vex",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pLyhQKgustE&t=2638s",
+        "gameplayAt": 1797,
+        "laneAt": 1854,
+        "scoreboardAt": 2638,
+        "notes": "The new lineup and level-one game clock are visible after the published second-game marker. The opening HUD separately shows Flash and Ignite. The opening through the first wave was checked without a second edited rune page, so the first game's page is inherited. Vex visibly faces Ahri mid at 02:09, confirmed by the target portrait. The final in-game scoreboard during the enemy's surrender at 15:13 shows 6/0/2 with Luden's Companion and Sorcerer's Shoes; Hextech Alternator, Doran's Ring, Amplifying Tome, Dark Seal and trinket are excluded. The 15:15 Victory client progression reads Diamond II 87 LP on kirby with hair and patch 25.17. The upload ends with the second game's client screens.",
+        "summonerSpellsAt": 1800,
+        "rankSource": "footage",
+        "rankAt": 2647,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
