@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:30:25.681Z",
+  "updatedAt": "2026-12-18T23:32:37.099Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18390,7 +18390,7 @@
       "title": "My secret Fiddle Mid Birthday strategy that makes you pop off and win (if it's your birthday)",
       "publishedAt": "2025-04-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fiddlesticks"
       ],
@@ -18401,6 +18401,10 @@
           "seconds": 1417,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1417
       ]
     },
     {
@@ -85222,6 +85226,124 @@
         "rankSource": "footage",
         "rankAt": 3967,
         "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "IJBMsXRiAWs",
+      "startSeconds": 0,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        6653,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=IJBMsXRiAWs&t=1399s",
+        "gameplayAt": 2,
+        "laneAt": 42,
+        "scoreboardAt": 1399,
+        "notes": "Unlabelled first chapter verified by opening gameplay, a full rune overlay, mid lane versus Kayle, and ending scoreboard. Victory header says Promoted to Diamond II. Inventory includes Shattered Armguard and Dark Seal, excluded as components.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1399,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "IJBMsXRiAWs",
+      "startSeconds": 1417,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=IJBMsXRiAWs&t=2301s",
+        "gameplayAt": 1419,
+        "laneAt": 1453,
+        "scoreboardAt": 2301,
+        "notes": "Orianna in mid, confirmed by selected opposing portrait and final scoreboard. Same Comet/Domination paths; no full rune page in opening footage. Final victory scoreboard confirms 6/1/3 and Malignance plus Sorcerer's Shoes. No own rank tier visible.",
+        "summonerSpellsAt": 1422,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 0,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       }
