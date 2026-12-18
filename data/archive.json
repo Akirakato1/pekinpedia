@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:55:59.181Z",
+  "updatedAt": "2026-12-18T17:01:17.816Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14795,9 +14795,10 @@
       "title": "First try on New Zoe Build and easily dropping 21 Kills",
       "publishedAt": "2025-07-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Zoe"
+        "Zoe",
+        "Kindred"
       ],
       "publishedTimestamp": "2025-07-31T01:09:58.000Z",
       "durationSeconds": 3072,
@@ -14810,6 +14811,10 @@
           "seconds": 1608,
           "label": "Kindred Jungle"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1608
       ]
     },
     {
@@ -68082,6 +68087,125 @@
         "rankAt": 4237,
         "runeSource": "footage",
         "runesAt": 1860
+      }
+    },
+    {
+      "videoId": "W1hO5aINo0c",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.14.1",
+      "kda": {
+        "assists": 7,
+        "deaths": 2,
+        "kills": 21
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8226,
+          8210
+        ]
+      },
+      "items": [
+        3152,
+        6655,
+        3041,
+        3100,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=W1hO5aINo0c&t=1606s",
+        "gameplayAt": 4,
+        "laneAt": 58,
+        "scoreboardAt": 1606,
+        "notes": "Zoe mid against Syndra. Final own client scoreboard shows 21/2/7, victory, and five completed items. The own progression screen shows Master.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1601,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "W1hO5aINo0c",
+      "startSeconds": 1608,
+      "champion": "Kindred",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Gwen",
+      "patch": "15.15.1",
+      "kda": {
+        "assists": 8,
+        "deaths": 2,
+        "kills": 10
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8014
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8100,
+        "secondary": [
+          8143,
+          8135
+        ]
+      },
+      "items": [
+        6676,
+        3078,
+        3047,
+        3031
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=W1hO5aINo0c&t=3070s",
+        "gameplayAt": 1610,
+        "laneAt": 1666,
+        "scoreboardAt": 3070,
+        "notes": "Kindred jungles with Flash and Smite. Enemy jungle is Gwen, confirmed on honor and final scoreboard. Final scoreboard shows 10/2/8 victory; own progression screen shows Master.",
+        "summonerSpellsAt": 1610,
+        "rankSource": "footage",
+        "rankAt": 3067,
+        "runeSource": "footage",
+        "runesAt": 1610
       }
     }
   ]
