@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:12:29.506Z",
+  "updatedAt": "2026-12-18T21:14:53.954Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16874,7 +16874,7 @@
       "title": "100% Crit Gangplank still scary as ever.. | AP Kogmaw Mid, Malzahar Jungle | Viewer Picks to Chall",
       "publishedAt": "2025-05-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Gangplank",
         "KogMaw",
@@ -16895,7 +16895,12 @@
         }
       ],
       "publishedTimestamp": "2025-05-29T02:20:31.000Z",
-      "durationSeconds": 6174
+      "durationSeconds": 6174,
+      "reviewedGameStarts": [
+        0,
+        2384,
+        4335
+      ]
     },
     {
       "id": "RiyP9NAHWgc",
@@ -24162,52 +24167,184 @@
       "videoId": "YrvWc7FI6ZY",
       "startSeconds": 0,
       "champion": "Gangplank",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "top",
+      "opponent": "Urgot",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 5,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8000,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3078,
+        3031,
+        6676,
+        3171,
+        3036,
+        6673
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=YrvWc7FI6ZY&t=0s",
-        "label": "Gangplank but eat Oranges each time you W",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=YrvWc7FI6ZY&t=2383s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune graphic, Urgot top, final client scoreboard and promotion to Diamond III. Client shows patch 25.10.",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 2383,
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 2383,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 5
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "YrvWc7FI6ZY",
       "startSeconds": 2384,
       "champion": "KogMaw",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Katarina",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 6,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8224,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        4646,
+        3118,
+        3175,
+        4645
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=YrvWc7FI6ZY&t=2384s",
-        "label": "AP Pugmaw Mid but add random pug facts",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=YrvWc7FI6ZY&t=4334s",
+        "label": "Final scoreboard",
+        "notes": "Full edited rune graphic, Katarina mid and final client scoreboard. No own tier readable in checked ending. Client shows patch 25.10.",
+        "gameplayAt": 2386,
+        "laneAt": 2442,
+        "scoreboardAt": 4334,
+        "summonerSpellsAt": 2386,
+        "runeSource": "footage",
+        "runesAt": 2386,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "YrvWc7FI6ZY",
       "startSeconds": 4335,
       "champion": "Malzahar",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Ekko",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 9,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8232
+        ],
+        "secondary": [
+          8137,
+          8105
+        ],
+        "shards": [
+          5005,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        2503,
+        3158,
+        3116
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=YrvWc7FI6ZY&t=4335s",
-        "label": "Malzahar Jungle",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=YrvWc7FI6ZY&t=6172s",
+        "label": "Final scoreboard",
+        "notes": "Full edited opening rune graphic and red buff clear, opposing Ekko confirmed on final scoreboard. Shattered Armguard is a component and excluded. Own rank panel not visible. Client shows patch 25.10.",
+        "gameplayAt": 4337,
+        "laneAt": 4393,
+        "scoreboardAt": 6172,
+        "summonerSpellsAt": 4337,
+        "runeSource": "footage",
+        "runesAt": 4337,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 0
+      },
+      "role": "jungle",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "C_it92eZ4eI",
