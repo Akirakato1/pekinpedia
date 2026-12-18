@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T09:45:33.592Z",
+  "updatedAt": "2026-12-18T09:46:29.578Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13525,7 +13525,7 @@
       "title": "When AP Nidalee Mid gets 500 AP at 15 minutes",
       "publishedAt": "2025-09-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nidalee"
       ],
@@ -13544,6 +13544,10 @@
           "seconds": 2522,
           "label": "Nidalee Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1068
       ]
     },
     {
@@ -13551,7 +13555,7 @@
       "title": "Teaching High Elo to never disrespect Caitlyn Mid again",
       "publishedAt": "2025-09-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Caitlyn"
       ],
@@ -13574,6 +13578,10 @@
           "seconds": 2169,
           "label": "Infinite AD Caitlyn Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        9,
+        1330
       ]
     },
     {
@@ -62931,6 +62939,241 @@
         "rankDivision": 2,
         "runeSource": "footage",
         "runesAt": 3
+      }
+    },
+    {
+      "videoId": "PzaDnGpORXA",
+      "startSeconds": 0,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        1001,
+        6655,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=PzaDnGpORXA&t=1067s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1067,
+        "finalHudAt": 1024,
+        "notes": "The first game's opening rune overlay and HUD show Electrocute, Sudden Impact, Grisly Mementos, Treasure Hunter, Absolute Focus, Gathering Storm, two adaptive shards, scaling health, Flash and Ignite. At in-game 02:06, Nidalee and Qiyana are laning mid. The 18:23 Ranked Solo/Duo victory scoreboard confirms ControlMageEGirl's 8/1/8 and final inventory of Boots, Luden's Companion and Rabadon's Deathcap. Doran's Ring, Dark Seal and the trinket are excluded. The progression screen shows Master, 143 LP, and the client footer shows patch 25.18.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1056,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "PzaDnGpORXA",
+      "startSeconds": 1068,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4646,
+        6655,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=PzaDnGpORXA&t=2504s",
+        "gameplayAt": 1069,
+        "laneAt": 1126,
+        "scoreboardAt": 2504,
+        "finalHudAt": 2503,
+        "notes": "The chapter starts at 17:48, and the following clean game frame shows a reset clock and different lineup. Its opening through the first wave (17:48–18:22) has no edited rune page, so the first game's page is eligible for inheritance. The new HUD separately confirms Flash and Ignite. Nidalee faces Hwei in mid near 02:00 in-game, clear in the frame at 18:46. The final 25:08 HUD and surrender scoreboard show 10/3/3 with Stormsurge, Luden's Companion and Spellslinger's Shoes. Hextech Alternator, Doran's Ring, Dark Seal and the trinket are excluded. The 25:13 Ranked Solo/Duo Victory progression screen shows the same player's own rank Master, 166 LP, and client patch 25.18. The remaining Nidalee Arena chapter at 42:02 is confirmed as Arena at its opening, middle round and near the upload end (42:20, 53:14 and 64:10).",
+        "summonerSpellsAt": 1070,
+        "rankSource": "footage",
+        "rankAt": 2519,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "4BQZJZoEKss",
+      "startSeconds": 9,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 4,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3032,
+        3170,
+        6676
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4BQZJZoEKss&t=1324s",
+        "gameplayAt": 12,
+        "laneAt": 67,
+        "scoreboardAt": 1324,
+        "notes": "The upload briefly previews Arena before transitioning at the Game 1 marker. The opening HUD confirms Flash and Barrier, rune overlay shows First Strike, Cash Back, Biscuit Delivery, Jack Of All Trades, Absolute Focus, Gathering Storm, attack speed, adaptive force and scaling health. Caitlyn visibly lanes mid against Yone at 01:45. The Ranked Solo/Duo Victory scoreboard for ControlMageEGirl confirms 9/4/8 and the final Yun Tal Wildarrows, Swiftmarch and The Collector inventory. Doran's Blade, Long Sword, B. F. Sword and trinket are excluded. The progression page shows Master 116 LP and client patch 25.17.",
+        "summonerSpellsAt": 15,
+        "rankSource": "footage",
+        "rankAt": 1314,
+        "runeSource": "footage",
+        "runesAt": 40
+      }
+    },
+    {
+      "videoId": "4BQZJZoEKss",
+      "startSeconds": 1330,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 1,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6676,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=4BQZJZoEKss&t=2147s",
+        "gameplayAt": 1331,
+        "laneAt": 1356,
+        "finalHudAt": 2147,
+        "notes": "The second Rift match starts at the 22:10 chapter with a reset game clock and changed team lineups. The subsequent early opening through the first wave has no edited rune page; the first game's page is inherited. The scoreboard and HUD independently show Flash on cooldown and Barrier. Caitlyn faces Yone in mid at in-game 01:59. The final unobstructed 15:11 HUD after killing Yone and after the enemy agreed to surrender shows 4/1/0, The Collector and Boots of Swiftness, omitting Doran's Blade, B. F. Sword and trinket. The subsequent client confirms the 15:16 victory, Master 138 LP and 25.17 patch. The remaining Infinite AD Caitlyn Arena segment is confirmed by the two-player Arena combat and bye round at 48:30 and 60:35.",
+        "summonerSpellsAt": 1356,
+        "rankSource": "footage",
+        "rankAt": 2159,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 9
       }
     }
   ]
