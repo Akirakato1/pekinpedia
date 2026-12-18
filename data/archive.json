@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:14:25.809Z",
+  "updatedAt": "2026-12-18T17:17:36.574Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14932,9 +14932,10 @@
       "title": "Bringing back the Full AP Cho'gath 1000+ Damage ults for the climb",
       "publishedAt": "2025-07-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Chogath"
+        "Chogath",
+        "Lissandra"
       ],
       "publishedTimestamp": "2025-07-26T03:10:50.000Z",
       "durationSeconds": 3413,
@@ -14947,6 +14948,10 @@
           "seconds": 1629,
           "label": "Lissandra"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1629
       ]
     },
     {
@@ -68626,6 +68631,100 @@
         "rankAt": 4231,
         "runeSource": "footage",
         "runesAt": 1981
+      }
+    },
+    {
+      "videoId": "n7shK336Wa8",
+      "startSeconds": 0,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 6,
+        "assists": 5,
+        "kills": 11
+      },
+      "runes": null,
+      "items": [
+        3152,
+        4633,
+        3009,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=n7shK336Wa8&t=1627s",
+        "gameplayAt": 12,
+        "laneAt": 58,
+        "scoreboardAt": 1627,
+        "notes": "ChoGath mid against Orianna. Own client scoreboard and rank screen show 11/6/5 victory and Master. Four finished inventory items included.",
+        "summonerSpellsAt": 12,
+        "rankSource": "footage",
+        "rankAt": 1625,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 31,
+            "reason": "Checked the first opening through the initial minion wave. The edit shows no full rune page.",
+            "source": "https://www.youtube.com/watch?v=n7shK336Wa8&t=31s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "n7shK336Wa8",
+      "startSeconds": 1629,
+      "champion": "Lissandra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 14
+      },
+      "runes": null,
+      "items": [
+        3118,
+        3175,
+        4645,
+        3135
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=n7shK336Wa8&t=3410s",
+        "gameplayAt": 1634,
+        "laneAt": 1687,
+        "scoreboardAt": 3410,
+        "notes": "Lissandra mid against Syndra. Own final client scoreboard shows 7/2/14 victory and four finished items. The progression screen shows Master.",
+        "summonerSpellsAt": 1634,
+        "rankSource": "footage",
+        "rankAt": 3397,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1660,
+            "reason": "Checked the opening river movement, scoreboard and first wave. No full rune page appears.",
+            "source": "https://www.youtube.com/watch?v=n7shK336Wa8&t=1660s"
+          }
+        }
       }
     }
   ]
