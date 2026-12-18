@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:55:29.657Z",
+  "updatedAt": "2026-12-18T22:57:24.620Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20032,50 +20032,102 @@
     {
       "id": "KjSZCSwA7KY",
       "title": "PekinWoof destroys High Elo with XERATH for 1 HOUR",
-      "publishedAt": null,
+      "publishedAt": "2025-01-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Xerath"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-09T04:42:47.000Z",
+      "durationSeconds": 3939,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 24,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1683,
+          "label": "Game 3"
+        },
+        {
+          "seconds": 3085,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "00rkrZxarLs",
       "title": "Want to play Leblanc like a god? Here is how.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-08T04:46:25.000Z",
+      "durationSeconds": 2747,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 8,
+          "label": "Game 1 (Easy game)"
+        },
+        {
+          "seconds": 960,
+          "label": "Game 2 (Hard game)"
+        }
+      ]
     },
     {
       "id": "qe9xAJoKn90",
       "title": "I HATE AKALI. Because she is OP. Here let me show you.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Akali"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-07T03:45:47.000Z",
+      "durationSeconds": 2430,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 890,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "_5EVLNgMDLs",
       "title": "Ambessa Mid actually feels amazing to play",
-      "publishedAt": null,
+      "publishedAt": "2025-01-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ambessa"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-06T05:28:14.000Z",
+      "durationSeconds": 3220,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Ambessa Mid"
+        },
+        {
+          "seconds": 1024,
+          "label": "Bonus Zoe Game (Basically full Challenger Lobby. Doublelift on Enemy AD)"
+        }
+      ]
     },
     {
       "id": "Lj3AMQj3Vzk",
