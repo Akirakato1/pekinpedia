@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:32:17.708Z",
+  "updatedAt": "2026-12-18T18:37:45.265Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15503,9 +15503,11 @@
       "title": "When Brand gets his Wet Dream teamfight everyone literally explodes",
       "publishedAt": "2025-07-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Brand"
+        "Brand",
+        "Viego",
+        "Shaco"
       ],
       "publishedTimestamp": "2025-07-07T00:46:33.000Z",
       "durationSeconds": 4725,
@@ -15526,6 +15528,11 @@
           "seconds": 3001,
           "label": "AP Shaco Jungle"
         }
+      ],
+      "reviewedGameStarts": [
+        26,
+        1334,
+        3001
       ]
     },
     {
@@ -71489,6 +71496,183 @@
         "rankAt": 5517,
         "runeSource": "footage",
         "runesAt": 3831
+      }
+    },
+    {
+      "videoId": "CBDXwxKwHjk",
+      "startSeconds": 26,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 9,
+        "assists": 14,
+        "deaths": 2
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8014
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ],
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "primaryStyle": 8200
+      },
+      "items": [
+        2503,
+        3020,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=CBDXwxKwHjk&t=1333s",
+        "gameplayAt": 28,
+        "laneAt": 84,
+        "scoreboardAt": 1333,
+        "notes": "Preview precedes game start. Opening rune overlay, mid Galio, final client scoreboard and Master progression.",
+        "summonerSpellsAt": 28,
+        "rankSource": "footage",
+        "rankAt": 1329,
+        "runeSource": "footage",
+        "runesAt": 28
+      }
+    },
+    {
+      "videoId": "CBDXwxKwHjk",
+      "startSeconds": 1334,
+      "champion": "Viego",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Briar",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 18,
+        "assists": 7,
+        "deaths": 5
+      },
+      "runes": {
+        "secondaryStyle": 8400,
+        "secondary": [
+          8444,
+          8242
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8014
+        ],
+        "primaryStyle": 8000
+      },
+      "items": [
+        6673,
+        3032,
+        3111,
+        3033,
+        3031
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=CBDXwxKwHjk&t=2969s",
+        "gameplayAt": 1336,
+        "laneAt": 1392,
+        "finalHudAt": 2969,
+        "notes": "Opening overlay, early mid Briar and honor confirmation. Last unobstructed death HUD 2969 shows 18/5/7 and full inventory; Shieldbow visible at 2703 before its cooldown. Victory and Master tier shown at 3000.",
+        "summonerSpellsAt": 1336,
+        "rankSource": "footage",
+        "rankAt": 3000,
+        "runeSource": "footage",
+        "runesAt": 1336
+      }
+    },
+    {
+      "videoId": "CBDXwxKwHjk",
+      "startSeconds": 3001,
+      "champion": "Shaco",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Ekko",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 7,
+        "assists": 6,
+        "deaths": 6
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ],
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8236
+        ],
+        "primaryStyle": 8200
+      },
+      "items": [
+        6653,
+        2503,
+        4645,
+        3171
+      ],
+      "result": "win",
+      "summonerSpells": [
+        14,
+        11
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=CBDXwxKwHjk&t=4719s",
+        "gameplayAt": 3003,
+        "laneAt": 3059,
+        "scoreboardAt": 4719,
+        "notes": "Opening rune overlay and Ignite/Smite, blue buff start, final scoreboard and honor screen identify opposing jungler Ekko; rank inherited from earlier games.",
+        "summonerSpellsAt": 3003,
+        "runeSource": "footage",
+        "runesAt": 3003,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1334
       }
     }
   ]
