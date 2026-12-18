@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:41:09.112Z",
+  "updatedAt": "2026-12-18T20:47:41.440Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16583,7 +16583,7 @@
       "title": "I did not think AD Bruiser Sylas would be this insane | ADC Leblanc, Senna Mid, Brand with burn puns",
       "publishedAt": "2025-06-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Brand",
         "Leblanc",
@@ -16609,6 +16609,12 @@
           "seconds": 5025,
           "label": "Brand Mid but make burn puns on kills"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1888,
+        3161,
+        5025
       ]
     },
     {
@@ -77106,6 +77112,241 @@
         "rankDivision": 4,
         "runeSource": "footage",
         "runesAt": 4697
+      }
+    },
+    {
+      "videoId": "DK0tqJHp5U4",
+      "startSeconds": 3161,
+      "champion": "Senna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Pantheon",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 3,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8473,
+          8453
+        ],
+        "shards": [
+          5005,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3170,
+        3031,
+        6672,
+        3094,
+        3124
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DK0tqJHp5U4&t=5024s",
+        "gameplayAt": 3163,
+        "laneAt": 3219,
+        "scoreboardAt": 5024,
+        "notes": "Full opening rune graphic after the invade. Mid matchup, final scoreboard, and Diamond tier visible. Popup obscures division.",
+        "summonerSpellsAt": 3163,
+        "rankSource": "footage",
+        "rankAt": 5004,
+        "runeSource": "footage",
+        "runesAt": 3187
+      }
+    },
+    {
+      "videoId": "DK0tqJHp5U4",
+      "startSeconds": 0,
+      "champion": "Sylas",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Renekton",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8000,
+        "primary": [
+          8437,
+          8446,
+          8444,
+          8451
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3042,
+        3161,
+        3047,
+        6610
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DK0tqJHp5U4&t=1887s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1887,
+        "notes": "Opening top lane and complete rune graphic, final client scoreboard. Client graph footage does not show rank tier.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3161
+      }
+    },
+    {
+      "videoId": "DK0tqJHp5U4",
+      "startSeconds": 1888,
+      "champion": "Leblanc",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "KogMaw",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8304,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3078,
+        3006,
+        3508
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DK0tqJHp5U4&t=3160s",
+        "gameplayAt": 1890,
+        "laneAt": 1946,
+        "scoreboardAt": 3160,
+        "notes": "Bottom lane and opening runes visible. Honor cards at 3145 confirm KogMaw with Thresh. Rank unreadable in checked postgame.",
+        "summonerSpellsAt": 1890,
+        "runeSource": "footage",
+        "runesAt": 1890,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3161
+      }
+    },
+    {
+      "videoId": "DK0tqJHp5U4",
+      "startSeconds": 5025,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8139,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8226,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3020,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DK0tqJHp5U4&t=5930s",
+        "gameplayAt": 5027,
+        "laneAt": 5083,
+        "scoreboardAt": 5930,
+        "notes": "Opening graphic appears after the start. Mid matchup and final scoreboard checked. Rank not visible on the checked postgame screens.",
+        "summonerSpellsAt": 5027,
+        "runeSource": "footage",
+        "runesAt": 5035,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3161
       }
     }
   ]
