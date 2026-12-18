@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:32:59.715Z",
+  "updatedAt": "2026-12-18T16:36:57.326Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14638,9 +14638,10 @@
       "title": "TANK VEIGAR can ONE-SHOT with NO DAMAGE ITEMS?!",
       "publishedAt": "2025-08-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Veigar"
+        "Veigar",
+        "Kayle"
       ],
       "publishedTimestamp": "2025-08-05T01:05:33.000Z",
       "durationSeconds": 2887,
@@ -14657,6 +14658,10 @@
           "seconds": 1274,
           "label": "Kayle Top"
         }
+      ],
+      "reviewedGameStarts": [
+        22,
+        1274
       ]
     },
     {
@@ -67472,6 +67477,123 @@
             "source": "https://www.youtube.com/watch?v=pFzYkWL4fHg&t=1486s"
           }
         }
+      }
+    },
+    {
+      "videoId": "UEixizrWttk",
+      "startSeconds": 22,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.15.1",
+      "kda": {
+        "assists": 5,
+        "kills": 7,
+        "deaths": 2
+      },
+      "runes": {
+        "secondaryStyle": 8200,
+        "primaryStyle": 8300,
+        "shards": [
+          5007,
+          5001,
+          5001
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ]
+      },
+      "items": [
+        3110,
+        8020,
+        3742,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=UEixizrWttk&t=1265s",
+        "gameplayAt": 25,
+        "laneAt": 80,
+        "scoreboardAt": 1265,
+        "notes": "Spoiler preview ends at 0:22. Veigar lanes against Ahri. Final client scoreboard confirms victory, 7/2/5 and all inventory slots.",
+        "summonerSpellsAt": 25,
+        "runeSource": "footage",
+        "runesAt": 25,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1274
+      }
+    },
+    {
+      "videoId": "UEixizrWttk",
+      "startSeconds": 1274,
+      "champion": "Kayle",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Ryze",
+      "patch": "15.15.1",
+      "kda": {
+        "assists": 4,
+        "deaths": 5,
+        "kills": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ],
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          9101,
+          9104,
+          8299
+        ]
+      },
+      "items": [
+        3115,
+        3089,
+        3170
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=UEixizrWttk&t=2836s",
+        "gameplayAt": 1277,
+        "laneAt": 1332,
+        "finalHudAt": 2836,
+        "notes": "Kayle top against Ryze. The final HUD just before the nexus destruction shows 7/5/4 and all six slots. The victory lobby shows Master.",
+        "summonerSpellsAt": 1277,
+        "rankSource": "footage",
+        "rankAt": 2884,
+        "runeSource": "footage",
+        "runesAt": 1277
       }
     }
   ]
