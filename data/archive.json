@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T00:11:14.674Z",
+  "updatedAt": "2026-12-18T00:22:59.613Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -12133,7 +12133,7 @@
       "title": "When Twisted Fate gets 900 AP and throws the most insane Q you will ever see",
       "publishedAt": "2025-10-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "TwistedFate"
       ],
@@ -12152,6 +12152,13 @@
           "seconds": 2857,
           "label": "Game 2 (Scrapped video)"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 19
+      },
+      "reviewedGameStarts": [
+        19,
+        2857
       ]
     },
     {
@@ -12159,7 +12166,7 @@
       "title": "Kayle Mid is MUCH STRONGER than people would think.",
       "publishedAt": "2025-10-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kayle"
       ],
@@ -12174,6 +12181,13 @@
           "seconds": 1595,
           "label": "Game 2"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1596
+      },
+      "reviewedGameStarts": [
+        0,
+        1596
       ]
     },
     {
@@ -12181,7 +12195,7 @@
       "title": "Miss Fortune Mid is SO UNDERRATED. Rush BT and become nearly unkillable in lane.",
       "publishedAt": "2025-10-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "MissFortune"
       ],
@@ -12196,6 +12210,9 @@
           "seconds": 2205,
           "label": "Arena MF"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12203,7 +12220,7 @@
       "title": "This is why Zoe is S+ Tier in High Elo",
       "publishedAt": "2025-10-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -12218,6 +12235,12 @@
           "seconds": 1780,
           "label": "Arena Zoe"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Zoe": 0
+      },
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -16243,7 +16266,7 @@
     {
       "id": "MNx5tRRal_k",
       "title": "I can't believe these picks actually work | Viewer Picks to Challenger | AS Ori, Blitz Mid, Nami Mid",
-      "publishedAt": "2025-05-21",
+      "publishedAt": "2025-05-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16269,12 +16292,14 @@
           "seconds": 3541,
           "label": "AP Nami Mid but occasionally ASMR speak"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-22T00:42:40.000Z",
+      "durationSeconds": 5493
     },
     {
       "id": "hBqZZhZvc80",
       "title": "Diamond Elo doesn't know the power of Rakan Mid. | Viewer Picks to Challenger | Xerath, Lux, Karma",
-      "publishedAt": "2025-05-20",
+      "publishedAt": "2025-05-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16300,12 +16325,14 @@
           "seconds": 4359,
           "label": "W Max Enchanter Lux Support"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-21T00:23:20.000Z",
+      "durationSeconds": 6180
     },
     {
       "id": "uAyAmPYU5nY",
       "title": "Pacifist Tryndamere is funnier than I expected | Viewer Picks to Challenger | Master Yi Mid, Yorick",
-      "publishedAt": "2025-05-19",
+      "publishedAt": "2025-05-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16326,12 +16353,14 @@
           "seconds": 3693,
           "label": "Divorced Yorick Top"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-20T00:22:49.000Z",
+      "durationSeconds": 5585
     },
     {
       "id": "p0WQ6x3OeVg",
       "title": "I made AP TWITCH MID VIABLE AGAIN? | Viewer Picks to Challenger | Poppy Jg, Twitch Mid, Renata Top",
-      "publishedAt": "2025-05-18",
+      "publishedAt": "2025-05-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16352,7 +16381,9 @@
           "seconds": 4266,
           "label": "Renata Top"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-19T01:45:56.000Z",
+      "durationSeconds": 6065
     },
     {
       "id": "weHdHlcMjaM",
@@ -66789,6 +66820,358 @@
         "rankFromSeconds": 22,
         "runeSource": "same-video",
         "runeFromSeconds": 22
+      }
+    },
+    {
+      "videoId": "deSQzg-Qgxg",
+      "startSeconds": 19,
+      "champion": "TwistedFate",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.21.1",
+      "kda": {
+        "assists": 7,
+        "kills": 15,
+        "deaths": 1
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3100,
+        6655,
+        3175,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=deSQzg-Qgxg&t=1491s",
+        "gameplayAt": 19,
+        "laneAt": 78,
+        "scoreboardAt": 1491,
+        "finalHudAt": 1478,
+        "notes": "The spoiler card says the teaser ends at 0:19, and the first Rift game is visible at that second before its published chapter marker. The starting HUD shows Flash and Teleport and the full edited rune page. Twisted Fate faces Hwei in mid at 02:01 in game. The 12:50 and 23:55 footage has the same lineup, continuously progressing in-game clock and inventory. The late HUD and in-game scoreboard confirm Goodras Hips' 15/1/7 and finished items. Hextech Alternator and the trinket are excluded. The client confirms a 25:34 Ranked Solo/Duo victory, Master 108 LP and patch 25.21. The video cuts to Arena at 25:16. Its opening augment cards, late rounds and first-place results verify that the section belongs to a different mode.",
+        "summonerSpellsAt": 22,
+        "rankSource": "footage",
+        "rankAt": 1514,
+        "runeSource": "footage",
+        "runesAt": 22
+      }
+    },
+    {
+      "videoId": "deSQzg-Qgxg",
+      "startSeconds": 2857,
+      "champion": "TwistedFate",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Caitlyn",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 5,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3135,
+        3100,
+        4646,
+        6655,
+        3041
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=deSQzg-Qgxg&t=4605s",
+        "gameplayAt": 2857,
+        "laneAt": 2910,
+        "scoreboardAt": 4605,
+        "finalHudAt": 4602,
+        "notes": "The published second-game marker follows the Arena results and opens a new Rift game. The starting HUD shows Flash and Teleport, and Twisted Fate faces Caitlyn in mid near 02:00 in game. The end HUD and in-game scoreboard confirm Pekin Woof's 13/5/1 and all six finished items. Oracle Lens is excluded. The Ranked Solo/Duo Progression screen confirms a 30:16 defeat, Master 0 LP and patch 25.21. The second opening through the first waves shows no full rune overlay. Both scoreboards show First Strike and Sorcery, and both Doran's Ring starts show 704 maximum health, 39 ability power, 0.63 attack speed and 330 movement speed. Game 2 uses the same-video rune fallback.",
+        "summonerSpellsAt": 2865,
+        "rankSource": "footage",
+        "rankAt": 4614,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 19
+      }
+    },
+    {
+      "videoId": "6nZI6KvDUs4",
+      "startSeconds": 0,
+      "champion": "Kayle",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Garen",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          9101,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3170,
+        3115,
+        3089,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6nZI6KvDUs4&t=1594s",
+        "gameplayAt": 0,
+        "laneAt": 74,
+        "scoreboardAt": 1594,
+        "notes": "Kayle starts with Flash and Teleport and faces Garen in mid at 2:05 in-game. The Ranked Solo/Duo scoreboard shows a 6/2/5 victory at 27:04, with Swiftmarch, Nashor's Tooth, Rabadon's Deathcap and Banshee's Veil as the finished inventory. The progression screen shows Master 21 LP.",
+        "summonerSpellsAt": 21,
+        "rankSource": "footage",
+        "rankAt": 1589,
+        "runeSource": "footage",
+        "runesAt": 21
+      }
+    },
+    {
+      "videoId": "6nZI6KvDUs4",
+      "startSeconds": 1596,
+      "champion": "Kayle",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 3,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          9101,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3100,
+        3170,
+        3115,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6nZI6KvDUs4&t=3066s",
+        "gameplayAt": 1596,
+        "laneAt": 1653,
+        "scoreboardAt": 3066,
+        "notes": "The prior game's client remains at 26:35, and the new Kayle game is visible at 26:36. The first scoreboard shows Flash and Teleport. Kayle faces Malzahar in mid at 2:06 in-game. The opening through the first mid wave shows no second rune card, and the keystone and starting health match Game 1. The Ranked Solo/Duo scoreboard shows an 8/3/4 victory at 25:15, with Lich Bane, Swiftmarch, Nashor's Tooth and Rabadon's Deathcap. The Lillia Hoof Pics progression screen shows Master 75 LP.",
+        "summonerSpellsAt": 1598,
+        "rankSource": "footage",
+        "rankAt": 3055,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "fj6pYu2yzrA",
+      "startSeconds": 0,
+      "champion": "MissFortune",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 5,
+        "assists": 10
+      },
+      "runes": null,
+      "items": [
+        3072,
+        3170,
+        6676,
+        3031,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=fj6pYu2yzrA&t=2203s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 2203,
+        "finalHudAt": 2182,
+        "notes": "Level-one Miss Fortune starts with Flash and Barrier, then lanes against Orianna mid at 1:59. Her late in-game scoreboard shows Infinity Edge, Bloodthirster, Lord Dominik’s Regards, The Collector and Swiftmarch, plus a Serrated Dirk component and trinket. The Ranked Solo/Duo victory Stats panel on client patch 25.21 confirms 8/5/10 after 37:26. The rest of the upload shows Arena setup and multiple rounds. The closing scoreboard confirms those item identities, and the preceding own progression panel confirms Master at 56 LP.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 2202,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 59,
+            "reason": "Checked the full opening through the first waves and the end-of-game client panels. The visible footage does not show a complete rune page with the minor runes and stat shards.",
+            "source": "https://www.youtube.com/watch?v=fj6pYu2yzrA&t=59s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "-EnAgQcrtTQ",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ornn",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 1,
+        "assists": 19
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "primaryStyle": 8100,
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        3175,
+        3041,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-EnAgQcrtTQ&t=1773s",
+        "gameplayAt": 0,
+        "laneAt": 43,
+        "scoreboardAt": 1773,
+        "notes": "The upload opens directly on live Rift footage at in-game 1:17 with Flash and Ignite. Zoe faces Ornn mid at exactly in-game 2:00. The t=4 rune overlay shows the full page but selects the scaling Health shard. The actual level-one HUD has 785 max HP with Doran’s Ring and no other max-health items or buffs. Zoe has 630 base HP and Doran’s Ring adds 90 on patch 15.21.1, confirming the +65 flat Health shard. Level two and eighteen max HP also match within rounding. Master is confirmed in the player's postgame progression, and the scoreboard confirms a 13/1/19 victory after 30:27 on client patch 25.21. Blighting Jewel is excluded as an unfinished component. The 29:40 chapter is Arena, confirmed at t=1798.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 1770,
+        "runeSource": "footage",
+        "runesAt": 4
       }
     }
   ]
