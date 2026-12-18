@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T01:54:36.739Z",
+  "updatedAt": "2026-12-18T02:04:01.035Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13377,7 +13377,7 @@
       "title": "The most insane Hwei combo I have ever done",
       "publishedAt": "2025-09-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -13396,6 +13396,12 @@
           "seconds": 2222,
           "label": "Arena Hwei"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Hwei Mid": 17
+      },
+      "reviewedGameStarts": [
+        17
       ]
     },
     {
@@ -13403,7 +13409,7 @@
       "title": "AP Twitch Mid is SO GOOD for CARRYING. Even in LOSING GAMES...",
       "publishedAt": "2025-09-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Twitch"
       ],
@@ -13422,6 +13428,13 @@
           "seconds": 3790,
           "label": "Twitch Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1983
+      },
+      "reviewedGameStarts": [
+        0,
+        1983
       ]
     },
     {
@@ -13429,7 +13442,7 @@
       "title": "This is how I make Lux Mid look OP and broken in High Elo",
       "publishedAt": "2025-09-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -13448,6 +13461,13 @@
           "seconds": 3321,
           "label": "Lux Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2 (ft. Unhinged Warwick Top Teammate)": 1632
+      },
+      "reviewedGameStarts": [
+        0,
+        1632
       ]
     },
     {
@@ -13455,7 +13475,7 @@
       "title": "Making Masters look Bronze since Riot BUFFED HWEI...?! Now he's insane...",
       "publishedAt": "2025-09-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -13470,6 +13490,9 @@
           "seconds": 1679,
           "label": "Arena Hwei"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -17463,45 +17486,85 @@
     {
       "id": "mDT2pcm3Ev4",
       "title": "Movement Speed Veigar is SO STRONG and SO FUN. No one can catch you OR run from you.",
-      "publishedAt": null,
+      "publishedAt": "2025-04-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
+      ],
+      "publishedTimestamp": "2025-04-14T05:28:32.000Z",
+      "durationSeconds": 3066,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1618,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "awAXAdxMDWY",
       "title": "No one respects Lillia Mid in High Elo. So I dropped 20 Kills just to teach them a lesson",
-      "publishedAt": null,
+      "publishedAt": "2025-04-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lillia"
+      ],
+      "publishedTimestamp": "2025-04-13T01:42:42.000Z",
+      "durationSeconds": 3535,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1611,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "XLIpbjrNlIw",
       "title": "How to play Zoe so amazingly well that your team pings you for being so good after you pop off",
-      "publishedAt": null,
+      "publishedAt": "2025-04-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-04-12T04:08:13.000Z",
+      "durationSeconds": 3994,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1873,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "IJBMsXRiAWs",
       "title": "My secret Fiddle Mid Birthday strategy that makes you pop off and win (if it's your birthday)",
-      "publishedAt": null,
+      "publishedAt": "2025-04-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Fiddlesticks"
+      ],
+      "publishedTimestamp": "2025-04-11T02:29:02.000Z",
+      "durationSeconds": 2303,
+      "chapters": [
+        {
+          "seconds": 1417,
+          "label": "Game 2"
+        }
       ]
     },
     {
@@ -70741,6 +70804,357 @@
         "runeSource": "footage",
         "runesAt": 4,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "xkD1PeZpP3s",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Smolder",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 4,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        4646,
+        3118,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xkD1PeZpP3s&t=1625s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1625,
+        "notes": "The live game's opening edited rune card shows Dark Harvest with Cheap Shot, Grisly Mementos, Ultimate Hunter, Axiom Arcanist and Gathering Storm. The opening HUD shows Flash and Barrier, and Lux faces Smolder in mid at in-game 2:09. The 27:32 ranked victory scoreboard confirms 14/4/7 and four completed items and boots, excluding Dark Seal, one empty slot and the trinket. Patch 25.18 is visible in the client. The player progression screen directly shows Diamond II 29 LP.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1598,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "xkD1PeZpP3s",
+      "startSeconds": 1632,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 7,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        4645,
+        3118,
+        3020,
+        4646
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xkD1PeZpP3s&t=3316s",
+        "gameplayAt": 1632,
+        "laneAt": 1689,
+        "scoreboardAt": 3316,
+        "finalHudAt": 3277,
+        "notes": "The t1631 previous scoreboard precedes the clear new game at t1632. Lux faces Malzahar in mid at in-game 2:06, with Flash and Barrier. The 28:49 defeat is visible in the player's own match history scoreboard shown on the footage, which confirms 9/7/7 and the four completed items and boots. Dark Seal, Needlessly Large Rod and the trinket are excluded. Client patch 25.18. The remaining chapter is Arena, verified Round 1, Round 7 and Round 15. The full second opening through the first waves and the remaining client Graphs were checked. No complete rune page or rank tier for the second game appears, so its rank uses the agreed same-video fallback from the same account.",
+        "summonerSpellsAt": 1633,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1688,
+            "reason": "The early second game opening does not display a distinct complete rune card. Its visible Comet and Manaflow indicators conflict with the first game's Dark Harvest page, so the first page cannot be carried over.",
+            "source": "https://www.youtube.com/watch?v=xkD1PeZpP3s&t=1688s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "LQU_RlurjMM",
+      "startSeconds": 17,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 8,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        4628,
+        3102,
+        3020,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=LQU_RlurjMM&t=2196s",
+        "gameplayAt": 17,
+        "laneAt": 74,
+        "scoreboardAt": 2196,
+        "notes": "The opening spoiler ends shortly after the 0:16 chapter marker. Clear live level-one gameplay begins at t=17; the full rune overlay and Flash/Teleport are directly shown at t=19. Hwei faces Orianna in mid at the early waves, including in-game 2:12. The player's own rank progression shows Diamond I. The final scoreboard confirms an 11/8/16 victory at 37:08 on client patch 25.18. Blighting Jewel is excluded as a component. The remaining chapter is Arena, confirmed at t=2935 and t=3631.",
+        "summonerSpellsAt": 19,
+        "rankSource": "footage",
+        "rankAt": 2193,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 19
+      }
+    },
+    {
+      "videoId": "5Q0BdTjxIUY",
+      "startSeconds": 0,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Anivia",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3115,
+        3158,
+        3089,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5Q0BdTjxIUY&t=1955s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1955,
+        "notes": "The starting HUD shows Flash and Ghost. The edited rune card shows Press the Attack, Presence of Mind, Legend: Alacrity and Cut Down with Absolute Focus and Gathering Storm, plus Attack Speed, Adaptive Force and flat Health. Twitch and Anivia directly lane against each other in mid at 2:10 in-game. The Ranked Solo/Duo client shows a 33:06 victory with 6/3/7 KDA and Nashor's Tooth, Ionian Boots of Lucidity, Rabadon's Deathcap and Banshee's Veil. Needlessly Large Rod, Dark Seal and Farsight Alteration are excluded. The kirby with hair progression screen directly shows Diamond II, 58 LP.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1937,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "5Q0BdTjxIUY",
+      "startSeconds": 1983,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Diana",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 6,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        3171,
+        3102,
+        3115
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5Q0BdTjxIUY&t=3775s",
+        "gameplayAt": 1983,
+        "laneAt": 2015,
+        "scoreboardAt": 3775,
+        "notes": "The actual Game 2 gameplay cut is between 33:02.099 and 33:02.932, with the first whole-second playable link at 33:03. The early HUD shows Flash and Barrier. The complete sampled opening through the first minion wave at 1:52 in-game has no edited rune card, and the starting scoreboard confirms the same Press the Attack and Sorcery paths. Starting stats also match Game 1, including 30 AP, 785 HP and 0.77 attack speed with Doran's Ring. Diana directly opposes Twitch in mid. The 25.18 Ranked Solo/Duo victory client at 30:56 confirms a 17/6/12 KDA and Rabadon's Deathcap, upgraded Crimson Lucidity boots, Banshee's Veil and Nashor's Tooth. Shattered Armguard, Dark Seal and Farsight Alteration are excluded. The Pekin Woof progression screen displays Master. The subsequent Twitch Arena chapter shows Round 1 augment selection at 1:03:34, Round 6 at 1:13:48 and Round 12 at 1:24:10.",
+        "summonerSpellsAt": 1987,
+        "rankSource": "footage",
+        "rankAt": 3774,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "Oe91OsxpdfE",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Velkoz",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3175,
+        4628,
+        2503,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Oe91OsxpdfE&t=1667s",
+        "gameplayAt": 0,
+        "laneAt": 71,
+        "scoreboardAt": 1667,
+        "notes": "The upload opens during a level-one Rift invade. The edited overlay shows the full rune page and the HUD shows Flash/Teleport. Following the invade, Hwei faces Vel'Koz in mid at exactly 02:00 in game, confirmed again at 02:17. The 27:25 Ranked Solo/Duo postgame scoreboard confirms kirby with hair's 15/1/3 and completed inventory. Doran's Ring and Stealth Ward are excluded. The account's own header reads Promoted to Diamond II, and the client shows patch 25.18. The subsequent Arena chapter is confirmed in its opening augment selection, middle round and final second-place screen.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1667,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 3
       }
     }
   ]
