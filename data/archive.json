@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:17:22.003Z",
+  "updatedAt": "2026-12-18T22:18:25.251Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17623,7 +17623,7 @@
       "title": "These next viewer picks are gonna get me out of Emerald | Zac Support, Briar Top, Kayle Support",
       "publishedAt": "2025-05-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Zac",
         "Briar",
@@ -17644,7 +17644,12 @@
         }
       ],
       "publishedTimestamp": "2025-05-10T00:37:26.000Z",
-      "durationSeconds": 5694
+      "durationSeconds": 5694,
+      "reviewedGameStarts": [
+        0,
+        1888,
+        4150
+      ]
     },
     {
       "id": "WbEM3XFvjJw",
@@ -27878,52 +27883,184 @@
       "videoId": "MfzGvgYlhzA",
       "startSeconds": 0,
       "champion": "Zac",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Nami",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 26
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "primary": [
+          8439,
+          8463,
+          8473,
+          8453
+        ],
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8345
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3002,
+        3190,
+        3869,
+        2502,
+        3174,
+        3084
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=MfzGvgYlhzA&t=0s",
-        "label": "Zac Support",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=MfzGvgYlhzA&t=1887s",
+        "label": "Final scoreboard",
+        "notes": "Edited opening rune page and starting spells, bot lane support quest item and opposing support Nami confirmed on final scoreboard; Platinum IV in own progression screen.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1887,
+        "summonerSpellsAt": 30,
+        "rankSource": "footage",
+        "rankAt": 1883,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 30
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "MfzGvgYlhzA",
       "startSeconds": 1888,
       "champion": "Briar",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Riven",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 6,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8005,
+          9111,
+          9105,
+          8299
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8444,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        2501,
+        3047,
+        6610,
+        3153
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=MfzGvgYlhzA&t=1888s",
-        "label": "Briar Top (was asked Mid but filled Top)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=MfzGvgYlhzA&t=4149s",
+        "label": "Final scoreboard",
+        "notes": "Edited rune overlay and opening spells; filled top against Riven, final client scoreboard. No readable own rank during this postgame sequence.",
+        "gameplayAt": 1890,
+        "laneAt": 1946,
+        "scoreboardAt": 4149,
+        "summonerSpellsAt": 1890,
+        "runeSource": "footage",
+        "runesAt": 1890,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "MfzGvgYlhzA",
       "startSeconds": 4150,
       "champion": "Kayle",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Milio",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8100,
+        "secondary": [
+          8140,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3158,
+        3115,
+        6617
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=MfzGvgYlhzA&t=4150s",
-        "label": "Kayle Support (Cursed)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=MfzGvgYlhzA&t=5692s",
+        "label": "Final scoreboard",
+        "notes": "Edited rune overlay and Flash/Heal, started bot lane with support item against Kai'Sa and Milio; opposing support also visible throwing a fireball at 4282 and pinged at 4340. Final scoreboard shows completed boots, Nashor's Tooth, and Moonstone Renewer; no completed support quest item remains. Postgame teammate profile is unrelated to own rank.",
+        "gameplayAt": 4152,
+        "laneAt": 4208,
+        "scoreboardAt": 5692,
+        "finalHudAt": 5652,
+        "summonerSpellsAt": 4155,
+        "runeSource": "footage",
+        "runesAt": 4152,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "support",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "WbEM3XFvjJw",
