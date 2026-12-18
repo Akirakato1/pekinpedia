@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:03:33.008Z",
+  "updatedAt": "2026-12-18T21:07:13.143Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16763,7 +16763,7 @@
       "title": "INFINITY EDGE NEEKO ACTUALLY FEELS CRAZY... | Viewer Picks to Challenger | Yone Mid, Leona Top",
       "publishedAt": "2025-06-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Neeko",
         "Yone",
@@ -16784,7 +16784,12 @@
         }
       ],
       "publishedTimestamp": "2025-06-01T03:57:39.000Z",
-      "durationSeconds": 5482
+      "durationSeconds": 5482,
+      "reviewedGameStarts": [
+        0,
+        1836,
+        3437
+      ]
     },
     {
       "id": "_m7QbVjLVks",
@@ -23964,35 +23969,122 @@
       "videoId": "P1tNb0RMxOI",
       "startSeconds": 0,
       "champion": "Neeko",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Tristana",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 4,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8304,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3032,
+        3031,
+        3172,
+        6675,
+        3036
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=P1tNb0RMxOI&t=0s",
-        "label": "Copycat Neeko (Copy Tristana Items)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=P1tNb0RMxOI&t=1835s",
+        "label": "Final scoreboard",
+        "notes": "Opening complete rune page, bot lane and Tristana matchup verified from lane footage and honor cards at 1795. Final client scoreboard. Rank not visible on checked postgame.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1835,
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1836
+      },
+      "role": "bot",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "P1tNb0RMxOI",
       "startSeconds": 1836,
       "champion": "Yone",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Tristana",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 2,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          9101,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3153,
+        3031,
+        3047,
+        6673
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=P1tNb0RMxOI&t=1836s",
-        "label": "Yone but speak about how hard he is and how fun he is",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=P1tNb0RMxOI&t=3436s",
+        "label": "Final scoreboard",
+        "notes": "Full edited rune page, observed Tristana mid matchup, final scoreboard and Emerald I progression panel.",
+        "gameplayAt": 1838,
+        "laneAt": 1894,
+        "scoreboardAt": 3436,
+        "summonerSpellsAt": 1838,
+        "rankSource": "footage",
+        "rankAt": 3432,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 1838
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "P1tNb0RMxOI",
@@ -24000,16 +24092,59 @@
       "champion": "Leona",
       "lane": "top",
       "opponent": "Gwen",
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 8,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8000,
+        "primary": [
+          8437,
+          8446,
+          8444,
+          8451
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5001,
+          5011
+        ]
+      },
+      "items": [
+        3121,
+        6664,
+        3075,
+        3173
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=P1tNb0RMxOI&t=3437s",
-        "label": "Bruiser Leona Top (Went Tank cuz Gwen AP Matchup)",
-        "notes": "The creator identifies this game in the video description. The chapter names Gwen as the matchup."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=P1tNb0RMxOI&t=5479s",
+        "label": "Final scoreboard",
+        "notes": "Full opening rune overlay, Gwen top confirmed in lane footage. Final HUD at 5440 and own in-video match-history row at 5479 confirm the KDA, duration and finished items. Rank tier not shown in the inspected ending.",
+        "gameplayAt": 3439,
+        "laneAt": 3495,
+        "scoreboardAt": 5479,
+        "summonerSpellsAt": 3439,
+        "runeSource": "footage",
+        "runesAt": 3439,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1836
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "YrvWc7FI6ZY",
