@@ -171,7 +171,7 @@ function audit(archive, assets) {
   const errors = [];
   const warnings = [];
   const check = (valid, message) => { if (!valid) errors.push(message); return valid; };
-  const scope = validDate(archive.from) ? archive.from : '2023-01-01';
+  const scope = validDate(archive.from) ? archive.from : '2025-01-01';
   check(archive.schemaVersion === 1 && validDate(archive.from), 'unsupported archive schema or date range');
   const videos = new Map();
   const games = new Map();
@@ -180,10 +180,13 @@ function audit(archive, assets) {
   check(channels.size === archive.channels.length, 'duplicate channel ID');
 
   for (const video of archive.videos) {
-    const { id, title, channelId, status, publishedAt } = video;
+    const { id, title, channelId, status, publishedAt, publicationYear } = video;
     check(typeof id === 'string' && /^[\w-]{11}$/.test(id) && !videos.has(id), `${id}: invalid or duplicate video ID`);
     check(typeof title === 'string' && title.trim().length && channels.has(channelId), `${id}: missing title or unknown channel`);
     check(publishedAt == null || (validDate(publishedAt) && publishedAt >= scope), `${id}: invalid publication date or outside archive scope`);
+    check(publicationYear === undefined || (whole(publicationYear, Number(scope.slice(0, 4))) && publicationYear <= 9999 &&
+      (publishedAt == null || (validDate(publishedAt) && Number(publishedAt.slice(0, 4)) === publicationYear))),
+      `${id}: invalid or conflicting publication year`);
     check(video.durationSeconds === undefined || whole(video.durationSeconds, 1), `${id}: invalid upload duration`);
     check(['unreviewed', 'partial', 'reviewed', 'excluded'].includes(status), `${id}: invalid video status`);
     for (const champion of video.champions ?? []) check(known(assets.champions, champion), `${id}: unknown champion mention ${champion}`);
@@ -236,15 +239,15 @@ function audit(archive, assets) {
   }
 
   const years = new Map();
-  const rowFor = date => {
-    const year = validDate(date) ? date.slice(0, 4) : 'Unknown';
+  const rowFor = (date, publicationYear) => {
+    const year = validDate(date) ? date.slice(0, 4) : whole(publicationYear, 1) ? String(publicationYear) : 'Unknown';
     if (!years.has(year)) years.set(year, { Uploads: 0, Reviewed: 0, 'No Rift': 0, Games: 0, Chapter: 0, Context: 0, Gameplay: 0, Scoreboard: 0, 'Final HUD': 0, Complete: 0, Accounted: 0 });
     return years.get(year);
   };
   const columns = { chapter: 'Chapter', 'chapter-context': 'Context', video: 'Gameplay', scoreboard: 'Scoreboard', 'final-hud': 'Final HUD' };
   for (const video of videos.values()) {
     const matches = byVideo.get(video.id) ?? [];
-    const row = rowFor(video.publishedAt);
+    const row = rowFor(video.publishedAt, video.publicationYear);
     row.Uploads += 1;
     if (video.status === 'reviewed') {
       row.Reviewed += 1;

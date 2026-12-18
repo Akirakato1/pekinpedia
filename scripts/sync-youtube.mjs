@@ -204,6 +204,7 @@ async function sync() {
         const existing = previous.get(video.id);
         const updated = { status: 'unreviewed', ...existing, ...video };
         delete updated.publishedLabel;
+        delete updated.publicationYear;
         const matches = readTitleChampions(video.title, patterns);
         const remembered = existing?.title === video.title ? existing.champions || [] : [];
         const champions = [...new Set([...remembered, ...(reviewedChampions.get(video.id) ?? []), ...matches])];

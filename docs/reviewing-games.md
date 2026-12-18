@@ -1,6 +1,6 @@
 # Reviewing a game from YouTube
 
-The starting-spell backfill covers every existing game from uploads dated January 1 through December 31, 2026 UTC. Use the upload date in the archive. The first 2026 upload is [the January 1 LeBlanc guide](https://www.youtube.com/watch?v=q_7oY7Ju3F0).
+The archive covers PekinWoof’s uploads dated January 1, 2025 UTC onward. Use the upload date in the archive. When the year of a pending upload is confirmed but the exact day is still unknown, use `publishedAt: null` and record `publicationYear`. The 2025 historical backfill uses the footage and local patch assets for its game reviews.
 
 1. Open the upload using its timestamped link and work through its Summoner’s Rift games in order. Across a cut, look for a fresh game clock, a changed champion or team lineup, or a mode change to identify the next segment. Keep the existing game-start timestamp when the archive already has a chapter for that game. Use the [starting-spell checkpoint](#backfill-starting-summoner-spells) to verify both spells for every game in the upload.
 2. Pause on the edited rune-page overlay near the opening. Record the primary path and four selections, the secondary path and two selections, and all three stat shards at `runesAt`. Use the patch shown in the video when available. The overlay can appear before `startSeconds`.
@@ -93,7 +93,7 @@ node scripts/review-game.mjs review.json
 
 The command updates the game at that upload and start time, or adds it if it is missing. To correct a start, supply the old timestamp in `previousStartSeconds` and the corrected timestamp in `startSeconds`. Give `videoDurationSeconds` when the exact length is available. The command checks timestamps against known game boundaries and accepts the boundary second when it still shows the preceding scoreboard.
 
-When YouTube supplies the exact publication time, include `videoPublishedTimestamp` as a UTC ISO timestamp such as `2026-01-01T02:45:35Z`. Convert any displayed offset to UTC first. The command records the UTC publication day, replaces the relative age label, and rejects a timestamp that conflicts with an existing exact time.
+When YouTube supplies the exact publication time, include `videoPublishedTimestamp` as a UTC ISO timestamp such as `2026-01-01T02:45:35Z`. Convert any displayed offset to UTC first. The command records the UTC publication day, replaces the relative age label, and rejects a timestamp that conflicts with an existing exact time or confirmed publication year.
 
 Existing observed ranks and verified rune data are retained when omitted or supplied as `null`. Set `runePageAbsent` to `false` to retract an inherited page. A later patch must still support the original rune selections before they can be carried over.
 
@@ -110,7 +110,7 @@ If a creator’s chapter marker cuts off the final evidence, add `verifiedChapte
 
 ## Backfill starting summoner spells
 
-Join each existing game to its upload by `videoId`. For PekinWoof’s main-channel uploads whose `publishedAt` is in 2026, queue every game that lacks both a recorded `summonerSpells` pair and checked-unavailable spell evidence. Include games in uploads already marked reviewed. Group the queue by upload date, then by game start, so a single playback session can cover multiple games. Use `videoId` and `startSeconds` together as the game key and recheck the current archive before applying each review. If a game’s playback fails, leave it pending for the next run and work through the rest of the accessible queue.
+Join each existing game to its upload by `videoId`. For PekinWoof’s main-channel uploads within the archive’s date range, queue every game that lacks both a recorded `summonerSpells` pair and checked-unavailable spell evidence. Include games in uploads already marked reviewed. Group the queue by upload date, then by game start, so a single playback session can cover multiple games. Use `videoId` and `startSeconds` together as the game key and recheck the current archive before applying each review. If a game’s playback fails, leave it pending for the next run and work through the rest of the accessible queue.
 
 Open the timestamped game link and find the first clear HUD showing PekinWoof’s champion. Read the two summoner spell icons next to the champion abilities from left to right, normally D then F. If an overlay covers the slots or the icons are dimmed, check neighboring opening frames, preferably while the champion is still at the fountain or before the first wave. With Unsealed Spellbook, only use footage that confirms the original picks before a swap. Verify each game’s two icons in its own footage, including later games of the same upload.
 
@@ -128,6 +128,6 @@ Submit one JSON record per existing game, using its original start time. Use the
 
 Use the [review command above](#add-or-update-the-archive) with this file. The spell checkpoint is a whole second on the upload timeline. If the opening was checked but an edit or obstruction prevents confirmation of the two starting spells, submit `evidence.gameplayAt` for a clear frame of the game and `evidence.unavailable.summonerSpells` with `checked: true`, its timestamp, and a specific reason. Leave interrupted or uninspected footage pending. If an exact public match record supplies the starting slots, use `evidence.summonerSpellsSource: "match-record"` and its verified `matchId` or `matchSource` in place of `summonerSpellsAt`. Confirm the game by champion, KDA, duration, and lineup before applying external evidence.
 
-Save verified games in batches as you go. Use the archive to resume with the remaining 2026 games after a batch or interruption.
+Save verified games in batches as you go. Use the archive to resume with the remaining games after a batch or interruption.
 
 Run `node scripts/audit-archive.mjs` before publishing a batch. The audit reports review coverage and flags broken references, timestamp boundaries, invalid builds, and unsupported source labels. Review the original footage for any flagged rows.

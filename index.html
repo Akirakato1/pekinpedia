@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=match-sharing">
-  <script type="module" src="js/app.js?v=share-rune-board"></script>
+  <script type="module" src="js/app.js?v=season-filter"></script>
   <script type="module" src="js/twitch-status.js"></script>
 </head>
 <body>
@@ -49,9 +49,13 @@
 
     <section class="archive" id="archive" aria-labelledby="archive-title">
       <div class="archive-heading">
-        <div><h2 id="archive-title">Explore the archive</h2><p id="archive-description">Browse games and guide uploads by champion and role.</p></div>
+        <div><h2 id="archive-title">Explore the archive</h2><p id="archive-description">Browse games and guide uploads from 2025 onward by season, champion and role.</p></div>
       </div>
       <div class="archive-filters">
+        <div class="filter-row">
+          <span class="filter-label" id="season-filter-label">Seasons</span>
+          <div class="filter-options" id="season-strip" role="group" aria-labelledby="season-filter-label"></div>
+        </div>
         <div class="filter-row">
           <span class="filter-label" id="role-filter-label">Roles</span>
           <div class="filter-options" role="group" aria-labelledby="role-filter-label">

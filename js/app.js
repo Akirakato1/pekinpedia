@@ -50,6 +50,9 @@ const pageSize = 12;
 const favoritesStorageKey = 'pekinpedia:favorites';
 const roles = { top: 'Top', jungle: 'Jungle', mid: 'Mid', bot: 'Bot carry', support: 'Support' };
 const filterRoles = Object.keys(roles);
+const firstArchiveYear = 2025;
+const firstArchiveSeason = firstArchiveYear - 2010;
+const filterSeasons = new Set([firstArchiveSeason, firstArchiveSeason + 1]);
 const ranks = { unranked: 'Unranked', iron: 'Iron', bronze: 'Bronze', silver: 'Silver', gold: 'Gold', platinum: 'Platinum', emerald: 'Emerald', diamond: 'Diamond', master: 'Master', grandmaster: 'Grandmaster', challenger: 'Challenger' };
 const divisions = ['I', 'II', 'III', 'IV'];
 const actions = new Map();
@@ -62,7 +65,7 @@ let matches = [];
 let highlight = -1;
 const params = new URLSearchParams(location.search);
 const requestedView = params.get('view');
-const state = { champions: new Set(), roles: new Set(), view: ['videos', 'favorites'].includes(requestedView) ? requestedView : 'games', sort: 'newest', page: 1 };
+const state = { champions: new Set(), roles: new Set(), seasons: new Set(), view: ['videos', 'favorites'].includes(requestedView) ? requestedView : 'games', sort: 'newest', page: 1 };
 const favorites = readFavorites();
 
 if (state.view === 'favorites') {
@@ -95,6 +98,17 @@ function videoDate(video, includeTime = false) {
   if (Number.isNaN(date.getTime())) return 'Upload date pending';
   if (includeTime && video.publishedTimestamp) return `${timestampLabel.format(date)} UTC`;
   return dateLabel.format(date);
+}
+
+function uploadSeason(video) {
+  const date = new Date(video?.publishedTimestamp || video?.publishedAt || '');
+  const year = Number.isNaN(date.getTime()) ? video?.publicationYear : date.getUTCFullYear();
+  return Number.isInteger(year) ? year - 2010 : null;
+}
+
+function gameSeason(game) {
+  const season = Number(game.patch?.split('.')[0]);
+  return Number.isInteger(season) && season >= firstArchiveSeason ? season : uploadSeason(videoById.get(game.videoId));
 }
 
 function icon(metadata, size, variant = '', decorative = false) {
@@ -582,18 +596,29 @@ function renderBuilds(games) {
 }
 
 function renderFilters() {
+  for (const button of document.querySelectorAll('[data-season]')) button.setAttribute('aria-pressed', state.seasons.has(Number(button.dataset.season)));
   for (const button of document.querySelectorAll('[data-role]')) button.setAttribute('aria-pressed', state.roles.has(button.dataset.role));
   $('#champion-filters').hidden = !state.champions.size;
   $('#champion-strip').innerHTML = [...state.champions].map(id => `<button type="button" class="filter-chip champion-chip" data-champion="${escape(id)}" aria-label="Remove ${escape(championName(id))} filter">${icon(assets.champions[id], 23, '', true)}${escape(championName(id))}<span class="chip-remove" aria-hidden="true">×</span></button>`).join('');
 }
 
-function matchingGames() {
-  return archive.games.filter(game => (!state.champions.size || state.champions.has(game.champion)) && (!state.roles.size || state.roles.has(gameRole(game))));
+function matchingGames({ ignoreChampions = false } = {}) {
+  return archive.games.filter(game =>
+    (!state.seasons.size || state.seasons.has(gameSeason(game))) &&
+    (ignoreChampions || !state.champions.size || state.champions.has(game.champion)) &&
+    (!state.roles.size || state.roles.has(gameRole(game)))
+  );
 }
 
 function matchingVideos(games) {
   const withGames = new Set(games.map(game => game.videoId));
-  return archive.videos.filter(video => video.status !== 'excluded' && (withGames.has(video.id) || (!state.roles.size && (!state.champions.size || video.champions?.some(id => state.champions.has(id))))));
+  return archive.videos.filter(video => {
+    if (video.status === 'excluded') return false;
+    if (withGames.has(video.id)) return true;
+    if (state.roles.size) return false;
+    if (state.seasons.size && (video.status === 'reviewed' || !state.seasons.has(uploadSeason(video)))) return false;
+    return !state.champions.size || video.champions?.some(id => state.champions.has(id));
+  });
 }
 
 function render({ keepFilters = false } = {}) {
@@ -633,8 +658,10 @@ function syncUrl() {
   const url = new URL(location.href);
   url.searchParams.delete('champion');
   url.searchParams.delete('role');
+  url.searchParams.delete('season');
   for (const champion of state.champions) url.searchParams.append('champion', champion);
   for (const role of state.roles) url.searchParams.append('role', role);
+  for (const season of state.seasons) url.searchParams.append('season', season);
   if (state.view === 'games') url.searchParams.delete('view');
   else url.searchParams.set('view', state.view);
   history.replaceState(null, '', url);
@@ -677,7 +704,8 @@ function suggest() {
   if (!matches.length) return closeSuggestions();
   highlight = -1;
   input.removeAttribute('aria-activedescendant');
-  suggestions.innerHTML = matches.map((id, index) => `<li role="option" id="suggestion-${index}" data-suggestion="${escape(id)}" aria-selected="false">${icon(assets.champions[id], 23, '', true)}${escape(championName(id))}<span>${state.champions.has(id) ? 'Selected' : countText(archive.games.filter(game => game.champion === id).length, 'game')}</span></li>`).join('');
+  const availableGames = matchingGames({ ignoreChampions: true });
+  suggestions.innerHTML = matches.map((id, index) => `<li role="option" id="suggestion-${index}" data-suggestion="${escape(id)}" aria-selected="false">${icon(assets.champions[id], 23, '', true)}${escape(championName(id))}<span>${state.champions.has(id) ? 'Selected' : countText(availableGames.filter(game => game.champion === id).length, 'game')}</span></li>`).join('');
   suggestions.hidden = false;
   input.setAttribute('aria-expanded', 'true');
 }
@@ -703,6 +731,12 @@ document.addEventListener('click', event => {
     const focus = [...document.querySelectorAll('[data-champion]')].find(button => button.dataset.champion === next) || input;
     focus.focus({ preventScroll: true });
     return;
+  }
+  const season = Number(event.target.closest('[data-season]')?.dataset.season);
+  if (filterSeasons.has(season)) {
+    if (state.seasons.has(season)) state.seasons.delete(season);
+    else state.seasons.add(season);
+    return applyFilters();
   }
   const role = event.target.closest('[data-role]')?.dataset.role;
   if (role) {
@@ -775,7 +809,23 @@ async function loadJson(path, cache = 'default') {
 try {
   [archive, assets] = await Promise.all([loadJson('data/archive.json', 'no-cache'), loadJson('data/game-assets.json')]);
   championIds = Object.keys(assets.champions).sort((a, b) => championName(a).localeCompare(championName(b)));
+  archive.videos = archive.videos.filter(video => {
+    const season = uploadSeason(video);
+    return season === null ? archive.from >= String(firstArchiveYear) : season >= firstArchiveSeason;
+  });
   videoById = new Map(archive.videos.map((video, order) => [video.id, { ...video, order }]));
+  archive.games = archive.games.filter(game => videoById.has(game.videoId));
+
+  for (const season of [...archive.videos.map(uploadSeason), ...archive.games.map(gameSeason)]) {
+    if (season !== null && season >= firstArchiveSeason) filterSeasons.add(season);
+  }
+  $('#season-strip').innerHTML = [...filterSeasons].sort((a, b) => a - b)
+    .map(season => `<button class="filter-chip season-filter" type="button" data-season="${season}" aria-pressed="false">Season ${season}</button>`).join('');
+  for (const value of params.getAll('season')) {
+    const season = Number(value);
+    if (filterSeasons.has(season)) state.seasons.add(season);
+  }
+
   for (const value of params.getAll('champion')) {
     const requested = normalize(value);
     const champion = championIds.find(id => normalize(id) === requested || normalize(championName(id)) === requested);

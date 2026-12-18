@@ -74,11 +74,14 @@ function recordPublication(video, timestamp, cutoff) {
   requireValue(exact, 'Use a valid UTC ISO publication timestamp such as 2026-01-01T02:45:35Z.');
   const day = exact.slice(0, 10);
   requireValue(day >= cutoff, 'The publication date is before the archive cutoff.');
+  requireValue(video.publicationYear === undefined || video.publicationYear === Number(day.slice(0, 4)),
+    `Publication timestamp conflicts with the confirmed publication year for ${video.id}.`);
   requireValue(video.publishedTimestamp == null || utcPublication(video.publishedTimestamp) === exact,
     `Publication timestamp conflicts with the existing exact timestamp for ${video.id}.`);
   video.publishedAt = day;
   video.publishedTimestamp = exact;
   delete video.publishedLabel;
+  delete video.publicationYear;
 }
 
 function evidenceWindow(start, video, otherGames) {
