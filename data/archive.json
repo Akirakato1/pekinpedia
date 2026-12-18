@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:51:55.012Z",
+  "updatedAt": "2026-12-18T15:56:25.547Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14360,9 +14360,10 @@
       "title": "Neeko but when ganking turn into Jungle Monsters for maximum confusion",
       "publishedAt": "2025-08-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Neeko"
+        "Neeko",
+        "Anivia"
       ],
       "publishedTimestamp": "2025-08-14T03:08:08.000Z",
       "durationSeconds": 3529,
@@ -14379,6 +14380,10 @@
           "seconds": 1806,
           "label": "Anivia Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        20,
+        1806
       ]
     },
     {
@@ -66323,6 +66328,111 @@
         "rankAt": 3633,
         "runeSource": "footage",
         "runesAt": 1866
+      }
+    },
+    {
+      "videoId": "VWyfG-IMilU",
+      "startSeconds": 20,
+      "champion": "Neeko",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Diana",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8135
+        ],
+        "secondary": [
+          9111,
+          8014
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3157,
+        3175,
+        3135
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VWyfG-IMilU&t=1805s",
+        "gameplayAt": 23,
+        "laneAt": 78,
+        "scoreboardAt": 1805,
+        "notes": "Edited rune overlay and Flash/Smite visible. Jungle confirmed by starter quest and clearing Gromp at 2:08. Diana is enemy jungler on the final role-ordered scoreboard, which confirms victory, KDA and inventory. Own rank Master 40 LP.",
+        "summonerSpellsAt": 23,
+        "rankSource": "footage",
+        "rankAt": 1803,
+        "runeSource": "footage",
+        "runesAt": 23
+      }
+    },
+    {
+      "videoId": "VWyfG-IMilU",
+      "startSeconds": 1806,
+      "champion": "Anivia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": null,
+      "items": [
+        3118,
+        3020,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VWyfG-IMilU&t=3527s",
+        "gameplayAt": 1809,
+        "laneAt": 1864,
+        "scoreboardAt": 3527,
+        "notes": "Anivia visibly lanes against Talon at 2:10. Both original summoner spells clear at opening. Final scoreboard confirms win and KDA, completed items and boots; own rank Master 60 LP.",
+        "summonerSpellsAt": 1809,
+        "rankSource": "footage",
+        "rankAt": 3526,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1839,
+            "reason": "Checked opening and first wave through 1839. No full rune overlay; final scoreboard has Phase Rush and Precision, conflicting with Neeko's earlier Dark Harvest page.",
+            "source": "https://www.youtube.com/watch?v=VWyfG-IMilU&t=1839s"
+          }
+        }
       }
     }
   ]
