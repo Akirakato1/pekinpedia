@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:11:07.545Z",
+  "updatedAt": "2026-12-18T23:15:02.470Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18190,7 +18190,7 @@
       "title": "NUNU MID is NEVER EXPECTED in HIGH ELO. BUT HERE I AM.",
       "publishedAt": "2025-04-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nunu"
       ],
@@ -18209,6 +18209,11 @@
           "seconds": 3131,
           "label": "Game 3 (Highest Elo - Almost full GM Lobby)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1707,
+        3131
       ]
     },
     {
@@ -84123,6 +84128,180 @@
         "scoreboardAt": 2592,
         "notes": "Jayce visible in opening lane and named on honor and victory scoreboard. Same Conqueror/Resolve paths, no rune overlay in opening checks. Final scoreboard confirms 7/4/9 and three completed items with boots; no tier visible in postgame checks.",
         "summonerSpellsAt": 1450,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "k85DQayLdNU",
+      "startSeconds": 0,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Nasus",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8137,
+          8105
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3176,
+        4633,
+        6653,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=k85DQayLdNU&t=1706s",
+        "gameplayAt": 5,
+        "laneAt": 24,
+        "scoreboardAt": 1706,
+        "notes": "Actual first chapter is labeled Game 2. Clearer repeated rune frame shows Dark Harvest, Cheap Shot, Sixth Sense, Relentless Hunter, Axiom Arcanist and Celerity. Nasus visible in lane and named on victory scoreboard. Rank view belongs to another player; own tier not visible.",
+        "summonerSpellsAt": 24,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "k85DQayLdNU",
+      "startSeconds": 1707,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 8,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8137,
+          8105
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6657,
+        3176,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=k85DQayLdNU&t=3130s",
+        "gameplayAt": 1709,
+        "laneAt": 1765,
+        "scoreboardAt": 3130,
+        "notes": "Syndra visibly trades in mid at opening; final scoreboard names opponent. Same Dark Harvest/Sorcery paths, no full rune overlay at opening checkpoints. Victory scoreboard provides KDA and inventory. Own rank tier not visible.",
+        "summonerSpellsAt": 1731,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "k85DQayLdNU",
+      "startSeconds": 3131,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 8,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8137,
+          8105
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6657,
+        6653,
+        3176
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=k85DQayLdNU&t=4953s",
+        "gameplayAt": 3133,
+        "laneAt": 3189,
+        "scoreboardAt": 4953,
+        "notes": "Yone in mid and identified on victory scoreboard. Same Dark Harvest and Sorcery paths with absent full opening overlay. Final inventory includes Dark Seal, Oblivion Orb and Fiendish Codex which are excluded. Postgame match-history view is of another player, no own tier visible.",
+        "summonerSpellsAt": 3155,
         "runePageAbsent": true,
         "rankSource": "assumed-master",
         "runeSource": "same-video",
