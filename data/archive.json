@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:02:05.293Z",
+  "updatedAt": "2026-12-18T17:05:37.148Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14822,9 +14822,10 @@
       "title": "Asked to Yasuo in High Elo when I don't play him? Alright I'll show you.",
       "publishedAt": "2025-07-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Yasuo"
+        "Yasuo",
+        "Briar"
       ],
       "publishedTimestamp": "2025-07-29T23:53:21.000Z",
       "durationSeconds": 3338,
@@ -14837,6 +14838,13 @@
           "seconds": 1368,
           "label": "Briar Mid"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Briar Mid": 1369
+      },
+      "reviewedGameStarts": [
+        0,
+        1369
       ]
     },
     {
@@ -68248,6 +68256,124 @@
         "rankAt": 3067,
         "runeSource": "footage",
         "runesAt": 1610
+      }
+    },
+    {
+      "videoId": "RF_ohZKi1BQ",
+      "startSeconds": 0,
+      "champion": "Yasuo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.14.1",
+      "kda": {
+        "assists": 1,
+        "kills": 6,
+        "deaths": 1
+      },
+      "runes": {
+        "secondary": [
+          8444,
+          8451
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          9101,
+          9103,
+          8299
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3006,
+        6672,
+        6673
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RF_ohZKi1BQ&t=1324s",
+        "gameplayAt": 3,
+        "laneAt": 58,
+        "scoreboardAt": 1324,
+        "notes": "Yasuo mid against Orianna. Own final scoreboard confirms 6/1/1 and finished inventory, including boots. The progression screen shows Master.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1321,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "RF_ohZKi1BQ",
+      "startSeconds": 1369,
+      "champion": "Briar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.14.1",
+      "kda": {
+        "assists": 12,
+        "kills": 14,
+        "deaths": 11
+      },
+      "runes": {
+        "secondary": [
+          8444,
+          8453
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        6333,
+        2501,
+        6610,
+        3111
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RF_ohZKi1BQ&t=3310s",
+        "gameplayAt": 1371,
+        "laneAt": 1426,
+        "scoreboardAt": 3310,
+        "notes": "At 1368 the previous Yasuo scoreboard is still visible. Briar gameplay begins at 1369. Briar mid against Ahri. The final scoreboard after surrender confirms 14/11/12 and finished items. Own defeat lobby shows Master.",
+        "summonerSpellsAt": 1371,
+        "rankSource": "footage",
+        "rankAt": 3335,
+        "runeSource": "footage",
+        "runesAt": 1371
       }
     }
   ]
