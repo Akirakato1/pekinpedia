@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:39:42.874Z",
+  "updatedAt": "2026-12-18T22:45:10.672Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17864,7 +17864,7 @@
       "title": "AP NUNU MID is one of the LEGIT ONE-SHOT CHAMPS. Here's how to DOMINATE WITH HIM.",
       "publishedAt": "2025-05-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nunu"
       ],
@@ -17883,6 +17883,13 @@
           "seconds": 3298,
           "label": "Scrapped Nunu Mid"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Scrapped Nunu Mid": 3249
+      },
+      "reviewedGameStarts": [
+        0,
+        3249
       ]
     },
     {
@@ -82896,6 +82903,125 @@
         "rankSource": "same-video",
         "rankDivision": 3,
         "rankFromSeconds": 3619
+      }
+    },
+    {
+      "videoId": "b6sxzaq0prM",
+      "startSeconds": 0,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 19
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8126,
+          8137,
+          8105
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8224,
+          8232
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4646,
+        3089,
+        3041,
+        3176,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=b6sxzaq0prM&t=1812s",
+        "gameplayAt": 5,
+        "laneAt": 12,
+        "scoreboardAt": 1812,
+        "notes": "Opening rune overlay and Flash/Ignite, mid lane against Azir at the first wave. Final client scoreboard and Master rank shown in ranked progression. The next Arena game is excluded.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1803,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "b6sxzaq0prM",
+      "startSeconds": 3249,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Chogath",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 7,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8126,
+          8137,
+          8105
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8224,
+          8232
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        4646,
+        3013
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=b6sxzaq0prM&t=4806s",
+        "gameplayAt": 3249,
+        "laneAt": 3300,
+        "scoreboardAt": 4806,
+        "notes": "Arena scoreboard ends at 3248 and first clean Rift game frame is 3249, earlier than the uploaded chapter marker. Checked opening through the first wave; no full edited rune page appears, with matching Electrocute and Sorcery paths for the same champion. Flash/Ignite, actual mid lane against Cho'Gath, final client scoreboard and Master progression.",
+        "summonerSpellsAt": 3253,
+        "rankSource": "footage",
+        "rankAt": 4808,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
