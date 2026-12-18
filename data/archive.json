@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:14:53.954Z",
+  "updatedAt": "2026-12-18T21:17:00.300Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16907,11 +16907,12 @@
       "title": "Speed Demon Singed Jungle can't be good... | Mundo Top, Healing Tank Briar Top, On-Hit Shyvana Top",
       "publishedAt": "2025-05-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Briar",
         "Shyvana",
-        "Singed"
+        "Singed",
+        "DrMundo"
       ],
       "publishedTimestamp": "2025-05-28T02:07:42.000Z",
       "durationSeconds": 7798,
@@ -16932,6 +16933,12 @@
           "seconds": 6074,
           "label": "No CD Q On Hit Shyvana Top"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1774,
+        3248,
+        6074
       ]
     },
     {
@@ -78943,6 +78950,247 @@
         "rankDivision": 3,
         "runeSource": "footage",
         "runesAt": 4662
+      }
+    },
+    {
+      "videoId": "RiyP9NAHWgc",
+      "startSeconds": 0,
+      "champion": "Singed",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Khazix",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 2,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5005,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        3116,
+        3170,
+        3742
+      ],
+      "result": "win",
+      "summonerSpells": [
+        6,
+        11
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RiyP9NAHWgc&t=1773s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1773,
+        "notes": "Rune overlay after invade; client rune statistics corroborate major choices. Red-side jungle clear and final scoreboard show enemy Khazix. Diamond IV rank and client patch 25.10.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1748,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 24
+      }
+    },
+    {
+      "videoId": "RiyP9NAHWgc",
+      "startSeconds": 1774,
+      "champion": "DrMundo",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Viktor",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8300,
+        "primary": [
+          8437,
+          8446,
+          8444,
+          8451
+        ],
+        "secondary": [
+          8304,
+          8410
+        ],
+        "shards": [
+          5005,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        3083,
+        3084,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        12,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RiyP9NAHWgc&t=3247s",
+        "gameplayAt": 1776,
+        "laneAt": 1832,
+        "scoreboardAt": 3247,
+        "notes": "Complete edited opening rune image. Viktor top shown in lane footage, postgame scoreboard and Diamond IV progression panel. Client patch 25.10.",
+        "summonerSpellsAt": 1776,
+        "rankSource": "footage",
+        "rankAt": 3239,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 1776
+      }
+    },
+    {
+      "videoId": "RiyP9NAHWgc",
+      "startSeconds": 3248,
+      "champion": "Briar",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Camille",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 8,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8100,
+        "primary": [
+          8437,
+          8446,
+          8444,
+          8451
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        2501,
+        3084,
+        3111,
+        2502,
+        3065
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RiyP9NAHWgc&t=6073s",
+        "gameplayAt": 3250,
+        "laneAt": 3306,
+        "scoreboardAt": 6073,
+        "notes": "Full rune page, Camille top confirmed from first-wave footage and end scoreboard. Own rank not displayed in checked final frames. Client patch 25.10.",
+        "summonerSpellsAt": 3250,
+        "runeSource": "footage",
+        "runesAt": 3250,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 1774
+      }
+    },
+    {
+      "videoId": "RiyP9NAHWgc",
+      "startSeconds": 6074,
+      "champion": "Shyvana",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Urgot",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 7,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8304,
+          8316
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3074,
+        3153,
+        3047,
+        3181,
+        6675
+      ],
+      "result": "win",
+      "summonerSpells": [
+        12,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RiyP9NAHWgc&t=7796s",
+        "gameplayAt": 6076,
+        "laneAt": 6132,
+        "scoreboardAt": 7796,
+        "notes": "Edited rune overlay after start, Urgot top verified in lane and final scoreboard. Promoted to Diamond III. Client patch 25.10.",
+        "summonerSpellsAt": 6086,
+        "rankSource": "footage",
+        "rankAt": 7796,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 6086
       }
     }
   ]
