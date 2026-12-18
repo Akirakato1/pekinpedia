@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:10:54.602Z",
+  "updatedAt": "2026-12-18T19:14:39.359Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15810,9 +15810,11 @@
       "title": "AD AKALI is EVEN MORE ANNOYING TO FACE THAN AP. Now I have healing and shielding!",
       "publishedAt": "2025-06-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Akali"
+        "Akali",
+        "Volibear",
+        "Ezreal"
       ],
       "publishedTimestamp": "2025-06-28T02:40:19.000Z",
       "durationSeconds": 4752,
@@ -15829,6 +15831,11 @@
           "seconds": 3174,
           "label": "AP Ezreal Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1663,
+        3174
       ]
     },
     {
@@ -73122,6 +73129,181 @@
         "rankAt": 3438,
         "runeSource": "footage",
         "runesAt": 1661
+      }
+    },
+    {
+      "videoId": "v00ijEFJCG4",
+      "startSeconds": 0,
+      "champion": "Akali",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Nocturne",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 8,
+        "kills": 10,
+        "deaths": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8014
+        ],
+        "secondaryStyle": 8400,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8444,
+          8451
+        ]
+      },
+      "items": [
+        3174,
+        6610,
+        6692,
+        3161
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=v00ijEFJCG4&t=1662s",
+        "gameplayAt": 2,
+        "laneAt": 76,
+        "scoreboardAt": 1662,
+        "notes": "Long opening invade; delayed rune overlay at 0:44, own top lane versus Nocturne at 1:59 game clock, and full final scoreboard.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 44,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1663
+      }
+    },
+    {
+      "videoId": "v00ijEFJCG4",
+      "startSeconds": 1663,
+      "champion": "Volibear",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Varus",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 2,
+        "kills": 8,
+        "deaths": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8005,
+          8009,
+          9105,
+          8014
+        ],
+        "secondaryStyle": 8100,
+        "shards": [
+          5008,
+          5008,
+          5011
+        ],
+        "secondary": [
+          8143,
+          8106
+        ]
+      },
+      "items": [
+        6697,
+        3814,
+        3111
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=v00ijEFJCG4&t=3173s",
+        "gameplayAt": 1665,
+        "laneAt": 1721,
+        "scoreboardAt": 3173,
+        "notes": "Opening rune overlay, top Varus, final scoreboard and own Master progression.",
+        "summonerSpellsAt": 1665,
+        "rankSource": "footage",
+        "rankAt": 3160,
+        "runeSource": "footage",
+        "runesAt": 1665
+      }
+    },
+    {
+      "videoId": "v00ijEFJCG4",
+      "startSeconds": 3174,
+      "champion": "Ezreal",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 7,
+        "kills": 6,
+        "deaths": 1
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondaryStyle": 8200,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8210,
+          8236
+        ]
+      },
+      "items": [
+        3100,
+        3175,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=v00ijEFJCG4&t=4746s",
+        "gameplayAt": 3176,
+        "laneAt": 3232,
+        "scoreboardAt": 4746,
+        "notes": "Opening rune overlay, mid lane and final scoreboard identify Akshan. Complete items and boots confirmed; rank inherited from same upload.",
+        "summonerSpellsAt": 3176,
+        "runeSource": "footage",
+        "runesAt": 3176,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1663
       }
     }
   ]
