@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:13:17.125Z",
+  "updatedAt": "2026-12-18T16:17:21.304Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14518,9 +14518,10 @@
       "title": "Brand Mid but I permanently slow enemies while speeding myself up so I can kite forever",
       "publishedAt": "2025-08-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Brand"
+        "Brand",
+        "Zyra"
       ],
       "publishedTimestamp": "2025-08-09T03:32:54.000Z",
       "durationSeconds": 3686,
@@ -14537,6 +14538,10 @@
           "seconds": 1495,
           "label": "Zyra Support"
         }
+      ],
+      "reviewedGameStarts": [
+        21,
+        1495
       ]
     },
     {
@@ -66988,6 +66993,124 @@
         "rankAt": 3067,
         "runeSource": "footage",
         "runesAt": 1742
+      }
+    },
+    {
+      "videoId": "P317W_xYgj4",
+      "startSeconds": 21,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Seraphine",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8139,
+          8105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        4629,
+        3175,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=P317W_xYgj4&t=1494s",
+        "gameplayAt": 24,
+        "laneAt": 79,
+        "scoreboardAt": 1494,
+        "notes": "The edited rune overlay and Flash/Ghost are visible after preview. Seraphine is directly in mid and named on role-ordered scoreboard. Final scoreboard confirms win, KDA and completed items; own rank Master 44 LP.",
+        "summonerSpellsAt": 24,
+        "rankSource": "footage",
+        "rankAt": 1483,
+        "runeSource": "footage",
+        "runesAt": 24
+      }
+    },
+    {
+      "videoId": "P317W_xYgj4",
+      "startSeconds": 1495,
+      "champion": "Zyra",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Soraka",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 8,
+        "assists": 20
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8139,
+          8105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        2503,
+        6653,
+        3871,
+        3171,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=P317W_xYgj4&t=3683s",
+        "gameplayAt": 1497,
+        "laneAt": 1553,
+        "scoreboardAt": 3683,
+        "notes": "Starting rune overlay and Flash/Heal shown with support item. Opposing support Soraka in bot, confirmed by the role-ordered honor card and champion icon in the final graphs. Final own scoreboard confirms win, KDA, completed support quest and items; own rank Master.",
+        "summonerSpellsAt": 1497,
+        "rankSource": "footage",
+        "rankAt": 3672,
+        "runeSource": "footage",
+        "runesAt": 1497
       }
     }
   ]
