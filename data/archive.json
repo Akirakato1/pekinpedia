@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T01:20:24.021Z",
+  "updatedAt": "2026-12-18T01:28:29.098Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -12915,7 +12915,7 @@
       "title": "Zilean Mid the hidden OP that no one likes facing",
       "publishedAt": "2025-10-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zilean"
       ],
@@ -12934,6 +12934,13 @@
           "seconds": 2490,
           "label": "Zilean Arena"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1604
+      },
+      "reviewedGameStarts": [
+        0,
+        1604
       ]
     },
     {
@@ -12941,7 +12948,7 @@
       "title": "Why can Akali Mid dash in 1v4 and kill without dying. How is that fair?",
       "publishedAt": "2025-09-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akali"
       ],
@@ -12956,6 +12963,10 @@
           "seconds": 1208,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1208
       ]
     },
     {
@@ -12963,7 +12974,7 @@
       "title": "This is how I make Lux Mid look braindead broken in High Elo",
       "publishedAt": "2025-09-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -12978,6 +12989,12 @@
           "seconds": 1599,
           "label": "Arena Lux"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Lux": 0
+      },
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12985,7 +13002,7 @@
       "title": "These BRAND BUFFS feel SOOO STRONG. Teamfights you are BROKEN NOW.",
       "publishedAt": "2025-09-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Brand"
       ],
@@ -13000,6 +13017,9 @@
           "seconds": 1556,
           "label": "Arena Brand (INFINITE STUN RUN)"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -17005,45 +17025,93 @@
     {
       "id": "b6sxzaq0prM",
       "title": "AP NUNU MID is one of the LEGIT ONE-SHOT CHAMPS. Here's how to DOMINATE WITH HIM.",
-      "publishedAt": null,
+      "publishedAt": "2025-05-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nunu"
+      ],
+      "publishedTimestamp": "2025-05-03T02:24:47.000Z",
+      "durationSeconds": 4812,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Nunu"
+        },
+        {
+          "seconds": 1821,
+          "label": "Arena Nunu"
+        },
+        {
+          "seconds": 3298,
+          "label": "Scrapped Nunu Mid"
+        }
       ]
     },
     {
       "id": "3jDybUB4cBc",
       "title": "Riot keeps buffing Shen so it's time to bring him Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-05-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Shen"
+      ],
+      "publishedTimestamp": "2025-05-02T02:20:12.000Z",
+      "durationSeconds": 3048,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1610,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "3Zf75bWkCpI",
       "title": "Riot BUFFED ANNIE so her ONE-SHOT BUILD is CRAZY NOW",
-      "publishedAt": null,
+      "publishedAt": "2025-05-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Annie"
+      ],
+      "publishedTimestamp": "2025-05-01T01:44:33.000Z",
+      "durationSeconds": 3995,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1488,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "FiPTWmb8SnE",
       "title": "Diana Mid is SO EASY. Just land Q and they die when you're fed",
-      "publishedAt": null,
+      "publishedAt": "2025-04-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Diana"
+      ],
+      "publishedTimestamp": "2025-04-30T03:33:16.000Z",
+      "durationSeconds": 3358,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2142,
+          "label": "Game 1 (More details of Diana if new to her)"
+        }
       ]
     },
     {
@@ -69255,6 +69323,349 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "bxcQ3RdQ740",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 0,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8100,
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3175,
+        3041,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=bxcQ3RdQ740&t=1574s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1574,
+        "notes": "The upload opens directly on level-one Rift gameplay and displays the full rune page and Flash/Barrier at t=4. Lux faces Akshan in mid throughout the first waves, including the footage at in-game 2:11. The player's rank progression explicitly shows promotion to Master, and the final scoreboard confirms the 11/0/9 victory at 27:06 on client patch 25.19. Blasting Wand and Blighting Jewel are excluded as unfinished components. The remaining chapter is Arena, confirmed at t=2325 and t=3034.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1572,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "hv25S4EDN2E",
+      "startSeconds": 0,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lissandra",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 0,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8014
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        4645,
+        3173
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hv25S4EDN2E&t=1190s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1190,
+        "notes": "The opening shows a fresh Rift game before minions meet. The rune overlay and starting HUD show the full page and Flash/Teleport. Akali faces Lissandra in mid at 02:06 in game, despite the client position label placing Akshan mid. The final 20:41 Ranked Solo/Duo victory scoreboard confirms Pekin Woof's 11/0/5 and completed inventory. Seeker's Armguard, Doran's Shield and Stealth Ward are excluded. The account's own Progression shows Diamond I at 81 LP, and the client shows patch 25.19.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1186,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "hv25S4EDN2E",
+      "startSeconds": 1208,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8014
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3173,
+        6653,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hv25S4EDN2E&t=3413s",
+        "gameplayAt": 1209,
+        "laneAt": 1266,
+        "scoreboardAt": 3413,
+        "notes": "The published Game 2 marker falls between the first scoreboard at 20:07.947 and the new Rift lineup and clock at 20:09.161. Akali starts with Flash/Teleport, and the opening scoreboard identifies Ryze by name. Mid-lane footage at 02:08 in game confirms the matchup. The 37:32 Ranked Solo/Duo victory scoreboard confirms Goodras Hips' 9/3/7 and completed inventory. Needlessly Large Rod, Hextech Alternator and Oracle Lens are excluded. The account's own Progression shows Master 120 LP. Both games show Conqueror/Resolve and the same Doran's Shield level-one stats of 720 maximum health, 73 attack damage, 0 ability power, 0.63 attack speed and 345 movement speed. The second opening through the first wave shows no full rune overlay, so the same-video rune fallback is used. The last frames show this second Rift game's own postgame scoreboard at the end of the upload. Client patch 25.19.",
+        "summonerSpellsAt": 1213,
+        "rankSource": "footage",
+        "rankAt": 3411,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "Nq4tEgY820A",
+      "startSeconds": 0,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "XinZhao",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 4,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        2503,
+        6653,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Nq4tEgY820A&t=1534s",
+        "gameplayAt": 0,
+        "laneAt": 34,
+        "scoreboardAt": 1534,
+        "finalHudAt": 1512,
+        "notes": "Brand starts in live Summoner's Rift with an edited Comet rune page and Flash/Ghost visible in the HUD. Xin Zhao faces Brand in mid at 2:01. The 26:46 ranked victory scoreboard confirms 9/4/10 and completed items/boots. Doran's Ring and the trinket are excluded. Client patch 25.19 is visible. The second part shows Arena intermediate and first-place results. The postgame progression frame at 25:29 directly shows the player at Diamond I 67 LP. The first, middle and final Arena rounds are confirmed.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1529,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "NxfPjfh9k84",
+      "startSeconds": 0,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 5,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3040,
+        3158,
+        4628,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=NxfPjfh9k84&t=1582s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1582,
+        "notes": "Zilean starts with Flash and Teleport and faces Talon in mid at 2:13 in-game. The 25.19 Ranked Solo/Duo client confirms a 7/5/8 victory at 27:02. Finished items are Seraph's Embrace, Ionian Boots of Lucidity, Horizon Focus and Cosmic Drive. Doran's Ring and the Stealth Ward trinket are excluded. The kirby with hair progression screen displays Master 45 LP.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1572,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "NxfPjfh9k84",
+      "startSeconds": 1604,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Cassiopeia",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 0,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        3158,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=NxfPjfh9k84&t=2489s",
+        "gameplayAt": 1604,
+        "laneAt": 1661,
+        "scoreboardAt": 2489,
+        "notes": "The first game scoreboard is still visible at 26:43 and new Zilean gameplay appears at 26:44. Zilean starts with Flash and Teleport and faces Cassiopeia in mid at 2:07 in-game. The in-game scoreboard shows a different Dark Harvest keystone from Game 1's Aery. The 25.19 Ranked Solo/Duo client confirms a 3/0/5 victory at 15:14. The finished inventory contains Ionian Boots of Lucidity and Seraph's Embrace. Doran's Ring, Refillable Potion, Amplifying Tome and Farsight Alteration are excluded. The ControlMageEGirl progression screen shows Master 240 LP. The final chapter is Arena, with Round 1 at 41:48, Round 7 at 55:56 and Round 15 at 1:10:05. The full second rune page does not appear in the opening through 2:07 in-game or the reviewed postgame client.",
+        "summonerSpellsAt": 1612,
+        "rankSource": "footage",
+        "rankAt": 2469,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1661,
+            "reason": "Reviewed the entire edited second game opening from 26:44 through 27:41 and the postgame client. No full rune card is displayed. The visible Dark Harvest keystone and different starting AP contradict the first game's Summon Aery setup, so the first page cannot be inherited.",
+            "source": "https://www.youtube.com/watch?v=NxfPjfh9k84&t=1661s"
+          }
+        }
       }
     }
   ]
