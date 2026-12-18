@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:07:55.901Z",
+  "updatedAt": "2026-12-18T18:11:21.009Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15297,9 +15297,11 @@
       "title": "WE BRINGING PYKE MID BACK WITH THIS ONE",
       "publishedAt": "2025-07-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Pyke"
+        "Pyke",
+        "Fizz",
+        "Vayne"
       ],
       "publishedTimestamp": "2025-07-13T05:09:31.000Z",
       "durationSeconds": 4735,
@@ -15316,6 +15318,11 @@
           "seconds": 3802,
           "label": "Tryhard Vayne Top (Autofilled Top was suppose to be bot)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1911,
+        3802
       ]
     },
     {
@@ -70357,6 +70364,183 @@
         "rankAt": 3200,
         "runeSource": "footage",
         "runesAt": 1763
+      }
+    },
+    {
+      "videoId": "Ob3XfjS5bQs",
+      "startSeconds": 0,
+      "champion": "Pyke",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 4,
+        "assists": 13,
+        "kills": 12
+      },
+      "runes": {
+        "secondary": [
+          8473,
+          8242
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8100,
+        "primary": [
+          9923,
+          8126,
+          8137,
+          8106
+        ],
+        "secondaryStyle": 8400
+      },
+      "items": [
+        6698,
+        3142,
+        3158,
+        3814,
+        6696
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ob3XfjS5bQs&t=1910s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1910,
+        "notes": "Opening page and Flash Ignite, Akshan mid at 2:06 confirmed by honor card. Final scoreboard confirms KDA and five qualifying items. Rank carried from observed Master in same video.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3802
+      }
+    },
+    {
+      "videoId": "Ob3XfjS5bQs",
+      "startSeconds": 1911,
+      "champion": "Fizz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Camille",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 7,
+        "assists": 10,
+        "kills": 18
+      },
+      "runes": {
+        "secondary": [
+          8210,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        2502,
+        2503,
+        3175,
+        6653,
+        3068
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ob3XfjS5bQs&t=3801s",
+        "gameplayAt": 1913,
+        "laneAt": 1969,
+        "scoreboardAt": 3801,
+        "notes": "Opening rune overlay Flash Ignite. Camille mid appears facing Fizz in lane and in postgame graph. Final 18/7/10 and five completed items; Haunting Guise excluded. Same-video Master rank fallback.",
+        "summonerSpellsAt": 1913,
+        "runeSource": "footage",
+        "runesAt": 1913,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3802
+      }
+    },
+    {
+      "videoId": "Ob3XfjS5bQs",
+      "startSeconds": 3802,
+      "champion": "Vayne",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Garen",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 2,
+        "assists": 0,
+        "kills": 6
+      },
+      "runes": {
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8014
+        ],
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3153,
+        3006
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ob3XfjS5bQs&t=4710s",
+        "gameplayAt": 3804,
+        "laneAt": 3870,
+        "scoreboardAt": 4710,
+        "notes": "Autofilled top, Flash Ghost, separate rune overlay. Garen opposing top appears on minimap in early lane and final scoreboard at 4710. Enemy surrender accepted 16:16; final KDA 6/2/0 and two completed items, components and Doran blade excluded. Master progression 4733.",
+        "summonerSpellsAt": 3804,
+        "rankSource": "footage",
+        "rankAt": 4733,
+        "runeSource": "footage",
+        "runesAt": 3804
       }
     }
   ]
