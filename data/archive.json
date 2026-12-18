@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:15:22.229Z",
+  "updatedAt": "2026-12-18T18:18:52.614Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15361,9 +15361,11 @@
       "title": "Malzahar but I must play like Caedrel's famous pro performance",
       "publishedAt": "2025-07-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Malzahar"
+        "Malzahar",
+        "Ziggs",
+        "DrMundo"
       ],
       "publishedTimestamp": "2025-07-11T02:04:50.000Z",
       "durationSeconds": 4153,
@@ -15380,6 +15382,11 @@
           "seconds": 2349,
           "label": "Go where you please (MS) Mundo"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1482,
+        2349
       ]
     },
     {
@@ -70665,6 +70672,182 @@
         "rankAt": 3456,
         "runeSource": "footage",
         "runesAt": 1724
+      }
+    },
+    {
+      "videoId": "v5hiWLZcdjA",
+      "startSeconds": 0,
+      "champion": "Malzahar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 2,
+        "assists": 8,
+        "kills": 8
+      },
+      "runes": {
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8304,
+          8347
+        ],
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3118,
+        3116,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=v5hiWLZcdjA&t=1468s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1468,
+        "finalHudAt": 1434,
+        "notes": "Malzahar opening page, Flash Teleport, Yasuo mid. Final gameplay scoreboard and client scoreboard agree on 8/2/8 and four completed items. Doran ring and Fiendish Codex excluded. Later in-video viewed profile belongs to opponent, so same-video own Master fallback.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1482
+      }
+    },
+    {
+      "videoId": "v5hiWLZcdjA",
+      "startSeconds": 1482,
+      "champion": "Ziggs",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 1,
+        "assists": 5,
+        "kills": 7
+      },
+      "runes": {
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=v5hiWLZcdjA&t=2348s",
+        "gameplayAt": 1484,
+        "laneAt": 1540,
+        "scoreboardAt": 2348,
+        "notes": "Opening rune overlay and Flash Barrier. Galio mid. Final scoreboard 7/1/5 and two completed items, Doran ring and two Fiendish Codices excluded. Master progression at 2344.",
+        "summonerSpellsAt": 1484,
+        "rankSource": "footage",
+        "rankAt": 2344,
+        "runeSource": "footage",
+        "runesAt": 1484
+      }
+    },
+    {
+      "videoId": "v5hiWLZcdjA",
+      "startSeconds": 2349,
+      "champion": "DrMundo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Irelia",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 2,
+        "assists": 6,
+        "kills": 3
+      },
+      "runes": {
+        "primary": [
+          8437,
+          8446,
+          8444,
+          8451
+        ],
+        "secondary": [
+          8304,
+          8410
+        ],
+        "primaryStyle": 8400,
+        "secondaryStyle": 8300,
+        "shards": [
+          5005,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3075,
+        3742,
+        3083,
+        3170
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=v5hiWLZcdjA&t=4151s",
+        "gameplayAt": 2351,
+        "laneAt": 2407,
+        "scoreboardAt": 4151,
+        "notes": "Opening Flash Ghost and edited rune page. Irelia mid at 1:59 in-game. Victory scoreboard 3/2/6 and four completed items including Swiftmarch, components excluded. Master progression at 4149.",
+        "summonerSpellsAt": 2351,
+        "rankSource": "footage",
+        "rankAt": 4149,
+        "runeSource": "footage",
+        "runesAt": 2354
       }
     }
   ]
