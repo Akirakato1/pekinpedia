@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T01:09:56.844Z",
+  "updatedAt": "2026-12-18T01:20:24.021Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -12792,7 +12792,7 @@
       "title": "Teaching High Elo to never disrespect Briar Mid",
       "publishedAt": "2025-10-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Briar"
       ],
@@ -12807,6 +12807,12 @@
           "seconds": 2724,
           "label": "Scuffed Arena Briar"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Briar": 0
+      },
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12814,7 +12820,7 @@
       "title": "This is why Syndra Mid is picked by Challengers. Nearly 0 downside champion.",
       "publishedAt": "2025-10-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Syndra"
       ],
@@ -12833,6 +12839,13 @@
           "seconds": 3571,
           "label": "Arena Syndra"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2 (Good for learning how to play from behind)": 1349
+      },
+      "reviewedGameStarts": [
+        0,
+        1349
       ]
     },
     {
@@ -12840,7 +12853,7 @@
       "title": "How I make Nidalee Mid look OP and unfair in High Elo",
       "publishedAt": "2025-10-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nidalee"
       ],
@@ -12859,6 +12872,9 @@
           "seconds": 2014,
           "label": "Arena Nidalee"
         }
+      ],
+      "reviewedGameStarts": [
+        6
       ]
     },
     {
@@ -12866,7 +12882,7 @@
       "title": "This is why Aurora is picked in Challenger Elo all the time",
       "publishedAt": "2025-10-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Aurora"
       ],
@@ -12885,6 +12901,13 @@
           "seconds": 3580,
           "label": "Arena Aurora"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1614
+      },
+      "reviewedGameStarts": [
+        0,
+        1614
       ]
     },
     {
@@ -16901,7 +16924,7 @@
     {
       "id": "K0qarXdBmQo",
       "title": "Talon Support is not what I was expecting for the Viewer Picks to Challenger Climb | Bonus Viego Jg",
-      "publishedAt": "2025-05-05",
+      "publishedAt": "2025-05-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16929,7 +16952,9 @@
           "seconds": 1557,
           "label": "Viego Jungle Begins"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-06T01:53:52.000Z",
+      "durationSeconds": 2935
     },
     {
       "id": "Z-WRioqJG1s",
@@ -16950,15 +16975,32 @@
           "seconds": 1982,
           "label": "Lux Mid"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-04T23:54:52.000Z",
+      "durationSeconds": 3944
     },
     {
       "id": "jzSyUXU7jbQ",
       "title": "So what's next?",
-      "publishedAt": null,
+      "publishedAt": "2025-05-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago"
+      "publishedTimestamp": "2025-05-04T02:19:18.000Z",
+      "durationSeconds": 4264,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Climb Info"
+        },
+        {
+          "seconds": 1432,
+          "label": "HP Stacking Swain"
+        },
+        {
+          "seconds": 2816,
+          "label": "Karthus Arena"
+        }
+      ]
     },
     {
       "id": "b6sxzaq0prM",
@@ -68848,6 +68890,368 @@
         "rankSource": "footage",
         "rankAt": 1970,
         "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "exhoEM2cdRQ",
+      "startSeconds": 6,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 4,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        4646,
+        3135,
+        4645,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=exhoEM2cdRQ&t=2001s",
+        "gameplayAt": 6,
+        "laneAt": 64,
+        "scoreboardAt": 2001,
+        "finalHudAt": 1949,
+        "notes": "The opening six seconds are a later-game spoiler from the same match. The chapter at 0:06 begins the actual game with a complete edited rune overlay and Flash/Ignite in the HUD. Nidalee faces Qiyana in the mid lane at 2:10. The 33:48 ranked victory client scoreboard shows 13/4/11 and all six completed items and boots. The player's own Progression screen shows Master 61 LP and client patch 25.19. The remaining upload chapter is Arena, confirmed in Round 1, Round 6 and the ending.",
+        "summonerSpellsAt": 9,
+        "rankSource": "footage",
+        "rankAt": 1995,
+        "runeSource": "footage",
+        "runesAt": 9
+      }
+    },
+    {
+      "videoId": "qb9M_8YMABw",
+      "startSeconds": 0,
+      "champion": "Syndra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 3,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        2503,
+        4629,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qb9M_8YMABw&t=1334s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1334,
+        "notes": "Syndra starts with Flash and Teleport, confirmed by the opening scoreboard, and faces Zed mid at 2:03 in-game. The 25.19 Ranked Solo/Duo client shows a 4/3/10 victory at 23:04. The finished inventory is Blackfire Torch, Cosmic Drive and Sorcerer's Shoes. Doran's Ring, Dark Seal, Amplifying Tome and the Stealth Ward trinket are excluded. The ControlMageEGirl progression screen shows Master 329 LP.",
+        "summonerSpellsAt": 6,
+        "rankSource": "footage",
+        "rankAt": 1331,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "DW0Ehpi1w70",
+      "startSeconds": 0,
+      "champion": "Briar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Diana",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 10,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8005,
+          9111,
+          9105,
+          8299
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8444,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6333,
+        3071,
+        3053,
+        3174,
+        6692,
+        6610
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DW0Ehpi1w70&t=2723s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 2723,
+        "notes": "The upload opens directly on level-one Rift gameplay, with the complete rune overlay and Flash/Ignite shown at t=11. Briar faces Diana in mid at in-game 2:06. The player's progression confirms Master. The last live HUD shows 18/10/14 after the final ace, and the postgame scoreboard independently confirms the KDA and all six finished items including Sterak's Gage. The client records a victory at 45:51 on patch 25.19. The remaining chapter is Arena, confirmed at t=2742, t=3276 and t=3811.",
+        "summonerSpellsAt": 11,
+        "rankSource": "footage",
+        "rankAt": 2720,
+        "runeSource": "footage",
+        "runesAt": 11
+      }
+    },
+    {
+      "videoId": "qb9M_8YMABw",
+      "startSeconds": 1349,
+      "champion": "Syndra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Corki",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 10,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3102,
+        2503,
+        3158,
+        4629,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qb9M_8YMABw&t=3550s",
+        "gameplayAt": 1349,
+        "laneAt": 1404,
+        "scoreboardAt": 3550,
+        "notes": "The first game's client remains at 22:27 and new Syndra gameplay is visible by 22:29. She starts with Flash and Teleport and faces Corki in mid at 2:03 in-game. No second full rune card appears in the opening through in-game 2:05, with the same keystone and observed starting AP and health as Game 1. The 25.19 Ranked Solo/Duo client shows a 13/10/17 victory at 37:25. Finished items are Banshee's Veil, Blackfire Torch, Ionian Boots of Lucidity, Cosmic Drive and Rabadon's Deathcap. Needlessly Large Rod and Farsight Alteration are excluded. The Lillia Hoof Pics account directly displays Diamond III 65 LP on the postgame progression screen. The final chapter shows Arena Round 1 at 59:49, Round 7 at 1:12:07 and the Arena closing podium at 1:24:27.",
+        "summonerSpellsAt": 1350,
+        "rankSource": "footage",
+        "rankAt": 3547,
+        "rankDivision": 3,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "ArmBlJrR6eQ",
+      "startSeconds": 0,
+      "champion": "Aurora",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sion",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4645,
+        4646,
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ArmBlJrR6eQ&t=1612s",
+        "gameplayAt": 0,
+        "laneAt": 41,
+        "scoreboardAt": 1612,
+        "notes": "The upload starts in Summoner's Rift before the first mid wave. The edited overlay shows the full rune page and Flash/Ignite in the starting HUD. Aurora faces Sion in mid at exactly 02:00 in game. The final in-game and 27:58 Ranked Solo/Duo victory scoreboards verify ControlMageEGirl's 10/3/10 and finished inventory. Needlessly Large Rod, Dark Seal and Oracle Lens are excluded. The postgame footage has no readable own tier, so the same-account next game's observed Master tier supplies the agreed rank fallback. The client shows patch 25.19.",
+        "summonerSpellsAt": 3,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1614
+      }
+    },
+    {
+      "videoId": "ArmBlJrR6eQ",
+      "startSeconds": 1614,
+      "champion": "Aurora",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 4,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3170,
+        6655,
+        4646,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ArmBlJrR6eQ&t=3573s",
+        "gameplayAt": 1614,
+        "laneAt": 1653,
+        "scoreboardAt": 3573,
+        "notes": "The Game 1 scoreboard is still visible at the published 26:53 marker. At 26:54 a new clock, lineup and starting inventory confirm a separate Rift game. Aurora starts with Flash and Ignite and faces Hwei in mid at exactly 02:00 in game. The 33:32 Ranked Solo/Duo victory scoreboard confirms ControlMageEGirl's 7/4/15 and completed inventory. Needlessly Large Rod, Dark Seal and Stealth Ward are excluded. The Progression screen shows Master 285 LP and client patch 25.19. Both scoreboards show Electrocute and Precision, and both Doran's Ring starts show 762 maximum health, 27 ability power, 0.73 attack speed and 335 movement speed. The second opening through the first waves shows no full rune overlay. Game 2 uses the same-video rune fallback. The final chapter shows Arena in its opening, middle and late sections.",
+        "summonerSpellsAt": 1616,
+        "rankSource": "footage",
+        "rankAt": 3568,
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
