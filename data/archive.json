@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:51:05.744Z",
+  "updatedAt": "2026-12-18T17:53:09.668Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18654,48 +18654,72 @@
     {
       "id": "msQiD3THlMU",
       "title": "SPEEDGATH is 100% OP RIGHT NOW. Literally the HIGHEST WINRATE MID.",
-      "publishedAt": null,
+      "publishedAt": "2025-02-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-28T03:20:06.000Z",
+      "durationSeconds": 3454,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1648,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "QOqgL7mhheY",
       "title": "Everyone forgot about One Punch Full AP Galio. I'll make them remember",
-      "publishedAt": null,
+      "publishedAt": "2025-02-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Galio"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-27T01:44:28.000Z",
+      "durationSeconds": 4010,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 21,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2070,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "vZdZvOHJxKc",
       "title": "This is how I ALWAYS DOMINATE and GET FED as ZOE",
-      "publishedAt": null,
+      "publishedAt": "2025-02-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-25T03:36:08.000Z",
+      "durationSeconds": 1802
     },
     {
       "id": "OOv19hMy5h8",
       "title": "Making Yone suffer all game with my Leblanc",
-      "publishedAt": null,
+      "publishedAt": "2025-02-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc",
         "Yone"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-24T07:02:01.000Z",
+      "durationSeconds": 1934
     },
     {
       "id": "tevtiCwEI78",
