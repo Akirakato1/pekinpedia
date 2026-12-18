@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:36:57.326Z",
+  "updatedAt": "2026-12-18T16:42:07.116Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14669,9 +14669,10 @@
       "title": "PERMASTUN ZILEAN IS SO FUN TO PLAY",
       "publishedAt": "2025-08-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Zilean"
+        "Zilean",
+        "Alistar"
       ],
       "publishedTimestamp": "2025-08-03T23:36:00.000Z",
       "durationSeconds": 3175,
@@ -14688,6 +14689,13 @@
           "seconds": 1536,
           "label": "Alistar Mid"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Alistar Mid": 1537
+      },
+      "reviewedGameStarts": [
+        20,
+        1537
       ]
     },
     {
@@ -67594,6 +67602,113 @@
         "rankAt": 2884,
         "runeSource": "footage",
         "runesAt": 1277
+      }
+    },
+    {
+      "videoId": "tw6TWNslWW8",
+      "startSeconds": 20,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kassadin",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 1,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ]
+      },
+      "items": [
+        4629,
+        3171,
+        3040,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tw6TWNslWW8&t=1530s",
+        "gameplayAt": 24,
+        "laneAt": 78,
+        "scoreboardAt": 1530,
+        "notes": "Spoiler ends at 0:20. Zilean mid against Kassadin. Own client scoreboard confirms 4/1/16 and final items. Promotion screen shows Diamond I.",
+        "summonerSpellsAt": 24,
+        "rankSource": "footage",
+        "rankAt": 1528,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 24
+      }
+    },
+    {
+      "videoId": "tw6TWNslWW8",
+      "startSeconds": 1537,
+      "champion": "Alistar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 3,
+        "assists": 8,
+        "deaths": 5
+      },
+      "runes": null,
+      "items": [
+        3152,
+        4629,
+        3158
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tw6TWNslWW8&t=3152s",
+        "gameplayAt": 1541,
+        "laneAt": 1594,
+        "scoreboardAt": 3152,
+        "finalHudAt": 3132,
+        "notes": "Chapter 1536 still shows preceding Zilean scoreboard. Alistar appears at 1537. Final scoreboard confirms 3/5/8; earlier clear HUD identifies Rocketbelt before its cooldown covers the icon. Own defeat lobby shows Master.",
+        "summonerSpellsAt": 1541,
+        "rankSource": "footage",
+        "rankAt": 3171,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1565,
+            "reason": "Checked opening through first wave, no full rune page. Early scoreboard shows a different rune from Zilean.",
+            "source": "https://www.youtube.com/watch?v=tw6TWNslWW8&t=1565s"
+          }
+        }
       }
     }
   ]
