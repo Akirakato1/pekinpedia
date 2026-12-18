@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:43:31.225Z",
+  "updatedAt": "2026-12-18T21:44:16.233Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19752,50 +19752,106 @@
     {
       "id": "4SAcJuysaps",
       "title": "MOVEMENT SPEED VEIGAR is SO FUN & STRONG. I had no idea until now.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-20T06:02:51.000Z",
+      "durationSeconds": 4147,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 3 Preview"
+        },
+        {
+          "seconds": 21,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1654,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2706,
+          "label": "Game 3 (Is more entertaining than game 2)"
+        }
+      ]
     },
     {
       "id": "cSCjVJWSZdg",
       "title": "I read this Cassio like a book and tilted her for the rest of the game. Lux Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-01-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lux"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-19T02:58:26.000Z",
+      "durationSeconds": 2641,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Tilting Cassio Game"
+        },
+        {
+          "seconds": 1261,
+          "label": "Bonus Lux Game"
+        }
+      ]
     },
     {
       "id": "VJiz_6nTal8",
       "title": "THE BEST MID to MAKE THE ENEMIES FLAME EACH OTHER. Leblanc.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-17T04:11:59.000Z",
+      "durationSeconds": 2494,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 16,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1626,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "_SjJXD9ieSI",
       "title": "You won't believe who the highest winrate mid is for Season 15. It's Fiddlesticks",
-      "publishedAt": null,
+      "publishedAt": "2025-01-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Fiddlesticks"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-16T05:12:47.000Z",
+      "durationSeconds": 3013,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 11,
+          "label": "Game 2 (Too good to not put first)"
+        },
+        {
+          "seconds": 1727,
+          "label": "Game 1 (Explains Fiddle Mid more in depth)"
+        }
+      ]
     },
     {
       "id": "t9oCUQ7-b1w",
