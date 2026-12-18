@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T09:52:51.039Z",
+  "updatedAt": "2026-12-18T10:01:55.740Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13653,7 +13653,7 @@
       "title": "Malzahar made the enemy mid so angry he added me to discuss my looks",
       "publishedAt": "2025-09-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Malzahar"
       ],
@@ -13676,6 +13676,10 @@
           "seconds": 2851,
           "label": "Enemy Mid Adds Me To Chat"
         }
+      ],
+      "reviewedGameStarts": [
+        24,
+        1662
       ]
     },
     {
@@ -13683,7 +13687,7 @@
       "title": "I AM ADDICTED TO SPEED JHIN. Let me show you why you NEED to play this",
       "publishedAt": "2025-09-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Jhin"
       ],
@@ -13706,6 +13710,10 @@
           "seconds": 3663,
           "label": "Jhin Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        25,
+        1968
       ]
     },
     {
@@ -13713,7 +13721,7 @@
       "title": "Riot buffed KASSADIN and now he's CRAZY AGAIN...",
       "publishedAt": "2025-09-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kassadin"
       ],
@@ -13732,6 +13740,9 @@
           "seconds": 1735,
           "label": "2300 AP Kassadin (Arena)"
         }
+      ],
+      "reviewedGameStarts": [
+        22
       ]
     },
     {
@@ -13739,7 +13750,7 @@
       "title": "AP Janna Top is perfect if you want the enemy to never have fun for the entire game",
       "publishedAt": "2025-09-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Janna"
       ],
@@ -13754,6 +13765,9 @@
           "seconds": 1512,
           "label": "Janna Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -63481,6 +63495,340 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 8
+      }
+    },
+    {
+      "videoId": "seAis6fi_jg",
+      "startSeconds": 24,
+      "champion": "Malzahar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Xerath",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 4,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8304,
+          8347
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3118,
+        3175,
+        4646,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=seAis6fi_jg&t=1661s",
+        "gameplayAt": 24,
+        "laneAt": 82,
+        "scoreboardAt": 1661,
+        "notes": "The upload starts with a chat preview from the later game (0:00–0:24), then starts the first Summoner's Rift game at the published chapter. Opening rune card shows Arcane Comet, Manaflow Band, Transcendence, Gathering Storm, Magical Footwear, Cosmic Insight, two adaptive shards and scaling health. The opening HUD shows Flash and Teleport. Malzahar and Xerath are laning mid at in-game 02:10. The 27:26 Ranked Solo/Duo victory progression screen shows the player's own rank Master, 14 LP and client patch 25.17. After he closes the other player's profile, the actual game scoreboard at 27:41 on the upload confirms ControlMageEGirl's 13/4/7 with Shadowflame, Malignance, Spellslinger's Shoes, Stormsurge and Rylai's Crystal Scepter; the sixth slot is empty and the trinket is excluded.",
+        "summonerSpellsAt": 44,
+        "rankSource": "footage",
+        "rankAt": 1618,
+        "runeSource": "footage",
+        "runesAt": 29
+      }
+    },
+    {
+      "videoId": "seAis6fi_jg",
+      "startSeconds": 1662,
+      "champion": "Malzahar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "AurelionSol",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 3,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8304,
+          8347
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        3175,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=seAis6fi_jg&t=2840s",
+        "gameplayAt": 1663,
+        "laneAt": 1694,
+        "scoreboardAt": 2840,
+        "notes": "The second game uses the published chapter at 27:42; the first clean frame shortly afterward shows a reset clock and a different lineup. The new HUD separately confirms Flash and Teleport. Checked the edited opening through the first minion waves, with no second rune overlay; first-game rune inheritance applies. At in-game 01:52 Malzahar is laning against Aurelion Sol in mid, also verified at 02:18. The last in-game scoreboard before the surrender victory confirms 4/3/5; the same 20:59 Ranked Solo/Duo Summoner's Rift victory scoreboard in the video at 47:40 confirms that KDA, both lineups and the final inventory of Malignance, Spellslinger's Shoes and Stormsurge. Doran's Ring, Dark Seal, Needlessly Large Rod and the trinket are excluded. Client footer shows patch 25.17. The final own-account ranked lobby shows the Master crest. The last chapter is postgame chat over this same game's scoreboard and a final queue lobby, as checked at 47:40, 48:10 and 48:37; it adds no third game.",
+        "summonerSpellsAt": 1692,
+        "rankSource": "footage",
+        "rankAt": 2917,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 24
+      }
+    },
+    {
+      "videoId": "Yce_BnMpbz0",
+      "startSeconds": 25,
+      "champion": "Jhin",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Swain",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 13
+      },
+      "runes": null,
+      "items": [
+        3032,
+        3170,
+        3094,
+        3046,
+        3085
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Yce_BnMpbz0&t=1965s",
+        "gameplayAt": 25,
+        "laneAt": 83,
+        "scoreboardAt": 1965,
+        "notes": "The opening preview ends before the first chapter, and Jhin starts in bot lane with Flash and Barrier and a Doran’s Blade beside Lulu. He lanes against Swain and enemy support Blitzcrank into the 02:15 wave. Tyrant Swain is also visible on the postgame honor lineup. The postgame Runes tab at 32:33 explicitly records Fleet Footwork, Presence of Mind, Legend: Bloodline, Last Stand, Celerity and Gathering Storm, but has no stat shards, so a full importable page cannot be confirmed. The victorious 33:01 client scoreboard shows ControlMageEGirl’s 10/2/13, and its final inventory confirms Yun Tal Wildarrows, Swiftmarch, Rapid Firecannon, Phantom Dancer and Runaan’s Hurricane. Doran’s Blade and trinket are excluded. At 32:41 the progression screen reads Master and the client shows 25.17.",
+        "summonerSpellsAt": 27,
+        "rankSource": "footage",
+        "rankAt": 1961,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1953,
+            "reason": "The whole opening through the first wave was checked without an edited rune-page overlay. The client Runes tab shows all six normal selections, but its display does not include the three stat shards. No full rune page is visible.",
+            "source": "https://www.youtube.com/watch?v=Yce_BnMpbz0&t=1953s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "m7GAGsy8azQ",
+      "startSeconds": 22,
+      "champion": "Kassadin",
+      "lane": "top",
+      "role": "mid",
+      "opponent": "Kennen",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8100,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8143,
+          8106
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3118,
+        3047,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=m7GAGsy8azQ&t=1728s",
+        "gameplayAt": 23,
+        "laneAt": 80,
+        "scoreboardAt": 1728,
+        "notes": "The opening 0:00–0:22 is explicitly labeled Arena Preview (Game 2); the first Rift footage appears just after its 0:22 chapter. The rune overlay shows First Strike, Cash Back, Biscuit Delivery, Cosmic Insight, Sudden Impact and Ultimate Hunter, ability haste and two scaling-health shards; opening HUD confirms Flash and Teleport. This is a lane swap: the opening minimap and 02:06 in-game frame confirm Kassadin is physically laning top into Kennen, while the own-team ranked scoreboard shows Kassadin's assigned mid role and Jax's top role, with Jax playing mid. The 29:08 Ranked Solo/Duo victory scoreboard shows Goodras Hips's 9/6/8 and Zhonya's Hourglass, Malignance, Plated Steelcaps and Seraph's Embrace; Dark Seal, Needlessly Large Rod and trinket excluded. Own progression shows Master and client patch 25.17. The final Arena chapter is verified by initial augment selection at 29:13, a middle Arena round at 41:19 and the first-place Arena scoreboard near the upload end at 53:27.",
+        "summonerSpellsAt": 26,
+        "rankSource": "footage",
+        "rankAt": 1723,
+        "runeSource": "footage",
+        "runesAt": 26
+      }
+    },
+    {
+      "videoId": "Yce_BnMpbz0",
+      "startSeconds": 1968,
+      "champion": "Jhin",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Xerath",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 3
+      },
+      "runes": null,
+      "items": [
+        3094,
+        3032,
+        3172,
+        3046
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Yce_BnMpbz0&t=3661s",
+        "gameplayAt": 1969,
+        "laneAt": 2026,
+        "scoreboardAt": 3661,
+        "finalHudAt": 3629,
+        "notes": "The published Jhin Mid chapter at 32:48 is retained, and the first clean level-one gameplay is at 32:49. The opening HUD confirms Flash/Ghost; Jhin visibly lanes against Xerath in mid at 02:13 in game. The final in-game scoreboard and supplemental postgame scoreboard at 1:01:01 agree with the Defeat client stats: 10/5/3 and four qualifying completed items/boots, Rapid Firecannon, Yun Tal Wildarrows, Gunmetal Greaves and Phantom Dancer. Last Whisper, Dagger and trinket are excluded. The patch is 25.17. The postgame client sequence through the cut was checked, but the second match’s rank screen never becomes visible. The same account ControlMageEGirl’s Master rank is observed in the previous match and inherited by the archive. No full rune page appears in the second opening, and the first game’s postgame selections lack its shards. The third chapter is Arena, verified from the first augment screen at 1:01:21, the seventh-round platform at 1:14:01 and the fourteenth-round arena at 1:26:43.",
+        "summonerSpellsAt": 1997,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3661,
+            "reason": "Checked the entire new-game opening through the initial waves and the final stats, graph and client scoreboard sequence. No complete rune page or stat shards are displayed. The first game also lacked its stat shards, so its partial selections cannot be inherited as a complete page.",
+            "source": "https://www.youtube.com/watch?v=Yce_BnMpbz0&t=3661s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankFromSeconds": 25
+      }
+    },
+    {
+      "videoId": "NCtf7_tGA2Q",
+      "startSeconds": 0,
+      "champion": "Janna",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Mordekaiser",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 2,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        6655,
+        3171,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=NCtf7_tGA2Q&t=1487s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1487,
+        "finalHudAt": 1485,
+        "notes": "Janna appears on Summoner's Rift during the opening at in-game 01:04. The HUD shows Flash and Ignite, and the edited rune overlay from 0:08-0:12 shows Aery, Manaflow Band, Transcendence, Scorch, Presence of Mind, Legend: Haste, Ability Haste, Move Speed and Health. Janna fights Mordekaiser in top lane at 0:58 (in-game 02:02); the white minimap rectangle and top-lane minions confirm the position. The final HUD at 24:45 and the final pre-Nexus scoreboard at 24:47 establish 4/2/12 and show Luden's Companion, Crimson Lucidity and Lich Bane. Fiendish Codex, Doran's Ring, Dark Seal and the trinket are excluded. All six inventory slots were checked visually against the local item sprites. The Victory screen appears at 24:52; the postgame Ranked Solo/Duo Progression screen at 25:00 shows Master, +25 LP, and patch 25.17. The later chapter displays Arena augment selection at 25:30, round 7 at 37:30, and the Arena finale at 49:31, confirming that it is not another Rift game.",
+        "summonerSpellsAt": 7,
+        "rankSource": "footage",
+        "rankAt": 1500,
+        "runeSource": "footage",
+        "runesAt": 10
       }
     }
   ]
