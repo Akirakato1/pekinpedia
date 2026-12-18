@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:01:17.816Z",
+  "updatedAt": "2026-12-18T17:02:05.293Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18495,47 +18495,89 @@
     {
       "id": "1_qeWPn1Njw",
       "title": "This is how Challenger Mids try to win \"Unwinnable\" games",
-      "publishedAt": null,
+      "publishedAt": "2025-03-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-04T04:09:55.000Z",
+      "durationSeconds": 1637
     },
     {
       "id": "pOk1l3f26UY",
       "title": "I brought CAITLYN MID to PRO CHALLENGER ELO... 3 Pro Players in my game",
-      "publishedAt": null,
+      "publishedAt": "2025-03-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Caitlyn"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-03T02:04:01.000Z",
+      "durationSeconds": 3758,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2)"
+        },
+        {
+          "seconds": 17,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1774,
+          "label": "Game 2 (Pro Player Game)"
+        }
+      ]
     },
     {
       "id": "2Kedo52cvoA",
       "title": "Tank Veigar lets you tank entire teams and still one-shot their carry",
-      "publishedAt": null,
+      "publishedAt": "2025-03-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-02T05:35:51.000Z",
+      "durationSeconds": 3210,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 14,
+          "label": "Game 2 (More Entertaining)"
+        },
+        {
+          "seconds": 1788,
+          "label": "Game 1"
+        }
+      ]
     },
     {
       "id": "-KtZxN_7yM8",
       "title": "I had NO IDEA that GAREN MID is THIS STRONG AND FUN",
-      "publishedAt": null,
+      "publishedAt": "2025-03-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Garen"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-01T01:24:17.000Z",
+      "durationSeconds": 3344,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "PREVIEW/SPOILER (Game 1)"
+        },
+        {
+          "seconds": 23,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1399,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "msQiD3THlMU",
