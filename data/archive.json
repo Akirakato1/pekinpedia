@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:21:11.506Z",
+  "updatedAt": "2026-12-18T21:22:48.325Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16985,7 +16985,7 @@
       "title": "The most ridiculous request so far | Lillia Mid Car Metaphors, Hwei Mid, CRIT Darius, Shroom Teemo",
       "publishedAt": "2025-05-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Darius",
         "Hwei",
@@ -17011,6 +17011,12 @@
           "seconds": 5890,
           "label": "Shroom Teemo"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2133,
+        3619,
+        5890
       ]
     },
     {
@@ -79440,6 +79446,250 @@
         "rankDivision": 3,
         "runeSource": "footage",
         "runesAt": 5523
+      }
+    },
+    {
+      "videoId": "sLFolPKcLp8",
+      "startSeconds": 3619,
+      "champion": "Darius",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Yorick",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 6,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8010,
+          9111,
+          9103,
+          8299
+        ],
+        "secondary": [
+          8304,
+          8410
+        ],
+        "shards": [
+          5005,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        3142,
+        6673,
+        3009,
+        6676,
+        3036
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sLFolPKcLp8&t=5889s",
+        "gameplayAt": 3621,
+        "laneAt": 3677,
+        "scoreboardAt": 5889,
+        "notes": "Full opening rune overlay, actual Yorick top matchup, final client scoreboard and Diamond III progression panel.",
+        "summonerSpellsAt": 3621,
+        "rankSource": "footage",
+        "rankAt": 5885,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 3621
+      }
+    },
+    {
+      "videoId": "sLFolPKcLp8",
+      "startSeconds": 0,
+      "champion": "Lillia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Swain",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8017
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3157,
+        2503,
+        3116,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sLFolPKcLp8&t=2132s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 2132,
+        "notes": "Full opening rune graphic, Swain mid verified in actual lane and honor card. Final scoreboard KDA and inventory. No own rank tier in checked client frames.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 3619
+      }
+    },
+    {
+      "videoId": "sLFolPKcLp8",
+      "startSeconds": 2133,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 0,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sLFolPKcLp8&t=3618s",
+        "gameplayAt": 2135,
+        "laneAt": 2191,
+        "scoreboardAt": 3618,
+        "notes": "Delayed edited rune page follows the invade. Viktor mid and final client scoreboard. Rank not displayed on checked postgame.",
+        "summonerSpellsAt": 2175,
+        "runeSource": "footage",
+        "runesAt": 2175,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 3619
+      }
+    },
+    {
+      "videoId": "sLFolPKcLp8",
+      "startSeconds": 5890,
+      "champion": "Teemo",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Yone",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 5,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3102,
+        3089,
+        4645,
+        6653,
+        3118,
+        3135
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sLFolPKcLp8&t=8400s",
+        "gameplayAt": 5892,
+        "laneAt": 5948,
+        "scoreboardAt": 8400,
+        "notes": "Complete opening rune graphic, actual top matchup Yone. Final own scoreboard shows six finished AP items and 17/5/15; no readable own rank in checked ending.",
+        "summonerSpellsAt": 5892,
+        "runeSource": "footage",
+        "runesAt": 5892,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 3619
       }
     }
   ]
