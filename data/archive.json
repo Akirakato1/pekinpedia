@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:38:23.129Z",
+  "updatedAt": "2026-12-18T23:42:15.258Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18473,7 +18473,7 @@
       "title": "XERATH MID is even CRAZIER LATE GAME after these BUFFS",
       "publishedAt": "2025-04-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Xerath"
       ],
@@ -18492,6 +18492,11 @@
           "seconds": 3564,
           "label": "Game 3 (It's a game)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1927,
+        3564
       ]
     },
     {
@@ -85658,6 +85663,174 @@
         "rankAt": 5293,
         "rankDivision": 2,
         "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "qruVQrGQNWY",
+      "startSeconds": 0,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 2,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8000,
+        "primary": [
+          8369,
+          8304,
+          8345,
+          8347
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3157,
+        3089,
+        3175,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qruVQrGQNWY&t=1901s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1901,
+        "notes": "First chapter labeled Game 2. Complete First Strike overlay shows Footwear, Biscuits, Cosmic Insight, Legend Haste and Cut Down. Zed in mid and on scoreboard. Final victory scoreboard confirms KDA and five completed items. Opponent profiles shown, own rank absent.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1927
+      }
+    },
+    {
+      "videoId": "qruVQrGQNWY",
+      "startSeconds": 1927,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 11
+      },
+      "runes": null,
+      "items": [
+        4645,
+        6655,
+        3175,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qruVQrGQNWY&t=3559s",
+        "gameplayAt": 1929,
+        "laneAt": 1985,
+        "scoreboardAt": 3559,
+        "notes": "Second chapter labeled Game 1. Ahri in mid confirmed visually. Final victory scoreboard confirms KDA and four finished items. Progression shows Master 11 LP.",
+        "summonerSpellsAt": 1985,
+        "rankSource": "footage",
+        "rankAt": 3555,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1985,
+            "reason": "Full overlay absent across opening checkpoints. Scoreboard shows Comet and Domination rather than the first game's First Strike/Precision loadout.",
+            "source": "https://www.youtube.com/watch?v=qruVQrGQNWY&t=1985s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "qruVQrGQNWY",
+      "startSeconds": 3564,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8000,
+        "primary": [
+          8369,
+          8304,
+          8345,
+          8347
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4646,
+        3157,
+        3089,
+        3020,
+        6655
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qruVQrGQNWY&t=5720s",
+        "gameplayAt": 3566,
+        "laneAt": 3622,
+        "scoreboardAt": 5720,
+        "notes": "Early scoreboard hover names Cyber Pop Akshan, who is visibly laning mid. First Strike/Precision paths match first game; no full rune overlay during checked opening. Defeat scoreboard shown for the final minute, with KDA and all six slots unobstructed in own row. No own rank tier visible.",
+        "summonerSpellsAt": 3569,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1927,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       }
