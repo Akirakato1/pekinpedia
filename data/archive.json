@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:19:54.109Z",
+  "updatedAt": "2026-12-18T23:22:04.137Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18225,7 +18225,7 @@
       "title": "Qiyana is the most OP assassin and I'll show you why",
       "publishedAt": "2025-04-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Qiyana"
       ],
@@ -18244,6 +18244,10 @@
           "seconds": 1662,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        22,
+        1662
       ]
     },
     {
@@ -84548,6 +84552,127 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "DN3ngRh_1fU",
+      "startSeconds": 22,
+      "champion": "Qiyana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kaisa",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 3,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8009,
+          8299
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6698,
+        3814,
+        6697,
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=DN3ngRh_1fU&t=1626s",
+        "gameplayAt": 24,
+        "laneAt": 80,
+        "finalHudAt": 1626,
+        "notes": "Preview is a highlight from game 1. Kai'Sa lanes mid, portrait confirms matchup. The final pre-nexus slow playback at 27:06 shows 14/3/5 after Karthus kills Mel, and the inventory matches the earlier uninterrupted siege frames. The subsequent queued kill announcement is for Kai'Sa already killed at 27:01. Victory progression confirms Master 113 LP.",
+        "summonerSpellsAt": 27,
+        "rankSource": "footage",
+        "rankAt": 1661,
+        "runeSource": "footage",
+        "runesAt": 27
+      }
+    },
+    {
+      "videoId": "DN3ngRh_1fU",
+      "startSeconds": 1662,
+      "champion": "Qiyana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 4,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8009,
+          8299
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6698,
+        6697,
+        3814,
+        3158,
+        6695,
+        6694
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DN3ngRh_1fU&t=3474s",
+        "gameplayAt": 1664,
+        "laneAt": 1720,
+        "scoreboardAt": 3474,
+        "notes": "Taliyah mid confirmed in early lane footage and scoreboard. Same Electrocute/Precision paths with no full opening overlay. Victory scoreboard gives all six completed items and KDA. Progression visibly shows Master tier.",
+        "summonerSpellsAt": 1720,
+        "rankSource": "footage",
+        "rankAt": 3449,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 22
       }
     }
   ]
