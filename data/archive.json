@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:05:14.478Z",
+  "updatedAt": "2026-12-18T20:08:05.662Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16274,7 +16274,7 @@
       "title": "AP CDR ALISTAR TOP can BEAT FIORA 1v1. It's also very goofy | Lux Mid, Attack Speed Teemo Top",
       "publishedAt": "2025-06-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Alistar",
         "Fiora",
@@ -16300,6 +16300,11 @@
           "seconds": 3345,
           "label": "On-Hit Max Attack Speed Teemo Top"
         }
+      ],
+      "reviewedGameStarts": [
+        41,
+        1833,
+        3345
       ]
     },
     {
@@ -75403,6 +75408,183 @@
         "runesAt": 3145,
         "rankSource": "same-video",
         "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "BMJF21XDShE",
+      "startSeconds": 41,
+      "champion": "Alistar",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Fiora",
+      "patch": "15.11.1",
+      "kda": {
+        "assists": 10,
+        "deaths": 2,
+        "kills": 5
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "primaryStyle": 8200,
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3121,
+        3165,
+        3171
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=BMJF21XDShE&t=1832s",
+        "gameplayAt": 43,
+        "laneAt": 99,
+        "scoreboardAt": 1832,
+        "notes": "The first 41 seconds are an explicitly labelled spoiler. Actual Alistar top versus Fiora starts at 41. Rune overlay and final scoreboard checked. Diamond III 87 LP and client version 25.11 visible.",
+        "summonerSpellsAt": 43,
+        "rankSource": "footage",
+        "rankAt": 1807,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 43
+      }
+    },
+    {
+      "videoId": "BMJF21XDShE",
+      "startSeconds": 1833,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "15.12.1",
+      "kda": {
+        "assists": 14,
+        "deaths": 1,
+        "kills": 7
+      },
+      "runes": {
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "primaryStyle": 8200,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3020,
+        3118,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=BMJF21XDShE&t=3344s",
+        "gameplayAt": 1835,
+        "laneAt": 1891,
+        "scoreboardAt": 3344,
+        "notes": "Opening rune overlay, Mel mid matchup and victory scoreboard checked. Master 62 LP visible. Unfinished Tear and Codex excluded.",
+        "summonerSpellsAt": 1835,
+        "rankSource": "footage",
+        "rankAt": 3340,
+        "runeSource": "footage",
+        "runesAt": 1835
+      }
+    },
+    {
+      "videoId": "BMJF21XDShE",
+      "startSeconds": 3345,
+      "champion": "Teemo",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Ornn",
+      "patch": "15.12.1",
+      "kda": {
+        "assists": 12,
+        "deaths": 8,
+        "kills": 9
+      },
+      "runes": {
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "primaryStyle": 8000,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3006,
+        3153,
+        6672
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=BMJF21XDShE&t=4956s",
+        "gameplayAt": 3347,
+        "laneAt": 3403,
+        "scoreboardAt": 4956,
+        "notes": "Opening rune page and Ornn top matchup verified against final victory scoreboard. Recurve Bow, Negatron Cloak and starting item excluded. The checked postgame client screens lack a readable rank tier.",
+        "summonerSpellsAt": 3347,
+        "runeSource": "footage",
+        "runesAt": 3347,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1833
       }
     }
   ]
