@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:25:38.718Z",
+  "updatedAt": "2026-12-18T16:32:59.715Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14611,9 +14611,10 @@
       "title": "HOW COME NO ONE IS PLAYING CASSIOPEIA MID ANYMORE?!",
       "publishedAt": "2025-08-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Cassiopeia"
+        "Cassiopeia",
+        "Kayle"
       ],
       "publishedTimestamp": "2025-08-06T01:12:30.000Z",
       "durationSeconds": 2832,
@@ -14626,6 +14627,10 @@
           "seconds": 1453,
           "label": "Kayle"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1453
       ]
     },
     {
@@ -67375,6 +67380,98 @@
         "rankAt": 2513,
         "runeSource": "footage",
         "runesAt": 1612
+      }
+    },
+    {
+      "videoId": "pFzYkWL4fHg",
+      "startSeconds": 0,
+      "champion": "Cassiopeia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.15.1",
+      "kda": {
+        "assists": 5,
+        "deaths": 4,
+        "kills": 7
+      },
+      "runes": null,
+      "items": [
+        3040,
+        4629,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pFzYkWL4fHg&t=1450s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1450,
+        "notes": "Cassiopeia mid against Zed. Client final scoreboard shows 7/4/5, victory, and the three finished items. Rank screen not visible in the checked ending.",
+        "summonerSpellsAt": 5,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 33,
+            "reason": "Opening checked through the first wave. No complete edited rune page appears.",
+            "source": "https://www.youtube.com/watch?v=pFzYkWL4fHg&t=33s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankFromSeconds": 1453
+      }
+    },
+    {
+      "videoId": "pFzYkWL4fHg",
+      "startSeconds": 1453,
+      "champion": "Kayle",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Fiora",
+      "patch": "15.15.1",
+      "kda": {
+        "deaths": 0,
+        "assists": 4,
+        "kills": 3
+      },
+      "runes": null,
+      "items": [
+        3170,
+        3115,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=pFzYkWL4fHg&t=2808s",
+        "gameplayAt": 1457,
+        "laneAt": 1511,
+        "finalHudAt": 2808,
+        "notes": "Kayle top against Fiora. Final HUD after enemy surrender shows 3/0/4 and all six slots. Own victory lobby shows Master.",
+        "summonerSpellsAt": 1457,
+        "rankSource": "footage",
+        "rankAt": 2827,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1486,
+            "reason": "Checked opening through first wave; no edited rune page is shown, and first game also has no full page.",
+            "source": "https://www.youtube.com/watch?v=pFzYkWL4fHg&t=1486s"
+          }
+        }
       }
     }
   ]
