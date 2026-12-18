@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:15:52.023Z",
+  "updatedAt": "2026-12-18T14:22:05.241Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13916,7 +13916,7 @@
       "title": "Taking the AP KOGMAW MID BUFFS to HIGH ELO",
       "publishedAt": "2025-08-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "KogMaw"
       ],
@@ -13931,6 +13931,10 @@
           "seconds": 2295,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2295
       ]
     },
     {
@@ -64402,6 +64406,125 @@
         "rankSource": "footage",
         "rankAt": 2647,
         "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "P1kl89mLg48",
+      "startSeconds": 0,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3040,
+        3118,
+        3175,
+        3116,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=P1kl89mLg48&t=2293s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 2293,
+        "notes": "The opening rune overlay shows Arcane Comet, Manaflow Band, Absolute Focus, Scorch, Presence of Mind, Coup de Grace, attack speed, adaptive force and flat health. Flash and Ghost are visible in the HUD. Kog'Maw faces Yone mid at 02:11 and the target portrait confirms him. The final 39:05 Ranked Solo/Duo victory scoreboard for Goodras Hips shows 10/5/4, Seraph's Embrace, Malignance, Spellslinger's Shoes, Rylai's Crystal Scepter and Rabadon's Deathcap. Dark Seal and trinket are excluded. The own progression shows Master 57 LP and client patch 25.17.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 2291,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "P1kl89mLg48",
+      "startSeconds": 2295,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3040,
+        3118,
+        1001
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=P1kl89mLg48&t=3330s",
+        "gameplayAt": 2296,
+        "laneAt": 2353,
+        "scoreboardAt": 3330,
+        "notes": "The second published chapter is followed by a reset clock and new lineup at the next clean frame. The opening HUD confirms Flash and Teleport. The full opening through the initial minion wave contains no new edited rune overlay, so the first game's page is inherited. Kog'Maw faces Akali mid, verified by the target portrait, at 02:10. The final in-game scoreboard during the enemy nexus destruction shows 6/1/8 with Seraph's Embrace, Malignance and Boots; Doran's Ring, Dark Seal, empty slot and trinket are excluded. The 18:29 Ranked Solo/Duo Victory progression shows the same player's Master rank at 35 LP and client patch 25.17. The upload ends with the second game's client screen.",
+        "summonerSpellsAt": 2298,
+        "rankSource": "footage",
+        "rankAt": 3348,
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
