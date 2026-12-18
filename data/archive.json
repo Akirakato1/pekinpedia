@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:53:10.305Z",
+  "updatedAt": "2026-12-18T22:55:29.657Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17975,7 +17975,7 @@
       "title": "Riot BUFFED ZOE?! Guess it's time to win every game.",
       "publishedAt": "2025-04-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -17994,6 +17994,10 @@
           "seconds": 2050,
           "label": "Arena Zoe"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1174
       ]
     },
     {
@@ -83345,6 +83349,121 @@
             "source": "https://www.youtube.com/watch?v=FiPTWmb8SnE&t=2200s"
           }
         }
+      }
+    },
+    {
+      "videoId": "KcnD--AInjo",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 3,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3020,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=KcnD--AInjo&t=1173s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1173,
+        "notes": "Edited opening rune overlay with attack speed, adaptive force and flat health shards. Opening Flash/Ignite, mid against Syndra at 2:11 game time, final scoreboard and Master progression.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1157,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "KcnD--AInjo",
+      "startSeconds": 1174,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 0,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6655,
+        1001
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=KcnD--AInjo&t=2049s",
+        "gameplayAt": 1176,
+        "laneAt": 1216,
+        "scoreboardAt": 2049,
+        "notes": "Opening through first wave checked; no full rune overlay but same Electrocute/Precision paths on Zoe. Flash/Ignite, mid opponent Malzahar and final scoreboard. Own rank inherited from first game. Third chapter confirmed Arena and excluded.",
+        "summonerSpellsAt": 1186,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
