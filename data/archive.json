@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:38:51.981Z",
+  "updatedAt": "2026-12-18T22:39:42.874Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17839,7 +17839,7 @@
       "title": "So what's next?",
       "publishedAt": "2025-05-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "excluded",
       "publishedTimestamp": "2025-05-04T02:19:18.000Z",
       "durationSeconds": 4264,
       "chapters": [
@@ -17855,7 +17855,9 @@
           "seconds": 2816,
           "label": "Karthus Arena"
         }
-      ]
+      ],
+      "reviewedGameStarts": [],
+      "reviewNotes": "Checked all three chapters. The climb discussion shows Katarina Arena gameplay with rounds, augments and Arena placement scoreboard; HP stacking Swain is also Arena; Karthus Arena opening, middle and ending confirmed Arena. No Summoner's Rift game appears."
     },
     {
       "id": "b6sxzaq0prM",
