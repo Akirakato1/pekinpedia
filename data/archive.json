@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:35:18.302Z",
+  "updatedAt": "2026-12-18T19:39:09.528Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16008,7 +16008,7 @@
       "title": "Why on earth is this pick ACTUALLY GOOD...",
       "publishedAt": "2025-06-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-06-22T02:07:36.000Z",
       "durationSeconds": 4306,
       "chapters": [
@@ -16024,6 +16024,16 @@
           "seconds": 2686,
           "label": "Dark Harvest Burst Seraphine Mid"
         }
+      ],
+      "champions": [
+        "TwistedFate",
+        "Malphite",
+        "Seraphine"
+      ],
+      "reviewedGameStarts": [
+        0,
+        1331,
+        2686
       ]
     },
     {
@@ -74175,6 +74185,182 @@
         "runeSource": "footage",
         "runesAt": 4105,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "B6KDEq2TUgk",
+      "startSeconds": 0,
+      "champion": "TwistedFate",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Elise",
+      "patch": "15.12.1",
+      "kda": {
+        "assists": 9,
+        "deaths": 1,
+        "kills": 6
+      },
+      "runes": {
+        "secondary": [
+          8304,
+          8313
+        ],
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8017
+        ],
+        "shards": [
+          5005,
+          5010,
+          5001
+        ],
+        "secondaryStyle": 8300,
+        "primaryStyle": 8000
+      },
+      "items": [
+        3094,
+        6672,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=B6KDEq2TUgk&t=1310s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1310,
+        "notes": "Opening rune overlay and jungle starter with Flash/Smite. Red buff clear, Elise opposing jungler in honor and scoreboard, victory and Master progression. Two components omitted.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1296,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "B6KDEq2TUgk",
+      "startSeconds": 1331,
+      "champion": "Malphite",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "MonkeyKing",
+      "patch": "15.12.1",
+      "kda": {
+        "assists": 7,
+        "deaths": 2,
+        "kills": 15
+      },
+      "runes": {
+        "secondary": [
+          8126,
+          8106
+        ],
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8100,
+        "primaryStyle": 8200
+      },
+      "items": [
+        3100,
+        3118,
+        3020,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=B6KDEq2TUgk&t=2685s",
+        "gameplayAt": 1333,
+        "laneAt": 1389,
+        "scoreboardAt": 2685,
+        "notes": "Opening rune page and Flash/Ignite. Wukong mid at 2:05 and on final scoreboard. Master progression. Alternator and Aether Wisp excluded.",
+        "summonerSpellsAt": 1333,
+        "rankSource": "footage",
+        "rankAt": 2681,
+        "runeSource": "footage",
+        "runesAt": 1333
+      }
+    },
+    {
+      "videoId": "B6KDEq2TUgk",
+      "startSeconds": 2686,
+      "champion": "Seraphine",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.12.1",
+      "kda": {
+        "assists": 9,
+        "deaths": 0,
+        "kills": 5
+      },
+      "runes": {
+        "secondary": [
+          8226,
+          8210
+        ],
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8106
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ],
+        "secondaryStyle": 8200,
+        "primaryStyle": 8100
+      },
+      "items": [
+        6655,
+        3175,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=B6KDEq2TUgk&t=4298s",
+        "gameplayAt": 2688,
+        "laneAt": 2744,
+        "scoreboardAt": 4298,
+        "finalHudAt": 4272,
+        "notes": "Opening rune overlay and Flash/Teleport, Yone mid. Final item tray in unobscured HUD immediately before victory and last assist at 4281; victory client combat stats at 4298 confirm 5/0/9. Master at 4303. Starter, Dark Seal and Rod excluded.",
+        "summonerSpellsAt": 2688,
+        "rankSource": "footage",
+        "rankAt": 4303,
+        "runeSource": "footage",
+        "runesAt": 2688
       }
     }
   ]
