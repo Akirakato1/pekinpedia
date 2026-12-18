@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:02:12.738Z",
+  "updatedAt": "2026-12-18T23:03:41.928Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18030,7 +18030,7 @@
       "title": "Taliyah is S Tier, one of the BEST MIDS. So strong that the enemy reports their own mid when I win",
       "publishedAt": "2025-04-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Taliyah"
       ],
@@ -18045,6 +18045,10 @@
           "seconds": 2153,
           "label": "Game 2 (Title/Thumbnail Game)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2153
       ]
     },
     {
@@ -83586,6 +83590,127 @@
           }
         },
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "8hL4FdmTGtY",
+      "startSeconds": 0,
+      "champion": "Taliyah",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Veigar",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 9,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3040,
+        4645,
+        6653,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=8hL4FdmTGtY&t=2152s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 2152,
+        "notes": "Overlay directly visible; Veigar in mid opening. Victory, final inventory and KDA on scoreboard; progression shows Diamond II 72 LP.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 2148,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "8hL4FdmTGtY",
+      "startSeconds": 2153,
+      "champion": "Taliyah",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "AurelionSol",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        6653,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=8hL4FdmTGtY&t=3345s",
+        "gameplayAt": 2155,
+        "laneAt": 2195,
+        "scoreboardAt": 3345,
+        "notes": "Early scoreboard shows Flash and Teleport; Aurelion Sol visible in mid at 2:03 and identified on final scoreboard. Same Phase Rush/Precision rune paths with no full overlay in opening checkpoints. Postgame scoreboard and opponent history shown without own tier; same-video rank fallback.",
+        "summonerSpellsAt": 2177,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
