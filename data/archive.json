@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:08:11.609Z",
+  "updatedAt": "2026-12-18T23:09:55.431Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18107,9 +18107,10 @@
       "title": "The best Rammus Mid game I've ever done. One-shot with one taunt.",
       "publishedAt": "2025-04-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Rammus"
+        "Rammus",
+        "Zoe"
       ],
       "publishedTimestamp": "2025-04-23T00:59:47.000Z",
       "durationSeconds": 3008,
@@ -18126,6 +18127,10 @@
           "seconds": 1772,
           "label": "Bonus Zoe"
         }
+      ],
+      "reviewedGameStarts": [
+        11,
+        1772
       ]
     },
     {
@@ -83894,6 +83899,114 @@
         "runeSource": "footage",
         "runesAt": 5,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "xuQsQpb4zLg",
+      "startSeconds": 11,
+      "champion": "Rammus",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 6,
+        "assists": 22
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8000,
+        "primary": [
+          8439,
+          8463,
+          8429,
+          8242
+        ],
+        "secondary": [
+          9111,
+          9104
+        ],
+        "shards": [
+          5005,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3075,
+        6665,
+        3020,
+        3068
+      ],
+      "result": "win",
+      "summonerSpells": [
+        6,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xuQsQpb4zLg&t=1771s",
+        "gameplayAt": 13,
+        "laneAt": 53,
+        "scoreboardAt": 1771,
+        "notes": "Preview at 0:05 is a late-game Rammus highlight; chapter at 0:11 opens the full game. Akshan in mid, confirmed on honor and victory scoreboard. Progression shows Diamond III 54 LP. Final six slots include Giant's Belt and Aegis components; excluded.",
+        "summonerSpellsAt": 16,
+        "rankSource": "footage",
+        "rankAt": 1746,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 16
+      }
+    },
+    {
+      "videoId": "xuQsQpb4zLg",
+      "startSeconds": 1772,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 12
+      },
+      "runes": null,
+      "items": [
+        4645,
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xuQsQpb4zLg&t=2966s",
+        "gameplayAt": 1774,
+        "laneAt": 1830,
+        "scoreboardAt": 2966,
+        "finalHudAt": 2966,
+        "notes": "Zoe invades at opening before laning against Orianna; final in-game scoreboard on nexus destruction confirms KDA and all six item slots. Postgame Victory graph confirms win. The profile shown subsequently belongs to another player; own rank not visible, same-video fallback.",
+        "summonerSpellsAt": 1774,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1790,
+            "reason": "No full overlay at opening checkpoints through the first wave. Visible keystone is Electrocute, incompatible with the first game's Aftershock page.",
+            "source": "https://www.youtube.com/watch?v=xuQsQpb4zLg&t=1790s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 11
       }
     }
   ]
