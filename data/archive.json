@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:30:32.883Z",
+  "updatedAt": "2026-12-18T15:34:51.290Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14212,7 +14212,7 @@
       "title": "This is why SYLAS MID is ALWAYS META. (INSANELY BUSTED KIT)",
       "publishedAt": "2025-08-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Sylas"
       ],
@@ -14231,6 +14231,10 @@
           "seconds": 1760,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        15,
+        1760
       ]
     },
     {
@@ -65698,6 +65702,128 @@
             "source": "https://www.youtube.com/watch?v=a-CkVLI8LEw&t=1479s"
           }
         }
+      }
+    },
+    {
+      "videoId": "KJi8FB-cK5c",
+      "startSeconds": 15,
+      "champion": "Sylas",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Corki",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 0,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8400,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        4645,
+        3175,
+        4633
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=KJi8FB-cK5c&t=1756s",
+        "gameplayAt": 18,
+        "laneAt": 73,
+        "scoreboardAt": 1756,
+        "notes": "Opening edited rune page and both spells visible. Corki is shown in mid at 2:06 and on early scoreboard. Completed items and KDA verified against final scoreboard, own progression shows Diamond II 82 LP.",
+        "summonerSpellsAt": 18,
+        "rankSource": "footage",
+        "rankAt": 1754,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 18
+      }
+    },
+    {
+      "videoId": "KJi8FB-cK5c",
+      "startSeconds": 1760,
+      "champion": "Sylas",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8400,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3157,
+        3020,
+        4645,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=KJi8FB-cK5c&t=3722s",
+        "gameplayAt": 1762,
+        "laneAt": 1782,
+        "scoreboardAt": 3722,
+        "notes": "Second opening through the first wave has no edited rune overlay; scoreboard shows the same Electrocute and Resolve path. Sylas visibly lanes against Taliyah. Final scoreboard confirms win, KDA, items and boots; own progression shows Diamond II 60 LP.",
+        "summonerSpellsAt": 1762,
+        "rankSource": "footage",
+        "rankAt": 3719,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 15
       }
     }
   ]
