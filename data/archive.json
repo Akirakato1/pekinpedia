@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:09:55.431Z",
+  "updatedAt": "2026-12-18T23:11:07.545Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18138,7 +18138,7 @@
       "title": "Zac Mid is a HIDDEN INSANE PICK. INSANE DAMAGE & HILARIOUS HEALING",
       "publishedAt": "2025-04-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zac"
       ],
@@ -18153,6 +18153,10 @@
           "seconds": 1445,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1445
       ]
     },
     {
@@ -84007,6 +84011,122 @@
         "rankSource": "same-video",
         "rankDivision": 3,
         "rankFromSeconds": 11
+      }
+    },
+    {
+      "videoId": "5mjIUyAeTtw",
+      "startSeconds": 0,
+      "champion": "Zac",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kassadin",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 5,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8429,
+          8453
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6664,
+        3020,
+        4633
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5mjIUyAeTtw&t=1444s",
+        "gameplayAt": 2,
+        "laneAt": 36,
+        "scoreboardAt": 1444,
+        "finalHudAt": 1419,
+        "notes": "Opening overlay shows highlighted rune slots, Flash and Ignite on HUD. Kassadin's portrait and blade visible in mid. Final HUD and victory scoreboard agree on 8/5/10; Doran's Shield, Aegis and Ruby Crystal excluded. No rank tier in postgame frames.",
+        "summonerSpellsAt": 36,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "5mjIUyAeTtw",
+      "startSeconds": 1445,
+      "champion": "Zac",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Jayce",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8429,
+          8453
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3158,
+        4633,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5mjIUyAeTtw&t=2592s",
+        "gameplayAt": 1447,
+        "laneAt": 1503,
+        "scoreboardAt": 2592,
+        "notes": "Jayce visible in opening lane and named on honor and victory scoreboard. Same Conqueror/Resolve paths, no rune overlay in opening checks. Final scoreboard confirms 7/4/9 and three completed items with boots; no tier visible in postgame checks.",
+        "summonerSpellsAt": 1450,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
