@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:44:16.233Z",
+  "updatedAt": "2026-12-18T21:46:53.197Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17291,7 +17291,7 @@
       "title": "I got DIAMOND in the VIEWER PICKS to CHALLENGER. Now it's way harder | Lulu Top, Gwen Mid, Briar Top",
       "publishedAt": "2025-05-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Lulu",
         "Gwen",
@@ -17312,7 +17312,12 @@
         }
       ],
       "publishedTimestamp": "2025-05-18T03:46:35.000Z",
-      "durationSeconds": 5224
+      "durationSeconds": 5224,
+      "reviewedGameStarts": [
+        0,
+        2065,
+        3579
+      ]
     },
     {
       "id": "5DznKSghgTI",
@@ -26123,51 +26128,143 @@
       "startSeconds": 0,
       "champion": "Lulu",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Gragas",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 7,
+        "assists": 11
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3153,
+        6672,
+        3091,
+        3111
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=weHdHlcMjaM&t=0s",
-        "label": "Lulu Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=weHdHlcMjaM&t=2049s",
+        "label": "Final scoreboard",
+        "notes": "Early top lane vs Gragas; late in-game scoreboard at 35:15 confirms 1/7/11 and four finished items. Own defeat and Diamond IV progression.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 2049,
+        "summonerSpellsAt": 58,
+        "rankSource": "footage",
+        "rankAt": 2064,
+        "rankDivision": 4,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 58,
+            "reason": "Sampled opening footage through 2:04 in game, and checked postgame progression/stats. No full rune page is shown.",
+            "source": "https://www.youtube.com/watch?v=weHdHlcMjaM&t=58s"
+          }
+        }
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "weHdHlcMjaM",
       "startSeconds": 2065,
       "champion": "Gwen",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Galio",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 4,
+        "assists": 4
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        4645,
+        4633,
+        3115,
+        3047
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=weHdHlcMjaM&t=2065s",
-        "label": "Gwen Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=weHdHlcMjaM&t=3553s",
+        "label": "Final scoreboard",
+        "notes": "Early mid vs Galio; TP and Ignite shown. Late scoreboard at 25:56 confirms 5/4/4 and final items, own Diamond IV victory progression.",
+        "gameplayAt": 2067,
+        "laneAt": 2123,
+        "scoreboardAt": 3553,
+        "summonerSpellsAt": 2123,
+        "rankSource": "footage",
+        "rankAt": 3578,
+        "rankDivision": 4,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2123,
+            "reason": "Opening footage through 2:06 and postgame screens do not show complete rune page; first game also lacks it.",
+            "source": "https://www.youtube.com/watch?v=weHdHlcMjaM&t=2123s"
+          }
+        }
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        12,
+        14
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "weHdHlcMjaM",
       "startSeconds": 3579,
       "champion": "Briar",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Sion",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 7,
+        "assists": 3
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3084,
+        3047,
+        2501
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=weHdHlcMjaM&t=3579s",
-        "label": "Briar Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=weHdHlcMjaM&t=5222s",
+        "label": "Final scoreboard",
+        "notes": "Early top Sion, starting Flash and TP, final defeat scoreboard at 5222 confirms 3/7/3 and three finished items. Same-video Diamond fallback.",
+        "gameplayAt": 3581,
+        "laneAt": 3637,
+        "scoreboardAt": 5222,
+        "summonerSpellsAt": 3637,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3637,
+            "reason": "Opening footage through 2:13 and final client screens show no complete rune page; no first-game page to inherit.",
+            "source": "https://www.youtube.com/watch?v=weHdHlcMjaM&t=3637s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 2065
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "5DznKSghgTI",
