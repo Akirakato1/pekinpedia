@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:57:02.637Z",
+  "updatedAt": "2026-12-18T17:59:27.167Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15189,9 +15189,10 @@
       "title": "You will think Leona Top is OP after seeing how unkillable she becomes with just 2 items",
       "publishedAt": "2025-07-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Leona"
+        "Leona",
+        "Yorick"
       ],
       "publishedTimestamp": "2025-07-17T00:30:52.000Z",
       "durationSeconds": 3232,
@@ -15204,6 +15205,10 @@
           "seconds": 1673,
           "label": "Yorick Top (Liandries Build)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1673
       ]
     },
     {
@@ -69870,6 +69875,121 @@
         "rankAt": 5366,
         "runeSource": "footage",
         "runesAt": 3283
+      }
+    },
+    {
+      "videoId": "ejPnkiTEcOA",
+      "startSeconds": 0,
+      "champion": "Leona",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Aatrox",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 1,
+        "assists": 11,
+        "kills": 6
+      },
+      "runes": {
+        "shards": [
+          5007,
+          5001,
+          5001
+        ],
+        "secondary": [
+          8345,
+          8347
+        ],
+        "secondaryStyle": 8300,
+        "primary": [
+          8437,
+          8463,
+          8429,
+          8242
+        ],
+        "primaryStyle": 8400
+      },
+      "items": [
+        3047,
+        3075,
+        3068,
+        2502
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ejPnkiTEcOA&t=1672s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1672,
+        "notes": "Leona opening rune overlay, Flash and Teleport, Aatrox top. Final client scoreboard 6/1/11 and four finished items including boots. No rank tier visible in sampled postgame points; apply agreed rank fallback.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "ejPnkiTEcOA",
+      "startSeconds": 1673,
+      "champion": "Yorick",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Warwick",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 3,
+        "assists": 4,
+        "kills": 5
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8304,
+          8345
+        ],
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "primaryStyle": 8200
+      },
+      "items": [
+        3174,
+        3161,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ejPnkiTEcOA&t=3230s",
+        "gameplayAt": 1678,
+        "laneAt": 1731,
+        "scoreboardAt": 3230,
+        "notes": "Opening rune overlay, Flash and Teleport, Warwick top. Victory final scoreboard yields 5/3/4 plus three qualifying items; starter and Executioner calling excluded. Checked multiple postgame points, no own ranked tier clearly visible; apply agreed rank fallback.",
+        "summonerSpellsAt": 1678,
+        "runeSource": "footage",
+        "runesAt": 1678,
+        "rankSource": "assumed-master"
       }
     }
   ]
