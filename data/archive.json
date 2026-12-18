@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:42:07.116Z",
+  "updatedAt": "2026-12-18T16:49:07.286Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14703,9 +14703,11 @@
       "title": "I dropped 20 KILLS on MOVESPEED JHIN. You NEED to try it!",
       "publishedAt": "2025-08-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Jhin"
+        "Jhin",
+        "Ivern",
+        "LeeSin"
       ],
       "publishedTimestamp": "2025-08-03T00:30:08.000Z",
       "durationSeconds": 4013,
@@ -14726,6 +14728,11 @@
           "seconds": 2487,
           "label": "Lee Sin Top"
         }
+      ],
+      "reviewedGameStarts": [
+        29,
+        1607,
+        2487
       ]
     },
     {
@@ -67707,6 +67714,146 @@
             "at": 1565,
             "reason": "Checked opening through first wave, no full rune page. Early scoreboard shows a different rune from Zilean.",
             "source": "https://www.youtube.com/watch?v=tw6TWNslWW8&t=1565s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "hRbAObltV3c",
+      "startSeconds": 29,
+      "champion": "Jhin",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 3,
+        "kills": 20,
+        "assists": 10
+      },
+      "runes": null,
+      "items": [
+        6694,
+        3032,
+        3006,
+        3046,
+        3094,
+        3085
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hRbAObltV3c&t=1601s",
+        "gameplayAt": 32,
+        "laneAt": 87,
+        "scoreboardAt": 1601,
+        "notes": "Spoiler ends at 0:29. Jhin mid against Yasuo. Client scoreboard in stream overlay shows 20/3/10, victory, all six inventory slots, and the preceding own Master rank.",
+        "summonerSpellsAt": 32,
+        "rankSource": "footage",
+        "rankAt": 1598,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 88,
+            "reason": "The stream game opening was checked from the first cut through the first wave. No full edited rune page is shown.",
+            "source": "https://www.youtube.com/watch?v=hRbAObltV3c&t=88s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "hRbAObltV3c",
+      "startSeconds": 1607,
+      "champion": "Ivern",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Illaoi",
+      "patch": "15.15.1",
+      "kda": {
+        "deaths": 2,
+        "kills": 7,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        3158,
+        3118
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hRbAObltV3c&t=2486s",
+        "gameplayAt": 1610,
+        "laneAt": 1665,
+        "scoreboardAt": 2486,
+        "notes": "Ivern top against Illaoi. Own client scoreboard shows 7/2/2 victory, the two completed items, and Master ranked lobby.",
+        "summonerSpellsAt": 1610,
+        "rankSource": "footage",
+        "rankAt": 2484,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1639,
+            "reason": "Checked opening through the first wave. The edit shows gameplay and scoreboard, but no full rune page.",
+            "source": "https://www.youtube.com/watch?v=hRbAObltV3c&t=1639s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "hRbAObltV3c",
+      "startSeconds": 2487,
+      "champion": "LeeSin",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Fiora",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 5,
+        "assists": 4
+      },
+      "runes": null,
+      "items": [
+        3074,
+        6610,
+        3047
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hRbAObltV3c&t=3993s",
+        "gameplayAt": 2493,
+        "laneAt": 2545,
+        "scoreboardAt": 3993,
+        "notes": "Lee Sin top against Fiora. Final in-game scoreboard immediately before the nexus falls shows 6/5/4 and all six items. The own defeat lobby shows Master.",
+        "summonerSpellsAt": 2493,
+        "rankSource": "footage",
+        "rankAt": 4005,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2523,
+            "reason": "The initial river skirmish, move into lane and first wave were checked. No full edited rune page appears.",
+            "source": "https://www.youtube.com/watch?v=hRbAObltV3c&t=2523s"
           }
         }
       }
