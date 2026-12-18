@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:49:07.286Z",
+  "updatedAt": "2026-12-18T16:52:32.865Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14740,9 +14740,11 @@
       "title": "Oh? You're picking Zoe against me?",
       "publishedAt": "2025-08-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Zoe"
+        "Zoe",
+        "Lux",
+        "Kennen"
       ],
       "publishedTimestamp": "2025-08-02T01:20:08.000Z",
       "durationSeconds": 3437,
@@ -14755,6 +14757,10 @@
           "seconds": 1742,
           "label": "Kennen Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1742
       ]
     },
     {
@@ -67856,6 +67862,101 @@
             "source": "https://www.youtube.com/watch?v=hRbAObltV3c&t=2523s"
           }
         }
+      }
+    },
+    {
+      "videoId": "D3q0-KvH1HA",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zoe",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": null,
+      "items": [
+        3041,
+        3089,
+        3175,
+        6655,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        1
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=D3q0-KvH1HA&t=1731s",
+        "gameplayAt": 7,
+        "laneAt": 58,
+        "scoreboardAt": 1731,
+        "notes": "Lux mid against Zoe. Final client scoreboard and own Master progression screen confirm the game.",
+        "summonerSpellsAt": 7,
+        "rankSource": "footage",
+        "rankAt": 1714,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 33,
+            "reason": "Checked the opening through the first wave. No full rune-page overlay is shown.",
+            "source": "https://www.youtube.com/watch?v=D3q0-KvH1HA&t=33s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "D3q0-KvH1HA",
+      "startSeconds": 1742,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 0,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        4646,
+        3175,
+        3089,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=D3q0-KvH1HA&t=3426s",
+        "gameplayAt": 1743,
+        "laneAt": 1800,
+        "scoreboardAt": 3426,
+        "notes": "Kennen mid against Twisted Fate. Own victory scoreboard shows 4/0/8 and all six slots. No readable own rank appeared in the checked postgame frames; use same-video fallback.",
+        "summonerSpellsAt": 1743,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1775,
+            "reason": "The full opening was checked through the first wave. No complete rune overlay appears.",
+            "source": "https://www.youtube.com/watch?v=D3q0-KvH1HA&t=1775s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
       }
     }
   ]
