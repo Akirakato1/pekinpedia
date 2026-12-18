@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:28:52.334Z",
+  "updatedAt": "2026-12-18T18:32:17.708Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15464,7 +15464,7 @@
       "title": "Warwick Top but I only build Healing Items | Leblanc Support, Hwei Mid, K'Sante Top vs Pro Top",
       "publishedAt": "2025-07-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei",
         "KSante",
@@ -15490,6 +15490,12 @@
           "seconds": 3826,
           "label": "K'Sante Top vs MSI Pro Top"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1837,
+        2729,
+        3826
       ]
     },
     {
@@ -71249,6 +71255,240 @@
         "runesAt": 2888,
         "rankSource": "same-video",
         "rankFromSeconds": 1490
+      }
+    },
+    {
+      "videoId": "SMBxUk4peXY",
+      "startSeconds": 0,
+      "champion": "Warwick",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Singed",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 9,
+        "assists": 12,
+        "kills": 12
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8400,
+        "primaryStyle": 8000,
+        "secondary": [
+          8444,
+          8453
+        ]
+      },
+      "items": [
+        3074,
+        3065,
+        3153,
+        3111
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SMBxUk4peXY&t=1778s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1778,
+        "notes": "Delayed edited rune page at 0:28, top lane Singed, postgame Runes panel shows final KDA, completed items, and the six equipped runes.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 28,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3826
+      }
+    },
+    {
+      "videoId": "SMBxUk4peXY",
+      "startSeconds": 1837,
+      "champion": "Leblanc",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Pantheon",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 1,
+        "assists": 8,
+        "kills": 4
+      },
+      "runes": {
+        "shards": [
+          5007,
+          5010,
+          5011
+        ],
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondaryStyle": 8200,
+        "primaryStyle": 8100,
+        "secondary": [
+          8226,
+          8210
+        ]
+      },
+      "items": [
+        6655,
+        3871,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SMBxUk4peXY&t=2728s",
+        "gameplayAt": 1839,
+        "laneAt": 1895,
+        "scoreboardAt": 2728,
+        "notes": "Opening rune overlay and support item; Pantheon confirmed as enemy support by honor screen. Final client scoreboard excludes ward and Dark Seal.",
+        "summonerSpellsAt": 1839,
+        "runeSource": "footage",
+        "runesAt": 1839,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3826
+      }
+    },
+    {
+      "videoId": "SMBxUk4peXY",
+      "startSeconds": 2729,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 1,
+        "assists": 2,
+        "kills": 6
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8000,
+        "primaryStyle": 8200,
+        "secondary": [
+          9105,
+          8017
+        ]
+      },
+      "items": [
+        2503,
+        3003,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SMBxUk4peXY&t=3825s",
+        "gameplayAt": 2731,
+        "laneAt": 2787,
+        "scoreboardAt": 3825,
+        "notes": "Opening rune overlay and mid lane, final client scoreboard identifies Kayle and completed Blackfire Torch, Archangel Staff and Sorcerer Shoes.",
+        "summonerSpellsAt": 2731,
+        "runeSource": "footage",
+        "runesAt": 2731,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3826
+      }
+    },
+    {
+      "videoId": "SMBxUk4peXY",
+      "startSeconds": 3826,
+      "champion": "KSante",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gnar",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 4,
+        "assists": 3,
+        "kills": 5
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5010,
+          5013
+        ],
+        "primary": [
+          8439,
+          8401,
+          8444,
+          8242
+        ],
+        "secondaryStyle": 8300,
+        "primaryStyle": 8400,
+        "secondary": [
+          8304,
+          8345
+        ]
+      },
+      "items": [
+        2502,
+        6662,
+        3047,
+        6665
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SMBxUk4peXY&t=5521s",
+        "gameplayAt": 3828,
+        "laneAt": 3884,
+        "scoreboardAt": 5521,
+        "notes": "Opening rune overlay, top lane Gnar, final client scoreboard and Master progression.",
+        "summonerSpellsAt": 3828,
+        "rankSource": "footage",
+        "rankAt": 5517,
+        "runeSource": "footage",
+        "runesAt": 3831
       }
     }
   ]
