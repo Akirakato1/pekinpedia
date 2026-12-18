@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:03:41.928Z",
+  "updatedAt": "2026-12-18T23:07:40.576Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18056,7 +18056,7 @@
       "title": "Orianna can stomp so hard in lane to the point the enemy leaves mid just because it's too difficult",
       "publishedAt": "2025-04-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Orianna"
       ],
@@ -18071,6 +18071,10 @@
           "seconds": 2058,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2058
       ]
     },
     {
@@ -83709,6 +83713,124 @@
         "rankSource": "same-video",
         "rankDivision": 2,
         "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "JUwCuKDDwX8",
+      "startSeconds": 0,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8345,
+          8347
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        4645,
+        3102,
+        3175,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JUwCuKDDwX8&t=2057s",
+        "gameplayAt": 3,
+        "laneAt": 58,
+        "scoreboardAt": 2057,
+        "notes": "Clearer repeated opening snapshot shows complete rune selections. Aurora trades in mid and is named on the honor screen. Final scoreboard confirms KDA and five finished items including upgraded boots. Postgame honor, graphs and scoreboard have no visible own rank tier.",
+        "summonerSpellsAt": 7,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "JUwCuKDDwX8",
+      "startSeconds": 2058,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8345,
+          8347
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        4646,
+        3173,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JUwCuKDDwX8&t=3678s",
+        "gameplayAt": 2060,
+        "laneAt": 2116,
+        "scoreboardAt": 3678,
+        "notes": "Ahri visible in mid, opening HUD shows Flash/Teleport. Same Aery and Inspiration paths on scoreboard; no full rune overlay at opening checkpoints. Final victory scoreboard confirms KDA and four finished items. No rank tier in checked postgame frames.",
+        "summonerSpellsAt": 2082,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 0
       }
