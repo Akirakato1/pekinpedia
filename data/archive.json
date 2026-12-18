@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:39:13.399Z",
+  "updatedAt": "2026-12-18T14:43:50.642Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14001,7 +14001,7 @@
       "title": "This Orianna is never going to disrespect Miss Fortune Mid damage again",
       "publishedAt": "2025-08-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "MissFortune",
         "Orianna"
@@ -14017,6 +14017,10 @@
           "seconds": 1625,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1625
       ]
     },
     {
@@ -64800,6 +64804,126 @@
           }
         },
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "hoFX0ACpTGA",
+      "startSeconds": 0,
+      "champion": "MissFortune",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 4,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9103,
+          8014
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3170,
+        3072,
+        6676,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hoFX0ACpTGA&t=1624s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1624,
+        "notes": "The opening overlay shows Press the Attack, Presence of Mind, Legend: Bloodline, Coup de Grace, Absolute Focus, Gathering Storm, attack speed, adaptive force and scaling health shards. Flash and Barrier are visible in the opening HUD. Miss Fortune lanes mid against Orianna at 02:09. The 27:50 Ranked Solo/Duo victory scoreboard shows Goodras Hips with 14/4/5 and Swiftmarch, Bloodthirster, The Collector, Lord Dominik's Regards; Doran's Blade, Cloak of Agility and trinket are excluded. The client patch is 25.16. Other players' profiles are ignored; the same account's Diamond I promotion is shown in game two.",
+        "summonerSpellsAt": 15,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1625
+      }
+    },
+    {
+      "videoId": "hoFX0ACpTGA",
+      "startSeconds": 1625,
+      "champion": "MissFortune",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ekko",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 2,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9103,
+          8014
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6676,
+        3170,
+        3072
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hoFX0ACpTGA&t=3050s",
+        "gameplayAt": 1625,
+        "laneAt": 1683,
+        "scoreboardAt": 3050,
+        "notes": "Miss Fortune lanes mid against Ekko at 02:04. The opening HUD confirms Flash and Barrier. The opening through the first wave has no separate full rune overlay, and the opening scoreboard shows the same keystone and secondary tree as the first game. The 24:12 Ranked Solo/Duo scoreboard confirms 4/2/11, The Collector, Swiftmarch and Bloodthirster; Doran's Blade, Cloak of Agility and trinket are excluded. Goodras Hips' own promotion to Diamond I is shown over the scoreboard; patch 25.16. The two chapters account for all Rift games.",
+        "summonerSpellsAt": 1628,
+        "rankSource": "footage",
+        "rankAt": 3050,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
