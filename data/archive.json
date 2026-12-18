@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:56:52.592Z",
+  "updatedAt": "2026-12-18T23:58:16.910Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18660,7 +18660,7 @@
       "title": "Zilean Mid has the funniest solo kills ever. Also enemies hate facing it",
       "publishedAt": "2025-03-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zilean"
       ],
@@ -18679,6 +18679,10 @@
           "seconds": 1696,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        27,
+        1696
       ]
     },
     {
@@ -86588,6 +86592,121 @@
           }
         },
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "XIZ7O6sZraA",
+      "startSeconds": 27,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4629,
+        3040,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XIZ7O6sZraA&t=1695s",
+        "gameplayAt": 32,
+        "laneAt": 85,
+        "scoreboardAt": 1695,
+        "notes": "Preview is game 1; full overlay and Flash/Teleport in opening. Ahri mid at 2:12. Victory scoreboard 6/1/12 with Cosmic Drive, Seraph's and Spellslinger's Shoes; components excluded. No own rank tier visible in sampled postgame; profile visited is opponent.",
+        "summonerSpellsAt": 32,
+        "runeSource": "footage",
+        "runesAt": 32,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "XIZ7O6sZraA",
+      "startSeconds": 1696,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Diana",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 5,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4629,
+        3158,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XIZ7O6sZraA&t=3051s",
+        "gameplayAt": 1701,
+        "laneAt": 1754,
+        "scoreboardAt": 3051,
+        "notes": "Flash/Teleport, Diana mid at 2:19. No full edited rune page and same Aery/Precision paths. Final victory scoreboard 2/5/9, three qualifying items, Doran's Ring excluded. Rank screen not visible.",
+        "summonerSpellsAt": 1701,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 27
       }
     }
   ]
