@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:14:56.070Z",
+  "updatedAt": "2026-12-18T22:17:22.003Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19902,50 +19902,78 @@
     {
       "id": "t9oCUQ7-b1w",
       "title": "Hwei is still absolutely ridiculous in Season 15",
-      "publishedAt": null,
+      "publishedAt": "2025-01-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-15T03:34:50.000Z",
+      "durationSeconds": 1842
     },
     {
       "id": "iIbwHyxslnY",
       "title": "This game was lost unless I could 1v9. Luckily I'm a Zoe god.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-13T01:46:08.000Z",
+      "durationSeconds": 3937
     },
     {
       "id": "TH4SmMq6Wts",
       "title": "SHROOM TEEMO just got MORE DAMAGE from this NEW RUNE!",
-      "publishedAt": null,
+      "publishedAt": "2025-01-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Teemo"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-12T02:39:29.000Z",
+      "durationSeconds": 3096,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 25,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1595,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "yvgFv2N-9QE",
       "title": "MEL is SO BROKEN. 33 KILLS. 70k DAMAGE. (VERY EASY TO PLAY)",
-      "publishedAt": null,
+      "publishedAt": "2025-01-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Mel"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-10T01:47:26.000Z",
+      "durationSeconds": 3434,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 27,
+          "label": "My first game of Mel ever"
+        },
+        {
+          "seconds": 2011,
+          "label": "Second Game"
+        }
+      ]
     },
     {
       "id": "KjSZCSwA7KY",
