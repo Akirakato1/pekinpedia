@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:26:04.106Z",
+  "updatedAt": "2026-12-18T21:26:41.917Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19617,50 +19617,102 @@
     {
       "id": "GY4RwWqhDIw",
       "title": "AP KOG'MAW MID does SO MUCH DAMAGE. Literally more than my entire team combined.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "KogMaw"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-25T00:38:05.000Z",
+      "durationSeconds": 6083,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2 Preview"
+        },
+        {
+          "seconds": 15,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1634,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3806,
+          "label": "Game 3"
+        }
+      ]
     },
     {
       "id": "3DoHtRMwZO0",
       "title": "I have MASTERED MEL MID. 24 Kills in HIGH ELO. Her Ult is so broken",
-      "publishedAt": null,
+      "publishedAt": "2025-01-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Mel"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-24T05:44:03.000Z",
+      "durationSeconds": 2786,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 12,
+          "label": "Game 1 (Fun game)"
+        },
+        {
+          "seconds": 1904,
+          "label": "Game 2 (Boring game)"
+        }
+      ]
     },
     {
       "id": "pZwz7csiwL0",
       "title": "Viktor is SO BROKEN he is almost ALWAYS BANNED. No one wants to face him.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Viktor"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-23T05:33:17.000Z",
+      "durationSeconds": 2868,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1101,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "2N8j6tJMUb4",
       "title": "You could never guess what elo this Hwei is correctly after seeing how badly I crush him",
-      "publishedAt": null,
+      "publishedAt": "2025-01-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-21T03:46:41.000Z",
+      "durationSeconds": 3097,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Xerath"
+        },
+        {
+          "seconds": 1156,
+          "label": "Bonus Twisted Fate"
+        }
+      ]
     },
     {
       "id": "4SAcJuysaps",
