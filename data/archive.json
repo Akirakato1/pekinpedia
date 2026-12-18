@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:58:40.358Z",
+  "updatedAt": "2026-12-18T21:00:17.207Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16691,7 +16691,7 @@
       "title": "DEATHCAP FIRST AP MILIO THROWS NUKES EVERY Q | AP Varus Top, Evelynn Mid, Bruiser Qiyana",
       "publishedAt": "2025-06-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Evelynn",
         "Milio",
@@ -16717,6 +16717,12 @@
           "seconds": 5164,
           "label": "Bruiser Qiyana Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1624,
+        3500,
+        5164
       ]
     },
     {
@@ -77738,6 +77744,250 @@
             "source": "https://www.youtube.com/watch?v=nOSo77G8ID4&t=1768s"
           }
         }
+      }
+    },
+    {
+      "videoId": "nz8y930aPgw",
+      "startSeconds": 1624,
+      "champion": "Varus",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Karma",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8100,
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8139,
+          8135
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3115,
+        3157,
+        3020,
+        4633,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nz8y930aPgw&t=3499s",
+        "gameplayAt": 1626,
+        "laneAt": 1693,
+        "scoreboardAt": 3499,
+        "notes": "Opening rune graphic, top matchup against Karma in lane, final scoreboard and Emerald II rank screen.",
+        "summonerSpellsAt": 1626,
+        "rankSource": "footage",
+        "rankAt": 3492,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 1654
+      }
+    },
+    {
+      "videoId": "nz8y930aPgw",
+      "startSeconds": 0,
+      "champion": "Milio",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Zilean",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 2,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8014
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        4646,
+        3871,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nz8y930aPgw&t=1623s",
+        "gameplayAt": 2,
+        "laneAt": 65,
+        "scoreboardAt": 1623,
+        "notes": "Opening support item, full rune graphic after first blood, bottom lane alongside Jinx versus Zilean. Honor cards at 1607 identify enemy support. Postgame scoreboard checked; rank tier not readable.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 20,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1624
+      }
+    },
+    {
+      "videoId": "nz8y930aPgw",
+      "startSeconds": 3500,
+      "champion": "Evelynn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Trundle",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3100,
+        6655,
+        3041,
+        3175,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nz8y930aPgw&t=5163s",
+        "gameplayAt": 3502,
+        "laneAt": 3558,
+        "scoreboardAt": 5163,
+        "notes": "Actual mid opponent Trundle shown in first wave despite assigned scoreboard role. Full rune graphic, final scoreboard and Emerald II progression panel.",
+        "summonerSpellsAt": 3502,
+        "rankSource": "footage",
+        "rankAt": 5159,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 3502
+      }
+    },
+    {
+      "videoId": "nz8y930aPgw",
+      "startSeconds": 5164,
+      "champion": "Qiyana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 4,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3053,
+        6692,
+        6610,
+        3742,
+        3161,
+        3071
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nz8y930aPgw&t=8243s",
+        "gameplayAt": 5166,
+        "laneAt": 5222,
+        "scoreboardAt": 8243,
+        "notes": "Full opening rune page after invade, mid lane Ryze, final scoreboard with six finished items and Emerald II progression screen.",
+        "summonerSpellsAt": 5166,
+        "rankSource": "footage",
+        "rankAt": 8239,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 5174
       }
     }
   ]
