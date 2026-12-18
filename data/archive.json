@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:11:21.009Z",
+  "updatedAt": "2026-12-18T18:15:22.229Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15330,9 +15330,10 @@
       "title": "Jhin Mid but I PENTAKILL and TWO SHOT EVERYONE with 1200+ DAMAGE CRITS",
       "publishedAt": "2025-07-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Jhin"
+        "Jhin",
+        "Shaco"
       ],
       "publishedTimestamp": "2025-07-12T04:58:10.000Z",
       "durationSeconds": 3458,
@@ -15349,6 +15350,10 @@
           "seconds": 1722,
           "label": "AD Shaco Support"
         }
+      ],
+      "reviewedGameStarts": [
+        9,
+        1722
       ]
     },
     {
@@ -70541,6 +70546,125 @@
         "rankAt": 4733,
         "runeSource": "footage",
         "runesAt": 3804
+      }
+    },
+    {
+      "videoId": "lupOkq6ASLA",
+      "startSeconds": 9,
+      "champion": "Jhin",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 4,
+        "assists": 4
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5011
+        ],
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8236
+        ],
+        "secondary": [
+          9104,
+          8014
+        ]
+      },
+      "items": [
+        6697,
+        6676,
+        3031,
+        3009,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=lupOkq6ASLA&t=1721s",
+        "gameplayAt": 11,
+        "laneAt": 67,
+        "scoreboardAt": 1721,
+        "notes": "Spoiler montage excluded, Jhin opening rune page and Flash Ghost. Taliyah in mid. Victory KDA 16/4/4 and five finished items including boots. Master progression at 1717.",
+        "summonerSpellsAt": 11,
+        "rankSource": "footage",
+        "rankAt": 1717,
+        "runeSource": "footage",
+        "runesAt": 11
+      }
+    },
+    {
+      "videoId": "lupOkq6ASLA",
+      "startSeconds": 1722,
+      "champion": "Shaco",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Rell",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 7,
+        "assists": 9
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          9923,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9104,
+          8017
+        ]
+      },
+      "items": [
+        6699,
+        6676,
+        3877,
+        3013
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=lupOkq6ASLA&t=3424s",
+        "gameplayAt": 1724,
+        "laneAt": 1780,
+        "finalHudAt": 3424,
+        "notes": "Shaco starting support quest item, Flash Ignite and full edited page. Rell opposing support visible in lane and honor screen. Last clear HUD before nexus at 3424 confirms 6/7/9, four finished items including Bloodsong and upgraded boots; Pickaxe and BF Sword excluded. Master progression 3456.",
+        "summonerSpellsAt": 1724,
+        "rankSource": "footage",
+        "rankAt": 3456,
+        "runeSource": "footage",
+        "runesAt": 1724
       }
     }
   ]
