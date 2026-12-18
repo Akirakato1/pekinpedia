@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:59:27.167Z",
+  "updatedAt": "2026-12-18T18:02:07.533Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15216,9 +15216,10 @@
       "title": "Warwick but I make my R stronger each purchase to have the strongest Ultimate",
       "publishedAt": "2025-07-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Warwick"
+        "Warwick",
+        "Kennen"
       ],
       "publishedTimestamp": "2025-07-16T04:03:05.000Z",
       "durationSeconds": 3815,
@@ -15231,6 +15232,10 @@
           "seconds": 1863,
           "label": "Kennen On-Hit and explain how being kind to others is good"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1863
       ]
     },
     {
@@ -69989,6 +69994,123 @@
         "summonerSpellsAt": 1678,
         "runeSource": "footage",
         "runesAt": 1678,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "l49ylyW8V78",
+      "startSeconds": 0,
+      "champion": "Warwick",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Kled",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 17,
+        "assists": 7,
+        "deaths": 11
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        3153,
+        3009,
+        3073,
+        3118,
+        6696
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=l49ylyW8V78&t=1862s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1862,
+        "notes": "Opening full rune page, Flash Barrier, Kled top. Final client scoreboard 17/11/7 with five completed items, Long Sword excluded. Client patch 25.13. Own tier not readable in sampled postgame points; agreed rank fallback.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "l49ylyW8V78",
+      "startSeconds": 1863,
+      "champion": "Kennen",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gangplank",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 6,
+        "assists": 1,
+        "deaths": 4
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8234,
+          8237
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8017
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        6672,
+        3047,
+        3153,
+        3124
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=l49ylyW8V78&t=3813s",
+        "gameplayAt": 1865,
+        "laneAt": 1932,
+        "scoreboardAt": 3813,
+        "notes": "Opening rune page and Flash TP. Gangplank top at 2:11 in-game and on final scoreboard. Victory with four qualifying items, Recurve Bow and Hearthbound Axe excluded. Client patch 25.13. Own rank not readable in the checked postgame points; agreed fallback.",
+        "summonerSpellsAt": 1865,
+        "runeSource": "footage",
+        "runesAt": 1865,
         "rankSource": "assumed-master"
       }
     }
