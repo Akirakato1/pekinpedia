@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:45:01.723Z",
+  "updatedAt": "2026-12-18T19:49:43.463Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16138,7 +16138,7 @@
       "title": "AP AKSHAN is HIDDEN STRONG OFF-META PICK | Lethal Tempo Tahm Kench, Shroom Teemo Mid",
       "publishedAt": "2025-06-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akshan",
         "TahmKench",
@@ -16159,6 +16159,11 @@
           "seconds": 2871,
           "label": "Shroom Teemo Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1695,
+        2871
       ]
     },
     {
@@ -74664,6 +74669,182 @@
         "runesAt": 3804,
         "rankSource": "same-video",
         "rankFromSeconds": 14
+      }
+    },
+    {
+      "videoId": "ZpKrn2Veoyk",
+      "startSeconds": 0,
+      "champion": "Akshan",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zilean",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 3,
+        "kills": 10,
+        "assists": 12
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8400,
+        "primaryStyle": 8000,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8473,
+          8242
+        ]
+      },
+      "items": [
+        3124,
+        3115,
+        3089,
+        3173
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=ZpKrn2Veoyk&t=1665s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "finalHudAt": 1665,
+        "notes": "Delayed opening rune page after invade, Flash/Ignite and Zilean mid. The last HUD after enemy ace at 28:29 confirms KDA and four completed items; control ward and large rod omitted. Victory progression shows Master.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1694,
+        "runeSource": "footage",
+        "runesAt": 12
+      }
+    },
+    {
+      "videoId": "ZpKrn2Veoyk",
+      "startSeconds": 1695,
+      "champion": "TahmKench",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 1,
+        "kills": 5,
+        "assists": 2
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5001,
+          5001
+        ],
+        "secondaryStyle": 8400,
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8429,
+          8451
+        ]
+      },
+      "items": [
+        3084,
+        3111,
+        3083
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ZpKrn2Veoyk&t=2870s",
+        "gameplayAt": 1697,
+        "laneAt": 1753,
+        "scoreboardAt": 2870,
+        "notes": "Opening rune overlay and Flash/Ghost, Talon mid killed at first blood; final victory scoreboard and personal Master tier. Doran shield and ward excluded.",
+        "summonerSpellsAt": 1700,
+        "rankSource": "footage",
+        "rankAt": 2866,
+        "runeSource": "footage",
+        "runesAt": 1697
+      }
+    },
+    {
+      "videoId": "ZpKrn2Veoyk",
+      "startSeconds": 2871,
+      "champion": "Teemo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 7,
+        "kills": 10,
+        "assists": 5
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8200,
+        "primaryStyle": 8100,
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8236
+        ]
+      },
+      "items": [
+        3118,
+        3175,
+        6653,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ZpKrn2Veoyk&t=4467s",
+        "gameplayAt": 2873,
+        "laneAt": 2929,
+        "scoreboardAt": 4467,
+        "notes": "Opening rune overlay and Flash/Ignite, Twisted Fate mid, final victory scoreboard and Master progression. Large rod and Dark Seal excluded.",
+        "summonerSpellsAt": 2873,
+        "rankSource": "footage",
+        "rankAt": 4463,
+        "runeSource": "footage",
+        "runesAt": 2873
       }
     }
   ]
