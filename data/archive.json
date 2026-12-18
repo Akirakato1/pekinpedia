@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:27:01.423Z",
+  "updatedAt": "2026-12-18T20:31:42.491Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16468,7 +16468,7 @@
       "title": "TRIPLE CULL URGOT SECRET SUSTAIN TECH | Vayne Top, Zed Jungle, Mel Top | Viewer Picks to Challenger",
       "publishedAt": "2025-06-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Urgot",
         "Vayne",
@@ -16494,7 +16494,13 @@
         }
       ],
       "publishedTimestamp": "2025-06-09T01:21:10.000Z",
-      "durationSeconds": 5994
+      "durationSeconds": 5994,
+      "reviewedGameStarts": [
+        0,
+        1694,
+        2586,
+        4326
+      ]
     },
     {
       "id": "pLbA4NouZf0",
@@ -23626,68 +23632,238 @@
       "startSeconds": 0,
       "champion": "Urgot",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Lux",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 18,
+        "assists": 9,
+        "deaths": 3
+      },
+      "runes": {
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "primaryStyle": 8000,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3053,
+        3142,
+        3170,
+        6665,
+        3071
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=bjADnuroiW0&t=0s",
-        "label": "Triple Cull Urgot Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=bjADnuroiW0&t=1693s",
+        "label": "Final scoreboard",
+        "notes": "Game starts with an invade and both summoner spells already used. Fixed spell picks confirmed in final scoreboard, delayed rune overlay at 30, Lux mid confirmed. Own rank tier not readable in the sampled postgame screens.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1693,
+        "summonerSpellsAt": 1693,
+        "runeSource": "footage",
+        "runesAt": 30,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 2586
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "bjADnuroiW0",
       "startSeconds": 1694,
       "champion": "Vayne",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Tristana",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 6,
+        "assists": 0,
+        "deaths": 0
+      },
+      "runes": {
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "primaryStyle": 8000,
+        "shards": [
+          5005,
+          5008,
+          5011
+        ],
+        "secondary": [
+          8275,
+          8236
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        3153,
+        3006
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=bjADnuroiW0&t=1694s",
-        "label": "Vayne Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=bjADnuroiW0&t=2585s",
+        "label": "Final scoreboard",
+        "notes": "Tristana actually lanes top as confirmed at 2:01 in-game despite the assigned mid role; honor cards confirm the champion. Final scoreboard confirms 6/0/0. Rank tier unavailable in sampled client screens.",
+        "gameplayAt": 1696,
+        "laneAt": 1752,
+        "scoreboardAt": 2585,
+        "summonerSpellsAt": 1696,
+        "runeSource": "footage",
+        "runesAt": 1696,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 2586
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "bjADnuroiW0",
       "startSeconds": 2586,
       "champion": "Zed",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Viego",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 7,
+        "assists": 11,
+        "deaths": 4
+      },
+      "runes": {
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "primaryStyle": 8000,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3071,
+        6699,
+        3171
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=bjADnuroiW0&t=2586s",
-        "label": "Zed Jungle",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=bjADnuroiW0&t=4325s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune page and jungle clear verified. Viego opposing jungle in final scoreboard. Promotion to Diamond II shown.",
+        "gameplayAt": 2588,
+        "laneAt": 2644,
+        "scoreboardAt": 4325,
+        "summonerSpellsAt": 2588,
+        "rankSource": "footage",
+        "rankAt": 4325,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 2588
+      },
+      "role": "jungle",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "bjADnuroiW0",
       "startSeconds": 4326,
       "champion": "Mel",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Sion",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 10,
+        "assists": 4,
+        "deaths": 4
+      },
+      "runes": {
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "primaryStyle": 8200,
+        "shards": [
+          5007,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "secondaryStyle": 8000
+      },
+      "items": [
+        8010,
+        6653,
+        2503,
+        3175
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=bjADnuroiW0&t=4326s",
-        "label": "Mel Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=bjADnuroiW0&t=5992s",
+        "label": "Final scoreboard",
+        "notes": "Opening overlay and Sion top matchup checked. Postgame Diamond II 46 LP and 10/4/4 victory scoreboard visible.",
+        "gameplayAt": 4328,
+        "laneAt": 4384,
+        "scoreboardAt": 5992,
+        "summonerSpellsAt": 4328,
+        "rankSource": "footage",
+        "rankAt": 5988,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 4328
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "P1tNb0RMxOI",
