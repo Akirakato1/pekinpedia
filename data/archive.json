@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:41:33.325Z",
+  "updatedAt": "2026-12-18T19:45:01.723Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16101,7 +16101,7 @@
       "title": "AD UDYR is a ONE-SHOT MACHINE | Teemo Support, Enchanter E Max Nidalee Support",
       "publishedAt": "2025-06-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nidalee",
         "Teemo",
@@ -16126,6 +16126,11 @@
           "seconds": 3802,
           "label": "Enchanter E Max Nidalee Support"
         }
+      ],
+      "reviewedGameStarts": [
+        14,
+        1680,
+        3802
       ]
     },
     {
@@ -74482,6 +74487,183 @@
         "runeSource": "footage",
         "runesAt": 2294,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "rzDBeG7jcOY",
+      "startSeconds": 14,
+      "champion": "Udyr",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Fiora",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 9,
+        "assists": 2
+      },
+      "runes": {
+        "secondaryStyle": 8400,
+        "primaryStyle": 8000,
+        "secondary": [
+          8446,
+          8453
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ],
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8014
+        ]
+      },
+      "items": [
+        3074,
+        3047,
+        6676,
+        3078
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=rzDBeG7jcOY&t=1675s",
+        "gameplayAt": 16,
+        "laneAt": 72,
+        "scoreboardAt": 1675,
+        "notes": "Brief preview precedes the opening at 14 seconds. Rune overlay and Flash/Ignite, Fiora top, final victory scoreboard and personal Master progression.",
+        "summonerSpellsAt": 19,
+        "rankSource": "footage",
+        "rankAt": 1656,
+        "runeSource": "footage",
+        "runesAt": 16
+      }
+    },
+    {
+      "videoId": "rzDBeG7jcOY",
+      "startSeconds": 1680,
+      "champion": "Teemo",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Senna",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "secondaryStyle": 8200,
+        "primaryStyle": 8100,
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8106
+        ]
+      },
+      "items": [
+        3118,
+        6653,
+        3871,
+        3020,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=rzDBeG7jcOY&t=3797s",
+        "gameplayAt": 1682,
+        "laneAt": 1738,
+        "scoreboardAt": 3797,
+        "notes": "Support starter and Flash/Heal, delayed rune overlay, bot lane versus Ashe and Senna, with Senna the support counterpart. Final scoreboard; Oblivion Orb excluded. Rank profile shown after the match belongs to the enemy jungler.",
+        "summonerSpellsAt": 1682,
+        "runeSource": "footage",
+        "runesAt": 1694,
+        "rankSource": "same-video",
+        "rankFromSeconds": 14
+      }
+    },
+    {
+      "videoId": "rzDBeG7jcOY",
+      "startSeconds": 3802,
+      "champion": "Nidalee",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Braum",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 5,
+        "assists": 15
+      },
+      "runes": {
+        "secondaryStyle": 8400,
+        "primaryStyle": 8200,
+        "secondary": [
+          8473,
+          8453
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ],
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ]
+      },
+      "items": [
+        6620,
+        3870,
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=rzDBeG7jcOY&t=5250s",
+        "gameplayAt": 3804,
+        "laneAt": 3860,
+        "scoreboardAt": 5250,
+        "notes": "Opening rune overlay and support starter, Flash/Heal. Lane with Samira versus Miss Fortune and Braum. Own victory scoreboard has Echoes of Helia, Dream Maker and boots; Aether Wisp and Forbidden Idol omitted. Progression tier skipped.",
+        "summonerSpellsAt": 3860,
+        "runeSource": "footage",
+        "runesAt": 3804,
+        "rankSource": "same-video",
+        "rankFromSeconds": 14
       }
     }
   ]
