@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:39:51.813Z",
+  "updatedAt": "2026-12-18T15:41:47.380Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18106,50 +18106,98 @@
     {
       "id": "CG2splcXiMY",
       "title": "How to play NEW LEBLANC like a Challenger",
-      "publishedAt": null,
+      "publishedAt": "2025-03-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-19T00:40:01.000Z",
+      "durationSeconds": 4559,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1 (Basics of Leblanc)"
+        },
+        {
+          "seconds": 1650,
+          "label": "Game 2 (How to 1v9 as Leblanc)"
+        }
+      ]
     },
     {
       "id": "BpPRNrFXwNs",
       "title": "A comment asked me to play my Worst Champion. So let's play Zed.",
-      "publishedAt": null,
+      "publishedAt": "2025-03-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zed"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-18T02:45:15.000Z",
+      "durationSeconds": 4065,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2073,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "725FbEXD-qo",
       "title": "Vladimir is one of the best Mids right now",
-      "publishedAt": null,
+      "publishedAt": "2025-03-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Vladimir"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-17T01:08:12.000Z",
+      "durationSeconds": 5844,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1177,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3591,
+          "label": "Game 3"
+        }
+      ]
     },
     {
       "id": "qeBQnGIqeKU",
       "title": "No one expects to get SOLO KILLED by LULU MID over and over. Now they know fear.",
-      "publishedAt": null,
+      "publishedAt": "2025-03-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lulu"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-13T01:19:42.000Z",
+      "durationSeconds": 3749,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2)"
+        },
+        {
+          "seconds": 17,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1805,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "eLsGhGZ0cjw",
