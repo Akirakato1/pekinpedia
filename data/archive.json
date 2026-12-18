@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:23:39.721Z",
+  "updatedAt": "2026-12-18T16:25:38.718Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18371,47 +18371,85 @@
     {
       "id": "Ojo2UVH4KjE",
       "title": "Why does NO ONE PLAY KARMA MID. She is SO STRONG.",
-      "publishedAt": null,
+      "publishedAt": "2025-03-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Karma"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-08T04:48:06.000Z",
+      "durationSeconds": 2901,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1578,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "nmEG1vmCtG8",
       "title": "Mundo Mid casually one taps the enemy adc while ignoring any damage the enemy does to him",
-      "publishedAt": null,
+      "publishedAt": "2025-03-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-07T03:48:07.000Z",
+      "durationSeconds": 3729,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2)"
+        },
+        {
+          "seconds": 13,
+          "label": "Game 2 (More entertainment/Carry)"
+        },
+        {
+          "seconds": 2128,
+          "label": "Game 1 (More on how Mundo works)"
+        }
+      ]
     },
     {
       "id": "8LOZ-n5RvbE",
       "title": "AZIR is UNDERRATED for CARRYING. Here's how I DOMINATE and CARRY HIGH ELO.",
-      "publishedAt": null,
+      "publishedAt": "2025-03-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Azir"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-06T04:43:36.000Z",
+      "durationSeconds": 3786,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 19,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1850,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "fjC8UIDioTo",
       "title": "Trying out REWORKED NAAFIRI. Her ULT and W were SWAPPED!",
-      "publishedAt": null,
+      "publishedAt": "2025-03-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Naafiri"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-05T00:18:45.000Z",
+      "durationSeconds": 2112
     },
     {
       "id": "1_qeWPn1Njw",
