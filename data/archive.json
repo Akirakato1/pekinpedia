@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:47:02.084Z",
+  "updatedAt": "2026-12-18T18:50:06.447Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15613,7 +15613,7 @@
       "title": "I hope I don't get banned for doing this. All Chatting the enemy their mistakes Zoe | Aurora & Riven",
       "publishedAt": "2025-07-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Aurora",
         "Riven",
@@ -15634,6 +15634,11 @@
           "seconds": 2889,
           "label": "Riven Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1698,
+        2889
       ]
     },
     {
@@ -72083,6 +72088,178 @@
         "rankAt": 3560,
         "runeSource": "footage",
         "runesAt": 1911
+      }
+    },
+    {
+      "videoId": "ZJAy8-kYkXs",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 8,
+        "deaths": 3,
+        "kills": 16
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ],
+        "secondary": [
+          9105,
+          8017
+        ]
+      },
+      "items": [
+        3157,
+        4645,
+        6655,
+        3171
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ZJAy8-kYkXs&t=1697s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1697,
+        "notes": "Opening overlay, mid Twisted Fate, final client scoreboard; excluded Rod and Dark Seal. Rank screen not readable in sampled lobby footage.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "ZJAy8-kYkXs",
+      "startSeconds": 1698,
+      "champion": "Aurora",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 2,
+        "deaths": 1,
+        "kills": 3
+      },
+      "runes": {
+        "secondaryStyle": 8200,
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8226,
+          8210
+        ]
+      },
+      "items": [
+        3020,
+        3118,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ZJAy8-kYkXs&t=2888s",
+        "gameplayAt": 1700,
+        "laneAt": 1756,
+        "scoreboardAt": 2888,
+        "notes": "Opening rune overlay, early mid Orianna, final client and in-game scoreboards corroborate complete inventory. No rank tier readable in checked lobby.",
+        "summonerSpellsAt": 1700,
+        "runeSource": "footage",
+        "runesAt": 1700,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "ZJAy8-kYkXs",
+      "startSeconds": 2889,
+      "champion": "Riven",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Velkoz",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 12,
+        "deaths": 3,
+        "kills": 5
+      },
+      "runes": {
+        "secondaryStyle": 8300,
+        "primaryStyle": 8000,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8345,
+          8316
+        ]
+      },
+      "items": [
+        6610,
+        3158,
+        6692
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ZJAy8-kYkXs&t=4317s",
+        "gameplayAt": 2891,
+        "laneAt": 2947,
+        "scoreboardAt": 4317,
+        "notes": "Opening rune overlay, mid Vel Koz, final client scoreboard. Rank fallback Master because no own tier was readable in checked lobby footage.",
+        "summonerSpellsAt": 2891,
+        "runeSource": "footage",
+        "runesAt": 2891,
+        "rankSource": "assumed-master"
       }
     }
   ]
