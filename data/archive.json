@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:35:45.281Z",
+  "updatedAt": "2026-12-18T21:40:12.200Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17186,7 +17186,7 @@
       "title": "Diamond Elo doesn't know the power of Rakan Mid. | Viewer Picks to Challenger | Xerath, Lux, Karma",
       "publishedAt": "2025-05-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Rakan",
         "Xerath",
@@ -17212,7 +17212,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-21T00:23:20.000Z",
-      "durationSeconds": 6180
+      "durationSeconds": 6180,
+      "reviewedGameStarts": [
+        0,
+        1664,
+        3183,
+        4359
+      ]
     },
     {
       "id": "uAyAmPYU5nY",
@@ -25449,68 +25455,240 @@
       "startSeconds": 0,
       "champion": "Rakan",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Heimerdinger",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 2,
+        "assists": 25
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8137,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3118,
+        3171,
+        3100,
+        4645
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hBqZZhZvc80&t=0s",
-        "label": "Rakan Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hBqZZhZvc80&t=1663s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune overlay and spells; Heimerdinger and turrets in mid at 2:02; final victory scoreboard confirms build. Same-video Diamond rank fallback.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1663,
+        "summonerSpellsAt": 12,
+        "runeSource": "footage",
+        "runesAt": 12,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 1664
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "hBqZZhZvc80",
       "startSeconds": 1664,
       "champion": "Xerath",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Brand",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 0,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8139,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3041,
+        6655,
+        3020,
+        4645
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hBqZZhZvc80&t=1664s",
-        "label": "Xerath Mid but each Kill I Talk About AP Ratios",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hBqZZhZvc80&t=3182s",
+        "label": "Final scoreboard",
+        "notes": "Rune overlay, spells and Brand mid; own Diamond IV progression and victory scoreboard with 9/0/11.",
+        "gameplayAt": 1666,
+        "laneAt": 1722,
+        "scoreboardAt": 3182,
+        "summonerSpellsAt": 1669,
+        "rankSource": "footage",
+        "rankAt": 3178,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 1669
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "hBqZZhZvc80",
       "startSeconds": 3183,
       "champion": "Karma",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Tryndamere",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 2,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8139,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3121,
+        3118,
+        3171
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hBqZZhZvc80&t=3183s",
-        "label": "Tank Karma Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hBqZZhZvc80&t=4358s",
+        "label": "Final scoreboard",
+        "notes": "Opening overlay and spells, Tryndamere top at 2:06. Own victory scoreboard confirms 4/2/0, including Fimbulwinter. Same-video Diamond rank fallback.",
+        "gameplayAt": 3185,
+        "laneAt": 3241,
+        "scoreboardAt": 4358,
+        "summonerSpellsAt": 3195,
+        "runeSource": "footage",
+        "runesAt": 3195,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 1664
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "hBqZZhZvc80",
       "startSeconds": 4359,
       "champion": "Lux",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Braum",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 1,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          9104
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6617,
+        3171,
+        3870,
+        3041,
+        6620
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hBqZZhZvc80&t=4359s",
-        "label": "W Max Enchanter Lux Support",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "final-hud",
+        "source": "https://www.youtube.com/watch?v=hBqZZhZvc80&t=6129s",
+        "label": "Final game HUD",
+        "notes": "Opening overlay and support starter, Braum opponent in bot. Heal tooltip at 6121 confirms starting spell; late HUD at 6129 confirms 2/1/17 and five finished items. Partially crossed icons were checked against sprites and Echoes of Helia tooltip. Victory at 6138 and Diamond III promotion at 6178.",
+        "gameplayAt": 4361,
+        "laneAt": 4417,
+        "finalHudAt": 6129,
+        "summonerSpellsAt": 4383,
+        "rankSource": "footage",
+        "rankAt": 6178,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 4383
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "uAyAmPYU5nY",
