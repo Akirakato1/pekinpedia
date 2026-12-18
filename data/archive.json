@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:59:53.309Z",
+  "updatedAt": "2026-12-18T15:09:27.826Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14090,7 +14090,7 @@
       "title": "Once in a Lifetime AP Twitch teamfight. AP Twitch MID is SO BACK.",
       "publishedAt": "2025-08-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Twitch"
       ],
@@ -14113,6 +14113,11 @@
           "seconds": 2199,
           "label": "Game 3"
         }
+      ],
+      "reviewedGameStarts": [
+        41,
+        1565,
+        2199
       ]
     },
     {
@@ -65243,6 +65248,184 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "6qdeOOYERFE",
+      "startSeconds": 41,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Cassiopeia",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 2,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        3102,
+        3115,
+        3170
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=6qdeOOYERFE&t=1528s",
+        "gameplayAt": 42,
+        "laneAt": 99,
+        "finalHudAt": 1528,
+        "notes": "The opening 41 seconds explicitly preview game three. The first game starts at its chapter and shows Press the Attack, Presence of Mind, Legend: Alacrity, Cut Down, Absolute Focus, Gathering Storm, attack speed, adaptive force and flat health shards. Flash and Ghost are visible. Twitch lanes mid against Cassiopeia at 02:05. The last HUD before Nexus destruction shows 16/2/12 and the same inventory seen on the earlier clear scoreboard at 24:59: Rabadon's Deathcap, Banshee's Veil (cooldown-obscured icon cross-checked against the 15.16 artwork and scoreboard), Nashor's Tooth and Swiftmarch. Needlessly Large Rod, Dark Seal and trinket excluded. The client's 25:59 Ranked Solo/Duo victory and own Diamond I 14 LP progression are shown; patch 25.16.",
+        "summonerSpellsAt": 46,
+        "rankSource": "footage",
+        "rankAt": 1557,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 43
+      }
+    },
+    {
+      "videoId": "6qdeOOYERFE",
+      "startSeconds": 1565,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 1,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6qdeOOYERFE&t=2189s",
+        "gameplayAt": 1570,
+        "laneAt": 1596,
+        "scoreboardAt": 2189,
+        "notes": "Twitch plays mid against Azir, shown directly in the first wave and the final role-ordered scoreboard. The opening shows Flash and Ignite and no second full rune page; partial scoreboard selections match the first game's page. The 11:15 Ranked Solo/Duo victory follows enemy surrender due to a leaver. Kirby with hair's final scoreboard confirms 3/1/0 with Boots of Swiftness; Doran's Ring, Fiendish Codex, Blasting Wand, Recurve Bow and trinket excluded. The client shows no readable own progression rank in the reviewed end; the previous game on the same account shows Diamond I. Patch 25.16.",
+        "summonerSpellsAt": 1570,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 41,
+        "runeSource": "same-video",
+        "runeFromSeconds": 41
+      }
+    },
+    {
+      "videoId": "6qdeOOYERFE",
+      "startSeconds": 2199,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 1,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3170,
+        3041,
+        3115
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6qdeOOYERFE&t=3070s",
+        "gameplayAt": 2201,
+        "laneAt": 2257,
+        "scoreboardAt": 3070,
+        "notes": "The third actual game is the game previewed by the opening spoiler. Twitch plays mid against Hwei, visually confirmed at 02:13 and in the honor screen. Flash and Ignite confirmed in opening HUD; no separate full rune page through the opening and first wave, and the partial scoreboard choices match the first game's page. The 15:14 Ranked Solo/Duo victory scoreboard confirms Pekin Woof's 13/1/1, Swiftmarch, Mejai's Soulstealer and Nashor's Tooth; Doran's Ring, Needlessly Large Rod and trinket excluded. Own rank progression shows Diamond II 95 LP on patch 25.16. All three chapter games reviewed.",
+        "summonerSpellsAt": 2201,
+        "rankSource": "footage",
+        "rankAt": 3066,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 41
       }
     }
   ]
