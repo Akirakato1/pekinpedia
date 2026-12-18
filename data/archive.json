@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T01:00:21.400Z",
+  "updatedAt": "2026-12-18T01:09:56.844Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -12672,7 +12672,7 @@
       "title": "FIZZ MID got HUGE EARLY GAME BUFFS. Is he back in the Meta?!",
       "publishedAt": "2025-10-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fizz"
       ],
@@ -12695,6 +12695,13 @@
           "seconds": 4336,
           "label": "Arena 2"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1362
+      },
+      "reviewedGameStarts": [
+        0,
+        1362
       ]
     },
     {
@@ -12702,7 +12709,7 @@
       "title": "Dropping 17 Kills on Hwei and hard carrying in High Elo",
       "publishedAt": "2025-10-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -12717,6 +12724,12 @@
           "seconds": 1699,
           "label": "Arena Hwei (Do not play Arena Hwei)"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Hwei": 0
+      },
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12724,7 +12737,7 @@
       "title": "No one respects Viktor in High Elo anymore. Time to change that.",
       "publishedAt": "2025-10-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Viktor"
       ],
@@ -12739,6 +12752,9 @@
           "seconds": 1506,
           "label": "Arena Viktor (Scuffed Laggy Game but kinda funny)"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12746,7 +12762,7 @@
       "title": "Quinn Mid is currently the MOST BROKEN MID in the game",
       "publishedAt": "2025-10-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Quinn"
       ],
@@ -12765,6 +12781,10 @@
           "seconds": 1985,
           "label": "Arena Quinn"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1111
       ]
     },
     {
@@ -16808,7 +16828,7 @@
     {
       "id": "6sD0bS-sD50",
       "title": "We are climbing FAST in the Viewer Picks to Challenger Climb | Fid Sup, Pyke AD, Xayah Mid, Vel Bot",
-      "publishedAt": "2025-05-07",
+      "publishedAt": "2025-05-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16846,7 +16866,9 @@
           "seconds": 4509,
           "label": "Vel'koz Bot Game Start"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-08T00:22:41.000Z",
+      "durationSeconds": 5495
     },
     {
       "id": "hhm1kf36piU",
@@ -16872,7 +16894,9 @@
           "seconds": 2697,
           "label": "Top On-Hit Taric"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-06T23:56:37.000Z",
+      "durationSeconds": 5088
     },
     {
       "id": "K0qarXdBmQo",
@@ -18051,12 +18075,27 @@
     {
       "id": "HWnylaNO-IA",
       "title": "Ivern Mid but I just send Daisy to kill everyone for me",
-      "publishedAt": null,
+      "publishedAt": "2025-01-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ivern"
+      ],
+      "publishedTimestamp": "2025-01-01T02:22:47.000Z",
+      "durationSeconds": 3573,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 26,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1827,
+          "label": "Game 2"
+        }
       ]
     },
     {
@@ -68469,6 +68508,349 @@
         "rankAt": 1805,
         "runeSource": "footage",
         "runesAt": 3
+      }
+    },
+    {
+      "videoId": "b8xACxxW03M",
+      "startSeconds": 0,
+      "champion": "Fizz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "secondary": [
+          9105,
+          8014
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3100,
+        4628,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=b8xACxxW03M&t=1343s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1343,
+        "notes": "Fizz starts with Flash and Ignite and faces Ahri in mid at 2:07 in-game. The final in-game scoreboard shows 7/4/6, with Lich Bane, Horizon Focus and Spellslinger's Shoes as finished items. Seeker's Armguard, Doran's Ring, Dark Seal and ward trinket are excluded. The 25.20 Ranked Solo/Duo postgame reports a victory at 23:34 and the Shiba Inu progression screen displays Master -22 LP.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 1358,
+        "runeSource": "footage",
+        "runesAt": 21
+      }
+    },
+    {
+      "videoId": "b8xACxxW03M",
+      "startSeconds": 1362,
+      "champion": "Fizz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3100,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=b8xACxxW03M&t=2888s",
+        "gameplayAt": 1362,
+        "laneAt": 1418,
+        "scoreboardAt": 2888,
+        "notes": "The first game's client remains at 22:41, and new Fizz gameplay is visible by 22:42. Fizz starts with Flash and Ignite and faces Zed in mid near 2:05 in-game. The second edited rune card directly shows different secondary runes. The final in-game scoreboard shows 9/1/4 with Shadowflame, Lich Bane and Spellslinger's Shoes as finished items. Doran's Ring, Dark Seal and the ward trinket are excluded. The 25.20 Ranked Solo/Duo client confirms a victory at 26:37 and the Shiba Inu progression screen shows Master 4 LP. The later Arena 1 chapter shows Rounds 1, 7 and 14 at 48:42, 1:00:19 and 1:11:58. Arena 2 shows Rounds 1 and 5 at 1:12:34 and 1:22:38 and the fourth-place finish at 1:32:43.",
+        "summonerSpellsAt": 1364,
+        "rankSource": "footage",
+        "rankAt": 2903,
+        "runeSource": "footage",
+        "runesAt": 1364
+      }
+    },
+    {
+      "videoId": "pjvkca0qljs",
+      "startSeconds": 0,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8304,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3175,
+        3100,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pjvkca0qljs&t=1479s",
+        "gameplayAt": 0,
+        "laneAt": 34,
+        "scoreboardAt": 1479,
+        "finalHudAt": 1462,
+        "notes": "Viktor starts in a live Summoner's Rift mid lane with Flash and Teleport and a complete edited First Strike rune card. Taliyah is the opponent in mid at 1:51 and 2:15. The final Tab scoreboard shows 8/1/8, with four finished items including Zhonya's Hourglass, which is temporarily grey while on cooldown. Doran's Ring, Dark Seal and the trinket are excluded. The ranked victory progression screen confirms the 25:56 victory, Master 62 LP and client version 25.19. The only subsequent chapter is Arena, with Round 1 at upload 25:24, intermediate mode footage and final combat verified.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1493,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "E0gGabFbT_g",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Veigar",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        3137,
+        3157,
+        3175,
+        2503,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=E0gGabFbT_g&t=1697s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1697,
+        "notes": "The upload opens on level-one Rift gameplay at in-game 1:04 with Flash and Teleport. The player announces a lane swap to match Veigar in chat; the minimap and lane footage at in-game 2:02 show Hwei facing Veigar in top lane. The player's progression screen shows Master. The postgame scoreboard confirms the 17/1/7 victory at 28:22 on client patch 25.19. The remaining chapter is Arena, confirmed at t=2385 and t=3054.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 1658,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 72,
+            "reason": "Dense footage of the complete opening through the first lane waves shows no full rune page. The postgame progression, graphs, scoreboard and profile checks do not display a complete rune page.",
+            "source": "https://www.youtube.com/watch?v=E0gGabFbT_g&t=72s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "YYYRbdpWBGU",
+      "startSeconds": 0,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6698,
+        6676,
+        3176
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=YYYRbdpWBGU&t=1105s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1105,
+        "notes": "The upload opens in the Summoner's Rift mid lane. The full edited rune overlay and Flash/Ignite starting HUD are visible. Quinn faces Akshan in mid at 02:10 in game. The 19:12 Ranked Solo/Duo victory scoreboard confirms Goodras Hips' 11/2/2 and completed inventory. Last Whisper, Doran's Blade and Oracle Lens are excluded. The Progression screen shows Master 113 LP and client patch 25.19. The postgame Runes tab independently shows all six selected primary and secondary runes.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1097,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "YYYRbdpWBGU",
+      "startSeconds": 1111,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6698,
+        3814,
+        3176
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=YYYRbdpWBGU&t=1971s",
+        "gameplayAt": 1111,
+        "laneAt": 1152,
+        "scoreboardAt": 1971,
+        "notes": "The published Game 2 marker opens a new game with a fresh clock and lineup. Quinn starts with Flash and Ignite and faces Katarina in mid at 02:00 in game. The 15:27 Ranked Solo/Duo victory scoreboard confirms Lillia Hoof Pics' 16/0/2 and completed inventory. Cloak of Agility, Doran's Blade, Serrated Dirk and Oracle Lens are excluded. The Progression screen shows promotion to Diamond II at 20 LP and patch 25.19. Both scoreboards show Electrocute and Sorcery, and both Doran's Blade starts show 655 maximum health, 76 attack damage, 0.73 attack speed and 330 movement speed. The second opening through the first waves shows no full rune overlay, so Game 2 uses the same-video rune fallback. The remaining chapter shows Arena in its opening, middle and late rounds.",
+        "summonerSpellsAt": 1119,
+        "rankSource": "footage",
+        "rankAt": 1970,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
