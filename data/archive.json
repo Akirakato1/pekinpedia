@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T01:36:47.129Z",
+  "updatedAt": "2026-12-18T01:46:43.684Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13153,7 +13153,7 @@
       "title": "How to play Zoe like a God every game",
       "publishedAt": "2025-09-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -13176,6 +13176,14 @@
           "seconds": 2107,
           "label": "Arena Zoe"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 15,
+        "Game 2": 1692
+      },
+      "reviewedGameStarts": [
+        15,
+        1692
       ]
     },
     {
@@ -13183,7 +13191,7 @@
       "title": "Velkoz Mid makes tanks look like minions with how fast they die",
       "publishedAt": "2025-09-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Velkoz"
       ],
@@ -13198,6 +13206,12 @@
           "seconds": 1529,
           "label": "Arena Velkoz"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Velkoz": 0
+      },
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -13205,7 +13219,7 @@
       "title": "Orianna is so strong it makes the enemy want to report their own mid",
       "publishedAt": "2025-09-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Orianna"
       ],
@@ -13220,6 +13234,9 @@
           "seconds": 1658,
           "label": "Arena Orianna"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -13227,7 +13244,7 @@
       "title": "AP Kogmaw is so insane after the HUGE ULT BUFF",
       "publishedAt": "2025-09-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "KogMaw"
       ],
@@ -13242,6 +13259,9 @@
           "seconds": 1452,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -17231,45 +17251,97 @@
     {
       "id": "2wUmSvU6gcw",
       "title": "Evelynn Mid is secretly strong because no one realizes how crazy her AP ratios are",
-      "publishedAt": null,
+      "publishedAt": "2025-04-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Evelynn"
+      ],
+      "publishedTimestamp": "2025-04-24T04:52:59.000Z",
+      "durationSeconds": 3485,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Eve"
+        },
+        {
+          "seconds": 2087,
+          "label": "Arena Eve"
+        }
       ]
     },
     {
       "id": "xuQsQpb4zLg",
       "title": "The best Rammus Mid game I've ever done. One-shot with one taunt.",
-      "publishedAt": null,
+      "publishedAt": "2025-04-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Rammus"
+      ],
+      "publishedTimestamp": "2025-04-23T00:59:47.000Z",
+      "durationSeconds": 3008,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 11,
+          "label": "Rammus"
+        },
+        {
+          "seconds": 1772,
+          "label": "Bonus Zoe"
+        }
       ]
     },
     {
       "id": "5mjIUyAeTtw",
       "title": "Zac Mid is a HIDDEN INSANE PICK. INSANE DAMAGE & HILARIOUS HEALING",
-      "publishedAt": null,
+      "publishedAt": "2025-04-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zac"
+      ],
+      "publishedTimestamp": "2025-04-22T01:48:15.000Z",
+      "durationSeconds": 2594,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1445,
+          "label": "Game 2"
+        }
       ]
     },
     {
       "id": "9o9AbVlYd3w",
       "title": "MEL is BACK TO BEING GOOD after the BUFFS",
-      "publishedAt": null,
+      "publishedAt": "2025-04-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Mel"
+      ],
+      "publishedTimestamp": "2025-04-20T03:11:25.000Z",
+      "durationSeconds": 3267,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview/Spoiler (Game 2)"
+        },
+        {
+          "seconds": 47,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1503,
+          "label": "Game 2"
+        }
       ]
     },
     {
@@ -70020,6 +70092,302 @@
             "source": "https://www.youtube.com/watch?v=ikHnWW5AePc&t=976s"
           }
         }
+      }
+    },
+    {
+      "videoId": "wal4zMXobl8",
+      "startSeconds": 0,
+      "champion": "Velkoz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Cassiopeia",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        4645,
+        3158,
+        3041,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wal4zMXobl8&t=1527s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1527,
+        "notes": "The upload opens directly on live level-one Rift footage. The full rune overlay and Flash/Barrier are visible at t=4. Vel’Koz faces Cassiopeia in mid at in-game 2:08. The final scoreboard gives 15/4/9 and explicit promotion to Diamond I after the 25:47 win on client patch 25.18. The starter Doran’s Ring is excluded. The remainder is Arena, confirmed at t=2247 and t=2948.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1527,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "O7yrq07OIsU",
+      "startSeconds": 15,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3175,
+        4645,
+        3135,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=O7yrq07OIsU&t=1689s",
+        "gameplayAt": 15,
+        "laneAt": 61,
+        "scoreboardAt": 1689,
+        "notes": "The opening preview is late gameplay from the first match and t14 retains the crossfade. At t15 live level-one Rift starts. The edited overlay shows all six major rune selections and the opening HUD shows Flash/Ignite. The game uses 785 maximum health with Doran's Ring and potions at level 1. Official patch 15.18.1 values of 630 base health +90 Doran's Ring +65 flat-health shard prove the third shard is flat health despite the scaling-health icon in the edited overlay. Zoe lanes mid against Galio. The 28:32 Ranked Solo/Duo victory scoreboard confirms 11/1/13 and four completed items/boots, excluding Needlessly Large Rod, Dark Seal and trinket. The own Progression screen confirms Master 213 LP and patch 25.18. Galio is visible in the mid lane at 2:01.",
+        "summonerSpellsAt": 18,
+        "rankSource": "footage",
+        "rankAt": 1685,
+        "runeSource": "footage",
+        "runesAt": 18
+      }
+    },
+    {
+      "videoId": "O7yrq07OIsU",
+      "startSeconds": 1692,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 0,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        1001
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=O7yrq07OIsU&t=2100s",
+        "gameplayAt": 1692,
+        "laneAt": 1730,
+        "scoreboardAt": 2100,
+        "finalHudAt": 2092,
+        "notes": "The first game scoreboard is still visible at t1691.04; live level-one Rift is clear by t1691.95. Zoe faces Zed mid in the second ranked match and has the same visible keystone and secondary tree and matching starting AP, attack speed and health as the first game. At in-game 8:00 the opposing team surrenders. The postgame client confirms an 8:06 victory and 3/0/0. Only tier-one Boots qualify; Lost Chapter, Doran's Ring, Amplifying Tome, Dark Seal, and the trinket are excluded. Zed is visibly in mid at 2:02. The entire opening through first waves was checked without another full rune card, so the first game page is carried over using the agreed fallback. The Progression screen for the second account is blank before the Stats and Graphs switch, so its rank uses the agreed same-video fallback. Arena Round 1, intermediate stages and the final round prove the remaining chapter is Arena.",
+        "summonerSpellsAt": 1693,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 15,
+        "runeSource": "same-video",
+        "runeFromSeconds": 15
+      }
+    },
+    {
+      "videoId": "ZSmzzsZyOTI",
+      "startSeconds": 0,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3040,
+        6655,
+        3116,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ZSmzzsZyOTI&t=1436s",
+        "gameplayAt": 0,
+        "laneAt": 34,
+        "scoreboardAt": 1436,
+        "notes": "The opening scoreboard and fresh clock identify Summoner's Rift. The edited overlay shows the full rune page and the HUD shows Flash/Ghost. Kog'Maw trades with Qiyana in mid, with first blood at 01:51 in game, then remains in mid. The final in-game scoreboard at Nexus destruction shows Shiba Inu's 10/2/12. The 25:15 Ranked Solo/Duo victory client confirms the outcome. The final inventory and earlier HUD identify Seraph's Embrace (gold-on-cyan icon, 2754 maximum mana and its Lifeline shield cooldown), Luden's Companion, Rylai's Crystal Scepter and Sorcerer's Shoes. The supplemental HUD shows Lifeline's cooldown counting down from 86 to 67 seconds. Dark Seal, Farsight Alteration and the empty slot are excluded. The recovered final own Progression frame shows Master 96 LP, and the client shows patch 25.18. The remaining chapter shows Arena in the opening, middle and late footage.",
+        "summonerSpellsAt": 6,
+        "rankSource": "footage",
+        "rankAt": 1451,
+        "runeSource": "footage",
+        "runesAt": 6
+      }
+    },
+    {
+      "videoId": "TPCpgvDKQpw",
+      "startSeconds": 0,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Tryndamere",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 4,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4646,
+        3040,
+        3020,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=TPCpgvDKQpw&t=1629s",
+        "gameplayAt": 0,
+        "laneAt": 34,
+        "scoreboardAt": 1629,
+        "notes": "The edited rune card and starting HUD show Phase Rush, Sorcery/Precision, Attack Speed, Adaptive Force, flat Health, Flash and Teleport. Tryndamere faces Orianna in mid at 1:54 in-game. The final in-game scoreboard during Nexus destruction shows 12/4/10; the 28:31 victory client at 27:38 corroborates the score and finished Stormsurge, Seraph's Embrace, Sorcerer's Shoes and Shadowflame. Doran's Ring, Dark Seal and the Farsight Alteration trinket are excluded. The ControlMageEGirl progression screen shows Master 194 LP. The following chapter shows Arena Round 1 at 27:39, Round 7 at 37:37 and Arena combat at 47:20.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1657,
+        "runeSource": "footage",
+        "runesAt": 3
       }
     }
   ]
