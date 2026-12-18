@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:41:34.592Z",
+  "updatedAt": "2026-12-18T18:45:31.181Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15577,7 +15577,7 @@
       "title": "Fizz but I have to all chat to annoy the enemy when i get away | Karthus Bot & Nasus Top",
       "publishedAt": "2025-07-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fizz",
         "Karthus",
@@ -15598,6 +15598,14 @@
           "seconds": 3040,
           "label": "Pick the worst winrate into opponent Top (Shen) - Nasus was worst Winrate"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Pick the worst winrate into opponent Top (Shen) - Nasus was worst Winrate": 3581
+      },
+      "reviewedGameStarts": [
+        0,
+        1909,
+        3581
       ]
     },
     {
@@ -71859,6 +71867,184 @@
         "rankAt": 5860,
         "runeSource": "footage",
         "runesAt": 3042
+      }
+    },
+    {
+      "videoId": "AT422QTO3w8",
+      "startSeconds": 0,
+      "champion": "Fizz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lissandra",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 6,
+        "assists": 13,
+        "kills": 13
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "primaryStyle": 8100,
+        "secondary": [
+          9105,
+          8014
+        ],
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3100,
+        3175,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=AT422QTO3w8&t=1908s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1908,
+        "notes": "Opening rune overlay, mid Lissandra and final client scoreboard. Starter and component excluded.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1909
+      }
+    },
+    {
+      "videoId": "AT422QTO3w8",
+      "startSeconds": 3581,
+      "champion": "Nasus",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Shen",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 5,
+        "assists": 8,
+        "kills": 6
+      },
+      "runes": {
+        "secondaryStyle": 8400,
+        "primaryStyle": 8000,
+        "secondary": [
+          8473,
+          8242
+        ],
+        "primary": [
+          8021,
+          8009,
+          9105,
+          8299
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3742,
+        6610,
+        3158,
+        3078,
+        3065
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=AT422QTO3w8&t=5707s",
+        "gameplayAt": 3581,
+        "laneAt": 3638,
+        "scoreboardAt": 5707,
+        "notes": "Published chapter at 3040 is incorrect; verified Karthus scoreboard at 3580 and new Nasus gameplay and rune overlay at 3581. Top Shen confirmed at in-game 2:00. Final scoreboard and same-video Master rank.",
+        "summonerSpellsAt": 3582,
+        "runeSource": "footage",
+        "runesAt": 3582,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1909
+      }
+    },
+    {
+      "videoId": "AT422QTO3w8",
+      "startSeconds": 1909,
+      "champion": "Karthus",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "MissFortune",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 6,
+        "assists": 16,
+        "kills": 8
+      },
+      "runes": {
+        "secondaryStyle": 8200,
+        "primaryStyle": 8100,
+        "secondary": [
+          8224,
+          8236
+        ],
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3118,
+        4645,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=AT422QTO3w8&t=3580s",
+        "gameplayAt": 1911,
+        "laneAt": 1967,
+        "scoreboardAt": 3580,
+        "notes": "Opening overlay and bot carry lane; honor screen and scoreboard identify Miss Fortune. The creator chapter at 3040 is still Karthus gameplay; final scoreboard at 3580 and Master rank at 3560.",
+        "summonerSpellsAt": 1911,
+        "rankSource": "footage",
+        "rankAt": 3560,
+        "runeSource": "footage",
+        "runesAt": 1911
       }
     }
   ]
