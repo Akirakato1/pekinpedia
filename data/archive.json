@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:26:20.777Z",
+  "updatedAt": "2026-12-18T23:28:17.066Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18338,7 +18338,7 @@
       "title": "No one respects Lillia Mid in High Elo. So I dropped 20 Kills just to teach them a lesson",
       "publishedAt": "2025-04-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lillia"
       ],
@@ -18353,6 +18353,10 @@
           "seconds": 1611,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1611
       ]
     },
     {
@@ -84970,6 +84974,129 @@
         "rankSource": "footage",
         "rankAt": 3060,
         "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "awAXAdxMDWY",
+      "startSeconds": 0,
+      "champion": "Lillia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 5,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8017
+        ],
+        "secondary": [
+          8226,
+          8234
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3009,
+        6653,
+        4633
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=awAXAdxMDWY&t=1610s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1610,
+        "notes": "Opening overlay identifies complete Conqueror and Sorcery page. Sylas visibly trades in mid, matching third enemy portrait on damage graph. Final victory scoreboard confirms KDA and finished items. No own rank on checked postgame screens.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1611
+      }
+    },
+    {
+      "videoId": "awAXAdxMDWY",
+      "startSeconds": 1611,
+      "champion": "Lillia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 3,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8017
+        ],
+        "secondary": [
+          8226,
+          8234
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        6653,
+        3041,
+        4633,
+        3158,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=awAXAdxMDWY&t=3533s",
+        "gameplayAt": 1613,
+        "laneAt": 1669,
+        "scoreboardAt": 3533,
+        "notes": "Galio in mid lane with portrait in selected opponent panel. Same Conqueror/Sorcery paths, full overlay absent at initial checkpoints. Final scoreboard confirms 20/3/12 and all six completed items. Progression shows Diamond II 93 LP.",
+        "summonerSpellsAt": 1669,
+        "rankSource": "footage",
+        "rankAt": 3529,
+        "rankDivision": 2,
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
