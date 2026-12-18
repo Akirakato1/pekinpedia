@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:50:06.447Z",
+  "updatedAt": "2026-12-18T18:55:15.497Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15646,9 +15646,11 @@
       "title": "Lethality Kled melts anything he touches. Walk near me and you will die",
       "publishedAt": "2025-07-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Kled"
+        "Kled",
+        "Smolder",
+        "Viktor"
       ],
       "publishedTimestamp": "2025-07-03T04:43:43.000Z",
       "durationSeconds": 4693,
@@ -15665,6 +15667,11 @@
           "seconds": 3049,
           "label": "Viktor Bot"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1610,
+        3049
       ]
     },
     {
@@ -72260,6 +72267,185 @@
         "runeSource": "footage",
         "runesAt": 2891,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "oZGrGcn1Niw",
+      "startSeconds": 0,
+      "champion": "Kled",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Yorick",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 2,
+        "assists": 10
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8014
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8446,
+          8473
+        ]
+      },
+      "items": [
+        6698,
+        6333,
+        3036,
+        6699,
+        3174
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=oZGrGcn1Niw&t=1609s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1609,
+        "notes": "Edited rune overlay, top Yorick confirmed by honor and final scoreboard. Diamond I on own progression.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1605,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "oZGrGcn1Niw",
+      "startSeconds": 1610,
+      "champion": "Smolder",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Ezreal",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 2,
+        "assists": 17
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5011
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8021,
+          9111,
+          9103,
+          8017
+        ],
+        "secondaryStyle": 8300,
+        "secondary": [
+          8345,
+          8316
+        ]
+      },
+      "items": [
+        3508,
+        3072,
+        3170
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=oZGrGcn1Niw&t=3048s",
+        "gameplayAt": 1612,
+        "laneAt": 1668,
+        "scoreboardAt": 3048,
+        "notes": "Opening overlay and bot carry versus Ezreal. Client scoreboard shows promotion to Master and final completed items; component excluded.",
+        "summonerSpellsAt": 1612,
+        "rankSource": "footage",
+        "rankAt": 3048,
+        "runeSource": "footage",
+        "runesAt": 1612
+      }
+    },
+    {
+      "videoId": "oZGrGcn1Niw",
+      "startSeconds": 3049,
+      "champion": "Viktor",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Kaisa",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 13
+      },
+      "runes": {
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8304,
+          8313,
+          8347
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          8009,
+          8014
+        ]
+      },
+      "items": [
+        3157,
+        3020,
+        3100,
+        2503,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=oZGrGcn1Niw&t=4672s",
+        "gameplayAt": 3051,
+        "laneAt": 3110,
+        "finalHudAt": 4672,
+        "notes": "Opening rune page, bot carry opposite Kai Sa. Final HUD shows 7/2/13 and inventory. Zhonya and Lich Bane were unobstructed at 4635; Master progression confirms victory.",
+        "summonerSpellsAt": 3051,
+        "rankSource": "footage",
+        "rankAt": 4687,
+        "runeSource": "footage",
+        "runesAt": 3051
       }
     }
   ]
