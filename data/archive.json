@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:22:03.277Z",
+  "updatedAt": "2026-12-18T18:24:00.143Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18777,50 +18777,84 @@
     {
       "id": "tevtiCwEI78",
       "title": "Q into R. DEAD. This VEIGAR BUILD IS TOO FUN",
-      "publishedAt": null,
+      "publishedAt": "2025-02-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-23T03:12:20.000Z",
+      "durationSeconds": 3156,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 16,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1969,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "w6bHEmISPKw",
       "title": "This is how I ALWAYS DOMINATE with LUX MID in HIGH ELO",
-      "publishedAt": null,
+      "publishedAt": "2025-02-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lux"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-22T06:40:51.000Z",
+      "durationSeconds": 2802,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1724,
+          "label": "Game 1"
+        }
+      ]
     },
     {
       "id": "dZM2C1_PGP8",
       "title": "Riot BUFFED DIANA MID. She didn't even need buffs but I'll take the free wins",
-      "publishedAt": null,
+      "publishedAt": "2025-02-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Diana"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-21T05:23:34.000Z",
+      "durationSeconds": 2907,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1961,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "8C98EFU5G0g",
       "title": "MISS FORTUNE MID is DEFINITELY HIDDEN OP. Easy, scales amazingly, almost unkillable.",
-      "publishedAt": null,
+      "publishedAt": "2025-02-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "MissFortune"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-20T05:57:42.000Z",
+      "durationSeconds": 2018
     },
     {
       "id": "5o4sx8H765E",
