@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T13:57:50.127Z",
+  "updatedAt": "2026-12-18T14:09:32.257Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13860,9 +13860,10 @@
       "title": "IS AP IRELIA FINALLY GOOD AFTER THE HUGE BUFFS?!",
       "publishedAt": "2025-08-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Irelia"
+        "Irelia",
+        "Veigar"
       ],
       "publishedTimestamp": "2025-08-31T00:46:47.000Z",
       "durationSeconds": 3392,
@@ -13875,6 +13876,13 @@
           "seconds": 2004,
           "label": "Veigar (Bonus Game)"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Veigar (Bonus Game)": 1993
+      },
+      "reviewedGameStarts": [
+        0,
+        1993
       ]
     },
     {
@@ -64106,6 +64114,116 @@
             "at": 1710,
             "reason": "Checked the new opening from the cut through the level-one invade and initial lane checkpoint, plus the final client screens. No complete rune page or shards appear, and the first game lacks a complete page to inherit.",
             "source": "https://www.youtube.com/watch?v=rxyT8KNY2TE&t=1710s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "9zBoDmEOPyk",
+      "startSeconds": 0,
+      "champion": "Irelia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 9,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8137,
+          8106
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3118,
+        3089,
+        3171,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9zBoDmEOPyk&t=1992s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1992,
+        "finalHudAt": 1951,
+        "notes": "The opening graphic shows Electrocute, Sudden Impact, Sixth Sense, Ultimate Hunter, Absolute Focus, Gathering Storm, two adaptive shards and scaling health; the opening HUD confirms Flash and Teleport. AP Irelia faces Yasuo in mid at 02:10 in game. The 33:43 final HUD and 33:50 ranked victory client scoreboard agree on Shiba Inu's 8/9/12; the client inventory directly confirms Hextech Rocketbelt, Malignance, Rabadon's Deathcap, Crimson Lucidity, and Horizon Focus. Dark Seal and the trinket are excluded. The own progression shows Diamond I 10 LP and client patch 25.17. The ending client scoreboard at upload 33:12 is followed by the distinct bonus Veigar match.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1981,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "9zBoDmEOPyk",
+      "startSeconds": 1993,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        6655,
+        3171,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9zBoDmEOPyk&t=3382s",
+        "gameplayAt": 1993,
+        "laneAt": 2044,
+        "scoreboardAt": 3382,
+        "finalHudAt": 3348,
+        "notes": "The published bonus chapter is at 33:24, but the actual game begins at 33:13, immediately following the Irelia postgame scoreboard, with Veigar's new lineup and level-one game clock visible beneath the introductory text. Flash and Teleport are confirmed in the opening HUD and final client. Veigar visibly lanes mid against Azir at in-game 02:03. The 24:01 Ranked Solo/Duo Victory client Rune tab shows Zigzagoon's 6/3/8 and all final item slots; Luden's Companion, Crimson Lucidity and Rabadon's Deathcap qualify, omitting Doran's Ring, Blighting Jewel, Amplifying Tome and the trinket. The own progression reads Diamond I, 97 LP, and client footer 25.17. The full video ends with this bonus game's client progression; neither segment is Arena.",
+        "summonerSpellsAt": 2044,
+        "rankSource": "footage",
+        "rankAt": 3387,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3382,
+            "reason": "Checked the game opening through the initial waves and the postgame Rune tab. The tab shows First Strike, Cash Back, Triple Tonic, Jack Of All Trades, Manaflow Band and Transcendence, but does not show the three stat shards. These observed choices differ from the first game's page, so inheritance would be incorrect.",
+            "source": "https://www.youtube.com/watch?v=9zBoDmEOPyk&t=3382s"
           }
         }
       }
