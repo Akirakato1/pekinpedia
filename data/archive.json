@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:52:22.212Z",
+  "updatedAt": "2026-12-18T20:56:12.937Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16655,10 +16655,11 @@
       "title": "Mastery of Lux means Mastery of her Ult Ratio | Lux Mid, Tank Ryze Top, Baus Lethality Jarvan Top",
       "publishedAt": "2025-06-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux",
-        "Ryze"
+        "Ryze",
+        "JarvanIV"
       ],
       "publishedTimestamp": "2025-06-04T02:46:29.000Z",
       "durationSeconds": 5339,
@@ -16675,6 +16676,14 @@
           "seconds": 3349,
           "label": "Baus Lethality Jarvan Top"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Baus Lethality Jarvan Top": 3299
+      },
+      "reviewedGameStarts": [
+        0,
+        1710,
+        3299
       ]
     },
     {
@@ -77532,6 +77541,151 @@
         "rankDivision": 4,
         "runeSource": "footage",
         "runesAt": 3870
+      }
+    },
+    {
+      "videoId": "nOSo77G8ID4",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 1,
+        "assists": 14
+      },
+      "runes": null,
+      "items": [
+        4645,
+        3118,
+        3175,
+        4646,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        1
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nOSo77G8ID4&t=1709s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1709,
+        "notes": "Ahri matched in lane footage. Victory scoreboard and finished inventory visible. Only opponent rank on inspected profile, so rank fallback applies.",
+        "summonerSpellsAt": 2,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 58,
+            "reason": "Checked opening and first wave, including scoreboard. No full rune page appears.",
+            "source": "https://www.youtube.com/watch?v=nOSo77G8ID4&t=58s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1710
+      }
+    },
+    {
+      "videoId": "nOSo77G8ID4",
+      "startSeconds": 3299,
+      "champion": "JarvanIV",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Ambessa",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 9,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        6698,
+        6697,
+        6695,
+        3047
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nOSo77G8ID4&t=5336s",
+        "gameplayAt": 3299,
+        "laneAt": 3351,
+        "scoreboardAt": 5336,
+        "notes": "The published chapter is late. At 3297 the preceding Ryze scoreboard remains visible and at 3299 Jarvan opening gameplay is displayed. Top lane versus Ambessa verified. Defeat scoreboard and Emerald I rank panel checked.",
+        "summonerSpellsAt": 3300,
+        "rankSource": "footage",
+        "rankAt": 5333,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3351,
+            "reason": "Opening through the first wave checked; viewer comment appears but full rune graphic does not.",
+            "source": "https://www.youtube.com/watch?v=nOSo77G8ID4&t=3351s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "nOSo77G8ID4",
+      "startSeconds": 1710,
+      "champion": "Ryze",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Irelia",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": null,
+      "items": [
+        3121,
+        3110,
+        3089,
+        3174
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nOSo77G8ID4&t=3297s",
+        "gameplayAt": 1712,
+        "laneAt": 1768,
+        "scoreboardAt": 3297,
+        "notes": "Irelia in top lane, final client scoreboard confirms items and KDA. Promoted to Emerald I.",
+        "summonerSpellsAt": 1712,
+        "rankSource": "footage",
+        "rankAt": 3296,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1768,
+            "reason": "Checked the opening through the first wave; viewer comment displayed, no full rune image.",
+            "source": "https://www.youtube.com/watch?v=nOSo77G8ID4&t=1768s"
+          }
+        }
       }
     }
   ]
