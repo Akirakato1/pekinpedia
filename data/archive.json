@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:22:13.964Z",
+  "updatedAt": "2026-12-18T19:25:47.953Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15906,7 +15906,7 @@
       "title": "FULL LETHALITY GNAR THROWS NUKES EACH Q ROCK | AP Jax Top",
       "publishedAt": "2025-06-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Gnar",
         "Jax"
@@ -15930,6 +15930,11 @@
           "seconds": 2447,
           "label": "Runaans Gnar"
         }
+      ],
+      "reviewedGameStarts": [
+        20,
+        1860,
+        2447
       ]
     },
     {
@@ -73591,6 +73596,179 @@
           }
         },
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "tWP1SYeNino",
+      "startSeconds": 20,
+      "champion": "Gnar",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gwen",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 4,
+        "kills": 15,
+        "assists": 4
+      },
+      "runes": {
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8106
+        ],
+        "primaryStyle": 8100,
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6698,
+        6694,
+        3814,
+        6701,
+        3170
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=tWP1SYeNino&t=1805s",
+        "gameplayAt": 22,
+        "laneAt": 78,
+        "finalHudAt": 1805,
+        "notes": "Opening rune overlay and spell slots, Gwen top. Final in-game scoreboard at 30:58, six seconds from the 31:04 victory while Gnar is dead, confirms KDA and five completed items; Serrated Dirk excluded. Own Master progression visible.",
+        "summonerSpellsAt": 22,
+        "rankSource": "footage",
+        "rankAt": 1839,
+        "runeSource": "footage",
+        "runesAt": 22
+      }
+    },
+    {
+      "videoId": "tWP1SYeNino",
+      "startSeconds": 1860,
+      "champion": "Jax",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Aatrox",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 0,
+        "kills": 2,
+        "assists": 1
+      },
+      "runes": {
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tWP1SYeNino&t=2446s",
+        "gameplayAt": 1862,
+        "laneAt": 1918,
+        "scoreboardAt": 2446,
+        "notes": "Opening rune page and Flash/Teleport, Aatrox top. Ten-minute surrender and final victory scoreboard show only Ionian boots completed; starters and components omitted. No tier readable in the checked postgame footage.",
+        "summonerSpellsAt": 1918,
+        "runeSource": "footage",
+        "runesAt": 1862,
+        "rankSource": "same-video",
+        "rankFromSeconds": 20
+      }
+    },
+    {
+      "videoId": "tWP1SYeNino",
+      "startSeconds": 2447,
+      "champion": "Gnar",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Jax",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 1,
+        "kills": 1,
+        "assists": 1
+      },
+      "runes": {
+        "primary": [
+          8021,
+          9111,
+          9104,
+          8299
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3009,
+        3085
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tWP1SYeNino&t=3343s",
+        "gameplayAt": 2449,
+        "laneAt": 2505,
+        "scoreboardAt": 3343,
+        "notes": "Opening rune page and Flash/Teleport, Jax top, complete victory scoreboard at 15:49. Starter and components excluded. The later rank profile belongs to the opposing Jax, so own tier inherits Master from the first game.",
+        "summonerSpellsAt": 2449,
+        "runeSource": "footage",
+        "runesAt": 2449,
+        "rankSource": "same-video",
+        "rankFromSeconds": 20
       }
     }
   ]
