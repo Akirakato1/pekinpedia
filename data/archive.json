@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:56:25.547Z",
+  "updatedAt": "2026-12-18T15:59:49.832Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14391,9 +14391,10 @@
       "title": "CAITLYN ONE-SHOTS ARE BACK. 100 to 0 WITH PLATED STEELCAPS.",
       "publishedAt": "2025-08-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Caitlyn"
+        "Caitlyn",
+        "Camille"
       ],
       "publishedTimestamp": "2025-08-13T02:54:46.000Z",
       "durationSeconds": 3600,
@@ -14410,6 +14411,10 @@
           "seconds": 1982,
           "label": "Camille Top"
         }
+      ],
+      "reviewedGameStarts": [
+        25,
+        1982
       ]
     },
     {
@@ -66433,6 +66438,127 @@
             "source": "https://www.youtube.com/watch?v=VWyfG-IMilU&t=1839s"
           }
         }
+      }
+    },
+    {
+      "videoId": "RlmletEC_IY",
+      "startSeconds": 25,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Nasus",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 5,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        3036,
+        3032,
+        3009,
+        6676,
+        6701
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RlmletEC_IY&t=1973s",
+        "gameplayAt": 27,
+        "laneAt": 83,
+        "scoreboardAt": 1973,
+        "notes": "Edited rune overlay after preview. Nasus is in mid directly against Caitlyn and his Spirit Fire is visible. Final own client rune statistics show KDA, all six items and boots, win and six rune picks. Progression Diamond I; client patch 25.15.",
+        "summonerSpellsAt": 27,
+        "rankSource": "footage",
+        "rankAt": 1979,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 27
+      }
+    },
+    {
+      "videoId": "RlmletEC_IY",
+      "startSeconds": 1982,
+      "champion": "Camille",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Kayle",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8401,
+          8473
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3074,
+        3078,
+        3053,
+        3173
+      ],
+      "result": "win",
+      "summonerSpells": [
+        12,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RlmletEC_IY&t=3581s",
+        "gameplayAt": 1985,
+        "laneAt": 2040,
+        "scoreboardAt": 3581,
+        "notes": "Edited rune overlay shows starting runes, Teleport and Ignite. Kayle is directly in top against Camille. Own final scoreboard confirms win, KDA, finished items, upgraded boots and promotion to Master before the creator opens Kayle's profile.",
+        "summonerSpellsAt": 1985,
+        "rankSource": "footage",
+        "rankAt": 3581,
+        "runeSource": "footage",
+        "runesAt": 1985
       }
     }
   ]
