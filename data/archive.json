@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:21:56.107Z",
+  "updatedAt": "2026-12-18T20:23:46.130Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19302,50 +19302,114 @@
     {
       "id": "skPuzP2qNWY",
       "title": "Triple Bomb makes Zilean Mid so much fun to play",
-      "publishedAt": null,
+      "publishedAt": "2025-02-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zilean"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-05T05:13:57.000Z",
+      "durationSeconds": 5299,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 18,
+          "label": "Game 3 (Most entertaining)"
+        },
+        {
+          "seconds": 2023,
+          "label": "Game 1 (Best Explanation of how to play Zilean)"
+        },
+        {
+          "seconds": 3581,
+          "label": "Game 2 (A game.)"
+        }
+      ]
     },
     {
       "id": "3O7G3vU5ZW8",
       "title": "I understand why Mel Mid is considered OP now",
-      "publishedAt": null,
+      "publishedAt": "2025-02-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Mel"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-03T02:30:23.000Z",
+      "durationSeconds": 4680,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 3 Preview"
+        },
+        {
+          "seconds": 20,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2042,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2922,
+          "label": "Game 3"
+        }
+      ]
     },
     {
       "id": "eNjDNB1Nfqc",
       "title": "Literally no one plays Zyra Mid in High Elo. But I will.",
-      "publishedAt": null,
+      "publishedAt": "2025-02-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zyra"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-02T05:46:39.000Z",
+      "durationSeconds": 3394,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1664,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "EaKdS3yyRxI",
       "title": "Vel'koz Mid has NEVER BEEN BETTER. One of the highest winrate mids right now.",
-      "publishedAt": null,
+      "publishedAt": "2025-02-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Velkoz"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-01T01:57:28.000Z",
+      "durationSeconds": 4436,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 3 Preview"
+        },
+        {
+          "seconds": 14,
+          "label": "Game 3 (Most entertaining)"
+        },
+        {
+          "seconds": 2167,
+          "label": "Game 2 (It's a game)"
+        },
+        {
+          "seconds": 3466,
+          "label": "Game 1 (Most Velkoz Basics explainations)"
+        }
+      ]
     },
     {
       "id": "nPGuetPmBHA",
