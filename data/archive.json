@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:18:25.251Z",
+  "updatedAt": "2026-12-18T22:21:41.347Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17656,7 +17656,7 @@
       "title": "What are these attitudes in Emerald... Chat Picks to Challenger | Kindred Mid, Lulu On-Hit, Fiora Jg",
       "publishedAt": "2025-05-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Kindred",
         "Lulu",
@@ -17677,7 +17677,12 @@
         }
       ],
       "publishedTimestamp": "2025-05-09T00:30:56.000Z",
-      "durationSeconds": 3974
+      "durationSeconds": 3974,
+      "reviewedGameStarts": [
+        0,
+        980,
+        2342
+      ]
     },
     {
       "id": "6sD0bS-sD50",
@@ -28067,51 +28072,165 @@
       "startSeconds": 0,
       "champion": "Kindred",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Heimerdinger",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8010,
+          8009,
+          9104,
+          8014
+        ],
+        "secondaryStyle": 8100,
+        "secondary": [
+          8143,
+          8135
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3006,
+        3078
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=WbEM3XFvjJw&t=0s",
-        "label": "Kindred Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=WbEM3XFvjJw&t=979s",
+        "label": "Final scoreboard",
+        "notes": "Opening edited rune page and Flash/Ignite, mid lane against Heimerdinger. Final scoreboard and Platinum IV progression.",
+        "gameplayAt": 12,
+        "laneAt": 58,
+        "scoreboardAt": 979,
+        "summonerSpellsAt": 12,
+        "rankSource": "footage",
+        "rankAt": 971,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 12
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "WbEM3XFvjJw",
       "startSeconds": 980,
       "champion": "Lulu",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Yasuo",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 6,
+        "assists": 5
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3153,
+        3006,
+        3124
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=WbEM3XFvjJw&t=980s",
-        "label": "Lulu On-Hit Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=WbEM3XFvjJw&t=2341s",
+        "label": "Final scoreboard",
+        "notes": "Starting Flash/Ignite, actual mid lane against Yasuo, and client scoreboard. No readable own rank in this postgame sequence.",
+        "gameplayAt": 982,
+        "laneAt": 1038,
+        "scoreboardAt": 2341,
+        "summonerSpellsAt": 982,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1038,
+            "reason": "Opening sampled from the cut into gameplay through the first wave. No full rune page; final scoreboard shows a different keystone than Kindred.",
+            "source": "https://www.youtube.com/watch?v=WbEM3XFvjJw&t=1038s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "WbEM3XFvjJw",
       "startSeconds": 2342,
       "champion": "Fiora",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Viego",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 6,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8021,
+          9111,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8347
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3074,
+        3047,
+        3078,
+        6333
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=WbEM3XFvjJw&t=2342s",
-        "label": "Fiora Jungle",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=WbEM3XFvjJw&t=3972s",
+        "label": "Final scoreboard",
+        "notes": "Edited rune page, opening Flash/Smite and jungle clear against enemy jungler Viego; final postgame scoreboard and Platinum IV progression.",
+        "gameplayAt": 2354,
+        "laneAt": 2400,
+        "scoreboardAt": 3972,
+        "summonerSpellsAt": 2360,
+        "rankSource": "footage",
+        "rankAt": 3964,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 2354
+      },
+      "role": "jungle",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "6sD0bS-sD50",
