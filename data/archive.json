@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:10:57.316Z",
+  "updatedAt": "2026-12-18T22:14:56.070Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17564,7 +17564,7 @@
       "title": "2 Hours of the Most Cursed Champ Picks so far in the Viewer Picks to Challenger Climb",
       "publishedAt": "2025-05-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Sona",
         "Alistar",
@@ -17610,7 +17610,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-11T02:56:16.000Z",
-      "durationSeconds": 7488
+      "durationSeconds": 7488,
+      "reviewedGameStarts": [
+        185,
+        2026,
+        4178,
+        5886
+      ]
     },
     {
       "id": "MfzGvgYlhzA",
@@ -27629,68 +27635,216 @@
       "startSeconds": 185,
       "champion": "Sona",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "MasterYi",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 5,
+        "assists": 24
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9111,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3100,
+        2503,
+        3158
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=185s",
-        "label": "Sona Jg (Game Start)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=1930s",
+        "label": "Final scoreboard",
+        "notes": "Pregame practice-tool segment excluded. Rune page shown in ranked champion select, starting Flash and Smite, opening jungle clear, opposing Master Yi and final scoreboard. Promoted to Gold II.",
+        "gameplayAt": 187,
+        "laneAt": 243,
+        "scoreboardAt": 1930,
+        "summonerSpellsAt": 187,
+        "rankSource": "footage",
+        "rankAt": 1930,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 169
+      },
+      "role": "jungle",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "gold"
     },
     {
       "videoId": "YhPoK6A-cvQ",
       "startSeconds": 2026,
       "champion": "Alistar",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Sett",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 6,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3121,
+        4629,
+        6653,
+        3158,
+        2502
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=2026s",
-        "label": "AP CDR Alistar Top (Game Start)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=4143s",
+        "label": "Final scoreboard",
+        "notes": "Ranked champion select rune page, starting spells, top lane against Sett, final client scoreboard. Promoted to Platinum III.",
+        "gameplayAt": 2028,
+        "laneAt": 2084,
+        "scoreboardAt": 4143,
+        "summonerSpellsAt": 2028,
+        "rankSource": "footage",
+        "rankAt": 4143,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 2021
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "YhPoK6A-cvQ",
       "startSeconds": 4178,
       "champion": "Shaco",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Galio",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 3,
+        "assists": 7
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        2503,
+        4629,
+        3158,
+        6653
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=4178s",
-        "label": "AP Shaco Mid (Game Start)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=5791s",
+        "label": "Final scoreboard",
+        "notes": "Actual mid lane against Galio after first-minute invade; final KDA and completed inventory in client scoreboard. Platinum III shown in progression.",
+        "gameplayAt": 4180,
+        "laneAt": 4300,
+        "scoreboardAt": 5791,
+        "summonerSpellsAt": 4236,
+        "rankSource": "footage",
+        "rankAt": 5787,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 4153,
+            "reason": "Champion-select chat overlay obscures the final primary rune. The page is switched temporarily to Dark Harvest, while the actual game uses Aery; the first game's secondary path differs. Opening through the first wave and final scoreboard do not establish all selections.",
+            "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=4153s"
+          }
+        }
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        12,
+        14
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "YhPoK6A-cvQ",
       "startSeconds": 5886,
       "champion": "Veigar",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "XinZhao",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 8,
+        "assists": 7
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3089,
+        3157,
+        3020,
+        2503
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=5886s",
-        "label": "Veigar Jg (Game Start)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=7461s",
+        "label": "Final scoreboard",
+        "notes": "Pregame practice tool excluded. Flash and Smite in ranked game opening with jungle clear; scoreboard shows opposing jungler Xin Zhao. Own profile shows Platinum III.",
+        "gameplayAt": 5891,
+        "laneAt": 5944,
+        "scoreboardAt": 7461,
+        "summonerSpellsAt": 5891,
+        "rankSource": "footage",
+        "rankAt": 7478,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 5891,
+            "reason": "Pregame rune editor shows a prior Aery page before the practice-tool segment; actual ranked game has Dark Harvest on HUD and scoreboard. Checked ranked loadout and game opening without a complete matching page.",
+            "source": "https://www.youtube.com/watch?v=YhPoK6A-cvQ&t=5891s"
+          }
+        }
+      },
+      "role": "jungle",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "MfzGvgYlhzA",
