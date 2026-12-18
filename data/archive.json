@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:49:43.463Z",
+  "updatedAt": "2026-12-18T19:53:32.863Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16171,7 +16171,7 @@
       "title": "MAX HP VLADIMIR MID HEALS FOR 1400+ ON Q | Topturne Nocturne, Tank Katarina",
       "publishedAt": "2025-06-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Katarina",
         "Nocturne",
@@ -16192,6 +16192,11 @@
           "seconds": 3795,
           "label": "Tank Katarina"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1683,
+        3795
       ]
     },
     {
@@ -74845,6 +74850,185 @@
         "rankAt": 4463,
         "runeSource": "footage",
         "runesAt": 2873
+      }
+    },
+    {
+      "videoId": "Xd23VzBa9mo",
+      "startSeconds": 0,
+      "champion": "Vladimir",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 4,
+        "assists": 13,
+        "kills": 10
+      },
+      "runes": {
+        "shards": [
+          5007,
+          5001,
+          5001
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        4633,
+        3158,
+        3083,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Xd23VzBa9mo&t=1682s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1682,
+        "notes": "Opening rune overlay and Flash/Ghost, Syndra mid, full victory scoreboard and Master progression. Giant belt and Aegis omitted.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1659,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "Xd23VzBa9mo",
+      "startSeconds": 1683,
+      "champion": "Nocturne",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gangplank",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 5,
+        "assists": 17,
+        "kills": 13
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8345,
+          8316
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8300
+      },
+      "items": [
+        6631,
+        3071,
+        3073,
+        3174,
+        3110,
+        6695
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Xd23VzBa9mo&t=3794s",
+        "gameplayAt": 1685,
+        "laneAt": 1741,
+        "scoreboardAt": 3794,
+        "notes": "Opening rune overlay and Flash/Teleport, Gangplank top, full victory scoreboard. Own tier is not readable in checked postgame; later visible profile belongs to opponent.",
+        "summonerSpellsAt": 1685,
+        "runeSource": "footage",
+        "runesAt": 1685,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "Xd23VzBa9mo",
+      "startSeconds": 3795,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Rumble",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 8,
+        "assists": 12,
+        "kills": 8
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5001,
+          5001
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8014
+        ],
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3748,
+        3153,
+        3084,
+        3047
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Xd23VzBa9mo&t=5723s",
+        "gameplayAt": 3797,
+        "laneAt": 3853,
+        "scoreboardAt": 5723,
+        "notes": "Opening rune overlay and Flash/Teleport, Rumble mid, full defeat scoreboard. Long Sword and Recurve Bow excluded. Personal progression tier skipped.",
+        "summonerSpellsAt": 3800,
+        "runeSource": "footage",
+        "runesAt": 3797,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
       }
     }
   ]
