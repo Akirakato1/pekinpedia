@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:58:16.910Z",
+  "updatedAt": "2026-12-18T23:59:49.723Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18690,7 +18690,7 @@
       "title": "I made an AP Ezreal build that actually works. Even in High Elo.",
       "publishedAt": "2025-03-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ezreal"
       ],
@@ -18705,6 +18705,10 @@
           "seconds": 2182,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2182
       ]
     },
     {
@@ -86707,6 +86711,125 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 27
+      }
+    },
+    {
+      "videoId": "m2XNq-vspqo",
+      "startSeconds": 0,
+      "champion": "Ezreal",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 4,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8017
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3042,
+        3100,
+        6657,
+        3158,
+        4633,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=m2XNq-vspqo&t=2181s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 2181,
+        "notes": "Opening rune overlay and spell slots, Qiyana mid identified in scoreboard at 2:11 after first blood. End-game rune statistics confirms all six major runes, 11/4/14 victory and full item inventory. No own rank shown.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "m2XNq-vspqo",
+      "startSeconds": 2182,
+      "champion": "Ezreal",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 7,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8017
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3042,
+        3100,
+        3158,
+        6657
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=m2XNq-vspqo&t=3652s",
+        "gameplayAt": 2187,
+        "laneAt": 2240,
+        "scoreboardAt": 3652,
+        "notes": "Flash/Teleport, Zed mid at 2:19. Opening no full rune overlay with same Conqueror/Sorcery paths visible. Victory scoreboard 7/7/4, four completed items, Dark Seal excluded. Rank not readable.",
+        "summonerSpellsAt": 2187,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
