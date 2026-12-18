@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T02:04:01.035Z",
+  "updatedAt": "2026-12-18T05:57:05.489Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,31 @@
     }
   ],
   "videos": [
+    {
+      "status": "unreviewed",
+      "id": "2n8V0UhbCnI",
+      "title": "The most insane Jhin Mid NO ULT CD build you will ever see. 146 Ability Haste AND ULT RESETS.",
+      "publishedAt": "2026-12-18",
+      "publishedTimestamp": "2026-12-18T02:58:49.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2136,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3966,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Jhin"
+      ]
+    },
     {
       "status": "reviewed",
       "id": "bxsrjnfSfOw",
