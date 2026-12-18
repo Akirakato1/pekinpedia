@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:45:45.501Z",
+  "updatedAt": "2026-12-18T15:49:16.893Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14299,7 +14299,7 @@
       "title": "I had NO IDEA that AD KATARINA was THIS INSANE?! | Viewer Picks to Challenger Climb",
       "publishedAt": "2025-08-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Katarina",
         "Diana"
@@ -14319,7 +14319,14 @@
         }
       ],
       "publishedTimestamp": "2025-08-16T01:49:15.000Z",
-      "durationSeconds": 3314
+      "durationSeconds": 3314,
+      "verifiedChapterStarts": {
+        "Full AP Diana Mid": 1749
+      },
+      "reviewedGameStarts": [
+        17,
+        1749
+      ]
     },
     {
       "id": "KXgHJtj6d5I",
@@ -22542,35 +22549,119 @@
       "videoId": "JGnMUgH1sOI",
       "startSeconds": 17,
       "champion": "Katarina",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "mid",
+      "opponent": "Aurora",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5001,
+          5011
+        ]
+      },
+      "items": [
+        6672,
+        3153,
+        3111,
+        3302
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=JGnMUgH1sOI&t=17s",
-        "label": "AD Katarina",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=JGnMUgH1sOI&t=1743s",
+        "label": "Final scoreboard",
+        "notes": "Edited rune overlay and spell icons visible after preview. Aurora lanes against Katarina at 2:10. Final scoreboard confirms KDA, finished item IDs and win. The progression tier is not readable before the advanced-details and scoreboard views.",
+        "gameplayAt": 19,
+        "laneAt": 75,
+        "scoreboardAt": 1743,
+        "summonerSpellsAt": 19,
+        "runeSource": "footage",
+        "runesAt": 19,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1749
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master"
     },
     {
       "videoId": "JGnMUgH1sOI",
-      "startSeconds": 1748,
+      "startSeconds": 1749,
       "champion": "Diana",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Teemo",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8401,
+          8473
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3175,
+        4646,
+        3089
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=JGnMUgH1sOI&t=1748s",
-        "label": "Full AP Diana Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=JGnMUgH1sOI&t=3305s",
+        "label": "Final scoreboard",
+        "notes": "At 1748 the previous scoreboard persists. Diana gameplay begins at 1749 with an edited rune overlay. Teemo is directly in mid at 2:09. Own rank Master 19 LP; final scoreboard confirms KDA and complete items.",
+        "gameplayAt": 1749,
+        "laneAt": 1806,
+        "scoreboardAt": 3305,
+        "summonerSpellsAt": 1751,
+        "rankSource": "footage",
+        "rankAt": 3300,
+        "runeSource": "footage",
+        "runesAt": 1749
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master"
     },
     {
       "videoId": "-wpFol23oWY",
