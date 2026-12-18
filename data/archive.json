@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:59:20.863Z",
+  "updatedAt": "2026-12-18T22:03:01.911Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17447,7 +17447,7 @@
       "title": "It's getting harder to carry with these Viewer Picks | Sett Top, Renek Support, AP Sej Mid, Shen Mid",
       "publishedAt": "2025-05-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Sett",
         "Renekton",
@@ -17473,7 +17473,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-14T02:19:55.000Z",
-      "durationSeconds": 6264
+      "durationSeconds": 6264,
+      "reviewedGameStarts": [
+        0,
+        2136,
+        3056,
+        4801
+      ]
     },
     {
       "id": "Pc6I6YxBSNA",
@@ -26903,68 +26909,239 @@
       "startSeconds": 0,
       "champion": "Sett",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Heimerdinger",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 10,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8401,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6631,
+        2501,
+        3053,
+        3181,
+        3111
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=exedoAuAqmI&t=0s",
-        "label": "Sett Top (Voicelines on)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "final-hud",
+        "source": "https://www.youtube.com/watch?v=exedoAuAqmI&t=2086s",
+        "label": "Final game HUD",
+        "notes": "Opening overlay and spells, Heimerdinger top. In-game scoreboard at 2020 shows all six inventory slots; final HUD at 35:57 confirms 14/10/3 and unchanged items after final death. Emerald IV progression at 2107; client shows 25.09.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "finalHudAt": 2086,
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 2107,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 2
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "exedoAuAqmI",
       "startSeconds": 2136,
       "champion": "Renekton",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Nami",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 2,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8446,
+          8444
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3009,
+        3142,
+        3877
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=exedoAuAqmI&t=2136s",
-        "label": "Renekton Support",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=exedoAuAqmI&t=3055s",
+        "label": "Final scoreboard",
+        "notes": "Starting support item and opening spells, rune overlay at 2154; Hwei/Renekton bot vs Ashe/Nami. Final scoreboard confirms 1/2/10 and items. Same-video Emerald rank fallback.",
+        "gameplayAt": 2138,
+        "laneAt": 2194,
+        "scoreboardAt": 3055,
+        "summonerSpellsAt": 2138,
+        "runeSource": "footage",
+        "runesAt": 2154,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "exedoAuAqmI",
       "startSeconds": 3056,
       "champion": "Sejuani",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Viktor",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 7,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8139,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3173,
+        4633,
+        6653,
+        4629
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=exedoAuAqmI&t=3056s",
-        "label": "AP Sejuani Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=exedoAuAqmI&t=4800s",
+        "label": "Final scoreboard",
+        "notes": "Phase Rush overlay and spells, Viktor mid confirmed by honor screen at 4785. Final scoreboard confirms 6/7/18 and four finished items. Same-video Emerald fallback.",
+        "gameplayAt": 3058,
+        "laneAt": 3114,
+        "scoreboardAt": 4800,
+        "summonerSpellsAt": 3058,
+        "runeSource": "footage",
+        "runesAt": 3058,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "exedoAuAqmI",
       "startSeconds": 4801,
       "champion": "Shen",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Katarina",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8300,
+        "primary": [
+          8437,
+          8401,
+          8444,
+          8451
+        ],
+        "secondary": [
+          8345,
+          8410
+        ],
+        "shards": [
+          5005,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        3084,
+        3158
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=exedoAuAqmI&t=4801s",
-        "label": "Shen Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=exedoAuAqmI&t=6262s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune overlay and spells, Katarina mid; defeat scoreboard confirms 8/4/6, completed items plus boots. Same-video Emerald rank fallback.",
+        "gameplayAt": 4803,
+        "laneAt": 4859,
+        "scoreboardAt": 6262,
+        "summonerSpellsAt": 4813,
+        "runeSource": "footage",
+        "runesAt": 4813,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "Pc6I6YxBSNA",
