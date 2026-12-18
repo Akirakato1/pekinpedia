@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:22:05.241Z",
+  "updatedAt": "2026-12-18T14:29:09.444Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13942,7 +13942,7 @@
       "title": "How I pop off and solo kill on Zoe in nearly every game I play on her",
       "publishedAt": "2025-08-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -13957,6 +13957,10 @@
           "seconds": 1835,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1835
       ]
     },
     {
@@ -64525,6 +64529,126 @@
         "summonerSpellsAt": 2298,
         "rankSource": "footage",
         "rankAt": 3348,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "LirUVtWpCfU",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Jayce",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4645,
+        6655,
+        3020,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=LirUVtWpCfU&t=1811s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1811,
+        "notes": "The opening edited overlay confirms Electrocute, Taste of Blood, Grisly Mementos, Relentless Hunter, Legend: Haste, Cut Down, attack speed, adaptive force and flat health shards; the HUD confirms Flash and Ignite. Zoe visibly lanes mid against Jayce at in-game 02:10, also confirmed by the honor screen and mid-role scoreboard row. The 30:47 Ranked Solo/Duo Victory scoreboard for kirby with hair shows 13/3/15 with Shadowflame, Luden's Companion, Sorcerer's Shoes and Banshee's Veil; Dark Seal, Needlessly Large Rod and trinket are excluded. His own progression shows Diamond I 41 LP and client patch 25.16. Other players' profile screens are ignored.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1802,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "LirUVtWpCfU",
+      "startSeconds": 1835,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6655,
+        3100,
+        3020,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=LirUVtWpCfU&t=3293s",
+        "gameplayAt": 1836,
+        "laneAt": 1887,
+        "scoreboardAt": 3293,
+        "notes": "The second published game marker is followed by a new lineup and reset game clock. The early HUD independently shows Flash and Ignite, and the complete opening through the first wave has no edited rune overlay, so the first game's page is inherited. Zoe faces Sylas in mid at in-game 02:09 with the enemy target portrait visible. The final 25:23 Ranked Solo/Duo scoreboard for ControlMageEGirl shows 7/1/8 and Luden's Companion, Lich Bane, Sorcerer's Shoes and Banshee's Veil; Doran's Ring, Amplifying Tome and trinket are excluded. His own progression reads Promoted to Master 12 LP, with client patch 25.16. Remaining footage is client screens for this same game; no further Rift match.",
+        "summonerSpellsAt": 1842,
+        "rankSource": "footage",
+        "rankAt": 3291,
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
