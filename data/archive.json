@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:52:32.865Z",
+  "updatedAt": "2026-12-18T16:55:59.181Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14768,9 +14768,10 @@
       "title": "WTF IS ZIGGS DAMAGE AFTER THE BUFFS?!",
       "publishedAt": "2025-08-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Ziggs"
+        "Ziggs",
+        "Bard"
       ],
       "publishedTimestamp": "2025-08-01T01:40:05.000Z",
       "durationSeconds": 4246,
@@ -14783,6 +14784,10 @@
           "seconds": 1857,
           "label": "Unsealed Bard Support"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1857
       ]
     },
     {
@@ -67957,6 +67962,126 @@
         },
         "rankSource": "same-video",
         "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "QUMPKZmQu00",
+      "startSeconds": 0,
+      "champion": "Ziggs",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lissandra",
+      "patch": "15.15.1",
+      "kda": {
+        "deaths": 5,
+        "kills": 11,
+        "assists": 21
+      },
+      "runes": {
+        "secondaryStyle": 8200,
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primary": [
+          8369,
+          8304,
+          8345,
+          8347
+        ],
+        "primaryStyle": 8300
+      },
+      "items": [
+        3089,
+        2503,
+        4628,
+        3175,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=QUMPKZmQu00&t=1853s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1853,
+        "notes": "Ziggs mid against Lissandra. Final client scoreboard shows 11/5/21 victory and all six inventory slots.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1857
+      }
+    },
+    {
+      "videoId": "QUMPKZmQu00",
+      "startSeconds": 1857,
+      "champion": "Bard",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Thresh",
+      "patch": "15.15.1",
+      "kda": {
+        "deaths": 5,
+        "kills": 5,
+        "assists": 16
+      },
+      "runes": {
+        "secondaryStyle": 8100,
+        "secondary": [
+          8126,
+          8105
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ],
+        "primary": [
+          8360,
+          8321,
+          8313,
+          8316
+        ],
+        "primaryStyle": 8300
+      },
+      "items": [
+        6653,
+        3171,
+        3877,
+        3742,
+        3087
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=QUMPKZmQu00&t=4243s",
+        "gameplayAt": 1860,
+        "laneAt": 1915,
+        "scoreboardAt": 4243,
+        "notes": "Bard support against Thresh. Level-one HUD shows Flash and Ignite before Unsealed Spellbook changes. Own final scoreboard shows 5/5/16, victory, and Bloodsong plus finished items. Master rank visible.",
+        "summonerSpellsAt": 1860,
+        "rankSource": "footage",
+        "rankAt": 4237,
+        "runeSource": "footage",
+        "runesAt": 1860
       }
     }
   ]
