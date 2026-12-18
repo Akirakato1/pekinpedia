@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:05:37.148Z",
+  "updatedAt": "2026-12-18T17:10:59.903Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14878,9 +14878,10 @@
       "title": "FULL AP JAX IS MY TICKET TO CHALLENGER",
       "publishedAt": "2025-07-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Jax"
+        "Jax",
+        "Ahri"
       ],
       "publishedTimestamp": "2025-07-28T01:52:26.000Z",
       "durationSeconds": 3790,
@@ -14893,6 +14894,10 @@
           "seconds": 1956,
           "label": "Ahri Support"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1956
       ]
     },
     {
@@ -68374,6 +68379,127 @@
         "rankAt": 3335,
         "runeSource": "footage",
         "runesAt": 1371
+      }
+    },
+    {
+      "videoId": "nWhOSOVAhx4",
+      "startSeconds": 0,
+      "champion": "Jax",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gnar",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 11,
+        "assists": 5,
+        "deaths": 1
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "shards": [
+          5007,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8429,
+          8451
+        ],
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ]
+      },
+      "items": [
+        3152,
+        3100,
+        3089,
+        3158,
+        4629,
+        8010
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nWhOSOVAhx4&t=1936s",
+        "gameplayAt": 3,
+        "laneAt": 58,
+        "scoreboardAt": 1936,
+        "notes": "AP Jax top against Gnar. Own final scoreboard shows 11/1/5 victory and six completed items. Own rank screen shows Master.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1934,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "nWhOSOVAhx4",
+      "startSeconds": 1956,
+      "champion": "Ahri",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Sona",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 10,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondary": [
+          8126,
+          8106
+        ],
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "shards": [
+          5005,
+          5010,
+          5011
+        ],
+        "secondaryStyle": 8100
+      },
+      "items": [
+        3118,
+        3158,
+        3871,
+        4005,
+        3116
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nWhOSOVAhx4&t=3786s",
+        "gameplayAt": 1959,
+        "laneAt": 1988,
+        "scoreboardAt": 3786,
+        "notes": "Ahri starts with a support quest item and lanes bot against Sona. The final own defeat scoreboard confirms 5/10/9, the completed support item, boots and finished build. Own rank screen shows Master.",
+        "summonerSpellsAt": 1959,
+        "rankSource": "footage",
+        "rankAt": 3781,
+        "runeSource": "footage",
+        "runesAt": 1959
       }
     }
   ]
