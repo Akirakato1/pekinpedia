@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:00:17.207Z",
+  "updatedAt": "2026-12-18T21:03:33.008Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16730,10 +16730,11 @@
       "title": "The viability of these picks will surprise you | Trinity Force Zoe, Triple Burn AP GP, Braum Top",
       "publishedAt": "2025-06-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Braum",
-        "Zoe"
+        "Zoe",
+        "Gangplank"
       ],
       "publishedTimestamp": "2025-06-02T00:11:45.000Z",
       "durationSeconds": 5894,
@@ -16750,6 +16751,11 @@
           "seconds": 4211,
           "label": "Bruiser Braum Top"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2297,
+        4211
       ]
     },
     {
@@ -77988,6 +77994,190 @@
         "rankDivision": 2,
         "runeSource": "footage",
         "runesAt": 5174
+      }
+    },
+    {
+      "videoId": "lXRrM7rdaIE",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 7,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8304,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6672,
+        3078,
+        3091,
+        3111,
+        3153,
+        3302
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=lXRrM7rdaIE&t=2296s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 2296,
+        "notes": "Complete opening rune image. Mid opponent Taliyah confirmed by honor card at 2256. Final own client scoreboard, with no readable rank tier in checked postgame frames.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 4211
+      }
+    },
+    {
+      "videoId": "lXRrM7rdaIE",
+      "startSeconds": 2297,
+      "champion": "Gangplank",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Sion",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8100,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3078,
+        6653,
+        2503,
+        3118,
+        6695
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=lXRrM7rdaIE&t=4198s",
+        "gameplayAt": 2299,
+        "laneAt": 2365,
+        "scoreboardAt": 4198,
+        "notes": "Opening full rune page and actual Sion top matchup. Final scoreboard stays open at nexus defeat and shows 10/1/5 with all six finished items. Rank tier not visible in checked postgame.",
+        "summonerSpellsAt": 2299,
+        "runeSource": "footage",
+        "runesAt": 2299,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 4211
+      }
+    },
+    {
+      "videoId": "lXRrM7rdaIE",
+      "startSeconds": 4211,
+      "champion": "Braum",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Chogath",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 4,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3153,
+        4401,
+        3111,
+        6664
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=lXRrM7rdaIE&t=5892s",
+        "gameplayAt": 4213,
+        "laneAt": 4269,
+        "scoreboardAt": 5892,
+        "notes": "Full opening rune image. Top lane against Chogath, end scoreboard and Emerald I progression panel checked.",
+        "summonerSpellsAt": 4213,
+        "rankSource": "footage",
+        "rankAt": 5885,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 4213
       }
     }
   ]
