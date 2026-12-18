@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:43:50.642Z",
+  "updatedAt": "2026-12-18T14:45:54.120Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17872,50 +17872,98 @@
     {
       "id": "XIZ7O6sZraA",
       "title": "Zilean Mid has the funniest solo kills ever. Also enemies hate facing it",
-      "publishedAt": null,
+      "publishedAt": "2025-03-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zilean"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-29T01:04:48.000Z",
+      "durationSeconds": 3053,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 27,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1696,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "m2XNq-vspqo",
       "title": "I made an AP Ezreal build that actually works. Even in High Elo.",
-      "publishedAt": null,
+      "publishedAt": "2025-03-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ezreal"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-28T05:57:11.000Z",
+      "durationSeconds": 3654,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2182,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "eKP2360f3z8",
       "title": "The New OP Ahri build that everyone is abusing for free wins",
-      "publishedAt": null,
+      "publishedAt": "2025-03-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ahri"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-27T05:04:55.000Z",
+      "durationSeconds": 3786,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1951,
+          "label": "Game 2 (Insane game must watch)"
+        }
+      ]
     },
     {
       "id": "A1rlWhoxq50",
       "title": "Katevolved was not ready for my Fiddlesticks Mid. No corner of the map was safe.",
-      "publishedAt": null,
+      "publishedAt": "2025-03-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Fiddlesticks"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-26T04:26:46.000Z",
+      "durationSeconds": 2915,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 16,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2010,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "TwhcOoVuEBw",
