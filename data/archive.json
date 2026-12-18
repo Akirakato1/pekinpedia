@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:22:04.137Z",
+  "updatedAt": "2026-12-18T23:24:27.078Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18281,7 +18281,7 @@
       "title": "I brought BARD MID to HIGH ELO. It actually works.",
       "publishedAt": "2025-04-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Bard"
       ],
@@ -18300,6 +18300,11 @@
           "seconds": 2827,
           "label": "I got griefed by jg this game"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1474,
+        2827
       ]
     },
     {
@@ -84673,6 +84678,176 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 22
+      }
+    },
+    {
+      "videoId": "EG0q_uNIkPY",
+      "startSeconds": 0,
+      "champion": "Bard",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 3,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8141,
+          8105
+        ],
+        "secondary": [
+          8234,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3087,
+        3100,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=EG0q_uNIkPY&t=1473s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1473,
+        "notes": "First chapter is labeled Game 2. Opening overlay shows Electrocute, Cheap Shot, Deep Ward, Relentless Hunter, Celerity and Scorch. Bard starts with Doran's Ring and lanes mid against Syndra. Victory scoreboard gives KDA and completed items. No own tier shown.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "EG0q_uNIkPY",
+      "startSeconds": 1474,
+      "champion": "Bard",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8141,
+          8105
+        ],
+        "secondary": [
+          8234,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3009,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=EG0q_uNIkPY&t=2826s",
+        "gameplayAt": 1476,
+        "laneAt": 1532,
+        "scoreboardAt": 2826,
+        "notes": "Zed's portrait and energy bar confirm opening mid matchup. Same Electrocute/Sorcery paths without full opening overlay. Victory scoreboard shows KDA and two completed items; client patch 25.07. No visible rank progression.",
+        "summonerSpellsAt": 1479,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "EG0q_uNIkPY",
+      "startSeconds": 2827,
+      "champion": "Bard",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Fizz",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 1,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8141,
+          8105
+        ],
+        "secondary": [
+          8234,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3009
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=EG0q_uNIkPY&t=3294s",
+        "gameplayAt": 2829,
+        "laneAt": 2885,
+        "scoreboardAt": 3294,
+        "notes": "Third chapter is a full ranked Rift game ending in an early defeat at 8:30, not an Arena segment. Fizz in mid with portrait visible. Same Electrocute/Sorcery paths and no full opening overlay. Final scoreboard confirms KDA and Swiftness Boots as sole completed item. No own rank tier shown.",
+        "summonerSpellsAt": 2832,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
