@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:07:40.576Z",
+  "updatedAt": "2026-12-18T23:08:11.609Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18082,7 +18082,7 @@
       "title": "Evelynn Mid is secretly strong because no one realizes how crazy her AP ratios are",
       "publishedAt": "2025-04-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Evelynn"
       ],
@@ -18097,6 +18097,9 @@
           "seconds": 2087,
           "label": "Arena Eve"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -83833,6 +83836,64 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "2wUmSvU6gcw",
+      "startSeconds": 0,
+      "champion": "Evelynn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 7,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3100,
+        3089,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2wUmSvU6gcw&t=2078s",
+        "gameplayAt": 5,
+        "laneAt": 24,
+        "scoreboardAt": 2078,
+        "notes": "Clear repeated snapshot shows complete opening loadout. Mid lane against Yone, whose icon is visible on the postgame damage graph. Final victory scoreboard supplies KDA and six inventory slots; control ward and Dark Seal excluded. No own rank tier in checked client transition, graphs or scoreboard. Second chapter is Arena, as verified by its map and round interface.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
       }
     }
   ]
