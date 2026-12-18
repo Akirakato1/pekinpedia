@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:55:15.497Z",
+  "updatedAt": "2026-12-18T19:00:12.992Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15679,9 +15679,11 @@
       "title": "Teemo but the enemy never can win because I counter her completely. If Jungle ganks I'll just 1v2",
       "publishedAt": "2025-07-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Teemo"
+        "Teemo",
+        "Mordekaiser",
+        "Zoe"
       ],
       "publishedTimestamp": "2025-07-02T02:48:11.000Z",
       "durationSeconds": 4138,
@@ -15702,6 +15704,11 @@
           "seconds": 3245,
           "label": "Zoe Support"
         }
+      ],
+      "reviewedGameStarts": [
+        17,
+        1160,
+        3245
       ]
     },
     {
@@ -72446,6 +72453,182 @@
         "rankAt": 4687,
         "runeSource": "footage",
         "runesAt": 3051
+      }
+    },
+    {
+      "videoId": "9ihuSNxSrro",
+      "startSeconds": 17,
+      "champion": "Teemo",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Camille",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 1,
+        "kills": 6,
+        "assists": 1
+      },
+      "runes": {
+        "secondaryStyle": 8400,
+        "primaryStyle": 8000,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8451
+        ]
+      },
+      "items": [
+        6653,
+        3115,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9ihuSNxSrro&t=1159s",
+        "gameplayAt": 19,
+        "laneAt": 75,
+        "scoreboardAt": 1159,
+        "notes": "Preview precedes game. Opening rune overlay and top Camille. Final client scoreboard and own Master progression.",
+        "summonerSpellsAt": 19,
+        "rankSource": "footage",
+        "rankAt": 1128,
+        "runeSource": "footage",
+        "runesAt": 19
+      }
+    },
+    {
+      "videoId": "9ihuSNxSrro",
+      "startSeconds": 1160,
+      "champion": "Mordekaiser",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Camille",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 6,
+        "kills": 6,
+        "assists": 17
+      },
+      "runes": {
+        "secondaryStyle": 8400,
+        "primaryStyle": 8000,
+        "shards": [
+          5005,
+          5001,
+          5001
+        ],
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8401,
+          8453
+        ]
+      },
+      "items": [
+        3075,
+        3143,
+        3084,
+        3047,
+        4633
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9ihuSNxSrro&t=3244s",
+        "gameplayAt": 1162,
+        "laneAt": 1218,
+        "scoreboardAt": 3244,
+        "notes": "Opening rune overlay, Camille top, final client scoreboard. Rank inherited from prior game; excluded component.",
+        "summonerSpellsAt": 1162,
+        "runeSource": "footage",
+        "runesAt": 1162,
+        "rankSource": "same-video",
+        "rankFromSeconds": 17
+      }
+    },
+    {
+      "videoId": "9ihuSNxSrro",
+      "startSeconds": 3245,
+      "champion": "Zoe",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Milio",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 1,
+        "kills": 4,
+        "assists": 8
+      },
+      "runes": {
+        "secondaryStyle": 8200,
+        "primaryStyle": 8100,
+        "shards": [
+          5008,
+          5010,
+          5001
+        ],
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ]
+      },
+      "items": [
+        3041,
+        3871,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9ihuSNxSrro&t=4136s",
+        "gameplayAt": 3247,
+        "laneAt": 3303,
+        "scoreboardAt": 4136,
+        "notes": "Opening rune overlay and support starter. Early bot lane and honor screen confirm Milio as opposing support. Final client scoreboard; rank inherited from Teemo game.",
+        "summonerSpellsAt": 3247,
+        "runeSource": "footage",
+        "runesAt": 3247,
+        "rankSource": "same-video",
+        "rankFromSeconds": 17
       }
     }
   ]
