@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:17:00.300Z",
+  "updatedAt": "2026-12-18T21:21:11.506Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16946,11 +16946,12 @@
       "title": "When the enemy disrespects Sniper Ashe Mid | Sera Mid, Bruiser Diana Mid, Season 2 Nid Mid",
       "publishedAt": "2025-05-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ashe",
         "Diana",
-        "Seraphine"
+        "Seraphine",
+        "Nidalee"
       ],
       "publishedTimestamp": "2025-05-27T02:24:26.000Z",
       "durationSeconds": 7472,
@@ -16971,6 +16972,12 @@
           "seconds": 5521,
           "label": "AP Nidalee Mid but build like my Nidalee Guide from 11 years ago"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2100,
+        3868,
+        5521
       ]
     },
     {
@@ -79191,6 +79198,248 @@
         "rankDivision": 3,
         "runeSource": "footage",
         "runesAt": 6086
+      }
+    },
+    {
+      "videoId": "UUjIIEe1BlI",
+      "startSeconds": 0,
+      "champion": "Ashe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malphite",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 9,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        3042,
+        3071,
+        3171,
+        6696,
+        3118
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=UUjIIEe1BlI&t=2099s",
+        "gameplayAt": 5,
+        "laneAt": 42,
+        "scoreboardAt": 2099,
+        "notes": "Malphite actually lanes mid despite scoreboard-assigned top role. Full opening rune image and own final scoreboard, with demotion to Diamond IV.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 2099,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "UUjIIEe1BlI",
+      "startSeconds": 2100,
+      "champion": "Seraphine",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4629,
+        3040,
+        2503,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=UUjIIEe1BlI&t=3840s",
+        "gameplayAt": 2105,
+        "laneAt": 2158,
+        "scoreboardAt": 3840,
+        "notes": "Complete opening rune graphic and Azir mid matchup. Last in-game scoreboard at nexus destruction confirms 10/2/13 and four finished items. Postgame promotion to Diamond III.",
+        "summonerSpellsAt": 2158,
+        "rankSource": "footage",
+        "rankAt": 3867,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 2102
+      }
+    },
+    {
+      "videoId": "UUjIIEe1BlI",
+      "startSeconds": 3868,
+      "champion": "Diana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 2,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8401,
+          8453
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        6662,
+        3111,
+        3121
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=UUjIIEe1BlI&t=5520s",
+        "gameplayAt": 3870,
+        "laneAt": 3926,
+        "scoreboardAt": 5520,
+        "notes": "Opening chat and lane footage verify Diana swaps mid with Kayle and faces Syndra. Full rune overlay, end scoreboard and Diamond III progression panel.",
+        "summonerSpellsAt": 3870,
+        "rankSource": "footage",
+        "rankAt": 5516,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 3870
+      }
+    },
+    {
+      "videoId": "UUjIIEe1BlI",
+      "startSeconds": 5521,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sett",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 4,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        3157,
+        3089,
+        3040,
+        3165
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=UUjIIEe1BlI&t=7470s",
+        "gameplayAt": 5523,
+        "laneAt": 5579,
+        "scoreboardAt": 7470,
+        "notes": "Full opening rune graphic, Sett mid opponent and final own client scoreboard. Diamond III rank shown.",
+        "summonerSpellsAt": 5523,
+        "rankSource": "footage",
+        "rankAt": 7466,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 5523
       }
     }
   ]
