@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:10:48.622Z",
+  "updatedAt": "2026-12-18T16:13:17.125Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14487,9 +14487,10 @@
       "title": "DEATHCAP FIRST 400 AP at 10 MINUTE VEIGAR DOES NOT ALLOW RESPAWNS",
       "publishedAt": "2025-08-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Veigar"
+        "Veigar",
+        "Syndra"
       ],
       "publishedTimestamp": "2025-08-10T03:04:07.000Z",
       "durationSeconds": 3075,
@@ -14506,6 +14507,10 @@
           "seconds": 1740,
           "label": "Syndra Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        13,
+        1740
       ]
     },
     {
@@ -66864,6 +66869,125 @@
         "rankAt": 3530,
         "runeSource": "footage",
         "runesAt": 1855
+      }
+    },
+    {
+      "videoId": "-yjJIBAVd88",
+      "startSeconds": 13,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Smolder",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3041,
+        3171,
+        4646,
+        3137
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-yjJIBAVd88&t=1739s",
+        "gameplayAt": 15,
+        "laneAt": 71,
+        "scoreboardAt": 1739,
+        "notes": "Opening overlay after preview shows full page and Flash/Teleport. Smolder is directly in mid and appears in the role-ordered final scoreboard. Final KDA, result, completed items and upgraded boots confirmed. Own rank Master 49 LP.",
+        "summonerSpellsAt": 15,
+        "rankSource": "footage",
+        "rankAt": 1738,
+        "runeSource": "footage",
+        "runesAt": 15
+      }
+    },
+    {
+      "videoId": "-yjJIBAVd88",
+      "startSeconds": 1740,
+      "champion": "Syndra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 5,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8224,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        4646,
+        3175,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-yjJIBAVd88&t=3072s",
+        "gameplayAt": 1742,
+        "laneAt": 1798,
+        "scoreboardAt": 3072,
+        "notes": "Opening overlay and spells are clear and the postgame rune tab corroborates the selections. Syndra is in mid at 2:11 just after taking first blood, and the role-ordered scoreboard identifies Yasuo as opponent. Final scoreboard confirms win, KDA, completed items and boots; own rank Master 45 LP.",
+        "summonerSpellsAt": 1742,
+        "rankSource": "footage",
+        "rankAt": 3067,
+        "runeSource": "footage",
+        "runesAt": 1742
       }
     }
   ]
