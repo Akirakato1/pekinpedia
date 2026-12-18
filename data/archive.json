@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:36:45.247Z",
+  "updatedAt": "2026-12-18T22:38:51.981Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17812,7 +17812,7 @@
       "title": "Viewers Pick My Champ to Challenger Begins | Samira Mid & Lux Mid",
       "publishedAt": "2025-05-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Samira",
         "Lux"
@@ -17828,7 +17828,11 @@
         }
       ],
       "publishedTimestamp": "2025-05-04T23:54:52.000Z",
-      "durationSeconds": 3944
+      "durationSeconds": 3944,
+      "reviewedGameStarts": [
+        0,
+        1982
+      ]
     },
     {
       "id": "jzSyUXU7jbQ",
@@ -28729,34 +28733,100 @@
       "startSeconds": 0,
       "champion": "Samira",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Yone",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 7,
+        "assists": 3
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3036,
+        6697,
+        3047,
+        6676,
+        3031,
+        3814
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=Z-WRioqJG1s&t=0s",
-        "label": "Samira Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=Z-WRioqJG1s&t=1981s",
+        "label": "Final scoreboard",
+        "notes": "Starting Flash/Exhaust, mid lane against Yone, final client scoreboard shows 17/7/3 and placement into Silver III with a loss.",
+        "gameplayAt": 12,
+        "laneAt": 58,
+        "scoreboardAt": 1981,
+        "summonerSpellsAt": 12,
+        "rankSource": "footage",
+        "rankAt": 1981,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 58,
+            "reason": "Inspected opening scoreboard, viewer request and gameplay through first wave; no full rune page appears. Only the keystone is visible.",
+            "source": "https://www.youtube.com/watch?v=Z-WRioqJG1s&t=58s"
+          }
+        }
+      },
+      "role": "mid",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        3
+      ],
+      "rank": "silver"
     },
     {
       "videoId": "Z-WRioqJG1s",
       "startSeconds": 1982,
       "champion": "Lux",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Hwei",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 6,
+        "assists": 9
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        6655,
+        3118,
+        3020,
+        3089,
+        3135,
+        4628
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=Z-WRioqJG1s&t=1982s",
-        "label": "Lux Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=Z-WRioqJG1s&t=3942s",
+        "label": "Final scoreboard",
+        "notes": "Starting Flash/Teleport, mid against Hwei, final full inventory and KDA for second placement game. Own rank inherited from first game.",
+        "gameplayAt": 1984,
+        "laneAt": 2040,
+        "scoreboardAt": 3942,
+        "summonerSpellsAt": 1984,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2040,
+            "reason": "Opening through first wave does not include a full rune page, and the final scoreboard identifies only the keystone; first game lacked a complete page.",
+            "source": "https://www.youtube.com/watch?v=Z-WRioqJG1s&t=2040s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "silver"
     },
     {
       "videoId": "ede1fYAmoaI",
