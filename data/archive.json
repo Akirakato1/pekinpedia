@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:47:04.035Z",
+  "updatedAt": "2026-12-18T17:51:05.744Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15122,9 +15122,10 @@
       "title": "AP Gangplank makes his Ult able to solo carry fights with 2500+ AOE Damage every R",
       "publishedAt": "2025-07-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Gangplank"
+        "Gangplank",
+        "Senna"
       ],
       "publishedTimestamp": "2025-07-20T00:33:35.000Z",
       "durationSeconds": 4130,
@@ -15137,6 +15138,13 @@
           "seconds": 1921,
           "label": "Senna Top"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Senna Top": 1922
+      },
+      "reviewedGameStarts": [
+        0,
+        1922
       ]
     },
     {
@@ -69535,6 +69543,124 @@
         "rankAt": 4015,
         "runeSource": "footage",
         "runesAt": 2958
+      }
+    },
+    {
+      "videoId": "D8KvtbdV9-M",
+      "startSeconds": 0,
+      "champion": "Gangplank",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zilean",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 2,
+        "assists": 12,
+        "deaths": 0
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8100
+      },
+      "items": [
+        3078,
+        4645,
+        3118,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=D8KvtbdV9-M&t=1856s",
+        "gameplayAt": 3,
+        "laneAt": 58,
+        "scoreboardAt": 1856,
+        "notes": "Edited page, Flash Teleport, Zilean mid. Honor screen at 1880 confirms Zilean. Final gameplay scoreboard at 1856 shows 2/0/12 and four completed items. Both Needlessly Large Rods excluded; Master progression at 1920.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1920,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "D8KvtbdV9-M",
+      "startSeconds": 1922,
+      "champion": "Senna",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Yasuo",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 2,
+        "assists": 23,
+        "deaths": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8473,
+          8453
+        ],
+        "primary": [
+          8021,
+          8009,
+          9104,
+          8017
+        ],
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3031,
+        3087,
+        3009,
+        3071
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=D8KvtbdV9-M&t=4124s",
+        "gameplayAt": 1922,
+        "laneAt": 1979,
+        "scoreboardAt": 4124,
+        "notes": "Gangplank progression still visible at published chapter 1921; first clean Senna gameplay 1922. Opening Flash Ghost and rune overlay, Yasuo top. Victory final scoreboard 2/4/23 with four qualifying items. Doran blade and Zeal excluded; same-video Master fallback.",
+        "summonerSpellsAt": 1923,
+        "runeSource": "footage",
+        "runesAt": 1922,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
       }
     }
   ]
