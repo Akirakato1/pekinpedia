@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:00:12.992Z",
+  "updatedAt": "2026-12-18T19:03:42.297Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15716,9 +15716,11 @@
       "title": "No one melts entire teams faster than Zeri with her OP Runaan Ult combo",
       "publishedAt": "2025-07-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Zeri"
+        "Zeri",
+        "Ashe",
+        "Riven"
       ],
       "publishedTimestamp": "2025-07-01T02:37:45.000Z",
       "durationSeconds": 4572,
@@ -15735,6 +15737,11 @@
           "seconds": 3001,
           "label": "Riven Top"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1299,
+        3001
       ]
     },
     {
@@ -72629,6 +72636,183 @@
         "runesAt": 3247,
         "rankSource": "same-video",
         "rankFromSeconds": 17
+      }
+    },
+    {
+      "videoId": "XVGAWqiviqQ",
+      "startSeconds": 0,
+      "champion": "Zeri",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Vayne",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 4,
+        "deaths": 2,
+        "kills": 9
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          9111,
+          9103,
+          8299
+        ],
+        "primaryStyle": 8000,
+        "secondary": [
+          8429,
+          8451
+        ]
+      },
+      "items": [
+        3032,
+        3085,
+        3006,
+        3031
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XVGAWqiviqQ&t=1298s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1298,
+        "notes": "Opening rune overlay, bot carry versus Vayne, final client scoreboard and Master progression.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1270,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "XVGAWqiviqQ",
+      "startSeconds": 1299,
+      "champion": "Ashe",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Hwei",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 4,
+        "deaths": 4,
+        "kills": 18
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5011
+        ],
+        "secondaryStyle": 8300,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "primaryStyle": 8000,
+        "secondary": [
+          8345,
+          8410
+        ]
+      },
+      "items": [
+        3006,
+        3033,
+        3085,
+        3032,
+        3031
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XVGAWqiviqQ&t=3000s",
+        "gameplayAt": 1301,
+        "laneAt": 1357,
+        "scoreboardAt": 3000,
+        "notes": "Opening overlay, early bot lane, honor screen confirms Hwei as carry. Final client scoreboard; rank inherited from same upload.",
+        "summonerSpellsAt": 1301,
+        "runeSource": "footage",
+        "runesAt": 1301,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "XVGAWqiviqQ",
+      "startSeconds": 3001,
+      "champion": "Riven",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Renekton",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 2,
+        "deaths": 4,
+        "kills": 3
+      },
+      "runes": {
+        "shards": [
+          5007,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8300,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "primaryStyle": 8000,
+        "secondary": [
+          8345,
+          8316
+        ]
+      },
+      "items": [
+        3158,
+        6610,
+        6333
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XVGAWqiviqQ&t=4566s",
+        "gameplayAt": 3003,
+        "laneAt": 3059,
+        "scoreboardAt": 4566,
+        "notes": "Opening rune overlay and top Renekton, final client scoreboard and Master progression.",
+        "summonerSpellsAt": 3003,
+        "rankSource": "footage",
+        "rankAt": 4563,
+        "runeSource": "footage",
+        "runesAt": 3003
       }
     }
   ]
