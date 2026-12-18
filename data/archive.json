@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:33:07.743Z",
+  "updatedAt": "2026-12-18T22:36:45.247Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17773,7 +17773,7 @@
       "title": "Talon Support is not what I was expecting for the Viewer Picks to Challenger Climb | Bonus Viego Jg",
       "publishedAt": "2025-05-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Talon",
         "Viego"
@@ -17801,7 +17801,11 @@
         }
       ],
       "publishedTimestamp": "2025-05-06T01:53:52.000Z",
-      "durationSeconds": 2935
+      "durationSeconds": 2935,
+      "reviewedGameStarts": [
+        118,
+        1557
+      ]
     },
     {
       "id": "Z-WRioqJG1s",
@@ -28628,35 +28632,97 @@
       "videoId": "K0qarXdBmQo",
       "startSeconds": 118,
       "champion": "Talon",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "lane": "bot",
+      "opponent": "Senna",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 4,
+        "assists": 14
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3142,
+        3877,
+        3179,
+        3176
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=K0qarXdBmQo&t=118s",
-        "label": "Talon Support Begins",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=K0qarXdBmQo&t=1538s",
+        "label": "Final scoreboard",
+        "notes": "Opening support quest item and Flash/Ignite, early bot position and opposing support Senna in honors lineup at 1513. Final client scoreboard. Placement game 3/5 without readable own tier; later observed rank is Silver II.",
+        "gameplayAt": 120,
+        "laneAt": 176,
+        "scoreboardAt": 1538,
+        "summonerSpellsAt": 136,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 176,
+            "reason": "Checked the stream pregame and opening to first wave; Electrocute appears on the scoreboard but the full rune page is not displayed.",
+            "source": "https://www.youtube.com/watch?v=K0qarXdBmQo&t=176s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1557
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "silver"
     },
     {
       "videoId": "K0qarXdBmQo",
       "startSeconds": 1557,
       "champion": "Viego",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Ekko",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 2,
+        "assists": 8
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3031,
+        6676,
+        6673,
+        3111
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=K0qarXdBmQo&t=1557s",
-        "label": "Viego Jungle Begins",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=K0qarXdBmQo&t=2933s",
+        "label": "Final scoreboard",
+        "notes": "Initial jungle item and Flash/Smite, early jungle position, opposing Ekko in final scoreboard. Promoted to Silver II in placement game 4/5. Other stream interludes excluded.",
+        "gameplayAt": 1559,
+        "laneAt": 1615,
+        "scoreboardAt": 2933,
+        "summonerSpellsAt": 1575,
+        "rankSource": "footage",
+        "rankAt": 2933,
+        "rankDivision": 2,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1615,
+            "reason": "Checked pregame and opening stream footage through the initial jungle invade and clear. No complete rune editor view; the client shows the keystone only.",
+            "source": "https://www.youtube.com/watch?v=K0qarXdBmQo&t=1615s"
+          }
+        }
+      },
+      "role": "jungle",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "silver"
     },
     {
       "videoId": "Z-WRioqJG1s",
