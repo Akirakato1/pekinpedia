@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:40:12.200Z",
+  "updatedAt": "2026-12-18T21:41:46.208Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17225,7 +17225,7 @@
       "title": "Pacifist Tryndamere is funnier than I expected | Viewer Picks to Challenger | Master Yi Mid, Yorick",
       "publishedAt": "2025-05-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Tryndamere",
         "MasterYi",
@@ -17246,7 +17246,12 @@
         }
       ],
       "publishedTimestamp": "2025-05-20T00:22:49.000Z",
-      "durationSeconds": 5585
+      "durationSeconds": 5585,
+      "reviewedGameStarts": [
+        0,
+        1784,
+        3693
+      ]
     },
     {
       "id": "p0WQ6x3OeVg",
@@ -25695,51 +25700,181 @@
       "startSeconds": 0,
       "champion": "Tryndamere",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Ambessa",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 0,
+        "deaths": 4,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8000,
+        "primary": [
+          8437,
+          8446,
+          8444,
+          8453
+        ],
+        "secondary": [
+          9104,
+          8299
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3074,
+        3172,
+        3181,
+        6675
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=uAyAmPYU5nY&t=0s",
-        "label": "Pacifist Trynd Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "final-hud",
+        "source": "https://www.youtube.com/watch?v=uAyAmPYU5nY&t=1733s",
+        "label": "Final game HUD",
+        "notes": "Opening rune overlay and spells; Ambessa top. Last HUD at 29:59 just before end shows 0/4/2 and four finished items. Victory and own Diamond IV progression at 1783.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "finalHudAt": 1733,
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1783,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 5
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "uAyAmPYU5nY",
       "startSeconds": 1784,
       "champion": "MasterYi",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Fizz",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 9,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        6333,
+        3153,
+        3124,
+        3173
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=uAyAmPYU5nY&t=1784s",
-        "label": "Master Yi Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=uAyAmPYU5nY&t=3692s",
+        "label": "Final scoreboard",
+        "notes": "Rune overlay, Fizz mid during early lane, and end scoreboard confirm 9/9/12, boots, and completed items. Same-video Diamond rank fallback.",
+        "gameplayAt": 1786,
+        "laneAt": 1842,
+        "scoreboardAt": 3692,
+        "summonerSpellsAt": 1789,
+        "runeSource": "footage",
+        "runesAt": 1789,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "uAyAmPYU5nY",
       "startSeconds": 3693,
       "champion": "Yorick",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Lissandra",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 5,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8304,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3161,
+        6664,
+        3047
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=uAyAmPYU5nY&t=3693s",
-        "label": "Divorced Yorick Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=uAyAmPYU5nY&t=5568s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune page and spells, top Lissandra, defeat scoreboard shows 2/5/2 with four finished items. Same-video Diamond rank fallback.",
+        "gameplayAt": 3695,
+        "laneAt": 3751,
+        "scoreboardAt": 5568,
+        "summonerSpellsAt": 3698,
+        "runeSource": "footage",
+        "runesAt": 3698,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "p0WQ6x3OeVg",
