@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:52:45.353Z",
+  "updatedAt": "2026-12-18T23:54:37.398Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18586,7 +18586,7 @@
       "title": "The SINGED BUFFS are SO CRAZY for MID. Never miss last hits ever again.",
       "publishedAt": "2025-03-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Singed"
       ],
@@ -18609,6 +18609,11 @@
           "seconds": 3465,
           "label": "Game 3"
         }
+      ],
+      "reviewedGameStarts": [
+        26,
+        1273,
+        3465
       ]
     },
     {
@@ -86193,6 +86198,189 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "b7D4yx2xSXM",
+      "startSeconds": 26,
+      "champion": "Singed",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8275,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3013,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=b7D4yx2xSXM&t=1272s",
+        "gameplayAt": 28,
+        "laneAt": 84,
+        "scoreboardAt": 1272,
+        "notes": "Preview belongs to third game. Opening rune overlay and scoreboard confirm Flash/Ghost and full rune selections. Talon mid at 2:12; Diamond II in own progression. Victory scoreboard 7/2/5 shows Liandry, Synchronized Souls, Rylai; three components/starter excluded.",
+        "summonerSpellsAt": 31,
+        "rankSource": "footage",
+        "rankAt": 1268,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 28
+      }
+    },
+    {
+      "videoId": "b7D4yx2xSXM",
+      "startSeconds": 1273,
+      "champion": "Singed",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Gragas",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 19
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8275,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        4633,
+        6653,
+        4645,
+        3116,
+        3009,
+        3742
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=b7D4yx2xSXM&t=3464s",
+        "gameplayAt": 1275,
+        "laneAt": 1331,
+        "scoreboardAt": 3464,
+        "notes": "Flash/Ghost, Gragas mid 2:13. No second full overlay and compatible Conqueror/Sorcery. Own Diamond II lobby; victory scoreboard 8/6/19 and all six completed slots.",
+        "summonerSpellsAt": 1278,
+        "rankSource": "footage",
+        "rankAt": 3456,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 26
+      }
+    },
+    {
+      "videoId": "b7D4yx2xSXM",
+      "startSeconds": 3465,
+      "champion": "Singed",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 3,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8275,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3170,
+        3041,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=b7D4yx2xSXM&t=4708s",
+        "gameplayAt": 3467,
+        "laneAt": 3523,
+        "scoreboardAt": 4708,
+        "notes": "Flash/Ghost at opening (Ghost on cooldown), Yasuo mid by 2:11; no full overlay and compatible paths. Final victory scoreboard 8/3/3, four qualifying items, Doran's Ring excluded. The Master profile shown following this game belongs to Yasuo, so use prior own verified Diamond rank.",
+        "summonerSpellsAt": 3467,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1273,
+        "runeSource": "same-video",
+        "runeFromSeconds": 26
       }
     }
   ]
