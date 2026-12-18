@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:07:13.143Z",
+  "updatedAt": "2026-12-18T21:09:44.761Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16796,7 +16796,7 @@
       "title": "AP Irelia Mid is gonna get me banned.. | Tank Veigar Top, Bruiser Kindred Top, Moody Vex Mid",
       "publishedAt": "2025-05-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Irelia",
         "Kindred",
@@ -16822,6 +16822,12 @@
           "seconds": 6029,
           "label": "Vex Mid but channel her sad personality all game"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1798,
+        3818,
+        6029
       ]
     },
     {
@@ -78313,6 +78319,248 @@
         "rankDivision": 1,
         "runeSource": "footage",
         "runesAt": 4213
+      }
+    },
+    {
+      "videoId": "_m7QbVjLVks",
+      "startSeconds": 0,
+      "champion": "Irelia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ekko",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 9,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        4628,
+        3158
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_m7QbVjLVks&t=1797s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1797,
+        "notes": "Complete opening rune image, mid versus Ekko, final client scoreboard and demotion to Diamond IV.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1797,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "_m7QbVjLVks",
+      "startSeconds": 1798,
+      "champion": "Veigar",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Yasuo",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8000,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3121,
+        3084,
+        3083,
+        3158,
+        3742
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_m7QbVjLVks&t=3817s",
+        "gameplayAt": 1800,
+        "laneAt": 1856,
+        "scoreboardAt": 3817,
+        "notes": "Opening complete rune overlay, top lane against Yasuo, final scoreboard and inventory. No own rank panel visible in checked postgame.",
+        "summonerSpellsAt": 1800,
+        "runeSource": "footage",
+        "runesAt": 1803,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "_m7QbVjLVks",
+      "startSeconds": 3818,
+      "champion": "Kindred",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Sett",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 10,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3078,
+        3091,
+        3071,
+        3170
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_m7QbVjLVks&t=6028s",
+        "gameplayAt": 3820,
+        "laneAt": 3876,
+        "scoreboardAt": 6028,
+        "notes": "Full edited rune page and Sett top matchup, final scoreboard confirms 5/10/8 and four finished items. Rank tier unavailable in checked client frames.",
+        "summonerSpellsAt": 3820,
+        "runeSource": "footage",
+        "runesAt": 3820,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "_m7QbVjLVks",
+      "startSeconds": 6029,
+      "champion": "Vex",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 9,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        6655,
+        3089,
+        6653,
+        3020
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_m7QbVjLVks&t=7945s",
+        "gameplayAt": 6031,
+        "laneAt": 6087,
+        "scoreboardAt": 7945,
+        "notes": "Full opening rune graphic, actual Ryze mid matchup and own final scoreboard. Rank not shown in checked ending.",
+        "summonerSpellsAt": 6031,
+        "runeSource": "footage",
+        "runesAt": 6031,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
       }
     }
   ]
