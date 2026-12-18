@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:24:00.143Z",
+  "updatedAt": "2026-12-18T18:28:52.334Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15427,9 +15427,11 @@
       "title": "When River Shen gets 4 kills in the first 4 minutes mentals will be broken",
       "publishedAt": "2025-07-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Shen"
+        "Shen",
+        "Anivia",
+        "Kaisa"
       ],
       "publishedTimestamp": "2025-07-09T01:17:55.000Z",
       "durationSeconds": 4424,
@@ -15450,6 +15452,11 @@
           "seconds": 2886,
           "label": "Full Crit Kaisa ADC"
         }
+      ],
+      "reviewedGameStarts": [
+        14,
+        1490,
+        2886
       ]
     },
     {
@@ -71066,6 +71073,182 @@
         "rankAt": 5112,
         "runeSource": "footage",
         "runesAt": 3440
+      }
+    },
+    {
+      "videoId": "mEiClWWPw-U",
+      "startSeconds": 14,
+      "champion": "Shen",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Pyke",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 5,
+        "assists": 14,
+        "kills": 11
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5010,
+          5011
+        ],
+        "primary": [
+          9923,
+          8143,
+          8137,
+          8105
+        ],
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "secondary": [
+          8234,
+          8232
+        ]
+      },
+      "items": [
+        3748,
+        3176,
+        3877,
+        3742
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=mEiClWWPw-U&t=1489s",
+        "gameplayAt": 16,
+        "laneAt": 72,
+        "scoreboardAt": 1489,
+        "notes": "Opening rune overlay and support starter, early bot lane versus Pyke, postgame scoreboard and Master progression.",
+        "summonerSpellsAt": 16,
+        "rankSource": "footage",
+        "rankAt": 1469,
+        "runeSource": "footage",
+        "runesAt": 16
+      }
+    },
+    {
+      "videoId": "mEiClWWPw-U",
+      "startSeconds": 1490,
+      "champion": "Anivia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 3,
+        "assists": 6,
+        "kills": 8
+      },
+      "runes": {
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "secondary": [
+          8009,
+          8014
+        ]
+      },
+      "items": [
+        3009,
+        6653,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=mEiClWWPw-U&t=2885s",
+        "gameplayAt": 1492,
+        "laneAt": 1548,
+        "scoreboardAt": 2885,
+        "notes": "Opening rune overlay, early mid lane versus Viktor, final scoreboard and Master progression; component and starter excluded.",
+        "summonerSpellsAt": 1492,
+        "rankSource": "footage",
+        "rankAt": 2881,
+        "runeSource": "footage",
+        "runesAt": 1492
+      }
+    },
+    {
+      "videoId": "mEiClWWPw-U",
+      "startSeconds": 2886,
+      "champion": "Kaisa",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "KogMaw",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 6,
+        "assists": 11,
+        "kills": 8
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8017
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8347
+        ]
+      },
+      "items": [
+        3032,
+        3031,
+        3006,
+        6675
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=mEiClWWPw-U&t=4422s",
+        "gameplayAt": 2888,
+        "laneAt": 2944,
+        "scoreboardAt": 4422,
+        "notes": "Opening rune overlay and Barrier Flash, early bot lane and scoreboard confirming Kog Maw as opposing ADC. Rank inherited from preceding games in the upload.",
+        "summonerSpellsAt": 2888,
+        "runeSource": "footage",
+        "runesAt": 2888,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1490
       }
     }
   ]
