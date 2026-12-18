@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:15:02.470Z",
+  "updatedAt": "2026-12-18T23:16:09.307Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18164,7 +18164,7 @@
       "title": "MEL is BACK TO BEING GOOD after the BUFFS",
       "publishedAt": "2025-04-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Mel"
       ],
@@ -18183,6 +18183,10 @@
           "seconds": 1503,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        47,
+        1503
       ]
     },
     {
@@ -84306,6 +84310,124 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "9o9AbVlYd3w",
+      "startSeconds": 47,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zoe",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        4629,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9o9AbVlYd3w&t=1502s",
+        "gameplayAt": 49,
+        "laneAt": 89,
+        "scoreboardAt": 1502,
+        "notes": "Preview is footage of game 2; full game 1 begins at 0:47. Overlay from successful repeated public checkpoint reveals all runes. Zoe in mid and named on final scoreboard. Opponent profile briefly displayed, own tier absent; same-video rank fallback. Final six inventory slots include three completed items with boots.",
+        "summonerSpellsAt": 49,
+        "runeSource": "footage",
+        "runesAt": 52,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1503
+      }
+    },
+    {
+      "videoId": "9o9AbVlYd3w",
+      "startSeconds": 1503,
+      "champion": "Mel",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Tristana",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 4,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        4629,
+        3171,
+        3137
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=9o9AbVlYd3w&t=3265s",
+        "gameplayAt": 1505,
+        "laneAt": 1561,
+        "scoreboardAt": 3265,
+        "notes": "Mel starts with Doran's Ring in bot lane alongside Rell versus Tristana and Poppy; role is carry. Flash/Teleport shown on opening scoreboard. Same Comet/Precision paths with no full overlay at checked opening times. Victory scoreboard confirms KDA and finished items; progression shows Master 218 LP.",
+        "summonerSpellsAt": 1505,
+        "rankSource": "footage",
+        "rankAt": 3257,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 47
       }
     }
   ]
