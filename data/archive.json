@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:53:09.668Z",
+  "updatedAt": "2026-12-18T17:57:02.637Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15152,9 +15152,11 @@
       "title": "LETHALITY JINX MID shoots NUKES every 2.5 seconds. HIT 1 W and EASILY CHAIN WITH THE SLOW.",
       "publishedAt": "2025-07-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Jinx"
+        "Jinx",
+        "Kalista",
+        "Diana"
       ],
       "publishedTimestamp": "2025-07-18T03:27:37.000Z",
       "durationSeconds": 5388,
@@ -15175,6 +15177,11 @@
           "seconds": 3281,
           "label": "One-Shot Diana Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        16,
+        1280,
+        3281
       ]
     },
     {
@@ -69685,6 +69692,184 @@
         "runesAt": 1922,
         "rankSource": "same-video",
         "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "Oi4q-UIwucE",
+      "startSeconds": 16,
+      "champion": "Jinx",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 7,
+        "assists": 2,
+        "deaths": 0
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          9101,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        6697,
+        3814,
+        3006
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Oi4q-UIwucE&t=1279s",
+        "gameplayAt": 18,
+        "laneAt": 74,
+        "scoreboardAt": 1279,
+        "notes": "Spoiler montage before 16 excluded. Mid Viktor confirmed lane and honor cards. Victory scoreboard 7/0/2; three finished items, starter and components excluded. Same-video observed Master fallback.",
+        "summonerSpellsAt": 21,
+        "runeSource": "footage",
+        "runesAt": 18,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1280
+      }
+    },
+    {
+      "videoId": "Oi4q-UIwucE",
+      "startSeconds": 1280,
+      "champion": "Kalista",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lux",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 8,
+        "assists": 9,
+        "deaths": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8014
+        ],
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3153,
+        3006,
+        3124,
+        3302
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        3
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Oi4q-UIwucE&t=3280s",
+        "gameplayAt": 1282,
+        "laneAt": 1338,
+        "scoreboardAt": 3280,
+        "notes": "Opening page, Flash/Exhaust, actual mid lane opponent Lux despite opposite-team assigned mid Yone. Victory scoreboard with four completed items and two components excluded. Own Master progression 3270.",
+        "summonerSpellsAt": 1285,
+        "rankSource": "footage",
+        "rankAt": 3270,
+        "runeSource": "footage",
+        "runesAt": 1282
+      }
+    },
+    {
+      "videoId": "Oi4q-UIwucE",
+      "startSeconds": 3281,
+      "champion": "Diana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 16,
+        "assists": 10,
+        "deaths": 11
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8226,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        3089,
+        4646,
+        3175,
+        4645,
+        3135,
+        3100
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Oi4q-UIwucE&t=5386s",
+        "gameplayAt": 3283,
+        "laneAt": 3339,
+        "scoreboardAt": 5386,
+        "notes": "Mid against Twisted Fate at 2:09 in-game. Defeat at 5346 followed by own Master emblem in lobby 5366. At 5386 the in-video League client match-history top Diana row matches the footage ending duration 35:38, confirming KDA and all six finished items. Other unfeatured Diana match is not indexed.",
+        "summonerSpellsAt": 3283,
+        "rankSource": "footage",
+        "rankAt": 5366,
+        "runeSource": "footage",
+        "runesAt": 3283
       }
     }
   ]
