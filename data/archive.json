@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:14:39.359Z",
+  "updatedAt": "2026-12-18T19:19:21.311Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15843,9 +15843,11 @@
       "title": "I'm apparently getting banned for playing AP Nidalee Mid",
       "publishedAt": "2025-06-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Nidalee"
+        "Nidalee",
+        "Ekko",
+        "Karma"
       ],
       "publishedTimestamp": "2025-06-27T01:25:06.000Z",
       "durationSeconds": 6021,
@@ -15866,6 +15868,11 @@
           "seconds": 3967,
           "label": "AP Karma Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        29,
+        1907,
+        3967
       ]
     },
     {
@@ -73304,6 +73311,186 @@
         "runesAt": 3176,
         "rankSource": "same-video",
         "rankFromSeconds": 1663
+      }
+    },
+    {
+      "videoId": "xfmJ3hT7Iko",
+      "startSeconds": 29,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Diana",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 7,
+        "kills": 18,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8014
+        ],
+        "secondaryStyle": 8200,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8226,
+          8210
+        ]
+      },
+      "items": [
+        3152,
+        3100,
+        4633,
+        3175,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xfmJ3hT7Iko&t=1906s",
+        "gameplayAt": 31,
+        "laneAt": 87,
+        "scoreboardAt": 1906,
+        "notes": "Opening edited rune overlay, Flash and Ignite, Diana mid at the first wave, Master progression, final scoreboard, and item slots. Needlessly Large Rod excluded.",
+        "summonerSpellsAt": 31,
+        "rankSource": "footage",
+        "rankAt": 1902,
+        "runeSource": "footage",
+        "runesAt": 31
+      }
+    },
+    {
+      "videoId": "xfmJ3hT7Iko",
+      "startSeconds": 1907,
+      "champion": "Ekko",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Bard",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 5,
+        "kills": 15,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8141,
+          8105
+        ],
+        "secondaryStyle": 8200,
+        "shards": [
+          5007,
+          5001,
+          5011
+        ],
+        "secondary": [
+          8226,
+          8234
+        ]
+      },
+      "items": [
+        3152,
+        3089,
+        3877,
+        3020,
+        3135,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xfmJ3hT7Iko&t=3966s",
+        "gameplayAt": 1909,
+        "laneAt": 1965,
+        "scoreboardAt": 3966,
+        "notes": "Support item and opening spells, delayed rune overlay, Bard in bottom lane, full victory scoreboard. The progression screen is skipped between honor and graphs.",
+        "summonerSpellsAt": 1909,
+        "runeSource": "footage",
+        "runesAt": 1918,
+        "rankSource": "same-video",
+        "rankFromSeconds": 29
+      }
+    },
+    {
+      "videoId": "xfmJ3hT7Iko",
+      "startSeconds": 3967,
+      "champion": "Karma",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 2,
+        "kills": 5,
+        "assists": 21
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8229,
+          8224,
+          8233,
+          8237
+        ],
+        "secondaryStyle": 8100,
+        "shards": [
+          5007,
+          5008,
+          5011
+        ],
+        "secondary": [
+          8126,
+          8106
+        ]
+      },
+      "items": [
+        3040,
+        3118,
+        4628,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xfmJ3hT7Iko&t=5979s",
+        "gameplayAt": 3969,
+        "laneAt": 4025,
+        "scoreboardAt": 5979,
+        "notes": "Opening edited rune page and spells, Kayle mid, full victory scoreboard and 25.12 client patch. Dark Seal and Needlessly Large Rod excluded. Progression tier is skipped.",
+        "summonerSpellsAt": 3969,
+        "runeSource": "footage",
+        "runesAt": 3969,
+        "rankSource": "same-video",
+        "rankFromSeconds": 29
       }
     }
   ]
