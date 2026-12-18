@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:28:17.066Z",
+  "updatedAt": "2026-12-18T23:30:25.681Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18364,7 +18364,7 @@
       "title": "How to play Zoe so amazingly well that your team pings you for being so good after you pop off",
       "publishedAt": "2025-04-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -18379,6 +18379,10 @@
           "seconds": 1873,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1873
       ]
     },
     {
@@ -85097,6 +85101,126 @@
         "rankSource": "footage",
         "rankAt": 3529,
         "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "XLIpbjrNlIw",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lux",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 2,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4645,
+        3041,
+        3020,
+        6655,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XLIpbjrNlIw&t=1872s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1872,
+        "notes": "Complete overlay at opening and Lux portrait in early mid lane footage. The client footage shows the just-completed victory match-history scoreboard with own highlighted 14/2/13 and inventory, matching the game and account. Rank profiles shown belong to other players; own rank absent.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1873
+      }
+    },
+    {
+      "videoId": "XLIpbjrNlIw",
+      "startSeconds": 1873,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 5,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3157,
+        4645,
+        6655,
+        3020
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XLIpbjrNlIw&t=3992s",
+        "gameplayAt": 1875,
+        "laneAt": 1909,
+        "scoreboardAt": 3992,
+        "notes": "Talon in mid lane, confirmed on final defeat scoreboard. Same Electrocute/Precision paths with absent full page in checked opening footage. Final inventory shows four completed items; progression confirms Master 375 LP.",
+        "summonerSpellsAt": 1891,
+        "rankSource": "footage",
+        "rankAt": 3967,
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
