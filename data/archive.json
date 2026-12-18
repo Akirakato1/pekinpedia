@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:51:59.332Z",
+  "updatedAt": "2026-12-18T21:54:34.317Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17375,7 +17375,7 @@
       "title": "WE ARE SO CLOSE TO LEAVING EMERALD. Viewer Picks to Challenger | Zyra Mid, Draven Top, Vex Support",
       "publishedAt": "2025-05-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Zyra",
         "Draven",
@@ -17396,7 +17396,12 @@
         }
       ],
       "publishedTimestamp": "2025-05-16T01:17:57.000Z",
-      "durationSeconds": 4823
+      "durationSeconds": 4823,
+      "reviewedGameStarts": [
+        0,
+        1545,
+        2983
+      ]
     },
     {
       "id": "OcrQAKr-pCg",
@@ -26472,51 +26477,178 @@
       "startSeconds": 0,
       "champion": "Zyra",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Sylas",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        6653,
+        3175
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=WUAPPtc8ESQ&t=0s",
-        "label": "Zyra Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=WUAPPtc8ESQ&t=1544s",
+        "label": "Final scoreboard",
+        "notes": "Opening overlay and spells, Sylas mid, and postgame scoreboard confirms 5/3/7, two completed items and upgraded boots, promotion to Emerald I.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1544,
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1544,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 2
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "WUAPPtc8ESQ",
       "startSeconds": 1545,
       "champion": "Draven",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Ambessa",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 6,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8100,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8139,
+          8135
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3072,
+        3047,
+        3036
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=WUAPPtc8ESQ&t=1545s",
-        "label": "Draven Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "final-hud",
+        "source": "https://www.youtube.com/watch?v=WUAPPtc8ESQ&t=2957s",
+        "label": "Final game HUD",
+        "notes": "Opening overlay, top Ambessa confirmed at 1603 and in honor screen. Final HUD at 24:40 confirms 2/6/5 and completed items; compared uncovered parts of Bloodthirster icon across 2942 and 2957. Victory and Emerald II progression.",
+        "gameplayAt": 1547,
+        "laneAt": 1603,
+        "finalHudAt": 2957,
+        "summonerSpellsAt": 1563,
+        "rankSource": "footage",
+        "rankAt": 2982,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 1563
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "WUAPPtc8ESQ",
       "startSeconds": 2983,
       "champion": "Vex",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Leona",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 7,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8141,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        3871,
+        3020,
+        4645
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=WUAPPtc8ESQ&t=2983s",
-        "label": "Vex Support",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=WUAPPtc8ESQ&t=4821s",
+        "label": "Final scoreboard",
+        "notes": "Opening overlay and support starter, Leona bot counterpart confirmed by target portrait at 3019 and honor screen. End scoreboard confirms 6/7/12 and four completed items. Same-video Emerald fallback.",
+        "gameplayAt": 2985,
+        "laneAt": 3019,
+        "scoreboardAt": 4821,
+        "summonerSpellsAt": 2985,
+        "runeSource": "footage",
+        "runesAt": 2985,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1545
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "OcrQAKr-pCg",
