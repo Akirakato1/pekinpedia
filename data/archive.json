@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:52:07.116Z",
+  "updatedAt": "2026-12-18T23:52:45.353Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18560,7 +18560,7 @@
       "title": "Kennen Mid is Hidden OP. He even has one of the best \"R and Win\" ultimates",
       "publishedAt": "2025-04-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kennen"
       ],
@@ -18575,6 +18575,10 @@
           "seconds": 2268,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2268
       ]
     },
     {
@@ -86068,6 +86072,127 @@
         "rankFromSeconds": 11,
         "runeSource": "same-video",
         "runeFromSeconds": 11
+      }
+    },
+    {
+      "videoId": "Ocs5na3cO1Y",
+      "startSeconds": 0,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 9,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        4646,
+        3020,
+        4645,
+        3089
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ocs5na3cO1Y&t=2267s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 2267,
+        "notes": "Opening full rune overlay and Flash/Ignite, Kennen against Taliyah in mid at 2:10. Defeat scoreboard shows 10/9/10, all six slots including Dark Seal excluded. Rank tier not visible in checked lobby.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 2268
+      }
+    },
+    {
+      "videoId": "Ocs5na3cO1Y",
+      "startSeconds": 2268,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 4,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8233,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3157,
+        4645,
+        3020,
+        3135
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ocs5na3cO1Y&t=4143s",
+        "gameplayAt": 2270,
+        "laneAt": 2326,
+        "scoreboardAt": 4143,
+        "notes": "Opening scoreboard confirms Flash and Ignite, new lane versus Kayle. No full edited rune page appears through early lane; Electrocute and Sorcery compatible. Postgame Master and victory scoreboard confirm 16/4/14, completed inventory and boots.",
+        "summonerSpellsAt": 2273,
+        "rankSource": "footage",
+        "rankAt": 4139,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
