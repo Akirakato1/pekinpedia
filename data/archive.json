@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:25:47.953Z",
+  "updatedAt": "2026-12-18T19:27:16.758Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19042,50 +19042,98 @@
     {
       "id": "pORG9621vIg",
       "title": "I went MEJAIS FIRST in HIGH ELO. And it was actually insane | Lux Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-02-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Lux"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-14T06:21:31.000Z",
+      "durationSeconds": 3426,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1885,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "2TgoPq5nxuI",
       "title": "I have created the ULTIMATE VEIGAR BUILD. My Ult kills from half HP and has NO COOLDOWN.",
-      "publishedAt": null,
+      "publishedAt": "2025-02-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-13T05:03:49.000Z",
+      "durationSeconds": 3410,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 12,
+          "label": "Game 2 (Crazy Good Game)"
+        },
+        {
+          "seconds": 1679,
+          "label": "Game 1 (Still good game but not like game 2)"
+        }
+      ]
     },
     {
       "id": "e7MPxKRRJVo",
       "title": "AHRI is SO EASY to WIN and CARRY with! She has almost no weaknesses and simple to play",
-      "publishedAt": null,
+      "publishedAt": "2025-02-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ahri"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-12T02:33:44.000Z",
+      "durationSeconds": 3195,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1371,
+          "label": "Game 2 (1v9 Performance by me imo)"
+        }
+      ]
     },
     {
       "id": "7ZWOzasS3cY",
       "title": "KENNEN MID DAMAGE is WAY HIGHER than you think. You can One-Shot WITHOUT Ult.",
-      "publishedAt": null,
+      "publishedAt": "2025-02-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kennen"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-10T04:00:08.000Z",
+      "durationSeconds": 3556,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 9,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1692,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "NZYdCRJq9ag",
