@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T09:46:29.578Z",
+  "updatedAt": "2026-12-18T09:52:51.039Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13589,7 +13589,7 @@
       "title": "Lissandra but full burst so you 100 to 0 while they can't move at all",
       "publishedAt": "2025-09-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lissandra"
       ],
@@ -13608,6 +13608,10 @@
           "seconds": 3124,
           "label": "Lissandra Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1821
       ]
     },
     {
@@ -13615,7 +13619,7 @@
       "title": "One Shotting if I land E? So fair. Ekko is not completely broken with an insane kit.",
       "publishedAt": "2025-09-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ekko"
       ],
@@ -13638,6 +13642,10 @@
           "seconds": 3293,
           "label": "Ekko Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        8,
+        1689
       ]
     },
     {
@@ -17603,50 +17611,106 @@
     {
       "id": "0M70hZf31WU",
       "title": "Kayle Mid is CRAZY STRONG right now. You can solo kill even at level 1.",
-      "publishedAt": null,
+      "publishedAt": "2025-04-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Kayle"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-04-08T00:49:32.000Z",
+      "durationSeconds": 5295,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1856,
+          "label": "Game 3"
+        },
+        {
+          "seconds": 3144,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "WOZo9CzBthY",
       "title": "I brought Ivern Mid to High Elo... I dropped 20 KILLS. Ivern was even buffed!",
-      "publishedAt": null,
+      "publishedAt": "2025-04-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ivern"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-04-07T00:45:55.000Z",
+      "durationSeconds": 3477,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 15,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1573,
+          "label": "Game 2 (It was not fun)"
+        }
+      ]
     },
     {
       "id": "qruVQrGQNWY",
       "title": "XERATH MID is even CRAZIER LATE GAME after these BUFFS",
-      "publishedAt": null,
+      "publishedAt": "2025-04-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Xerath"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-04-05T02:16:02.000Z",
+      "durationSeconds": 5730,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2 (Most Entertaining)"
+        },
+        {
+          "seconds": 1927,
+          "label": "Game 1 (Explanation of Changes)"
+        },
+        {
+          "seconds": 3564,
+          "label": "Game 3 (It's a game)"
+        }
+      ]
     },
     {
       "id": "piQXN5st8_M",
       "title": "New Leblanc is finally here. Here's how to play her like a pro.",
-      "publishedAt": null,
+      "publishedAt": "2025-04-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-04-04T01:24:35.000Z",
+      "durationSeconds": 3102,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2)"
+        },
+        {
+          "seconds": 11,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2004,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "q5axOvFr2s0",
@@ -63174,6 +63238,249 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 9
+      }
+    },
+    {
+      "videoId": "uT4J2b8_EQw",
+      "startSeconds": 0,
+      "champion": "Lissandra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 5,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3118,
+        3175,
+        3089,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=uT4J2b8_EQw&t=1808s",
+        "gameplayAt": 0,
+        "laneAt": 34,
+        "scoreboardAt": 1808,
+        "notes": "The first opening rune overlay shows Electrocute, Cheap Shot, Grisly Mementos, Ultimate Hunter, Axiom Arcanist, Scorch, two adaptive shards and scaling health. The HUD shows Flash and Teleport. Lissandra faces Azir in mid at in-game 01:56. The 31:01 Ranked Solo/Duo postgame scoreboard shows the player's own 16/5/14 with Shadowflame, Malignance, Spellslinger's Shoes, Rabadon's Deathcap and Stormsurge; Doran's Ring and the trinket are excluded. The victory header reads Promoted to Diamond II on the player's own scoreboard, and the client footer shows patch 25.17.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1808,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "uT4J2b8_EQw",
+      "startSeconds": 1821,
+      "champion": "Lissandra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4646,
+        3118,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=uT4J2b8_EQw&t=3119s",
+        "gameplayAt": 1822,
+        "laneAt": 1899,
+        "scoreboardAt": 3119,
+        "finalHudAt": 3080,
+        "notes": "The second game begins just after its published chapter at 30:21; the next clean gameplay frame shows a new lineup with a reset clock during the level-one invade. The opening HUD separately confirms Flash and Teleport. Checked the entire opening through the first waves and the in-game 02:00 lane checkpoint (30:22–31:42 on the upload) with no edited rune overlay. At in-game 02:00, Lissandra and Qiyana are laning mid. The ending HUD and 21:54 Ranked Solo/Duo victory scoreboard confirm 5/1/7 with Stormsurge, Malignance and Sorcerer's Shoes; Doran's Ring, Amplifying Tome, Dark Seal and the trinket are excluded. Own progression shows Diamond II, 38 LP and patch 25.17. The remaining Lissandra Arena chapter is confirmed in its opening augment selection at 52:22, middle round at 65:03, and first-place scoreboard at 77:46.",
+        "summonerSpellsAt": 1825,
+        "rankSource": "footage",
+        "rankAt": 3113,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "2JVSO3cr1GQ",
+      "startSeconds": 8,
+      "champion": "Ekko",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Karma",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 0,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3041,
+        3175,
+        3089,
+        3100,
+        3115,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2JVSO3cr1GQ&t=1688s",
+        "gameplayAt": 8,
+        "laneAt": 66,
+        "scoreboardAt": 1688,
+        "notes": "The preview is a late-game excerpt, then the first chapter starts the level-one Ekko game at 0:08. The edited rune overlay and opening Flash/Teleport HUD are readable at 0:12. Karma is visibly laning against Ekko in mid on the first wave and again at 02:13 in game. The final in-game scoreboard at 27:25 and the victorious 28:32 client scoreboard at 28:08 agree on Ekko’s 14/0/4 and six completed items/boots. The progression screen at 27:42 reads Diamond II for kirby with hair and the client footer shows 25.17.",
+        "summonerSpellsAt": 12,
+        "rankSource": "footage",
+        "rankAt": 1662,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 12
+      }
+    },
+    {
+      "videoId": "2JVSO3cr1GQ",
+      "startSeconds": 1689,
+      "champion": "Ekko",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 4,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3115,
+        3100,
+        3111
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2JVSO3cr1GQ&t=3272s",
+        "gameplayAt": 1689,
+        "laneAt": 1747,
+        "scoreboardAt": 3272,
+        "notes": "The second chapter starts a new Ekko game at 28:09; Flash/Teleport are visible in its own opening. The complete opening through the first waves was checked frame by frame and no rune-page overlay appears, so the first-game page is inherited. Ekko visibly lanes against Ahri in mid at 02:12 in game. The final in-game scoreboard at 54:32 shows the 5/4/10 KDA and the six slot contents; Needlessly Large Rod, Doran’s Ring and Dark Seal are omitted. The client’s Victory stats at 54:44 validate the KDA and patch 25.17. The second game is on ControlMageEGirl, distinct from the first account; the supplement at 54:50 and 54:51 shows the account’s progression panel with Master, 37 LP after gaining 23 LP. The remainder is Arena, confirmed by opening augment choices at 55:11, the round-eight platform at 1:10:16 and the second-place results screen at 1:25:23.",
+        "summonerSpellsAt": 1699,
+        "rankSource": "footage",
+        "rankAt": 3290,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 8
       }
     }
   ]
