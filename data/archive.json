@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:58:07.970Z",
+  "updatedAt": "2026-12-18T23:02:12.738Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18005,7 +18005,7 @@
       "title": "How I play Diana Mid in High Elo",
       "publishedAt": "2025-04-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Diana"
       ],
@@ -18020,6 +18020,9 @@
           "seconds": 1672,
           "label": "Game 2 (Diana Arena)"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -83536,6 +83539,53 @@
         "rankFromSeconds": 0,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "YMwjiUpUfdE",
+      "startSeconds": 0,
+      "champion": "Diana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": null,
+      "items": [
+        4633,
+        3100,
+        6653,
+        3111
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=YMwjiUpUfdE&t=1671s",
+        "gameplayAt": 2,
+        "laneAt": 42,
+        "scoreboardAt": 1671,
+        "finalHudAt": 1631,
+        "notes": "Honor screen identifies Viktor, matching the opening mid opponent. Final HUD and postgame scoreboard agree on KDA; completed items and boots matched to the six scoreboard slots. No rank tier visible in checked postgame frames. Game 2 is Arena, confirmed in section footage.",
+        "summonerSpellsAt": 24,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 30,
+            "reason": "Opening starts in lane; no full rune overlay at checkpoints from 0:02 to 0:42. Postgame footage shows graphs and scoreboard, but no full rune page.",
+            "source": "https://www.youtube.com/watch?v=YMwjiUpUfdE&t=30s"
+          }
+        },
+        "rankSource": "assumed-master"
       }
     }
   ]
