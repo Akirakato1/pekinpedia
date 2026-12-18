@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T00:51:25.141Z",
+  "updatedAt": "2026-12-18T01:00:21.400Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -12571,7 +12571,7 @@
       "title": "Zoe is the BEST aggressive mid in the game. Even when behind.",
       "publishedAt": "2025-10-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -12590,6 +12590,13 @@
           "seconds": 2919,
           "label": "Arena Zoe"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1519
+      },
+      "reviewedGameStarts": [
+        0,
+        1519
       ]
     },
     {
@@ -12597,7 +12604,7 @@
       "title": "When Veigar gets Deathcap first at 13 Minutes. 1450 AP Veigar in High Elo.",
       "publishedAt": "2025-10-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -12612,6 +12619,12 @@
           "seconds": 1746,
           "label": "Arena Veigar"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Veigar": 28
+      },
+      "reviewedGameStarts": [
+        28
       ]
     },
     {
@@ -12619,7 +12632,7 @@
       "title": "My Jungler said that AP Kogmaw can't carry. We'll see about that.",
       "publishedAt": "2025-10-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "KogMaw"
       ],
@@ -12634,6 +12647,9 @@
           "seconds": 1814,
           "label": "Arena Kogmaw"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12641,12 +12657,15 @@
       "title": "Behind 10k Gold? No problem, Ziggs Mid can carry this",
       "publishedAt": "2025-10-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ziggs"
       ],
       "publishedTimestamp": "2025-10-10T00:44:59.000Z",
-      "durationSeconds": 4319
+      "durationSeconds": 4319,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "b8xACxxW03M",
@@ -16733,7 +16752,7 @@
     {
       "id": "MfzGvgYlhzA",
       "title": "These next viewer picks are gonna get me out of Emerald | Zac Support, Briar Top, Kayle Support",
-      "publishedAt": "2025-05-09",
+      "publishedAt": "2025-05-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16754,12 +16773,14 @@
           "seconds": 4150,
           "label": "Kayle Support (Cursed)"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-10T00:37:26.000Z",
+      "durationSeconds": 5694
     },
     {
       "id": "WbEM3XFvjJw",
       "title": "What are these attitudes in Emerald... Chat Picks to Challenger | Kindred Mid, Lulu On-Hit, Fiora Jg",
-      "publishedAt": "2025-05-08",
+      "publishedAt": "2025-05-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16780,7 +16801,9 @@
           "seconds": 2342,
           "label": "Fiora Jungle"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-09T00:30:56.000Z",
+      "durationSeconds": 3974
     },
     {
       "id": "6sD0bS-sD50",
@@ -17979,24 +18002,50 @@
     {
       "id": "SE6jhN_mkvs",
       "title": "I beat Irelia so badly her team told her to never play again. That's the power of Swain Mid.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Irelia",
         "Swain"
+      ],
+      "publishedTimestamp": "2025-01-03T04:43:21.000Z",
+      "durationSeconds": 2161,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1293,
+          "label": "Game 1"
+        }
       ]
     },
     {
       "id": "Y9UmttCWCUM",
       "title": "I can't believe how STRONG NUNU MID IS",
-      "publishedAt": null,
+      "publishedAt": "2025-01-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nunu"
+      ],
+      "publishedTimestamp": "2025-01-02T02:55:26.000Z",
+      "durationSeconds": 3262,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 16,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1555,
+          "label": "Game 2"
+        }
       ]
     },
     {
@@ -68153,6 +68202,271 @@
         "summonerSpellsAt": 3,
         "rankSource": "footage",
         "rankAt": 1995,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "Ip6V1Um_hm0",
+      "startSeconds": 0,
+      "champion": "Ziggs",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 3,
+        "assists": 15
+      },
+      "runes": null,
+      "items": [
+        3089,
+        3100,
+        2503,
+        4646,
+        4628,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ip6V1Um_hm0&t=2700s",
+        "gameplayAt": 0,
+        "laneAt": 30,
+        "scoreboardAt": 2700,
+        "finalHudAt": 2698,
+        "notes": "Ziggs appears in the live Summoner's Rift opening with Flash and Teleport and faces Yasuo at 1:58. The final rank progression screen confirms the 46:30 Ranked Solo/Duo victory, Master 30 LP and patch 25.20. The final 46:27 HUD and Tab scoreboard establish 15/3/15. The final recall and Teleport at 44:30 on the upload show the completed inventory change, and the pre-Nexus HUD and Tab show all six completed items with no boots. Horizon Focus is visible after the recall before its cooldown obscures its icon in the final Tab. The trinket is excluded. The rune page was never fully displayed in the checked opening or postgame Stats/Graphs. The second segment is Arena, directly confirmed in its first round, intervening rounds and final second-place screen.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 2749,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 57,
+            "reason": "The dense opening and final client Stats/Graphs were checked. The HUD and scoreboard show Comet and its secondary path, but the full selections are not displayed in any checked rune page.",
+            "source": "https://www.youtube.com/watch?v=Ip6V1Um_hm0&t=57s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "pWlYgLzhKYw",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Seraphine",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        4628,
+        6655,
+        3175,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pWlYgLzhKYw&t=1514s",
+        "gameplayAt": 0,
+        "laneAt": 39,
+        "scoreboardAt": 1514,
+        "notes": "Zoe starts with Flash and Teleport and faces Seraphine in mid at 2:03 in-game. The 25.20 Ranked Solo/Duo scoreboard shows a 13/3/8 victory at 26:13, with Horizon Focus, Luden's Companion, Spellslinger's Shoes and Rabadon's Deathcap as the finished inventory. Doran's Ring, Dark Seal and Farsight Alteration are excluded. The ControlMageEGirl progression screen shows Master 376 LP. The full rune page does not appear in the opening through in-game 2:22 or the reviewed client screens.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 1507,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 58,
+            "reason": "Reviewed the complete opening from 0:00 through 0:58 and the postgame client. The full rune page was not displayed. The visible Dark Harvest keystone and secondary-path icon do not establish every selected rune or shard.",
+            "source": "https://www.youtube.com/watch?v=pWlYgLzhKYw&t=58s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "pWlYgLzhKYw",
+      "startSeconds": 1519,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        4628,
+        3020,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pWlYgLzhKYw&t=2914s",
+        "gameplayAt": 1519,
+        "laneAt": 1576,
+        "scoreboardAt": 2914,
+        "notes": "The prior client's scoreboard remains visible at 25:18, and new Zoe gameplay is visible by 25:19. Zoe starts with Flash and Ignite and faces Sylas in mid at 2:04 in-game. The 25.20 Ranked Solo/Duo scoreboard shows a 5/1/5 victory at 23:57, with Horizon Focus, Sorcerer's Shoes and Luden's Companion. Doran's Ring, Dark Seal, Blighting Jewel and Farsight Alteration are excluded. The Goodras Hips progression screen shows Master 69 LP. The final chapter shows Arena Round 1 at 48:57, Round 7 at 1:00:32 and Round 14 at 1:12:08. The second game's opening through 2:04 in-game does not display a full rune card. The starting HP/AP and keystone differ from Game 1, so it cannot be treated as the same page.",
+        "summonerSpellsAt": 1520,
+        "rankSource": "footage",
+        "rankAt": 2904,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1576,
+            "reason": "Reviewed the actual new game cut from 25:19 through 26:16 and its postgame client. No complete rune card appeared. The visible Electrocute keystone and changed starting HP/AP show a different rune setup from Game 1, which also has no confirmed full page.",
+            "source": "https://www.youtube.com/watch?v=pWlYgLzhKYw&t=1576s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "v79kc7nMdSY",
+      "startSeconds": 28,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 24,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8304,
+          8313,
+          8347
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3041,
+        4646,
+        3089,
+        3135,
+        3175,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=v79kc7nMdSY&t=1744s",
+        "gameplayAt": 28,
+        "laneAt": 98,
+        "scoreboardAt": 1744,
+        "notes": "The spoiler ends at t=27; clean live level-one Rift gameplay resumes at t=28 with Flash and Teleport. Following the initial bottom-jungle invade, Veigar faces Orianna in mid at exactly in-game 2:00. The postgame Runes tab at t=1733 directly lists all six chosen runes. The actual level-one HUD at t=28 shows 8 ability haste, 27 AP and 680 max HP with only Doran’s Ring for stats. Riot’s 15.20.1 champion and item data confirms 580 base HP, 0 base AP or haste, and +90 HP/+18 AP on Doran’s Ring, establishing the haste, adaptive and scaling Health shards. The postgame progression shows Master, and the final scoreboard gives 24/4/6 victory in 28:55 on client patch 25.20. The remaining chapter is Arena, confirmed at t=2542 and t=3321.",
+        "summonerSpellsAt": 28,
+        "rankSource": "footage",
+        "rankAt": 1739,
+        "runeSource": "footage",
+        "runesAt": 1733
+      }
+    },
+    {
+      "videoId": "T2eUwgdoqkY",
+      "startSeconds": 0,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 4,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4645,
+        3040,
+        3118,
+        3116,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=T2eUwgdoqkY&t=1788s",
+        "gameplayAt": 0,
+        "laneAt": 48,
+        "scoreboardAt": 1788,
+        "notes": "The upload begins in Summoner's Rift before the first mid wave. The full edited rune page is visible and the opening HUD shows Flash and Ghost. Kog'Maw faces Sylas in mid at 01:53 in game. The final in-game scoreboard verifies Pekin Woof's 18/4/7 and the completed inventory. Doran's Ring and the trinket are excluded. The client confirms a 30:54 Ranked Solo/Duo victory, Master and patch 25.20. The remaining chapter shows Arena in its opening, middle and late rounds.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1805,
         "runeSource": "footage",
         "runesAt": 3
       }
