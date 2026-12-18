@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:34:51.026Z",
+  "updatedAt": "2026-12-18T17:38:04.997Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15025,9 +15025,10 @@
       "title": "Forced to play Yunara Mid in High Elo because the comment told me to",
       "publishedAt": "2025-07-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Yunara"
+        "Yunara",
+        "Nunu"
       ],
       "publishedTimestamp": "2025-07-23T01:30:42.000Z",
       "durationSeconds": 2821,
@@ -15040,6 +15041,13 @@
           "seconds": 1578,
           "label": "Maximum Movement Speed Nunu Mid"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Maximum Movement Speed Nunu Mid": 1579
+      },
+      "reviewedGameStarts": [
+        0,
+        1579
       ]
     },
     {
@@ -69101,6 +69109,125 @@
         "rankAt": 3974,
         "runeSource": "footage",
         "runesAt": 2069
+      }
+    },
+    {
+      "videoId": "c-Rmj7xduQg",
+      "startSeconds": 0,
+      "champion": "Yunara",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.14.1",
+      "kda": {
+        "assists": 12,
+        "kills": 12,
+        "deaths": 2
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8345
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8017
+        ]
+      },
+      "items": [
+        3006,
+        3124,
+        3302,
+        3153
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=c-Rmj7xduQg&t=1578s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1578,
+        "finalHudAt": 1543,
+        "notes": "Opening rune overlay, spell slots, and mid lane against Syndra. Final HUD, scoreboard, and Master progression visible; one Doran blade excluded.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1574,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "c-Rmj7xduQg",
+      "startSeconds": 1579,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "15.14.1",
+      "kda": {
+        "assists": 6,
+        "kills": 13,
+        "deaths": 4
+      },
+      "runes": {
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8234,
+          8232
+        ],
+        "primaryStyle": 8100,
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8105
+        ]
+      },
+      "items": [
+        4629,
+        4646,
+        3041,
+        3176
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=c-Rmj7xduQg&t=2818s",
+        "gameplayAt": 1579,
+        "laneAt": 1636,
+        "scoreboardAt": 2818,
+        "notes": "The previous Yunara scoreboard remains at 1578. Nunu starts at 1579 with rune overlay, Flash and Ignite. Lane opponent Twisted Fate. Final scoreboard and Master rank visible; control ward and Aether Wisp excluded.",
+        "summonerSpellsAt": 1581,
+        "rankSource": "footage",
+        "rankAt": 2817,
+        "runeSource": "footage",
+        "runesAt": 1581
       }
     }
   ]
