@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:49:16.893Z",
+  "updatedAt": "2026-12-18T15:51:55.012Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14333,7 +14333,7 @@
       "title": "INFINITY EDGE JARVAN MID ACTUALLY WORKS?!",
       "publishedAt": "2025-08-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-08-15T00:43:29.000Z",
       "durationSeconds": 3643,
       "chapters": [
@@ -14345,6 +14345,14 @@
           "seconds": 1863,
           "label": "AD Morde"
         }
+      ],
+      "champions": [
+        "JarvanIV",
+        "Mordekaiser"
+      ],
+      "reviewedGameStarts": [
+        0,
+        1863
       ]
     },
     {
@@ -66197,6 +66205,124 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 17
+      }
+    },
+    {
+      "videoId": "KXgHJtj6d5I",
+      "startSeconds": 0,
+      "champion": "JarvanIV",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ambessa",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8233
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        3171,
+        6673,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=KXgHJtj6d5I&t=1862s",
+        "gameplayAt": 3,
+        "laneAt": 58,
+        "scoreboardAt": 1862,
+        "notes": "Opening edited rune overlay and Flash/Teleport. Jarvan is in mid against Ambessa at 2:10, although the enemy scoreboard assigns Ambessa top. Final scoreboard confirms win, KDA, finished items and upgraded boots; own rank Master 20 LP.",
+        "summonerSpellsAt": 7,
+        "rankSource": "footage",
+        "rankAt": 1860,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "KXgHJtj6d5I",
+      "startSeconds": 1863,
+      "champion": "Mordekaiser",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gnar",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 3,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8473,
+          8453
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3073,
+        3181,
+        6333,
+        3047
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=KXgHJtj6d5I&t=3640s",
+        "gameplayAt": 1866,
+        "laneAt": 1921,
+        "scoreboardAt": 3640,
+        "notes": "Edited rune overlay and Flash/Teleport at opening. Gnar is in top directly against Mordekaiser at 2:17. Final scoreboard confirms defeat, KDA, completed items and boots; own rank Master 38 LP.",
+        "summonerSpellsAt": 1866,
+        "rankSource": "footage",
+        "rankAt": 3633,
+        "runeSource": "footage",
+        "runesAt": 1866
       }
     }
   ]
