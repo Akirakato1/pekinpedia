@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:34:51.290Z",
+  "updatedAt": "2026-12-18T15:39:51.813Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14242,9 +14242,10 @@
       "title": "ZYRA BUFFS MEANS IT'S TIME FOR ZYRA MID",
       "publishedAt": "2025-08-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Zyra"
+        "Zyra",
+        "Viego"
       ],
       "publishedTimestamp": "2025-08-18T02:02:17.000Z",
       "durationSeconds": 2286,
@@ -14257,6 +14258,10 @@
           "seconds": 1386,
           "label": "Viego Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1386
       ]
     },
     {
@@ -65824,6 +65829,110 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 15
+      }
+    },
+    {
+      "videoId": "JHlDpGJdhCY",
+      "startSeconds": 0,
+      "champion": "Zyra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Corki",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        8010
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JHlDpGJdhCY&t=1384s",
+        "gameplayAt": 3,
+        "laneAt": 58,
+        "scoreboardAt": 1384,
+        "notes": "Rune page visible in opening; Flash and Ghost clear on early HUD. Corki is directly in mid against Zyra at 2:15. Final own scoreboard at 1384 confirms victory, KDA and inventory; own rank Diamond II 18 LP.",
+        "summonerSpellsAt": 58,
+        "rankSource": "footage",
+        "rankAt": 1378,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "JHlDpGJdhCY",
+      "startSeconds": 1386,
+      "champion": "Viego",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        6673,
+        3111
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JHlDpGJdhCY&t=2284s",
+        "gameplayAt": 1390,
+        "laneAt": 1444,
+        "scoreboardAt": 2284,
+        "notes": "Opening and first wave show Flash and Teleport; Galio is directly opposite Viego at 2:05. Final scoreboard confirms victory and KDA; only Shieldbow and Mercury's Treads qualify, with Doran's Blade, Refillable Potion and control ward excluded. Own progression Master 20 LP.",
+        "summonerSpellsAt": 1390,
+        "rankSource": "footage",
+        "rankAt": 2283,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1420,
+            "reason": "The opening through the first wave shows no full rune overlay. Final scoreboard shows Precision and Resolve, differing from the Zyra game.",
+            "source": "https://www.youtube.com/watch?v=JHlDpGJdhCY&t=1420s"
+          }
+        }
       }
     }
   ]
