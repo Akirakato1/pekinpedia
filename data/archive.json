@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:59:49.832Z",
+  "updatedAt": "2026-12-18T16:04:45.690Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14422,9 +14422,10 @@
       "title": "When SINGED gets the DREAM TEAMFIGHTS to EASILY CARRY",
       "publishedAt": "2025-08-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Singed"
+        "Singed",
+        "Ahri"
       ],
       "publishedTimestamp": "2025-08-12T03:00:17.000Z",
       "durationSeconds": 3543,
@@ -14441,6 +14442,10 @@
           "seconds": 1529,
           "label": "AD Ahri Bot"
         }
+      ],
+      "reviewedGameStarts": [
+        29,
+        1529
       ]
     },
     {
@@ -66559,6 +66564,125 @@
         "rankAt": 3581,
         "runeSource": "footage",
         "runesAt": 1985
+      }
+    },
+    {
+      "videoId": "1SZrSyl5Oh4",
+      "startSeconds": 29,
+      "champion": "Singed",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lucian",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 6,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8275,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3170,
+        3116,
+        6653,
+        4633
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=1SZrSyl5Oh4&t=1526s",
+        "gameplayAt": 40,
+        "laneAt": 87,
+        "scoreboardAt": 1526,
+        "notes": "Edited rune overlay at 40 shows Flash/Ghost. High Noon Lucian is directly in mid at 2:09 and named on the honor screen at 1503. Final scoreboard confirms win, KDA, completed items and upgraded boots, and own progression Master 47 LP.",
+        "summonerSpellsAt": 40,
+        "rankSource": "footage",
+        "rankAt": 1505,
+        "runeSource": "footage",
+        "runesAt": 40
+      }
+    },
+    {
+      "videoId": "1SZrSyl5Oh4",
+      "startSeconds": 1529,
+      "champion": "Ahri",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Lucian",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 9,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8100,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8139,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3036,
+        3032,
+        3508,
+        3006,
+        3031
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=1SZrSyl5Oh4&t=3509s",
+        "gameplayAt": 1544,
+        "laneAt": 1587,
+        "scoreboardAt": 3509,
+        "notes": "Edited rune overlay and original Flash/Barrier are visible. Ahri starts Doran's Blade as bot carry and directly faces Lucian with Nami support. Final own scoreboard shown within the footage confirms defeat, KDA, and finished items and boots. Own rank progression was skipped in the edit to the scoreboard view.",
+        "summonerSpellsAt": 1544,
+        "runeSource": "footage",
+        "runesAt": 1544,
+        "rankSource": "same-video",
+        "rankFromSeconds": 29
       }
     }
   ]
