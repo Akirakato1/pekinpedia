@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:36:45.533Z",
+  "updatedAt": "2026-12-18T23:38:23.129Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18412,7 +18412,7 @@
       "title": "Kayle Mid is CRAZY STRONG right now. You can solo kill even at level 1.",
       "publishedAt": "2025-04-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kayle"
       ],
@@ -18431,6 +18431,11 @@
           "seconds": 3144,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1856,
+        3144
       ]
     },
     {
@@ -85473,6 +85478,188 @@
         "rankFromSeconds": 15,
         "runeSource": "same-video",
         "runeFromSeconds": 15
+      }
+    },
+    {
+      "videoId": "0M70hZf31WU",
+      "startSeconds": 0,
+      "champion": "Kayle",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ambessa",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 6,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8021,
+          9101,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3170,
+        3100,
+        3115
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0M70hZf31WU&t=1855s",
+        "gameplayAt": 2,
+        "laneAt": 42,
+        "scoreboardAt": 1855,
+        "notes": "Fleet Footwork overlay and complete secondary/shards visible during pre-laning invade. Ambessa in mid. Victory scoreboard confirms 11/6/12 and four completed items plus components. Progression shows Master 6 LP.",
+        "summonerSpellsAt": 12,
+        "rankSource": "footage",
+        "rankAt": 1851,
+        "runeSource": "footage",
+        "runesAt": 12
+      }
+    },
+    {
+      "videoId": "0M70hZf31WU",
+      "startSeconds": 1856,
+      "champion": "Kayle",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8021,
+          9101,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3100,
+        3115,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0M70hZf31WU&t=3118s",
+        "gameplayAt": 1858,
+        "laneAt": 1892,
+        "scoreboardAt": 3118,
+        "finalHudAt": 3118,
+        "notes": "Second chapter is labeled Game 3; Sylas in mid and named on the honor screen. Same Fleet/Sorcery paths with no visible full overlay at opening. Final in-game scoreboard shows 7/2/4 and four completed items including boots in the final surrender sequence; repeated last footage shows Kayle running in side lane before victory. No own tier visible.",
+        "summonerSpellsAt": 1880,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "0M70hZf31WU",
+      "startSeconds": 3144,
+      "champion": "Kayle",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 10,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8021,
+          9101,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4633,
+        3115,
+        3089,
+        3170,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=0M70hZf31WU&t=5279s",
+        "gameplayAt": 3146,
+        "laneAt": 3202,
+        "finalHudAt": 5279,
+        "notes": "Third chapter labeled Game 2. Taliyah in mid with portrait visible on early selection. No new rune page in checked opening. Repeated high-resolution final HUD shows 12/10/5 after final death, five finished items and Dark Seal. Victory progression shows Diamond II 36 LP.",
+        "summonerSpellsAt": 3174,
+        "rankSource": "footage",
+        "rankAt": 5293,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
