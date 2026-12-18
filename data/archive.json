@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:29:09.444Z",
+  "updatedAt": "2026-12-18T14:39:13.399Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13968,7 +13968,7 @@
       "title": "Challenger tries WASD to find out if it's OP... And it AUTOS PEFECTLY FOR YOU??",
       "publishedAt": "2025-08-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-08-27T01:15:11.000Z",
       "durationSeconds": 3649,
       "chapters": [
@@ -13984,6 +13984,16 @@
           "seconds": 2451,
           "label": "Caitlyn"
         }
+      ],
+      "champions": [
+        "Zoe",
+        "Kalista",
+        "Caitlyn"
+      ],
+      "reviewedGameStarts": [
+        0,
+        1365,
+        2451
       ]
     },
     {
@@ -64652,6 +64662,144 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "0ZyNcwnP8Hc",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 1,
+        "assists": 4
+      },
+      "runes": null,
+      "items": [
+        4645,
+        6655,
+        3175,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0ZyNcwnP8Hc&t=1327s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1327,
+        "notes": "Zoe is in mid against Ahri; the enemy mid role is confirmed by the honor screen. Flash and Ignite are visible in the opening HUD and final scoreboard. Nexus destruction scoreboard shows 17/1/4, Shadowflame, Luden's Companion, Spellslinger's Shoes and Mejai's Soulstealer; Doran's Ring, Amplifying Tome and trinket are excluded. The client confirms a 23:03 Normal (Draft Pick) victory and PBE patch 25.18; no ranked progression is shown.",
+        "summonerSpellsAt": 29,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 33,
+            "reason": "The edited opening through the first minion wave has no full rune page. The final scoreboard shows only partial rune icons and the postgame client shows graphs.",
+            "source": "https://www.youtube.com/watch?v=0ZyNcwnP8Hc&t=33s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "0ZyNcwnP8Hc",
+      "startSeconds": 1365,
+      "champion": "Kalista",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        3153,
+        3124,
+        3172
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        3
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0ZyNcwnP8Hc&t=2422s",
+        "gameplayAt": 1367,
+        "laneAt": 1423,
+        "scoreboardAt": 2422,
+        "notes": "Kalista appears at the chapter cut and plays mid against Akshan at 02:10, confirmed by the honor screen. Flash and Exhaust are visible at the start. The final in-game scoreboard at enemy surrender shows 11/1/2 with Blade of the Ruined King, Guinsoo's Rageblade and Gunmetal Greaves; Zeal, Doran's Blade and trinket are excluded. The client confirms 18:53 Normal (Draft Pick) victory, patch 25.18 and no ranked progression.",
+        "summonerSpellsAt": 1386,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1398,
+            "reason": "Checked the edited opening through first-wave combat and the postgame graphs; no full rune page is shown and there is no verified first-game page to inherit.",
+            "source": "https://www.youtube.com/watch?v=0ZyNcwnP8Hc&t=1398s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "0ZyNcwnP8Hc",
+      "startSeconds": 2451,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 1
+      },
+      "runes": null,
+      "items": [
+        3031,
+        3032,
+        6676,
+        3006
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0ZyNcwnP8Hc&t=3601s",
+        "gameplayAt": 2452,
+        "laneAt": 2509,
+        "scoreboardAt": 3601,
+        "finalHudAt": 3609,
+        "notes": "Caitlyn plays mid against Viktor; his model and portrait are visible during the lane, and his portrait is also visible in postgame graphs. Flash and Barrier are visible at the opening. The final readable scoreboard and HUD after enemy surrender confirm 13/3/1, Infinity Edge, Yun Tal Wildarrows, The Collector and Berserker's Greaves; Doran's Blade, Long Sword and trinket are excluded. The 20:32 Summoner's Rift Normal (Draft Pick) victory is confirmed in the client on PBE patch 25.18 with no ranked progression. All three chapter games are Summoner's Rift.",
+        "summonerSpellsAt": 2452,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2482,
+            "reason": "Checked the opening through first-wave combat; the scoreboard shows only keystone and secondary style. The postgame graphs do not show a full rune page. No verified first-game page is available for inheritance.",
+            "source": "https://www.youtube.com/watch?v=0ZyNcwnP8Hc&t=2482s"
+          }
+        },
+        "rankSource": "assumed-master"
       }
     }
   ]
