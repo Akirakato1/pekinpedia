@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T10:01:55.740Z",
+  "updatedAt": "2026-12-18T13:48:05.342Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13775,7 +13775,7 @@
       "title": "It's almost impossible to not get 10+ kills every game on Leblanc. She's that crazy.",
       "publishedAt": "2025-09-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -13790,6 +13790,9 @@
           "seconds": 1670,
           "label": "Leblanc but Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -63829,6 +63832,56 @@
         "rankAt": 1500,
         "runeSource": "footage",
         "runesAt": 10
+      }
+    },
+    {
+      "videoId": "JXg_n5QvyWk",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 4,
+        "assists": 3
+      },
+      "runes": null,
+      "items": [
+        3135,
+        3118,
+        4646,
+        3175,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JXg_n5QvyWk&t=1638s",
+        "gameplayAt": 1,
+        "laneAt": 58,
+        "scoreboardAt": 1638,
+        "finalHudAt": 1614,
+        "notes": "The opening HUD confirms Flash and Ignite. LeBlanc is laning mid against Aurora at in-game 02:08, also confirmed by the honor screen. The final death HUD and the 28:10 Ranked Solo/Duo Victory scoreboard for Zigzagoon agree on 18/4/3. The final six inventory slots contain Void Staff, Malignance, Stormsurge, Spellslinger's Shoes, Dark Seal and Shadowflame; Dark Seal and the trinket are excluded. The player's own progression shows Diamond I 79 LP and the client footer shows patch 25.17. The Arena footage starts before the published 27:50 chapter, visibly by 27:20; its later opening, middle round and late round are checked at 28:08, 38:14 and 48:22. No other Rift game is shown.",
+        "summonerSpellsAt": 1,
+        "rankSource": "footage",
+        "rankAt": 1634,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 34,
+            "reason": "Checked the opening from the level-one river position through the first wave and the ending client stats, graphs, progression and scoreboard. The full rune page and stat shards are not shown.",
+            "source": "https://www.youtube.com/watch?v=JXg_n5QvyWk&t=34s"
+          }
+        }
       }
     }
   ]
