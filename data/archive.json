@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:41:47.380Z",
+  "updatedAt": "2026-12-18T15:45:45.501Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14269,7 +14269,7 @@
       "title": "RIOT WHAT HAVE YOU DONE... QIYANA IS OP NOW",
       "publishedAt": "2025-08-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Qiyana"
       ],
@@ -14288,6 +14288,10 @@
           "seconds": 954,
           "label": "Qiyana Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        17,
+        954
       ]
     },
     {
@@ -65981,6 +65985,127 @@
             "source": "https://www.youtube.com/watch?v=JHlDpGJdhCY&t=1420s"
           }
         }
+      }
+    },
+    {
+      "videoId": "IGLeQsx5p8Q",
+      "startSeconds": 17,
+      "champion": "Qiyana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Velkoz",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8009,
+          8299
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3142,
+        3158,
+        6697
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=IGLeQsx5p8Q&t=938s",
+        "gameplayAt": 19,
+        "laneAt": 75,
+        "scoreboardAt": 938,
+        "notes": "After the preview, edited rune page and Flash/Ignite shown at start. Enemy Vel'Koz is directly in mid at 2:08 and identified on the role-ordered final scoreboard. Final scoreboard confirms KDA, completed items and boots, victory and promotion to Diamond I.",
+        "summonerSpellsAt": 19,
+        "rankSource": "footage",
+        "rankAt": 938,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 19
+      }
+    },
+    {
+      "videoId": "IGLeQsx5p8Q",
+      "startSeconds": 954,
+      "champion": "Qiyana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8009,
+          8299
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6694,
+        3142,
+        6701,
+        3158,
+        6695
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=IGLeQsx5p8Q&t=3172s",
+        "gameplayAt": 958,
+        "laneAt": 976,
+        "scoreboardAt": 3172,
+        "notes": "No edited rune overlay in second opening through the first wave. Final scoreboard shows the same Electrocute and Precision path. Ryze is in mid against Qiyana. Final scoreboard confirms win, all items and boots, and 10/4/4 KDA; own rank is Diamond I 33 LP.",
+        "summonerSpellsAt": 958,
+        "rankSource": "footage",
+        "rankAt": 3171,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 17
       }
     }
   ]
