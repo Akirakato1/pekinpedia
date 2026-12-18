@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:24:27.078Z",
+  "updatedAt": "2026-12-18T23:26:20.777Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18312,7 +18312,7 @@
       "title": "Movement Speed Veigar is SO STRONG and SO FUN. No one can catch you OR run from you.",
       "publishedAt": "2025-04-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -18327,6 +18327,10 @@
           "seconds": 1618,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1618
       ]
     },
     {
@@ -84846,6 +84850,127 @@
         "summonerSpellsAt": 2832,
         "runePageAbsent": true,
         "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "mDT2pcm3Ev4",
+      "startSeconds": 0,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Xerath",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8224,
+          8234,
+          8236
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        4646,
+        3009,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=mDT2pcm3Ev4&t=1613s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1613,
+        "notes": "Opening overlay shows Comet, Axiom Arcanist, Celerity, Gathering Storm, POM and Legend Haste. Xerath visible in mid and named on victory scoreboard. Final completed items confirmed; progression displays Master.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1602,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "mDT2pcm3Ev4",
+      "startSeconds": 1618,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8224,
+          8234,
+          8236
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        4646,
+        3089,
+        3009,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=mDT2pcm3Ev4&t=3060s",
+        "gameplayAt": 1620,
+        "laneAt": 1660,
+        "scoreboardAt": 3060,
+        "notes": "Mel in mid at the first waves. Same Comet/Precision paths and no full overlay at opening checkpoints. Final scoreboard shows 11/3/7 and five completed items; header says Promoted to Diamond I.",
+        "summonerSpellsAt": 1660,
+        "rankSource": "footage",
+        "rankAt": 3060,
+        "rankDivision": 1,
+        "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       }
