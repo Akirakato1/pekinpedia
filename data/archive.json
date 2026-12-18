@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:16:06.909Z",
+  "updatedAt": "2026-12-18T15:18:21.319Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14158,7 +14158,7 @@
       "title": "Jinx but my W shoots nuclear bombs with no cooldown | League of Legends Arena",
       "publishedAt": "2025-08-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "excluded",
       "champions": [
         "Jinx"
       ],
@@ -14177,7 +14177,9 @@
           "seconds": 1476,
           "label": "Game 2 (0.5 CD Jinx W Game)"
         }
-      ]
+      ],
+      "reviewedGameStarts": [],
+      "reviewNotes": "Both published chapters are Arena mode. The preview at 0:00 is the second Arena game. At 0:25 the first game shows Arena augment selection, and the 12:00 and 23:52 checkpoints show round-based 2v2 Arena maps. Game two shows Arena round-one preparation at 25:00 and Arena combat at 36:40 and 47:45. The two chapter segments account for the upload and neither contains Summoner's Rift."
     },
     {
       "id": "a-CkVLI8LEw",
