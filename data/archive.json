@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:18:21.319Z",
+  "updatedAt": "2026-12-18T15:20:16.922Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17991,48 +17991,104 @@
     {
       "id": "TwhcOoVuEBw",
       "title": "SPEEDGATH is so OP that it makes ENEMY MID RAGEQUIT",
-      "publishedAt": null,
+      "publishedAt": "2025-03-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-24T04:06:58.000Z",
+      "durationSeconds": 4160,
+      "chapters": [
+        {
+          "seconds": 534,
+          "label": "Game 2 (Best Game)"
+        },
+        {
+          "seconds": 2179,
+          "label": "Game 3 (2nd Best Game)"
+        },
+        {
+          "seconds": 3500,
+          "label": "Game 4 (Scrapped Cho Game - Enemy leaves but not because of me)"
+        }
+      ]
     },
     {
       "id": "QLC107q2zG4",
       "title": "Reworked Naafiri is very OP. Let me show you why.",
-      "publishedAt": null,
+      "publishedAt": "2025-03-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Naafiri"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-22T02:27:45.000Z",
+      "durationSeconds": 5377,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2)"
+        },
+        {
+          "seconds": 21,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1851,
+          "label": "Game 3"
+        },
+        {
+          "seconds": 4288,
+          "label": "Game 1"
+        }
+      ]
     },
     {
       "id": "qlC35jzhUSY",
       "title": "I beat Gwen too hard on Warwick and she got mad about it",
-      "publishedAt": null,
+      "publishedAt": "2025-03-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Gwen",
         "Warwick"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-21T05:40:02.000Z",
+      "durationSeconds": 3887,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 4,
+          "label": "Warwick"
+        },
+        {
+          "seconds": 2162,
+          "label": "AP Ezreal Attempt with potential wintrading Rakan"
+        }
+      ]
     },
     {
       "id": "aeHK_iw4ILQ",
       "title": "My ADC was not liking my Jungling but I have Kha'zix Mid experience from over 10 years ago",
-      "publishedAt": null,
+      "publishedAt": "2025-03-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Khazix"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-20T04:13:47.000Z",
+      "durationSeconds": 2877,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Khazix Jg"
+        },
+        {
+          "seconds": 1618,
+          "label": "Speedgath Mid"
+        }
+      ]
     },
     {
       "id": "CG2splcXiMY",
