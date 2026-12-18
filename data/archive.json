@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T13:48:05.342Z",
+  "updatedAt": "2026-12-18T13:52:10.528Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13800,7 +13800,7 @@
       "title": "AP NIDALEE MID ONE-SHOT with ONLY Q ACTUALLY WORKS?! (2000 Damage with 1 Spear)",
       "publishedAt": "2025-09-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nidalee"
       ],
@@ -13819,6 +13819,10 @@
           "seconds": 1982,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        19,
+        1982
       ]
     },
     {
@@ -63882,6 +63886,127 @@
             "source": "https://www.youtube.com/watch?v=JXg_n5QvyWk&t=34s"
           }
         }
+      }
+    },
+    {
+      "videoId": "S1BUMMK5o9c",
+      "startSeconds": 19,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Xerath",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 6,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        6655,
+        3175,
+        3089,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=S1BUMMK5o9c&t=1981s",
+        "gameplayAt": 22,
+        "laneAt": 64,
+        "scoreboardAt": 1981,
+        "finalHudAt": 1944,
+        "notes": "The initial spoiler shows late-game footage before the first new Summoner's Rift game. Its edited rune overlay overlaps the published chapter; Electrocute, Sudden Impact, Grisly Mementos, Treasure Hunter, Absolute Focus, Gathering Storm, two adaptive shards and scaling health are visible. Flash and Ignite are shown in the opening HUD. Nidalee lanes against the red-skinned Xerath at in-game 02:05, his identity explicitly confirmed in the honor screen and the mid-role opponent in the 33:33 Ranked Solo/Duo scoreboard. Both final HUD and scoreboard show Lillia Hoof Pics' 19/6/10 with Void Staff, Luden's Companion, Spellslinger's Shoes, Rabadon's Deathcap and Stormsurge; Needlessly Large Rod and the trinket are excluded. The own progression shows Diamond II 70 LP and patch 25.17.",
+        "summonerSpellsAt": 22,
+        "rankSource": "footage",
+        "rankAt": 1974,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 18
+      }
+    },
+    {
+      "videoId": "S1BUMMK5o9c",
+      "startSeconds": 1982,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.17.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 6,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4646,
+        3175,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=S1BUMMK5o9c&t=3702s",
+        "gameplayAt": 1983,
+        "laneAt": 2018,
+        "scoreboardAt": 3702,
+        "notes": "The second published game chapter is followed by the first clean new-match frame at 33:03. Its HUD independently confirms Flash and Ignite. The entire opening through the first wave was checked without a second edited rune overlay, so the first game's page is inherited. Nidalee visibly lanes mid against Ahri at 01:51 and 02:12 game time. The final 29:37 Ranked Solo/Duo Victory scoreboard for Pekin Woof confirms 10/6/5 with Stormsurge, Spellslinger's Shoes and Luden's Companion. Hextech Alternator, Dark Seal, Needlessly Large Rod and trinket are excluded. The account's own progression shows Master 25 LP and patch 25.17. The upload ends with this game's scoreboard and no third game.",
+        "summonerSpellsAt": 1984,
+        "rankSource": "footage",
+        "rankAt": 3700,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 19
       }
     }
   ]
