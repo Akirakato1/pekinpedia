@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:54:37.398Z",
+  "updatedAt": "2026-12-18T23:56:52.592Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18621,7 +18621,7 @@
       "title": "1.5 Hours of PekinWoof destoying High Elo to sleep to",
       "publishedAt": "2025-03-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-03-30T05:07:09.000Z",
       "durationSeconds": 5679,
       "chapters": [
@@ -18641,6 +18641,18 @@
           "seconds": 4821,
           "label": "Veigar Stomp"
         }
+      ],
+      "champions": [
+        "Zoe",
+        "Naafiri",
+        "Ezreal",
+        "Veigar"
+      ],
+      "reviewedGameStarts": [
+        0,
+        2085,
+        4063,
+        4821
       ]
     },
     {
@@ -86381,6 +86393,201 @@
         "rankFromSeconds": 1273,
         "runeSource": "same-video",
         "runeFromSeconds": 26
+      }
+    },
+    {
+      "videoId": "6n9QQiFt008",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 4,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6655,
+        3089,
+        3175,
+        4645,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6n9QQiFt008&t=2084s",
+        "gameplayAt": 5,
+        "laneAt": 42,
+        "scoreboardAt": 2084,
+        "notes": "Opening edited rune overlay and spells. Syndra mid and final own Zoe 15/4/14 victory with five completed slots, Doran's Ring excluded. No own rank visible in sampled postgame.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "6n9QQiFt008",
+      "startSeconds": 2085,
+      "champion": "Naafiri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Jax",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 4,
+        "assists": 16
+      },
+      "runes": null,
+      "items": [
+        3161,
+        3071,
+        3814,
+        6692,
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6n9QQiFt008&t=4062s",
+        "gameplayAt": 2090,
+        "laneAt": 2143,
+        "scoreboardAt": 4062,
+        "notes": "Jax mid at 2:10, independent Flash/Ignite. Victory final 7/4/16 and five qualifying items. Grandmaster profile shown belongs to Jax.",
+        "summonerSpellsAt": 2090,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2090,
+            "reason": "No full edited rune page appears in checked opening up to first wave. Scoreboard shows a Sorcery keystone incompatible with Zoe's Electrocute, so the first-game rune page cannot be used.",
+            "source": "https://www.youtube.com/watch?v=6n9QQiFt008&t=2090s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "6n9QQiFt008",
+      "startSeconds": 4063,
+      "champion": "Ezreal",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Jhin",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 2,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        3078,
+        1001,
+        3004
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6n9QQiFt008&t=4820s",
+        "gameplayAt": 4068,
+        "laneAt": 4121,
+        "scoreboardAt": 4820,
+        "notes": "Bot carry with Doran's Blade, Bard support, Jhin opponent. Flash/Barrier. Own victory 8/2/2; Trinity, Manamune and Slightly Magical Footwear (2422, catalog does not validate it, recorded basic Boots 1001 as importable equivalent).",
+        "summonerSpellsAt": 4068,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 4068,
+            "reason": "Checked opening through first wave and scoreboard; no full rune overlay. Conqueror/Inspiration is incompatible with the Zoe page.",
+            "source": "https://www.youtube.com/watch?v=6n9QQiFt008&t=4068s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "6n9QQiFt008",
+      "startSeconds": 4821,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Annie",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        3009,
+        6657
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6n9QQiFt008&t=5677s",
+        "gameplayAt": 4826,
+        "laneAt": 4879,
+        "scoreboardAt": 5677,
+        "notes": "Flash/Teleport, Annie mid (honor screen also confirms Annie). Victory 4/0/2 with Boots of Swiftness and Rod of Ages; components excluded. No rank readable.",
+        "summonerSpellsAt": 4826,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 4826,
+            "reason": "No full edited rune page in sampled opening. Sorcery primary in the final scoreboard is incompatible with the first game's Electrocute.",
+            "source": "https://www.youtube.com/watch?v=6n9QQiFt008&t=4826s"
+          }
+        },
+        "rankSource": "assumed-master"
       }
     }
   ]
