@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:02:07.533Z",
+  "updatedAt": "2026-12-18T18:04:50.680Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15243,9 +15243,10 @@
       "title": "AP Xin Zhao is a UNKILLABLE HEALING MACHINE. If I can auto, I can't die",
       "publishedAt": "2025-07-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "XinZhao"
+        "XinZhao",
+        "Lux"
       ],
       "publishedTimestamp": "2025-07-15T00:54:34.000Z",
       "durationSeconds": 2869,
@@ -15258,6 +15259,10 @@
           "seconds": 1504,
           "label": "Lux Mid but compare her ult to others each kill"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1504
       ]
     },
     {
@@ -70112,6 +70117,124 @@
         "runeSource": "footage",
         "runesAt": 1865,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "Io3VRBIiiPI",
+      "startSeconds": 0,
+      "champion": "XinZhao",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Kayn",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 10,
+        "kills": 11,
+        "deaths": 3
+      },
+      "runes": {
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8446,
+          8242
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3115,
+        3124,
+        3111,
+        4633
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Io3VRBIiiPI&t=1503s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1503,
+        "notes": "Opening page and Flash Smite, clears jungle camp at 2:06 game time. Final client scoreboard confirms enemy jungler Kayn and four finished items; victory Master progression at 1474.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1474,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "Io3VRBIiiPI",
+      "startSeconds": 1504,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lissandra",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 5,
+        "kills": 10,
+        "deaths": 0
+      },
+      "runes": {
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100
+      },
+      "items": [
+        4646,
+        6655,
+        3175,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        1
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Io3VRBIiiPI&t=2867s",
+        "gameplayAt": 1506,
+        "laneAt": 1562,
+        "scoreboardAt": 2867,
+        "notes": "Opening full rune overlay and Flash Cleanse. Lissandra mid; honor card corroborates. Final scoreboard confirms 10/0/5 and four completed items, Doran ring and Dark Seal excluded. Master progression at 2865.",
+        "summonerSpellsAt": 1506,
+        "rankSource": "footage",
+        "rankAt": 2865,
+        "runeSource": "footage",
+        "runesAt": 1506
       }
     }
   ]
