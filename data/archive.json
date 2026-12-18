@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T00:22:59.613Z",
+  "updatedAt": "2026-12-18T00:34:24.425Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -12248,7 +12248,7 @@
       "title": "How I make AP Twitch Mid look OP in High Elo",
       "publishedAt": "2025-10-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Twitch"
       ],
@@ -12263,6 +12263,9 @@
           "seconds": 1705,
           "label": "Arena Twitch"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12270,7 +12273,7 @@
       "title": "Teams losing hard? Nah, Lux Mid can make the comeback.",
       "publishedAt": "2025-10-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -12285,6 +12288,9 @@
           "seconds": 1812,
           "label": "Arena Lux"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12292,19 +12298,22 @@
       "title": "Syndra is one of the STRONGEST MIDS right now",
       "publishedAt": "2025-10-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Syndra"
       ],
       "publishedTimestamp": "2025-10-23T02:56:08.000Z",
-      "durationSeconds": 3241
+      "durationSeconds": 3241,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "JU_JixslMXc",
       "title": "When Briar Mid gets 25 Kills in 24 Minutes",
       "publishedAt": "2025-10-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Briar"
       ],
@@ -12319,6 +12328,12 @@
           "seconds": 2285,
           "label": "Arena Briar"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Briar": 0
+      },
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -16388,7 +16403,7 @@
     {
       "id": "weHdHlcMjaM",
       "title": "I got DIAMOND in the VIEWER PICKS to CHALLENGER. Now it's way harder | Lulu Top, Gwen Mid, Briar Top",
-      "publishedAt": "2025-05-17",
+      "publishedAt": "2025-05-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16409,12 +16424,14 @@
           "seconds": 3579,
           "label": "Briar Top"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-18T03:46:35.000Z",
+      "durationSeconds": 5224
     },
     {
       "id": "5DznKSghgTI",
       "title": "SHIELD HERO HWEI | 2 Hours of Viewer Picks to Challenger | AP Malph Mid, Shotgun Sona Mid, Naut Mid",
-      "publishedAt": "2025-05-16",
+      "publishedAt": "2025-05-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16452,12 +16469,14 @@
           "seconds": 5935,
           "label": "Nautilus Mid But Shield Hero Build"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-17T02:48:58.000Z",
+      "durationSeconds": 8145
     },
     {
       "id": "WUAPPtc8ESQ",
       "title": "WE ARE SO CLOSE TO LEAVING EMERALD. Viewer Picks to Challenger | Zyra Mid, Draven Top, Vex Support",
-      "publishedAt": "2025-05-15",
+      "publishedAt": "2025-05-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16478,12 +16497,14 @@
           "seconds": 2983,
           "label": "Vex Support"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-16T01:17:57.000Z",
+      "durationSeconds": 4823
     },
     {
       "id": "OcrQAKr-pCg",
       "title": "WHAT AM I BEING ASKED TO PLAY? | Viewer Picks to Challenger | Panth Top, Trundle Jg, Bard, Quinn Sup",
-      "publishedAt": "2025-05-14",
+      "publishedAt": "2025-05-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16509,7 +16530,9 @@
           "seconds": 5071,
           "label": "Quinn Support (With ADC Rager)"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-15T01:02:33.000Z",
+      "durationSeconds": 6868
     },
     {
       "id": "exedoAuAqmI",
@@ -67172,6 +67195,234 @@
         "rankAt": 1770,
         "runeSource": "footage",
         "runesAt": 4
+      }
+    },
+    {
+      "videoId": "0fAVQkX9Wgc",
+      "startSeconds": 0,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Leblanc",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3115,
+        3102,
+        3089,
+        3171
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0fAVQkX9Wgc&t=1698s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1698,
+        "notes": "The upload opens on the Summoner's Rift mid lane before minions meet. The edited overlay shows the full rune page and the HUD shows Flash and Ignite. Twitch faces LeBlanc in mid at 02:07 in game. The 29:03 Ranked Solo/Duo victory scoreboard confirms Shiba Inu's 16/6/8 and finished items. Doran's Ring, Needlessly Large Rod and Oracle Lens are excluded. The Progression screen shows Master 48 LP and client patch 25.21. The remaining chapter shows Arena's first round, middle rounds and late combat.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1688,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "urwPKzGbwro",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3118,
+        3089,
+        3020,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=urwPKzGbwro&t=1794s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1794,
+        "notes": "Lux starts with Flash and Barrier and faces Ryze in mid at 2:05 in-game. The 25.21 Ranked Solo/Duo scoreboard shows a 9/3/11 victory at 30:32. The finished inventory is Shadowflame, Malignance, Rabadon's Deathcap, Sorcerer's Shoes and Horizon Focus. Dark Seal and Farsight Alteration are excluded. The progression screen shows Master 22 LP. The subsequent chapter shows Arena Round 1 at 30:30, Round 7 at 44:03 and the Arena victory at 57:38.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1792,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "JU_JixslMXc",
+      "startSeconds": 0,
+      "champion": "Briar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kindred",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 26,
+        "deaths": 10,
+        "assists": 12
+      },
+      "runes": null,
+      "items": [
+        3053,
+        3174,
+        6692,
+        3071,
+        6333,
+        6610
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JU_JixslMXc&t=2272s",
+        "gameplayAt": 0,
+        "laneAt": 98,
+        "scoreboardAt": 2272,
+        "notes": "The upload opens on the live level-one Rift invade at in-game 1:01. The starting HUD shows Flash and Ignite. The team is still invading at in-game 1:59. After recalling, Briar heads mid, where Kindred is farming the first waves at in-game 2:39. The player's progression screen shows Master. The scoreboard confirms a 26/10/12 defeat at 38:42 on client patch 25.20. The in-game clock at Nexus destruction matches the elapsed footage from the opening. The remaining chapter is Arena, directly confirmed at t=3143 and t=3984.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 2271,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 98,
+            "reason": "Dense opening footage through t=99 shows the keystone and secondary path on the scoreboard but no full rune page. The complete postgame segment shows progression, scores and graphs without opening the Runes tab.",
+            "source": "https://www.youtube.com/watch?v=JU_JixslMXc&t=98s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "RWprkaqoxok",
+      "startSeconds": 0,
+      "champion": "Syndra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4629,
+        2503,
+        3171,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=RWprkaqoxok&t=1738s",
+        "gameplayAt": 0,
+        "laneAt": 44,
+        "scoreboardAt": 1738,
+        "finalHudAt": 1688,
+        "notes": "The upload opens with Syndra on Summoner's Rift with Flash and Teleport. Syndra trades with Azir in mid at 1:59 in game. The postgame Runes tab shows all six rune choices. The opening HUD at 0:44 confirms the shards from 8 haste, 27 AP and 718 maximum health at level 1 with only Doran's Ring and potions. Patch 25.21 supplies 563 base health and Doran's Ring adds 90 health and 18 AP, leaving the 65-health and 9-AP shards. The ranked victory scoreboard confirms 10/2/15 and client patch 25.21. Blasting Wand, Dark Seal and the trinket are excluded. The profile opened in the postgame is Azir's, so PekinWoof's rank uses the Master fallback. The second section shows Arena staging, rounds and endgame.",
+        "summonerSpellsAt": 3,
+        "runeSource": "footage",
+        "runesAt": 1705,
+        "rankSource": "assumed-master"
       }
     }
   ]
