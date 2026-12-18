@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:09:44.761Z",
+  "updatedAt": "2026-12-18T21:12:29.506Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16835,7 +16835,7 @@
       "title": "Yorick Jungle invades are actually OP | Yuumi, Aurelion Sol, Swain Jungle",
       "publishedAt": "2025-05-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "AurelionSol",
         "Swain",
@@ -16861,6 +16861,12 @@
           "seconds": 4660,
           "label": "Swain Jungle"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1633,
+        3478,
+        4660
       ]
     },
     {
@@ -78561,6 +78567,245 @@
         "rankSource": "same-video",
         "rankDivision": 4,
         "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "0FlM3476Y2M",
+      "startSeconds": 0,
+      "champion": "Yorick",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Diana",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 8,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8017
+        ],
+        "secondary": [
+          8304,
+          8410
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3161,
+        3078,
+        3009,
+        6694
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0FlM3476Y2M&t=1632s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1632,
+        "notes": "Full rune page, red buff and raptor clears confirm jungle, opposing Diana identified in client scoreboard. Diamond IV progression panel.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1628,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "0FlM3476Y2M",
+      "startSeconds": 3478,
+      "champion": "AurelionSol",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aatrox",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5001,
+          5011
+        ]
+      },
+      "items": [
+        2503,
+        1001,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0FlM3476Y2M&t=4659s",
+        "gameplayAt": 3480,
+        "laneAt": 3536,
+        "scoreboardAt": 4659,
+        "notes": "Opening graphic, Aatrox confirmed in mid lane footage. Final client scoreboard shows Blackfire Torch, Rylai and basic boots, and promotion to Diamond III.",
+        "summonerSpellsAt": 3480,
+        "rankSource": "footage",
+        "rankAt": 4659,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 3480
+      }
+    },
+    {
+      "videoId": "0FlM3476Y2M",
+      "startSeconds": 1633,
+      "champion": "Yuumi",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Braum",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 2,
+        "assists": 30
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8463,
+          8453
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3222,
+        3107,
+        3870,
+        6617
+      ],
+      "result": "win",
+      "summonerSpells": [
+        7,
+        3
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0FlM3476Y2M&t=3477s",
+        "gameplayAt": 1635,
+        "laneAt": 1691,
+        "scoreboardAt": 3477,
+        "notes": "Full opening rune graphic, support item and bot lane with Jhin against Braum. Final scoreboard confirms four finished items. Own tier not visible in checked end sequence.",
+        "summonerSpellsAt": 1635,
+        "runeSource": "footage",
+        "runesAt": 1635,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "0FlM3476Y2M",
+      "startSeconds": 4660,
+      "champion": "Swain",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Khazix",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 7,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3157,
+        3020,
+        6653
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=0FlM3476Y2M&t=6345s",
+        "gameplayAt": 4662,
+        "laneAt": 4718,
+        "scoreboardAt": 6345,
+        "notes": "Opening rune page and blue buff clear confirm jungle. Opposing Khazix, own 8/7/10 and final finished items verified on client scoreboard. Diamond III rank panel checked.",
+        "summonerSpellsAt": 4662,
+        "rankSource": "footage",
+        "rankAt": 6341,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 4662
       }
     }
   ]
