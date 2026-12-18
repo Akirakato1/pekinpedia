@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T15:20:16.922Z",
+  "updatedAt": "2026-12-18T15:30:32.883Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14186,7 +14186,7 @@
       "title": "No one expects Nidalee Mid One Shotting you till it happens",
       "publishedAt": "2025-08-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nidalee"
       ],
@@ -14201,6 +14201,10 @@
           "seconds": 1445,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1445
       ]
     },
     {
@@ -65596,6 +65600,102 @@
             "at": 2564,
             "reason": "The opening after the delayed chapter transition through first-wave combat and the postgame stats/graphs have no full rune card. The final scoreboard shows a Domination keystone and Sorcery secondary, conflicting with the first game's Sorcery primary page, so the agreed first-game fallback cannot be applied.",
             "source": "https://www.youtube.com/watch?v=tFJjQ28GqsE&t=2564s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "a-CkVLI8LEw",
+      "startSeconds": 0,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 1,
+        "assists": 9
+      },
+      "runes": null,
+      "items": [
+        4646,
+        3100,
+        3041,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=a-CkVLI8LEw&t=1433s",
+        "gameplayAt": 5,
+        "laneAt": 101,
+        "finalHudAt": 1433,
+        "notes": "Nidalee lanes against Qiyana. Final HUD before destruction of the enemy Nexus confirms KDA and inventory; Stormsurge icon was readable earlier at 1360. No own rank progression before the next game.",
+        "summonerSpellsAt": 5,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 48,
+            "reason": "Checked the opening through the initial lane approach; no full rune page was displayed.",
+            "source": "https://www.youtube.com/watch?v=a-CkVLI8LEw&t=48s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1445
+      }
+    },
+    {
+      "videoId": "a-CkVLI8LEw",
+      "startSeconds": 1445,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": null,
+      "items": [
+        4646,
+        3100,
+        3175,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=a-CkVLI8LEw&t=3143s",
+        "gameplayAt": 1474,
+        "laneAt": 1504,
+        "scoreboardAt": 3143,
+        "notes": "Aurora visibly lanes against Nidalee; final scoreboard gives KDA, victory and all final items, and own progression screen shows Diamond II 84 LP, patch 25.16.",
+        "summonerSpellsAt": 1474,
+        "rankSource": "footage",
+        "rankAt": 3136,
+        "rankDivision": 2,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1479,
+            "reason": "Checked the entire opening through initial lane approach. No full rune page was displayed, and the scoreboard only identifies paths and keystone.",
+            "source": "https://www.youtube.com/watch?v=a-CkVLI8LEw&t=1479s"
           }
         }
       }
