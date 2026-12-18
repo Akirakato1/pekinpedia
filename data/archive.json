@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:19:21.311Z",
+  "updatedAt": "2026-12-18T19:22:13.964Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15880,7 +15880,7 @@
       "title": "Challenger tries YUNARA. Every CRIT does HUGE MAGIC DAMAGE?!",
       "publishedAt": "2025-06-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Yunara"
       ],
@@ -15895,6 +15895,10 @@
           "seconds": 2910,
           "label": "Full Crit Yunara | Insane Teamfight Gameplay | Big Comeback"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2910
       ]
     },
     {
@@ -73491,6 +73495,102 @@
         "runesAt": 3969,
         "rankSource": "same-video",
         "rankFromSeconds": 29
+      }
+    },
+    {
+      "videoId": "eeeVhmnGJNY",
+      "startSeconds": 0,
+      "champion": "Yunara",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 17,
+        "assists": 19,
+        "deaths": 9
+      },
+      "runes": null,
+      "items": [
+        3085,
+        6673,
+        3031,
+        4645,
+        3302,
+        6675
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=eeeVhmnGJNY&t=2889s",
+        "gameplayAt": 5,
+        "laneAt": 110,
+        "scoreboardAt": 2889,
+        "notes": "PBE custom Rift game on 25.14. Mel targeted in mid lane, Flash/Teleport shown on the starting HUD, and full final client scoreboard. No edited rune overlay through the first wave. Custom lobby shows no player rank.",
+        "summonerSpellsAt": 48,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 48,
+            "reason": "Opening is an extended champion ability demonstration with no full rune-page overlay in the checked footage through the first wave.",
+            "source": "https://www.youtube.com/watch?v=eeeVhmnGJNY&t=48s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "eeeVhmnGJNY",
+      "startSeconds": 2910,
+      "champion": "Yunara",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Caitlyn",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 24,
+        "assists": 9,
+        "deaths": 5
+      },
+      "runes": null,
+      "items": [
+        3032,
+        3139,
+        3036,
+        3031,
+        6675,
+        3072
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        1
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=eeeVhmnGJNY&t=5369s",
+        "gameplayAt": 2912,
+        "laneAt": 2974,
+        "scoreboardAt": 5369,
+        "notes": "PBE custom Rift game on 25.14. Yunara and Milio lane against Caitlyn and Seraphine. Flash and Cleanse in starting spell slots. Full final client scoreboard; no ranked progression for custom match.",
+        "summonerSpellsAt": 2926,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2930,
+            "reason": "Opening checked through the first wave without a full edited rune-page overlay. The visible Conqueror keystone differs from the first game.",
+            "source": "https://www.youtube.com/watch?v=eeeVhmnGJNY&t=2930s"
+          }
+        },
+        "rankSource": "assumed-master"
       }
     }
   ]
