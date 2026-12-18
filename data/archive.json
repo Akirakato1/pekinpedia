@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T00:34:24.425Z",
+  "updatedAt": "2026-12-18T00:45:12.878Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -12341,7 +12341,7 @@
       "title": "Akali Mid is stupid OP and I will show you why. Nearly 0 downside champion.",
       "publishedAt": "2025-10-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akali"
       ],
@@ -12360,6 +12360,13 @@
           "seconds": 2862,
           "label": "Arena Akali"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1509
+      },
+      "reviewedGameStarts": [
+        0,
+        1509
       ]
     },
     {
@@ -12367,7 +12374,7 @@
       "title": "WTF IS AP KOGMAW DAMAGE NOW... Just QER 100 to 0's?!",
       "publishedAt": "2025-10-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "KogMaw"
       ],
@@ -12390,6 +12397,14 @@
           "seconds": 3411,
           "label": "Arena Kogmaw"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 11,
+        "Game 2 (Amazing Game - MUST WATCH IMO)": 1208
+      },
+      "reviewedGameStarts": [
+        11,
+        1208
       ]
     },
     {
@@ -12397,19 +12412,22 @@
       "title": "Katarina is one of the strongest Mids in High Elo. This makes no sense to me.",
       "publishedAt": "2025-10-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Katarina"
       ],
       "publishedTimestamp": "2025-10-19T02:46:57.000Z",
-      "durationSeconds": 3063
+      "durationSeconds": 3063,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "pNE5KkYyQOM",
       "title": "This is why Morgana Mid is strong in High Elo now",
       "publishedAt": "2025-10-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Morgana"
       ],
@@ -12428,6 +12446,13 @@
           "seconds": 3026,
           "label": "Arena Morgana"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 1373
+      },
+      "reviewedGameStarts": [
+        0,
+        1373
       ]
     },
     {
@@ -16537,7 +16562,7 @@
     {
       "id": "exedoAuAqmI",
       "title": "It's getting harder to carry with these Viewer Picks | Sett Top, Renek Support, AP Sej Mid, Shen Mid",
-      "publishedAt": "2025-05-13",
+      "publishedAt": "2025-05-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16563,12 +16588,14 @@
           "seconds": 4801,
           "label": "Shen Mid"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-14T02:19:55.000Z",
+      "durationSeconds": 6264
     },
     {
       "id": "Pc6I6YxBSNA",
       "title": "AP Ezreal One-Shots are back. Viewer Picks to Challenger | Sera Top, AP EZ Mid, Jhin Jungle, Kalista",
-      "publishedAt": "2025-05-12",
+      "publishedAt": "2025-05-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16594,12 +16621,14 @@
           "seconds": 4975,
           "label": "Kalista"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-13T02:09:47.000Z",
+      "durationSeconds": 6635
     },
     {
       "id": "fmtXF9kfE4c",
       "title": "I am SO CLOSE to DIAMOND by playing ONLY VIEWER PICKS | Morg Mid, Soraka Top, Udyr Top, AP Smolder",
-      "publishedAt": "2025-05-11",
+      "publishedAt": "2025-05-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16625,12 +16654,14 @@
           "seconds": 3332,
           "label": "AP Smolder Mid"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-12T01:33:52.000Z",
+      "durationSeconds": 5140
     },
     {
       "id": "YhPoK6A-cvQ",
       "title": "2 Hours of the Most Cursed Champ Picks so far in the Viewer Picks to Challenger Climb",
-      "publishedAt": "2025-05-10",
+      "publishedAt": "2025-05-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16676,7 +16707,9 @@
           "seconds": 5886,
           "label": "Veigar Jg (Game Start)"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-11T02:56:16.000Z",
+      "durationSeconds": 7488
     },
     {
       "id": "MfzGvgYlhzA",
@@ -67423,6 +67456,409 @@
         "runeSource": "footage",
         "runesAt": 1705,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "xbp5Tg4zurg",
+      "startSeconds": 0,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 0,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8400,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        4645,
+        4646,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xbp5Tg4zurg&t=1507s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1507,
+        "notes": "The upload opens in Summoner's Rift near the first mid wave. The edited overlay shows the full rune page and the starting HUD shows Flash and Teleport. Akali faces Aurora in mid at 02:09 in game. The 26:02 Ranked Solo/Duo victory scoreboard confirms kirby with hair's 11/0/5 and finished inventory. Dark Seal and Stealth Ward are excluded. The Progression screen shows Master and client patch 25.20.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1500,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "pNE5KkYyQOM",
+      "startSeconds": 0,
+      "champion": "Morgana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viego",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 0,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3020,
+        4628,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pNE5KkYyQOM&t=1368s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1368,
+        "notes": "Morgana starts with Flash and Teleport and faces Viego in mid at 2:10 in-game. The 25.20 Ranked Solo/Duo scoreboard shows a 6/0/13 victory at 23:15, with Blackfire Torch, Sorcerer's Shoes, Horizon Focus and Mejai's Soulstealer. Doran's Ring and the Stealth Ward trinket are excluded. The ControlMageEGirl progression screen shows Master 344 LP.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1365,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "pBUVjVmlY3M",
+      "startSeconds": 0,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Anivia",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8128,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9111,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3157,
+        3100,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pBUVjVmlY3M&t=1683s",
+        "gameplayAt": 0,
+        "laneAt": 30,
+        "scoreboardAt": 1683,
+        "finalHudAt": 1655,
+        "notes": "The upload opens in a single ranked Summoner's Rift match. The overlay shows Dark Harvest, Sudden Impact, Grisly Mementos, Relentless Hunter, Triumph and Coup de Grace with the double adaptive and scaling health shards. The opening HUD shows Flash and Ignite and Katarina faces Anivia on the first wave of mid lane. At t58 the minimap and surrounding lane confirm mid at game 2:05. Postgame scoreboard of the same match in the footage shows 28:50 win, 12/4/9 and patch 25.20. Remaining footage is Arena. The 28:42 final HUD confirms the same KDA and six inventory slots: Shadowflame, Zhonya, Amplifying Tome, Lich Bane, Dark Seal and Spellslinger Shoes; the unfinished tome, Dark Seal and trinket are excluded. The game ends in victory, the postgame client shows patch 25.20, and the viewed rank profile belonged to Anivia, so PekinWoof uses the Master fallback. Arena is visible at 29:01 in Round 1, with later stages checked at 31:25, 40:50 and 50:44.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "pNE5KkYyQOM",
+      "startSeconds": 1373,
+      "champion": "Morgana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3137,
+        2503,
+        3158,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pNE5KkYyQOM&t=3021s",
+        "gameplayAt": 1373,
+        "laneAt": 1430,
+        "scoreboardAt": 3021,
+        "notes": "The prior game scoreboard remains at 22:51, and the new Morgana game is visible by 22:53. She starts with Flash and Teleport and faces Taliyah in mid at 2:07 in-game. The opening through the first mid wave shows no second rune card, and starting stats and keystone match Game 1. The 25.20 Ranked Solo/Duo scoreboard shows an 8/1/12 victory at 28:07, with Cryptbloom, Blackfire Torch, Ionian Boots of Lucidity and Horizon Focus. Dark Seal and Oracle Lens are excluded. The Pekin Woof progression screen shows Master 37 LP. The subsequent chapter is Arena, with Round 1 at 50:44, Round 6 at 1:01:30 and Round 13 at 1:12:05.",
+        "summonerSpellsAt": 1374,
+        "rankSource": "footage",
+        "rankAt": 3013,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "xbp5Tg4zurg",
+      "startSeconds": 1509,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Anivia",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 0,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8400,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        4646,
+        3173
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xbp5Tg4zurg&t=2850s",
+        "gameplayAt": 1509,
+        "laneAt": 1563,
+        "scoreboardAt": 2850,
+        "notes": "The Game 1 scoreboard remains at the published 25:08 marker. At 25:09 the new game begins with a distinct lineup, HUD and level-one team fight. The starting HUD shows Flash and Teleport. Akali faces Anivia in mid at 02:00 in game. The 23:00 Ranked Solo/Duo victory scoreboard verifies Lillia Hoof Pics' 6/0/5 and finished inventory. Amplifying Tome, Dark Seal and Stealth Ward are excluded. The Progression screen shows Master 71 LP and patch 25.20. The second opening through the first waves shows no full rune overlay. Both scoreboards show Electrocute and Resolve, and both Doran's Shield starts show 720 maximum health, 0 ability power, 0.63 attack speed and 345 movement speed. Game 2 uses the same-video rune fallback. The remaining chapter shows Arena in the opening, middle and late rounds.",
+        "summonerSpellsAt": 1526,
+        "rankSource": "footage",
+        "rankAt": 2846,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "voRbrZKbsLI",
+      "startSeconds": 11,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 5,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3040,
+        3118,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=voRbrZKbsLI&t=1205s",
+        "gameplayAt": 11,
+        "laneAt": 63,
+        "scoreboardAt": 1205,
+        "notes": "The short opening spoiler repeats Game 2's late-game fight. Its scoreboard remains visible at the published 0:10 marker, followed by Game 1's level-one sequence at 0:11. The edited overlay shows the full rune page and the starting HUD shows Flash and Ghost. Kog'Maw faces Twisted Fate in mid at 01:57 in game. The 20:37 Ranked Solo/Duo victory scoreboard confirms ControlMageEGirl's 10/5/3 and completed inventory. Blasting Wand, Dark Seal and Stealth Ward are excluded. The Progression screen shows Master 374 LP and client patch 25.20.",
+        "summonerSpellsAt": 19,
+        "rankSource": "footage",
+        "rankAt": 1201,
+        "runeSource": "footage",
+        "runesAt": 19
+      }
+    },
+    {
+      "videoId": "voRbrZKbsLI",
+      "startSeconds": 1208,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.20.1",
+      "kda": {
+        "kills": 22,
+        "deaths": 9,
+        "assists": 12
+      },
+      "runes": null,
+      "items": [
+        3040,
+        3102,
+        4645,
+        3118,
+        4629,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=voRbrZKbsLI&t=3406s",
+        "gameplayAt": 1208,
+        "laneAt": 1265,
+        "scoreboardAt": 3406,
+        "notes": "The Game 1 scoreboard is still visible at the published 20:07 marker. At 20:08 a fresh clock and different lineup confirm Game 2. The starting HUD shows Flash and Ghost, and Kog'Maw faces Ahri in mid at 01:57 in game. The 37:12 Ranked Solo/Duo victory scoreboard verifies Lillia Hoof Pics' 22/9/12 and six completed items. Farsight Alteration is excluded. The Progression screen shows Master 53 LP and client patch 25.20. Arena is visible at its opening, midpoint and near the end.",
+        "summonerSpellsAt": 1217,
+        "rankSource": "footage",
+        "rankAt": 3401,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1264,
+            "reason": "The second opening through the first waves and the postgame client were inspected. Both games display Arcane Comet and Precision, while Game 2's level-one HUD shows 36 ability power and 0.67 attack speed versus 30 ability power and 0.73 attack speed in Game 1, with the same Doran's Ring start. The full independent page and shards remain unreadable.",
+            "source": "https://www.youtube.com/watch?v=voRbrZKbsLI&t=1264s"
+          }
+        }
       }
     }
   ]
