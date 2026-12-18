@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:17:36.574Z",
+  "updatedAt": "2026-12-18T17:20:53.071Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14959,9 +14959,10 @@
       "title": "I made the ULTIMATE AP TWITCH MID BUILD that makes you SO INSANE LATE",
       "publishedAt": "2025-07-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Twitch"
+        "Twitch",
+        "Fiddlesticks"
       ],
       "publishedTimestamp": "2025-07-25T04:02:05.000Z",
       "durationSeconds": 3087,
@@ -14974,6 +14975,10 @@
           "seconds": 1904,
           "label": "Fiddle Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1904
       ]
     },
     {
@@ -68725,6 +68730,122 @@
             "source": "https://www.youtube.com/watch?v=n7shK336Wa8&t=1660s"
           }
         }
+      }
+    },
+    {
+      "videoId": "Q5UBzoxTG30",
+      "startSeconds": 0,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 8,
+        "kills": 15,
+        "assists": 15
+      },
+      "runes": {
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8200,
+        "secondary": [
+          8009,
+          9105
+        ],
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8000
+      },
+      "items": [
+        4645,
+        4628,
+        3158,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Q5UBzoxTG30&t=1902s",
+        "gameplayAt": 4,
+        "laneAt": 58,
+        "scoreboardAt": 1902,
+        "notes": "Twitch mid against Syndra. The own final scoreboard shows 15/8/15 victory, four completed items and Master progression.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1876,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "Q5UBzoxTG30",
+      "startSeconds": 1904,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zoe",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 3,
+        "kills": 3,
+        "assists": 6
+      },
+      "runes": {
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8200,
+        "secondary": [
+          8126,
+          8106
+        ],
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8100
+      },
+      "items": [
+        3118,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Q5UBzoxTG30&t=3084s",
+        "gameplayAt": 1908,
+        "laneAt": 1962,
+        "scoreboardAt": 3084,
+        "notes": "Fiddlesticks mid against Zoe. The game ends in victory; final client scoreboard confirms 3/3/6 and the two finished inventory items. Own rank screen shows Master.",
+        "summonerSpellsAt": 1908,
+        "rankSource": "footage",
+        "rankAt": 3082,
+        "runeSource": "footage",
+        "runesAt": 1908
       }
     }
   ]
