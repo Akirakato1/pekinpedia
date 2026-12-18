@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:16:09.307Z",
+  "updatedAt": "2026-12-18T23:19:54.109Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18251,7 +18251,7 @@
       "title": "Riot BUFFED HWEI and he is a MONSTER for CARRYING AGAIN",
       "publishedAt": "2025-04-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -18266,6 +18266,10 @@
           "seconds": 1635,
           "label": "Game 1"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1635
       ]
     },
     {
@@ -84428,6 +84432,122 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 47
+      }
+    },
+    {
+      "videoId": "63ERdUVVmPU",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        2503,
+        4628,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=63ERdUVVmPU&t=1634s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1634,
+        "notes": "First chapter labeled Game 2. Repeated public snapshot reveals complete rune overlay. Kayle in opening mid and named on scoreboard. Final victory and all slots confirmed. Postgame view is of another player's profile; own rank tier not visible.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "63ERdUVVmPU",
+      "startSeconds": 1635,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 2,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3175,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=63ERdUVVmPU&t=3272s",
+        "gameplayAt": 1637,
+        "laneAt": 1693,
+        "scoreboardAt": 3272,
+        "notes": "Taliyah mid visible at the first waves and named on scoreboard. Same Aery/Precision paths; full rune overlay absent in checked opening. Final victory scoreboard confirms completed inventory and KDA. Rank page shown belongs to opponent, own tier not visible.",
+        "summonerSpellsAt": 1693,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
