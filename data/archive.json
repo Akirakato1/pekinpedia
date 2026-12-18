@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:20:53.071Z",
+  "updatedAt": "2026-12-18T17:27:20.842Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14852,9 +14852,10 @@
       "title": "Yes, Aurora can One-Shot with just Q E. Over 2000 Damage instantly from stealth.",
       "publishedAt": "2025-07-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Aurora"
+        "Aurora",
+        "Singed"
       ],
       "publishedTimestamp": "2025-07-29T00:56:21.000Z",
       "durationSeconds": 4118,
@@ -14871,6 +14872,10 @@
           "seconds": 2325,
           "label": "Singed Mid but Rocktbelt first"
         }
+      ],
+      "reviewedGameStarts": [
+        17,
+        2325
       ]
     },
     {
@@ -68846,6 +68851,126 @@
         "rankAt": 3082,
         "runeSource": "footage",
         "runesAt": 1908
+      }
+    },
+    {
+      "videoId": "DCWBNsvaN_w",
+      "startSeconds": 17,
+      "champion": "Aurora",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Fizz",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 20,
+        "assists": 7,
+        "deaths": 5
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "secondary": [
+          8009,
+          8017
+        ],
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8106
+        ],
+        "primaryStyle": 8100,
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4645,
+        3089,
+        6655,
+        4646,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=DCWBNsvaN_w&t=2301s",
+        "gameplayAt": 21,
+        "laneAt": 44,
+        "finalHudAt": 2301,
+        "notes": "Aurora mid against Fizz. First-wave footage confirms opponent, Flash and Heal. Final HUD shows 20/5/7, four finished items and upgraded boots; Luden cooldown was checked against an earlier clear frame. Own victory lobby shows Master.",
+        "summonerSpellsAt": 21,
+        "rankSource": "footage",
+        "rankAt": 2324,
+        "runeSource": "footage",
+        "runesAt": 21
+      }
+    },
+    {
+      "videoId": "DCWBNsvaN_w",
+      "startSeconds": 2325,
+      "champion": "Singed",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 5,
+        "assists": 15
+      },
+      "runes": {
+        "secondary": [
+          8429,
+          8242
+        ],
+        "primaryStyle": 8300,
+        "secondaryStyle": 8400,
+        "shards": [
+          5008,
+          5001,
+          5011
+        ],
+        "primary": [
+          8360,
+          8321,
+          8345,
+          8410
+        ]
+      },
+      "items": [
+        3152,
+        6653,
+        3009,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DCWBNsvaN_w&t=4081s",
+        "gameplayAt": 2326,
+        "laneAt": 2352,
+        "scoreboardAt": 4081,
+        "finalHudAt": 4077,
+        "notes": "Singed mid against Viktor. Starting Flash and Teleport recorded before Unsealed Spellbook swaps. Final scoreboard confirms 3/5/15 victory and four finished items; an earlier clear HUD verifies Rocketbelt before its cooldown obscures the icon. Own rank screen shows Master.",
+        "summonerSpellsAt": 2326,
+        "rankSource": "footage",
+        "rankAt": 4115,
+        "runeSource": "footage",
+        "runesAt": 2326
       }
     }
   ]
