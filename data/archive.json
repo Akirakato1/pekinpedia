@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:04:45.690Z",
+  "updatedAt": "2026-12-18T16:09:36.760Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14453,9 +14453,10 @@
       "title": "WHY DOES NO ONE PLAY AD AKALI?! AD Items are SO BUSTED",
       "publishedAt": "2025-08-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Akali"
+        "Akali",
+        "Nami"
       ],
       "publishedTimestamp": "2025-08-11T03:06:35.000Z",
       "durationSeconds": 3533,
@@ -14472,6 +14473,13 @@
           "seconds": 1851,
           "label": "Full AP Support Nami"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Full AP Support Nami": 1852
+      },
+      "reviewedGameStarts": [
+        25,
+        1852
       ]
     },
     {
@@ -66683,6 +66691,123 @@
         "runesAt": 1544,
         "rankSource": "same-video",
         "rankFromSeconds": 29
+      }
+    },
+    {
+      "videoId": "VHm6EuvicoQ",
+      "startSeconds": 25,
+      "champion": "Akali",
+      "lane": "top",
+      "role": "top",
+      "opponent": "JarvanIV",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8014
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        6662,
+        6610,
+        3047
+      ],
+      "result": "win",
+      "summonerSpells": [
+        12,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VHm6EuvicoQ&t=1849s",
+        "gameplayAt": 49,
+        "laneAt": 83,
+        "scoreboardAt": 1849,
+        "notes": "Edited rune overlay after early invade. Teleport and Ignite are visible. Akali faces Jarvan IV in top, identified on the role-ordered final scoreboard. Final KDA, finished items and boots confirmed, and own rank Master 68 LP.",
+        "summonerSpellsAt": 49,
+        "rankSource": "footage",
+        "rankAt": 1822,
+        "runeSource": "footage",
+        "runesAt": 49
+      }
+    },
+    {
+      "videoId": "VHm6EuvicoQ",
+      "startSeconds": 1852,
+      "champion": "Nami",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Leona",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 3,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8473,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3871,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VHm6EuvicoQ&t=3531s",
+        "gameplayAt": 1855,
+        "laneAt": 1909,
+        "scoreboardAt": 3531,
+        "notes": "Previous score persists at the published chapter second; Nami footage is clean at 1852. Rune overlay and Flash/Heal shown with support starter item. Leona is the opposing support at 2:16. Final scoreboard verifies win, KDA, completed items including upgraded support quest and boots. Both Rods and Dark Seal excluded. Own rank Master 55 LP.",
+        "summonerSpellsAt": 1855,
+        "rankSource": "footage",
+        "rankAt": 3530,
+        "runeSource": "footage",
+        "runesAt": 1855
       }
     }
   ]
