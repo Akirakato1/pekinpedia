@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-17T23:51:25.288Z",
+  "updatedAt": "2026-12-18T00:01:30.434Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11886,7 +11886,7 @@
       "title": "AURELION SOL BUFFS MEANS WE'RE TAKING HIM TO HIGH ELO",
       "publishedAt": "2025-11-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "AurelionSol"
       ],
@@ -11909,6 +11909,10 @@
           "seconds": 2747,
           "label": "Arena Asol"
         }
+      ],
+      "reviewedGameStarts": [
+        27,
+        1371
       ]
     },
     {
@@ -11916,7 +11920,7 @@
       "title": "This is why Hwei Mid is broken. Insane Laning into Teamfight GOD.",
       "publishedAt": "2025-11-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -11931,6 +11935,9 @@
           "seconds": 1565,
           "label": "Arena Hwei"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -11938,7 +11945,7 @@
       "title": "This is how I solo kill my lane every game on Zoe",
       "publishedAt": "2025-11-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -11953,6 +11960,9 @@
           "seconds": 1931,
           "label": "Arena Zoe"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -11960,7 +11970,7 @@
       "title": "Why ORIANNA is ALWAYS BROKEN and played by PROS all the time",
       "publishedAt": "2025-11-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Orianna"
       ],
@@ -11983,6 +11993,13 @@
           "seconds": 4133,
           "label": "Arena Orianna"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 8
+      },
+      "reviewedGameStarts": [
+        8,
+        1839
       ]
     },
     {
@@ -15942,21 +15959,40 @@
     {
       "id": "0FlM3476Y2M",
       "title": "Yorick Jungle invades are actually OP | Yuumi, Aurelion Sol, Swain Jungle",
-      "publishedAt": null,
+      "publishedAt": "2025-05-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "AurelionSol",
         "Swain",
         "Yorick",
         "Yuumi"
+      ],
+      "publishedTimestamp": "2025-05-30T00:51:33.000Z",
+      "durationSeconds": 6347,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Yorick Jungle"
+        },
+        {
+          "seconds": 1633,
+          "label": "Yuumi but also occasionally speak about how dogs are better"
+        },
+        {
+          "seconds": 3478,
+          "label": "Aurelion Sol but speak with a big ego just like his personality"
+        },
+        {
+          "seconds": 4660,
+          "label": "Swain Jungle"
+        }
       ]
     },
     {
       "id": "YrvWc7FI6ZY",
       "title": "100% Crit Gangplank still scary as ever.. | AP Kogmaw Mid, Malzahar Jungle | Viewer Picks to Chall",
-      "publishedAt": "2025-05-28",
+      "publishedAt": "2025-05-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -15977,32 +16013,72 @@
           "seconds": 4335,
           "label": "Malzahar Jungle"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-29T02:20:31.000Z",
+      "durationSeconds": 6174
     },
     {
       "id": "RiyP9NAHWgc",
       "title": "Speed Demon Singed Jungle can't be good... | Mundo Top, Healing Tank Briar Top, On-Hit Shyvana Top",
-      "publishedAt": null,
+      "publishedAt": "2025-05-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Briar",
         "Shyvana",
         "Singed"
+      ],
+      "publishedTimestamp": "2025-05-28T02:07:42.000Z",
+      "durationSeconds": 7798,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Movement Speed Jungle Singed"
+        },
+        {
+          "seconds": 1774,
+          "label": "Alois Style Mundo Top"
+        },
+        {
+          "seconds": 3248,
+          "label": "Healing Tank Briar Top (Decided AP was awful)"
+        },
+        {
+          "seconds": 6074,
+          "label": "No CD Q On Hit Shyvana Top"
+        }
       ]
     },
     {
       "id": "UUjIIEe1BlI",
       "title": "When the enemy disrespects Sniper Ashe Mid | Sera Mid, Bruiser Diana Mid, Season 2 Nid Mid",
-      "publishedAt": null,
+      "publishedAt": "2025-05-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ashe",
         "Diana",
         "Seraphine"
+      ],
+      "publishedTimestamp": "2025-05-27T02:24:26.000Z",
+      "durationSeconds": 7472,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Sniper Ashe Mid"
+        },
+        {
+          "seconds": 2100,
+          "label": "Seraphine Mid"
+        },
+        {
+          "seconds": 3868,
+          "label": "Bruiser Diana Mid"
+        },
+        {
+          "seconds": 5521,
+          "label": "AP Nidalee Mid but build like my Nidalee Guide from 11 years ago"
+        }
       ]
     },
     {
@@ -65952,6 +66028,364 @@
         "rankAt": 1825,
         "runeSource": "footage",
         "runesAt": 34
+      }
+    },
+    {
+      "videoId": "sQGpmEn5v-c",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9111,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        4628,
+        2503,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sQGpmEn5v-c&t=1542s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1542,
+        "notes": "Hwei starts with Flash and Teleport and faces Ahri in mid at in-game 2:06. The 25.21 Ranked Solo/Duo postgame shows Master 116 LP, a victory at 26:36, and 14/1/8. The finished inventory is Spellslinger's Shoes, Horizon Focus, Blackfire Torch and Rabadon's Deathcap. Doran's Ring, Dark Seal and Farsight Alteration are excluded. The following Arena chapter shows Round 1 at 26:23 and Round 13 at 49:22.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 1540,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "rBcPiP3lock",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Leblanc",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 4,
+        "assists": 10
+      },
+      "runes": {
+        "secondary": [
+          9105,
+          8017
+        ],
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3173,
+        6655,
+        3089,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=rBcPiP3lock&t=1928s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1928,
+        "notes": "The video opens with level-one Zoe carrying Flash and Ignite. She faces LeBlanc mid at 1:52 in game. Her own ranked progression shows Master at 27 LP and the 32:05 victory scoreboard confirms 7/4/10, the four completed items and client patch 25.21. Doran’s Ring, Amplifying Tome and the trinket are excluded. The remaining chapter shows Arena augments and rounds. The full edited rune card is visible at 0:05.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 1887,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "PdUTKplnIdo",
+      "startSeconds": 27,
+      "champion": "AurelionSol",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2504,
+        2503,
+        3116,
+        3111
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=PdUTKplnIdo&t=1352s",
+        "gameplayAt": 27,
+        "laneAt": 85,
+        "scoreboardAt": 1352,
+        "finalHudAt": 1344,
+        "notes": "The opening teaser shows the Teemo stealth augment and Arena round overlay. Summoner's Rift begins at the published 0:27 marker. The game opens with Flash and Teleport and shows the full edited rune page. Aurelion Sol faces Akali in mid at 02:07 in game. The late HUD and in-game scoreboard verify Shiba Inu's 9/3/5 and finished inventory. Doran's Ring and Stealth Ward are excluded. The client confirms the 23:14 Ranked Solo/Duo defeat, Master 26 LP and patch 25.22.",
+        "summonerSpellsAt": 31,
+        "rankSource": "footage",
+        "rankAt": 1367,
+        "runeSource": "footage",
+        "runesAt": 31
+      }
+    },
+    {
+      "videoId": "PdUTKplnIdo",
+      "startSeconds": 1371,
+      "champion": "AurelionSol",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.22.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 3,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8229,
+          8226,
+          8233,
+          8237
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3116,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=PdUTKplnIdo&t=2722s",
+        "gameplayAt": 1371,
+        "laneAt": 1424,
+        "scoreboardAt": 2722,
+        "finalHudAt": 2729,
+        "notes": "A fresh game clock, lineup and starting items verify the published Game 2 cut. Aurelion Sol starts with Flash and Teleport and faces Zed in mid at 02:01 in game. The late HUD and in-game scoreboard verify Lillia Hoof Pics' 8/3/8 and completed inventory. Haunting Guise, Doran's Ring and Stealth Ward are excluded. The client confirms a 23:51 Ranked Solo/Duo victory, Master 167 LP and patch 25.22. Arena is visible in its first round, at its midpoint and near the end. The second opening through 23:44 shows no full rune overlay. The in-game scoreboards show Arcane Comet and Resolve in both games. The same Doran's Ring start gives 700 maximum health, 39 ability power, 0.63 attack speed and 340 movement speed in both games. Game 2 uses the same-video rune fallback.",
+        "summonerSpellsAt": 1374,
+        "rankSource": "footage",
+        "rankAt": 2746,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 27
+      }
+    },
+    {
+      "videoId": "6f-uV7-uQMo",
+      "startSeconds": 8,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lux",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 5,
+        "assists": 19
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3157,
+        3175,
+        2503,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=6f-uV7-uQMo&t=1834s",
+        "gameplayAt": 8,
+        "laneAt": 84,
+        "scoreboardAt": 1834,
+        "notes": "After the teaser crossfade, the first clean level-one summoner footage is t=8. The full rune overlay appears at t=16. Orianna faces Lux mid at exactly 2:00 in-game. Own progression shows Master and the scoreboard shows the 11/5/19 victory after 30:30 with final inventory on client patch 25.21.",
+        "summonerSpellsAt": 16,
+        "rankSource": "footage",
+        "rankAt": 1812,
+        "runeSource": "footage",
+        "runesAt": 16
+      }
+    },
+    {
+      "videoId": "6f-uV7-uQMo",
+      "startSeconds": 1839,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "KogMaw",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        4645,
+        3040,
+        2503,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=6f-uV7-uQMo&t=4115s",
+        "gameplayAt": 1839,
+        "laneAt": 1897,
+        "finalHudAt": 4115,
+        "notes": "Orianna faces KogMaw mid at 2:00 in-game. The sampled second opening through t=1897 has no separate full rune overlay. The last HUD and in-game scoreboard show 8/6/11 and final inventory through Nexus destruction. Own progression confirms Master and a victory after 38:58 on client patch 25.21. The next chapter shows Arena augments and combat rounds.",
+        "summonerSpellsAt": 1839,
+        "rankSource": "footage",
+        "rankAt": 4132,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 8
       }
     }
   ]
