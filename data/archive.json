@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:17:21.304Z",
+  "updatedAt": "2026-12-18T16:21:11.895Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14549,9 +14549,10 @@
       "title": "1000 MOVESPEED QUINN MID WILL OUTRUN YOUR HEXGATE. NO ESCAPE.",
       "publishedAt": "2025-08-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Quinn"
+        "Quinn",
+        "Chogath"
       ],
       "publishedTimestamp": "2025-08-08T03:21:35.000Z",
       "durationSeconds": 3782,
@@ -14568,6 +14569,10 @@
           "seconds": 1656,
           "label": "Tank Chogath with strange teammates"
         }
+      ],
+      "reviewedGameStarts": [
+        24,
+        1656
       ]
     },
     {
@@ -67111,6 +67116,102 @@
         "rankAt": 3672,
         "runeSource": "footage",
         "runesAt": 1497
+      }
+    },
+    {
+      "videoId": "DBUNR56V_2k",
+      "startSeconds": 24,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 3,
+        "assists": 15
+      },
+      "runes": null,
+      "items": [
+        6672,
+        3142,
+        3087,
+        3176,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DBUNR56V_2k&t=1654s",
+        "gameplayAt": 26,
+        "laneAt": 82,
+        "scoreboardAt": 1654,
+        "notes": "Opening Flash/Ignite clear. Ahri directly faces Quinn in mid at 2:04. Final own scoreboard confirms KDA, win, completed items and upgraded boots. Own rank Master 28 LP.",
+        "summonerSpellsAt": 26,
+        "rankSource": "footage",
+        "rankAt": 1642,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 57,
+            "reason": "Checked the opening and first wave. The video shows gameplay, viewer request and the shop, but no full edited rune page.",
+            "source": "https://www.youtube.com/watch?v=DBUNR56V_2k&t=57s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "DBUNR56V_2k",
+      "startSeconds": 1656,
+      "champion": "Chogath",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Fiora",
+      "patch": "15.15.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 16
+      },
+      "runes": null,
+      "items": [
+        4401,
+        3075,
+        3170,
+        3084,
+        3742
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=DBUNR56V_2k&t=3780s",
+        "gameplayAt": 1657,
+        "laneAt": 1714,
+        "scoreboardAt": 3780,
+        "notes": "Flash/Teleport visible in the opening. Fiora directly lanes against Cho'Gath in top at 2:13. Final scoreboard confirms defeat, KDA, and completed items including upgraded boots. Own rank Master 7 LP.",
+        "summonerSpellsAt": 1657,
+        "rankSource": "footage",
+        "rankAt": 3778,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1689,
+            "reason": "Checked opening and first wave; the scoreboard tooltip confirms Grasp of the Undying, but no full rune page is shown.",
+            "source": "https://www.youtube.com/watch?v=DBUNR56V_2k&t=1689s"
+          }
+        }
       }
     }
   ]
