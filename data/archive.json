@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:21:41.347Z",
+  "updatedAt": "2026-12-18T22:32:01.239Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17689,7 +17689,7 @@
       "title": "We are climbing FAST in the Viewer Picks to Challenger Climb | Fid Sup, Pyke AD, Xayah Mid, Vel Bot",
       "publishedAt": "2025-05-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Fiddlesticks",
         "Pyke",
@@ -17727,7 +17727,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-08T00:22:41.000Z",
-      "durationSeconds": 5495
+      "durationSeconds": 5495,
+      "reviewedGameStarts": [
+        0,
+        1892,
+        3583,
+        4509
+      ]
     },
     {
       "id": "hhm1kf36piU",
@@ -28236,69 +28242,204 @@
       "videoId": "6sD0bS-sD50",
       "startSeconds": 0,
       "champion": "Fiddlesticks",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Leona",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 5,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "primary": [
+          8439,
+          8463,
+          8473,
+          8242
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8224,
+          8237
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3190,
+        3876,
+        3050,
+        3013,
+        3002
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=0s",
-        "label": "Support Fiddle",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=1827s",
+        "label": "Final scoreboard",
+        "notes": "Opening edited rune page, Flash/Heal and bot lane support quest item against Leona, final scoreboard and demotion to Gold II.",
+        "gameplayAt": 18,
+        "laneAt": 58,
+        "scoreboardAt": 1827,
+        "summonerSpellsAt": 18,
+        "rankSource": "footage",
+        "rankAt": 1823,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 18
+      },
+      "role": "support",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "gold"
     },
     {
       "videoId": "6sD0bS-sD50",
       "startSeconds": 1892,
       "champion": "Pyke",
       "lane": "bot",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Jhin",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 2,
+        "assists": 10
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3142,
+        3158,
+        3814
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=1892s",
-        "label": "Pyke ADC Game Start",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=3448s",
+        "label": "Final scoreboard",
+        "notes": "Pregame contains champion select and beginning of the same match. Actual bot carry against Jhin, starting Flash/Ignite, final HUD and scoreboard, promoted to Silver I.",
+        "gameplayAt": 1894,
+        "laneAt": 1950,
+        "scoreboardAt": 3448,
+        "finalHudAt": 3392,
+        "summonerSpellsAt": 1950,
+        "rankSource": "footage",
+        "rankAt": 3448,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1950,
+            "reason": "Checked champion select, loading and early ranked bot lane. No full rune page; red Domination keystone on client scoreboard differs from the first game's Aftershock.",
+            "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=1950s"
+          }
+        }
+      },
+      "role": "bot",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "silver"
     },
     {
       "videoId": "6sD0bS-sD50",
       "startSeconds": 3583,
       "champion": "Xayah",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Viktor",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 3,
+        "assists": 5
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3508,
+        3006
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=3583s",
-        "label": "Xayah Mid Game Start",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=4474s",
+        "label": "Final scoreboard",
+        "notes": "Starting Flash/Ghost, mid matchup against Viktor confirmed by honors lineup. Late HUD at surrender confirms Essence Reaver and Berserker's Greaves, KDA also visible in detailed postgame stats. Own rank was unreadable.",
+        "gameplayAt": 3588,
+        "laneAt": 3641,
+        "scoreboardAt": 4474,
+        "finalHudAt": 4457,
+        "summonerSpellsAt": 3595,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3641,
+            "reason": "Checked champion selection and first wave. Stream footage does not show a complete rune page; a matching Aftershock page cannot be confirmed for this different champion and loadout.",
+            "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=3641s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1892
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "silver"
     },
     {
       "videoId": "6sD0bS-sD50",
       "startSeconds": 4509,
       "champion": "Velkoz",
       "lane": "bot",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Twitch",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 9
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        2503,
+        3020,
+        4628
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=4509s",
-        "label": "Vel'koz Bot Game Start",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "final-hud",
+        "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=5416s",
+        "label": "Final game HUD",
+        "notes": "Opening bot carry against Twitch with Pyke support. Final HUD at 5416 confirms an additional assist after surrender vote; inventory matched from 5385, 5405 and 5416, confirmed unchanged. Own profile shows Gold IV.",
+        "gameplayAt": 4511,
+        "laneAt": 4567,
+        "finalHudAt": 5416,
+        "summonerSpellsAt": 4511,
+        "rankSource": "footage",
+        "rankAt": 5485,
+        "rankDivision": 4,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 4567,
+            "reason": "Pregame and early gameplay through first wave do not display a complete matching rune page. First game was a different champion with an Aftershock page.",
+            "source": "https://www.youtube.com/watch?v=6sD0bS-sD50&t=4567s"
+          }
+        }
+      },
+      "role": "bot",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "gold"
     },
     {
       "videoId": "hhm1kf36piU",
