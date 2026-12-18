@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:47:41.440Z",
+  "updatedAt": "2026-12-18T20:52:22.212Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16622,7 +16622,7 @@
       "title": "BRINGING BACK BLUE EZREAL but I'm reported?! | Gragas Mid, Lissandra Jungle",
       "publishedAt": "2025-06-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ezreal",
         "Gragas",
@@ -16643,6 +16643,11 @@
           "seconds": 3868,
           "label": "Lissandra Jungle"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2119,
+        3868
       ]
     },
     {
@@ -77347,6 +77352,186 @@
         "runesAt": 5035,
         "rankSource": "same-video",
         "rankFromSeconds": 3161
+      }
+    },
+    {
+      "videoId": "CfbnhoeN4Fo",
+      "startSeconds": 0,
+      "champion": "Ezreal",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Senna",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3042,
+        3110,
+        6662,
+        6694,
+        3171,
+        6676
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=CfbnhoeN4Fo&t=2118s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 2118,
+        "notes": "Full rune graphic after the invade, bot lane against Senna with Sejuani support, end scoreboard, Diamond IV tier on progression panel.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 2078,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 20
+      }
+    },
+    {
+      "videoId": "CfbnhoeN4Fo",
+      "startSeconds": 2119,
+      "champion": "Gragas",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lucian",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 6,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8143,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        3100,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=CfbnhoeN4Fo&t=3867s",
+        "gameplayAt": 2121,
+        "laneAt": 2177,
+        "scoreboardAt": 3867,
+        "notes": "Full runes and mid lane against Lucian, end scoreboard. Rank tier not visible on the checked postgame client screens.",
+        "summonerSpellsAt": 2121,
+        "runeSource": "footage",
+        "runesAt": 2121,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "CfbnhoeN4Fo",
+      "startSeconds": 3868,
+      "champion": "Lissandra",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Graves",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 6,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8210,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3020,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=CfbnhoeN4Fo&t=5568s",
+        "gameplayAt": 3870,
+        "laneAt": 3926,
+        "scoreboardAt": 5568,
+        "notes": "Early red buff clears confirm jungle role. Final own scoreboard confirms Graves as opposing jungler, 5/6/14 and three finished items. Promoted to Diamond IV on client.",
+        "summonerSpellsAt": 3870,
+        "rankSource": "footage",
+        "rankAt": 5568,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 3870
       }
     }
   ]
