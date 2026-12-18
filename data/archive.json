@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:53:32.863Z",
+  "updatedAt": "2026-12-18T19:55:02.292Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19184,50 +19184,88 @@
     {
       "id": "NZYdCRJq9ag",
       "title": "I had NO IDEA ANNIE was THIS STRONG. Carrying High Elo like it's nothing.",
-      "publishedAt": null,
+      "publishedAt": "2025-02-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Annie"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-09T06:29:57.000Z",
+      "durationSeconds": 1606
     },
     {
       "id": "g4OV_lMfbIg",
       "title": "QUINN MID is SO INSANE NOW AFTER THE BUFFS",
-      "publishedAt": null,
+      "publishedAt": "2025-02-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Quinn"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-08T06:03:10.000Z",
+      "durationSeconds": 3371,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 9,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1964,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "nxke1UBYoco",
       "title": "Riot Buffed Swain and now he's the highest winrate Mid Laner",
-      "publishedAt": null,
+      "publishedAt": "2025-02-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Swain"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-07T06:01:22.000Z",
+      "durationSeconds": 3841,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2)"
+        },
+        {
+          "seconds": 11,
+          "label": "Game 2 (More entertaining)"
+        },
+        {
+          "seconds": 1763,
+          "label": "Game 1 (Explains how Swain works more in depth)"
+        }
+      ]
     },
     {
       "id": "7Oj203LCuaU",
       "title": "Riot BUFFED EVELYNN MID. Now she's EVEN MORE INSANE.",
-      "publishedAt": null,
+      "publishedAt": "2025-02-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Evelynn"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-06T04:08:28.000Z",
+      "durationSeconds": 2714,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1570,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "skPuzP2qNWY",
