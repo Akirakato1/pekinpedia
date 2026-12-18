@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:37:45.265Z",
+  "updatedAt": "2026-12-18T18:41:34.592Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15540,9 +15540,11 @@
       "title": "Jayce but I only build Hammers so I can truly One-Shot Hammertime",
       "publishedAt": "2025-07-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Jayce"
+        "Jayce",
+        "KogMaw",
+        "Ahri"
       ],
       "publishedTimestamp": "2025-07-06T02:49:03.000Z",
       "durationSeconds": 5866,
@@ -15563,6 +15565,11 @@
           "seconds": 3040,
           "label": "Ahri Mid (Educational)"
         }
+      ],
+      "reviewedGameStarts": [
+        12,
+        1892,
+        3040
       ]
     },
     {
@@ -71673,6 +71680,185 @@
         "runesAt": 3003,
         "rankSource": "same-video",
         "rankFromSeconds": 1334
+      }
+    },
+    {
+      "videoId": "79tyIbge9YA",
+      "startSeconds": 12,
+      "champion": "Jayce",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 6,
+        "kills": 12,
+        "assists": 10
+      },
+      "runes": {
+        "secondary": [
+          8304,
+          8345
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8200,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8300
+      },
+      "items": [
+        6697,
+        3042,
+        3158,
+        6694,
+        3156
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=79tyIbge9YA&t=1891s",
+        "gameplayAt": 14,
+        "laneAt": 70,
+        "scoreboardAt": 1891,
+        "notes": "Preview before actual start, delayed edited rune overlay at 0:20, early mid Kayle and full final scoreboard.",
+        "summonerSpellsAt": 14,
+        "runeSource": "footage",
+        "runesAt": 20,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3040
+      }
+    },
+    {
+      "videoId": "79tyIbge9YA",
+      "startSeconds": 1892,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 3,
+        "kills": 8,
+        "assists": 6
+      },
+      "runes": {
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        3115,
+        3020,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=79tyIbge9YA&t=3039s",
+        "gameplayAt": 1894,
+        "laneAt": 1950,
+        "scoreboardAt": 3039,
+        "notes": "Opening rune overlay, mid Galio, final scoreboard; excluded Tear and starter/component.",
+        "summonerSpellsAt": 1894,
+        "runeSource": "footage",
+        "runesAt": 1894,
+        "rankSource": "same-video",
+        "rankFromSeconds": 3040
+      }
+    },
+    {
+      "videoId": "79tyIbge9YA",
+      "startSeconds": 3040,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Smolder",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 8,
+        "kills": 10,
+        "assists": 18
+      },
+      "runes": {
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        3089,
+        3157,
+        3118,
+        3100,
+        4628,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=79tyIbge9YA&t=5864s",
+        "gameplayAt": 3042,
+        "laneAt": 3098,
+        "scoreboardAt": 5864,
+        "notes": "Opening rune overlay, mid Smolder, final six-item client scoreboard with no boots and the Master progression screen.",
+        "summonerSpellsAt": 3042,
+        "rankSource": "footage",
+        "rankAt": 5860,
+        "runeSource": "footage",
+        "runesAt": 3042
       }
     }
   ]
