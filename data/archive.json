@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:45:54.120Z",
+  "updatedAt": "2026-12-18T14:52:49.208Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14028,7 +14028,7 @@
       "title": "Sorry Galio, I might only have 13 HP but I have Vamp Scepter on Irelia so I win.",
       "publishedAt": "2025-08-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Galio",
         "Irelia"
@@ -14052,6 +14052,11 @@
           "seconds": 2692,
           "label": "Game 3 (A person left)"
         }
+      ],
+      "reviewedGameStarts": [
+        28,
+        1554,
+        2692
       ]
     },
     {
@@ -64972,6 +64977,147 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "-NCbJ4e6jF4",
+      "startSeconds": 28,
+      "champion": "Irelia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 1
+      },
+      "runes": null,
+      "items": [
+        3153,
+        3181,
+        3091,
+        3173
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-NCbJ4e6jF4&t=1552s",
+        "gameplayAt": 29,
+        "laneAt": 59,
+        "scoreboardAt": 1552,
+        "notes": "The first 28 seconds are explicitly marked as a game-two spoiler; actual first match begins at the Game 1 chapter. Irelia lanes mid against Azir around 02:00, confirmed by his role in the honor screen and final scoreboard. Flash and Teleport are visible. The final scoreboard confirms Kirby with hair's 10/4/1 and Blade of the Ruined King, Hullbreaker, Wit's End and Chainlaced Crushers, excluding Doran's Blade and trinket. Ranked Solo/Duo victory (26:15), own promotion to Diamond I at 27 LP; client patch 25.16.",
+        "summonerSpellsAt": 29,
+        "rankSource": "footage",
+        "rankAt": 1548,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 61,
+            "reason": "The opening after the spoiler is checked through first-wave combat, but no full rune page is shown. The postgame graphs and scoreboard only provide partial rune information.",
+            "source": "https://www.youtube.com/watch?v=-NCbJ4e6jF4&t=61s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "-NCbJ4e6jF4",
+      "startSeconds": 1554,
+      "champion": "Irelia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        3111,
+        3153,
+        3091,
+        3181
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-NCbJ4e6jF4&t=2690s",
+        "gameplayAt": 1555,
+        "laneAt": 1575,
+        "scoreboardAt": 2690,
+        "notes": "Irelia plays mid against Galio, visible in the first-wave fight and the role-ordered scoreboard at 01:53. Flash and Teleport are visible at the start. ControlMageEGirl's 19:34 Ranked Solo/Duo victory scoreboard shows 10/4/2, Mercury's Treads, Blade of the Ruined King, Wit's End and Hullbreaker; Doran's Blade, Refillable Potion and trinket excluded. Postgame shows other players' profiles but no own rank; use the agreed same-video tier fallback. Client patch 25.16.",
+        "summonerSpellsAt": 1555,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1587,
+            "reason": "Opening checked through first blood and first wave, with partial rune icons on the scoreboard and no full edited rune page. Postgame is scoreboard, graphs and other players' profiles. The first game's full rune page is unavailable.",
+            "source": "https://www.youtube.com/watch?v=-NCbJ4e6jF4&t=1587s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 28
+      }
+    },
+    {
+      "videoId": "-NCbJ4e6jF4",
+      "startSeconds": 2692,
+      "champion": "Irelia",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Corki",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 2,
+        "assists": 0
+      },
+      "runes": null,
+      "items": [
+        1001
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-NCbJ4e6jF4&t=3346s",
+        "gameplayAt": 2693,
+        "laneAt": 2714,
+        "scoreboardAt": 3346,
+        "notes": "The final chapter is a separate Ranked Solo/Duo Rift match despite a leaver. Irelia plays mid against Corki, visible in the lane and role-ordered final scoreboard. Flash and Teleport are visible including a Teleport tooltip at the opening. The enemy surrender yields an 11:58 victory. Kirby with hair's final scoreboard shows 2/2/0, basic Boots as the only qualifying item; Doran's Blade, Refillable Potion, Recurve Bow, Vampiric Scepter, Pickaxe and trinket are excluded. His own progression shows Diamond I 55 LP and the client patch 25.16. All three chapter games count, and the game-two spoiler is excluded.",
+        "summonerSpellsAt": 2699,
+        "rankSource": "footage",
+        "rankAt": 3345,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2725,
+            "reason": "The opening through first-wave combat and the postgame graphs are checked; no full rune page is shown and no first-game page can be inherited.",
+            "source": "https://www.youtube.com/watch?v=-NCbJ4e6jF4&t=2725s"
+          }
+        }
       }
     }
   ]
