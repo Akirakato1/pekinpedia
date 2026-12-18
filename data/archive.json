@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:56:12.937Z",
+  "updatedAt": "2026-12-18T20:58:40.358Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19457,50 +19457,102 @@
     {
       "id": "nPGuetPmBHA",
       "title": "Zoe is one of the BEST SOLO Q MIDS. Here's how to DOMINATE with her.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-30T04:57:31.000Z",
+      "durationSeconds": 3108,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 15,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1724,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "gBmjrbmJ5gg",
       "title": "ORIANNA can LITERALLY ONE-SHOT. And she is meant for teamfighting?!",
-      "publishedAt": null,
+      "publishedAt": "2025-01-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Orianna"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-29T02:16:15.000Z",
+      "durationSeconds": 3418,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 10,
+          "label": "Game 1 (Even Game)"
+        },
+        {
+          "seconds": 1746,
+          "label": "Game 2 (I Pop Off)"
+        }
+      ]
     },
     {
       "id": "SwvdEyNwXro",
       "title": "Evelynn Mid is absolutely INSANE. Q + E can ONE SHOT WITHOUT ULT.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Evelynn"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-28T03:53:00.000Z",
+      "durationSeconds": 3161,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game does not exist in this vid)"
+        },
+        {
+          "seconds": 11,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1853,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "kb5qBajdpe4",
       "title": "Did Riot go too far with the Mel nerfs?",
-      "publishedAt": null,
+      "publishedAt": "2025-01-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Mel"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-27T03:35:34.000Z",
+      "durationSeconds": 3762,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1915,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "GY4RwWqhDIw",
