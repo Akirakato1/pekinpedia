@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T01:28:29.098Z",
+  "updatedAt": "2026-12-18T01:36:47.129Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -13027,7 +13027,7 @@
       "title": "Ahri Buffs means it's time to abuse Ahri Mid for free LP",
       "publishedAt": "2025-09-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ahri"
       ],
@@ -13046,6 +13046,12 @@
           "seconds": 3304,
           "label": "Arena Ahri 2"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Ahri": 0
+      },
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -13053,7 +13059,7 @@
       "title": "I can't believe Leblanc was buffed. Here's how I destroy with her.",
       "publishedAt": "2025-09-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -13072,6 +13078,13 @@
           "seconds": 2223,
           "label": "Arena Leblanc"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 919
+      },
+      "reviewedGameStarts": [
+        0,
+        919
       ]
     },
     {
@@ -13079,7 +13092,7 @@
       "title": "Yes, Caitlyn Mid can destroy High Elo so it looks like I'm in Bronze",
       "publishedAt": "2025-09-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Caitlyn"
       ],
@@ -13098,6 +13111,12 @@
           "seconds": 1833,
           "label": "Arena Caitlyn"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Caitlyn Mid": 12
+      },
+      "reviewedGameStarts": [
+        12
       ]
     },
     {
@@ -13105,7 +13124,7 @@
       "title": "This is why people still HATE facing MEL MID.",
       "publishedAt": "2025-09-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Mel"
       ],
@@ -13124,6 +13143,9 @@
           "seconds": 1312,
           "label": "Arena Mel"
         }
+      ],
+      "reviewedGameStarts": [
+        11
       ]
     },
     {
@@ -17117,45 +17139,93 @@
     {
       "id": "KcnD--AInjo",
       "title": "Riot BUFFED ZOE?! Guess it's time to win every game.",
-      "publishedAt": null,
+      "publishedAt": "2025-04-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
+      ],
+      "publishedTimestamp": "2025-04-29T03:24:59.000Z",
+      "durationSeconds": 3536,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1174,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2050,
+          "label": "Arena Zoe"
+        }
       ]
     },
     {
       "id": "YMwjiUpUfdE",
       "title": "How I play Diana Mid in High Elo",
-      "publishedAt": null,
+      "publishedAt": "2025-04-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Diana"
+      ],
+      "publishedTimestamp": "2025-04-27T02:56:43.000Z",
+      "durationSeconds": 2980,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1672,
+          "label": "Game 2 (Diana Arena)"
+        }
       ]
     },
     {
       "id": "8hL4FdmTGtY",
       "title": "Taliyah is S Tier, one of the BEST MIDS. So strong that the enemy reports their own mid when I win",
-      "publishedAt": null,
+      "publishedAt": "2025-04-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Taliyah"
+      ],
+      "publishedTimestamp": "2025-04-26T03:40:27.000Z",
+      "durationSeconds": 3347,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2153,
+          "label": "Game 2 (Title/Thumbnail Game)"
+        }
       ]
     },
     {
       "id": "JUwCuKDDwX8",
       "title": "Orianna can stomp so hard in lane to the point the enemy leaves mid just because it's too difficult",
-      "publishedAt": null,
+      "publishedAt": "2025-04-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Orianna"
+      ],
+      "publishedTimestamp": "2025-04-25T03:15:00.000Z",
+      "durationSeconds": 3680,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2058,
+          "label": "Game 2"
+        }
       ]
     },
     {
@@ -69664,6 +69734,290 @@
             "at": 1661,
             "reason": "Reviewed the entire edited second game opening from 26:44 through 27:41 and the postgame client. No full rune card is displayed. The visible Dark Harvest keystone and different starting AP contradict the first game's Summon Aery setup, so the first page cannot be inherited.",
             "source": "https://www.youtube.com/watch?v=NxfPjfh9k84&t=1661s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "TQZM-HJRYxU",
+      "startSeconds": 0,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 4,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8300,
+        "secondary": [
+          8345,
+          8347
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        3041,
+        3118,
+        4628,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=TQZM-HJRYxU&t=1866s",
+        "gameplayAt": 0,
+        "laneAt": 34,
+        "scoreboardAt": 1866,
+        "notes": "The upload opens at level one in Rift and shows the full rune overlay and Flash/Ignite at t=2. Ahri faces Yone in mid at in-game 1:53. The own progression screen gives Diamond I, and the final scoreboard confirms the 16/4/14 victory at 31:56 on client patch 25.19. Both remaining chapters are Arena, directly checked at t=1902, t=2593, t=3322 and t=4537.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1864,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "ikHnWW5AePc",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ikHnWW5AePc&t=918s",
+        "gameplayAt": 0,
+        "laneAt": 33,
+        "scoreboardAt": 918,
+        "notes": "LeBlanc starts with Flash and Ignite and faces Ahri in mid at 1:54 in-game. The full edited rune card shows Electrocute, Sudden Impact, Grisly Mementos, Relentless Hunter, Manaflow Band and Transcendence. Its first shard shows Attack Speed, but the actual level-one HUD at 0:12 records 36 AP, 0.66 attack speed and 698 max health with Doran's Ring and potions only. Patch 15.19.1 LeBlanc has 598 base health and 0.658 base attack speed, and Doran's Ring grants 90 health and 18 AP. These actual stats establish two Adaptive Force shards and scaling health, correcting the conflicting first shard on the edited card. The 25.19 Ranked Solo/Duo client confirms a 5/1/3 victory at 16:09. The finished inventory is Luden's Companion and Sorcerer's Shoes. Doran's Ring, Aether Wisp, Dark Seal, Amplifying Tome and the Stealth Ward trinket are excluded. The ControlMageEGirl progression screen shows Master 225 LP.",
+        "summonerSpellsAt": 4,
+        "rankSource": "footage",
+        "rankAt": 917,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "xRh9hjr5MiI",
+      "startSeconds": 12,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kassadin",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 3,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        6676,
+        3170,
+        3036,
+        3094
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=xRh9hjr5MiI&t=1820s",
+        "gameplayAt": 12,
+        "laneAt": 57,
+        "scoreboardAt": 1820,
+        "finalHudAt": 1804,
+        "notes": "The chapter begins with a short crossfade from the spoiler; t10 is still late-game teaser and t11 contains both images. At t12 the live level-one Rift game and full edited rune page are clean. The starting HUD shows Flash and Barrier. Caitlyn faces Kassadin in mid at in-game 2:00. The final Nexus fight at 31:07 shows 20/3/4 and all six slots, and the final client Stats tab confirms that KDA. B. F. Sword and the trinket are excluded. The 31:12 victory progression screen shows Master 202 LP and patch 25.19. Arena Round 1, later rounds and first-place client results establish the remaining chapter as Arena.",
+        "summonerSpellsAt": 13,
+        "rankSource": "footage",
+        "rankAt": 1819,
+        "runeSource": "footage",
+        "runesAt": 13
+      }
+    },
+    {
+      "videoId": "qbN0sFGEYVg",
+      "startSeconds": 11,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Veigar",
+      "patch": "15.18.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 6,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        4645,
+        2503,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qbN0sFGEYVg&t=1290s",
+        "gameplayAt": 12,
+        "laneAt": 45,
+        "scoreboardAt": 1290,
+        "notes": "The opening spoiler is an isolated late-game highlight. The published 00:11 marker crossfades into a fresh Rift game before minions meet. The edited overlay and HUD show the full rune page and Flash/Teleport. Mel faces Veigar in mid at 01:56 in game, with the targeted portrait at 02:20 corroborating the matchup. The 22:25 Ranked Solo/Duo victory scoreboard confirms kirby with hair's 14/6/6 and completed inventory. Dark Seal, Control Ward and Stealth Ward are excluded. The client shows patch 25.18. The last chapter is Arena in its opening, middle and late footage. The targeted postgame recovery at 21:23 shows the account's own Progression page before it loads, with the cursor already on View Advanced Details. The next frame shows advanced statistics. The remaining postgame footage inspects other players' profiles, so no own-account tier can be read. The agreed assumed-Master fallback applies.",
+        "summonerSpellsAt": 13,
+        "runeSource": "footage",
+        "runesAt": 13,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "ikHnWW5AePc",
+      "startSeconds": 919,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.19.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": null,
+      "items": [
+        4646,
+        3020,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ikHnWW5AePc&t=2214s",
+        "gameplayAt": 919,
+        "laneAt": 976,
+        "scoreboardAt": 2214,
+        "notes": "The previous game's final scoreboard remains visible around 15:18, and actual new LeBlanc gameplay appears at 15:19. LeBlanc starts with Flash and Ignite and faces Vladimir in mid at 2:08 in-game. Her second game's initial stats are 27 AP and 753 max health, different from Game 1, and the scoreboard also displays a different secondary rune path icon. The 25.19 Ranked Solo/Duo client confirms a 9/2/4 victory at 22:06. The finished inventory is Stormsurge, Sorcerer's Shoes and Luden's Companion. Oblivion Orb, Dark Seal, Hextech Alternator and the Stealth Ward trinket are excluded. The ControlMageEGirl progression screen shows Master 229 LP. The final chapter shows Arena Round 1 at 37:21, Round 7 at 50:20 and the Arena ending at 1:03:20. The complete second opening through in-game 2:08 and the postgame client do not expose a full rune page.",
+        "summonerSpellsAt": 919,
+        "rankSource": "footage",
+        "rankAt": 2202,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 976,
+            "reason": "Reviewed the entire actual second game opening from 15:19 through 16:16 and its postgame client. No complete rune card was displayed. The secondary-path icon and initial AP/HP differ from the first game, so the first page cannot be inherited.",
+            "source": "https://www.youtube.com/watch?v=ikHnWW5AePc&t=976s"
           }
         }
       }
