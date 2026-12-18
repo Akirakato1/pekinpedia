@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:31:14.967Z",
+  "updatedAt": "2026-12-18T21:33:01.846Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17108,7 +17108,7 @@
       "title": "Permashield Attack Speed Vi is hilarious | Viewer Picks to Challenger | Naafiri ADC, Aphelios, Nilah",
       "publishedAt": "2025-05-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Naafiri",
         "Vi",
@@ -17134,7 +17134,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-23T02:19:45.000Z",
-      "durationSeconds": 6029
+      "durationSeconds": 6029,
+      "reviewedGameStarts": [
+        0,
+        1487,
+        3427,
+        4377
+      ]
     },
     {
       "id": "MNx5tRRal_k",
@@ -24973,68 +24979,227 @@
       "startSeconds": 0,
       "champion": "Naafiri",
       "lane": "bot",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Kaisa",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8100,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8017
+        ],
+        "secondary": [
+          8143,
+          8135
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6697,
+        3171,
+        3071,
+        3161
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hybEEnzOiFI&t=0s",
-        "label": "Naafiri ADC",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hybEEnzOiFI&t=1482s",
+        "label": "Final scoreboard",
+        "notes": "Early bot footage against Kai'Sa with Soraka, starting rune overlay and spells; final scoreboard confirms 10/3/9 and promotion to Diamond III.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1482,
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1482,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 2
+      },
+      "role": "bot",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "hybEEnzOiFI",
       "startSeconds": 1487,
       "champion": "Vi",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Shen",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 9,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8401,
+          8453
+        ],
+        "shards": [
+          5005,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3181,
+        3153,
+        6675,
+        3047,
+        3124
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hybEEnzOiFI&t=1487s",
-        "label": "Permashield Att Speed Vi Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hybEEnzOiFI&t=3426s",
+        "label": "Final scoreboard",
+        "notes": "Opening overlay and early top lane against Shen. Victory scoreboard confirms 8/9/0. Diamond same-video fallback.",
+        "gameplayAt": 1489,
+        "laneAt": 1545,
+        "scoreboardAt": 3426,
+        "summonerSpellsAt": 1492,
+        "runeSource": "footage",
+        "runesAt": 1492,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 0
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "hybEEnzOiFI",
       "startSeconds": 3427,
       "champion": "Aphelios",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "lane": "bot",
+      "opponent": "Corki",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 2,
+        "assists": 3
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3006,
+        6676
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hybEEnzOiFI&t=3427s",
-        "label": "Aphelios",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hybEEnzOiFI&t=4376s",
+        "label": "Final scoreboard",
+        "notes": "Bot lane with Lulu vs Corki and Karma; final own scoreboard confirms 3/2/3 and two finished items. Diamond same-video fallback.",
+        "gameplayAt": 3429,
+        "laneAt": 3485,
+        "scoreboardAt": 4376,
+        "summonerSpellsAt": 3485,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3485,
+            "reason": "Opening footage sampled through 2:05 game time with no full rune overlay. Final scoreboard shows Press the Attack, differing from the first game's Conqueror, so the same-video page cannot be used.",
+            "source": "https://www.youtube.com/watch?v=hybEEnzOiFI&t=3485s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 0
+      },
+      "role": "bot",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "hybEEnzOiFI",
       "startSeconds": 4377,
       "champion": "Nilah",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Twitch",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 6,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8299
+        ],
+        "secondary": [
+          8304,
+          8347
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6676,
+        3036,
+        3031,
+        3047
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=hybEEnzOiFI&t=4377s",
-        "label": "Nilah",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=hybEEnzOiFI&t=6027s",
+        "label": "Final scoreboard",
+        "notes": "Opening page, bot lane vs Twitch with Soraka, and final scoreboard confirming 9/6/2, final items and demotion to Diamond IV.",
+        "gameplayAt": 4379,
+        "laneAt": 4435,
+        "scoreboardAt": 6027,
+        "summonerSpellsAt": 4382,
+        "rankSource": "footage",
+        "rankAt": 6027,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 4382
+      },
+      "role": "bot",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "MNx5tRRal_k",
