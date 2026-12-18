@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:46:34.561Z",
+  "updatedAt": "2026-12-18T23:52:07.116Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18504,7 +18504,7 @@
       "title": "New Leblanc is finally here. Here's how to play her like a pro.",
       "publishedAt": "2025-04-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -18523,6 +18523,10 @@
           "seconds": 2004,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        11,
+        2004
       ]
     },
     {
@@ -85945,6 +85949,125 @@
             "source": "https://www.youtube.com/watch?v=q5axOvFr2s0&t=1673s"
           }
         }
+      }
+    },
+    {
+      "videoId": "piQXN5st8_M",
+      "startSeconds": 11,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 7,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8210,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3157,
+        4645,
+        6655,
+        3175
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=piQXN5st8_M&t=1975s",
+        "gameplayAt": 16,
+        "laneAt": 76,
+        "scoreboardAt": 1975,
+        "notes": "Opening overlay and scoreboard confirm spells and runes, early lane against Viktor. Final scoreboard confirms 16/7/5 and all six slots (four completed items including boots, plus Needlessly Large Rod and Dark Seal). Master in postgame.",
+        "summonerSpellsAt": 16,
+        "rankSource": "footage",
+        "rankAt": 2002,
+        "runeSource": "footage",
+        "runesAt": 17
+      }
+    },
+    {
+      "videoId": "piQXN5st8_M",
+      "startSeconds": 2004,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8210,
+          8237
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3020,
+        6655,
+        3041,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=piQXN5st8_M&t=3100s",
+        "gameplayAt": 2009,
+        "laneAt": 2062,
+        "scoreboardAt": 3100,
+        "notes": "New lineup against Taliyah, starting spells and lane visible; no full edited rune overlay in opening, compatible paths. Final scoreboard shows 12/0/2 victory and completed inventory. No rank tier readable.",
+        "summonerSpellsAt": 2009,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 11,
+        "runeSource": "same-video",
+        "runeFromSeconds": 11
       }
     }
   ]
