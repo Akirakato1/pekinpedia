@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:41:15.495Z",
+  "updatedAt": "2026-12-18T17:47:04.035Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15082,9 +15082,11 @@
       "title": "LETHALITY VAYNE MID IS BACK. NEARLY ONE-SHOT EACH TUMBLE.",
       "publishedAt": "2025-07-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Vayne"
+        "Vayne",
+        "Morgana",
+        "Warwick"
       ],
       "publishedTimestamp": "2025-07-21T04:13:49.000Z",
       "durationSeconds": 4024,
@@ -15105,6 +15107,14 @@
           "seconds": 2956,
           "label": "Guinsoos Warwick Top"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Lethality Vayne (Q One-Shot build)": 22
+      },
+      "reviewedGameStarts": [
+        22,
+        1346,
+        2956
       ]
     },
     {
@@ -69351,6 +69361,180 @@
         "rankAt": 3164,
         "runeSource": "footage",
         "runesAt": 1658
+      }
+    },
+    {
+      "videoId": "EQDE09lozj4",
+      "startSeconds": 22,
+      "champion": "Vayne",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 2
+      },
+      "runes": {
+        "primary": [
+          8005,
+          9111,
+          9103,
+          8017
+        ],
+        "secondaryStyle": 8200,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8000,
+        "secondary": [
+          8233,
+          8236
+        ]
+      },
+      "items": [
+        3006,
+        6699,
+        6676
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=EQDE09lozj4&t=1344s",
+        "gameplayAt": 22,
+        "laneAt": 88,
+        "scoreboardAt": 1344,
+        "notes": "Spoiler montage fades at 21; clean opening at 22. Viktor lane at 88 and honor card 1314. Victory scoreboard 1344 confirms KDA and three finished items including boots; Doran blade, BF sword and cloak excluded.",
+        "summonerSpellsAt": 22,
+        "rankSource": "footage",
+        "rankAt": 1343,
+        "runeSource": "footage",
+        "runesAt": 22
+      }
+    },
+    {
+      "videoId": "EQDE09lozj4",
+      "startSeconds": 1346,
+      "champion": "Morgana",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Kindred",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 2,
+        "assists": 16
+      },
+      "runes": {
+        "primary": [
+          8128,
+          8126,
+          8141,
+          8105
+        ],
+        "secondaryStyle": 8200,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8100,
+        "secondary": [
+          8233,
+          8232
+        ]
+      },
+      "items": [
+        6653,
+        3157,
+        3158,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=EQDE09lozj4&t=2948s",
+        "gameplayAt": 1346,
+        "laneAt": 1404,
+        "scoreboardAt": 2948,
+        "notes": "Jungle pet, Smite and opening movement confirm jungle. Honor cards at 2936 identify enemy Kindred; final scoreboard 2948 shows KDA and four qualifying finished items. Dark Seal excluded. Master carried from other observed rank in video.",
+        "summonerSpellsAt": 1346,
+        "runeSource": "footage",
+        "runesAt": 1346,
+        "rankSource": "same-video",
+        "rankFromSeconds": 22
+      }
+    },
+    {
+      "videoId": "EQDE09lozj4",
+      "startSeconds": 2956,
+      "champion": "Warwick",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Jax",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 4,
+        "assists": 4
+      },
+      "runes": {
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8400,
+        "shards": [
+          5005,
+          5008,
+          5013
+        ],
+        "primaryStyle": 8000,
+        "secondary": [
+          8444,
+          8453
+        ]
+      },
+      "items": [
+        3111,
+        3124
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=EQDE09lozj4&t=4021s",
+        "gameplayAt": 2958,
+        "laneAt": 3014,
+        "scoreboardAt": 4021,
+        "notes": "Warwick top opening runes and spells, Jax at 2:04 in-game. Victory after accepted surrender, Master progression visible; final inventory contains Mercurys Treads and Guinsoos Rageblade, remaining Tiamat Doran blade Recurve Bow components excluded.",
+        "summonerSpellsAt": 2959,
+        "rankSource": "footage",
+        "rankAt": 4015,
+        "runeSource": "footage",
+        "runesAt": 2958
       }
     }
   ]
