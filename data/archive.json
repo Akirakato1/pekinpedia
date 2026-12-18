@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:08:19.003Z",
+  "updatedAt": "2026-12-18T19:10:54.602Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15782,10 +15782,11 @@
       "title": "Who wins? 1 Million Mastery Fiora or some guy on AP Janna Top",
       "publishedAt": "2025-06-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fiora",
-        "Janna"
+        "Janna",
+        "Graves"
       ],
       "publishedTimestamp": "2025-06-29T03:23:50.000Z",
       "durationSeconds": 3470,
@@ -15798,6 +15799,10 @@
           "seconds": 1659,
           "label": "100% Crit Graves Top (1k Autos)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1659
       ]
     },
     {
@@ -72998,6 +73003,125 @@
         "runesAt": 3476,
         "rankSource": "same-video",
         "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "FBePXHsdTu4",
+      "startSeconds": 0,
+      "champion": "Janna",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Fiora",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "secondary": [
+          8009,
+          9105
+        ],
+        "secondaryStyle": 8000,
+        "primaryStyle": 8200,
+        "shards": [
+          5005,
+          5010,
+          5001
+        ],
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ]
+      },
+      "items": [
+        3171,
+        4646,
+        3041,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=FBePXHsdTu4&t=1638s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1638,
+        "notes": "Opening edited rune page, top versus Fiora, final own scoreboard excludes components. Rank inherited from later Graves progression.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1659
+      }
+    },
+    {
+      "videoId": "FBePXHsdTu4",
+      "startSeconds": 1659,
+      "champion": "Graves",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Riven",
+      "patch": "15.13.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 6,
+        "assists": 10
+      },
+      "runes": {
+        "secondary": [
+          8304,
+          8347
+        ],
+        "secondaryStyle": 8300,
+        "primaryStyle": 8000,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primary": [
+          8021,
+          9101,
+          9104,
+          8014
+        ]
+      },
+      "items": [
+        6673,
+        3047,
+        6676,
+        3031,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=FBePXHsdTu4&t=3468s",
+        "gameplayAt": 1661,
+        "laneAt": 1717,
+        "scoreboardAt": 3468,
+        "notes": "Opening rune overlay, top Riven, final client scoreboard and Master progression.",
+        "summonerSpellsAt": 1661,
+        "rankSource": "footage",
+        "rankAt": 3438,
+        "runeSource": "footage",
+        "runesAt": 1661
       }
     }
   ]
