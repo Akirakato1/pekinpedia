@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:51:03.185Z",
+  "updatedAt": "2026-12-18T22:53:10.305Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17949,7 +17949,7 @@
       "title": "Diana Mid is SO EASY. Just land Q and they die when you're fed",
       "publishedAt": "2025-04-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Diana"
       ],
@@ -17964,6 +17964,10 @@
           "seconds": 2142,
           "label": "Game 1 (More details of Diana if new to her)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2142
       ]
     },
     {
@@ -83247,6 +83251,100 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "FiPTWmb8SnE",
+      "startSeconds": 0,
+      "champion": "Diana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 5,
+        "assists": 6
+      },
+      "runes": null,
+      "items": [
+        3089,
+        3157,
+        4645,
+        3111,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=FiPTWmb8SnE&t=2141s",
+        "gameplayAt": 24,
+        "laneAt": 58,
+        "scoreboardAt": 2141,
+        "notes": "Flash on cooldown after first-blood invade and Teleport visible on opening scoreboard; mid lane against Hwei at 1:56 game time. Final client scoreboard indicates 25.08. Own progression not readable after honors and mastery; rank inherited from the second game.",
+        "summonerSpellsAt": 24,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 58,
+            "reason": "First-minute invade and opening through first wave checked, but no full rune overlay. Scoreboard shows Phase Rush only.",
+            "source": "https://www.youtube.com/watch?v=FiPTWmb8SnE&t=58s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankFromSeconds": 2142
+      }
+    },
+    {
+      "videoId": "FiPTWmb8SnE",
+      "startSeconds": 2142,
+      "champion": "Diana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.8.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 5
+      },
+      "runes": null,
+      "items": [
+        3157,
+        3100,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=FiPTWmb8SnE&t=3356s",
+        "gameplayAt": 2147,
+        "laneAt": 2200,
+        "scoreboardAt": 3356,
+        "notes": "Opening Flash/Ignite, mid versus Yone, final client scoreboard with patch 25.08 and own Master progression shown. Opponent profile later in the clip is unrelated to own rank.",
+        "summonerSpellsAt": 2147,
+        "rankSource": "footage",
+        "rankAt": 3326,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2200,
+            "reason": "Opening through first wave checked; the full rune page is absent and the first game did not supply one.",
+            "source": "https://www.youtube.com/watch?v=FiPTWmb8SnE&t=2200s"
+          }
+        }
       }
     }
   ]
