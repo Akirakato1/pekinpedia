@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:38:04.997Z",
+  "updatedAt": "2026-12-18T17:41:15.495Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15055,9 +15055,10 @@
       "title": "PEKIN ON KATARINA?! Nah... Unless?",
       "publishedAt": "2025-07-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Katarina"
+        "Katarina",
+        "Lux"
       ],
       "publishedTimestamp": "2025-07-22T04:26:38.000Z",
       "durationSeconds": 3171,
@@ -15070,6 +15071,10 @@
           "seconds": 1659,
           "label": "Maximum Lux Mid R Build (19 Second CD)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1659
       ]
     },
     {
@@ -69228,6 +69233,124 @@
         "rankAt": 2817,
         "runeSource": "footage",
         "runesAt": 1581
+      }
+    },
+    {
+      "videoId": "hesu3hU_VfA",
+      "startSeconds": 0,
+      "champion": "Katarina",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 3,
+        "kills": 11,
+        "assists": 8
+      },
+      "runes": {
+        "secondaryStyle": 8100,
+        "secondary": [
+          8143,
+          8105
+        ],
+        "primaryStyle": 8000,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8014
+        ]
+      },
+      "items": [
+        3089,
+        4645,
+        3020,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=hesu3hU_VfA&t=1657s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1657,
+        "notes": "Opening page, Flash and Ignite, and Vladimir lane visible. Final client scoreboard shows 11/3/8, four finished items including boots, Doran shield and Amplifying Tome excluded. No tier readable in the sampled postgame frames; the same-video observed Master applies.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1659
+      }
+    },
+    {
+      "videoId": "hesu3hU_VfA",
+      "startSeconds": 1659,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zoe",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 1,
+        "kills": 9,
+        "assists": 12
+      },
+      "runes": {
+        "secondaryStyle": 8100,
+        "secondary": [
+          8126,
+          8106
+        ],
+        "primaryStyle": 8200,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ]
+      },
+      "items": [
+        3175,
+        4628,
+        3118,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        1
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=hesu3hU_VfA&t=3150s",
+        "gameplayAt": 1662,
+        "laneAt": 1717,
+        "finalHudAt": 3150,
+        "notes": "Edited rune overlay immediately before chapter time, Flash and Cleanse, Zoe mid lane. Surrender accepted in final gameplay HUD at 3150, KDA 9/1/12. Four completed items including Spellslinger shoes, both large rods excluded. Victory Master progression at 3164.",
+        "summonerSpellsAt": 1662,
+        "rankSource": "footage",
+        "rankAt": 3164,
+        "runeSource": "footage",
+        "runesAt": 1658
       }
     }
   ]
