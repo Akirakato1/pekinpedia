@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:35:37.703Z",
+  "updatedAt": "2026-12-18T20:41:09.112Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16540,7 +16540,7 @@
       "title": "MOVEMENT SPEED JHIN ACTUALLY MADE THE ENEMY MAD... lol | Kayn Mid, Zoe Mid, Yasuo Mid",
       "publishedAt": "2025-06-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Jhin",
         "Kayn",
@@ -16570,6 +16570,12 @@
           "seconds": 4695,
           "label": "Yasuo but don't int"
         }
+      ],
+      "reviewedGameStarts": [
+        8,
+        1479,
+        2846,
+        4695
       ]
     },
     {
@@ -76859,6 +76865,247 @@
         "rankSource": "same-video",
         "rankDivision": 3,
         "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "aHNeI2OM65M",
+      "startSeconds": 8,
+      "champion": "Jhin",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 13
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "primaryStyle": 8100,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondary": [
+          9103,
+          8014
+        ],
+        "primary": [
+          9923,
+          8139,
+          8140,
+          8106
+        ]
+      },
+      "items": [
+        3094,
+        3032,
+        3006,
+        3046
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=aHNeI2OM65M&t=1478s",
+        "gameplayAt": 13,
+        "laneAt": 66,
+        "scoreboardAt": 1478,
+        "notes": "The first eight seconds are a replay preview. Opening rune overlay and Ahri mid matchup verified. Final scoreboard confirms the win and 10/2/13. Own rank tier not visible in sampled client panels.",
+        "summonerSpellsAt": 13,
+        "runeSource": "footage",
+        "runesAt": 13,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 2846
+      }
+    },
+    {
+      "videoId": "aHNeI2OM65M",
+      "startSeconds": 1479,
+      "champion": "Kayn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "primaryStyle": 8100,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "primary": [
+          8128,
+          8143,
+          8140,
+          8135
+        ]
+      },
+      "items": [
+        6697,
+        3158,
+        3042
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=aHNeI2OM65M&t=2845s",
+        "gameplayAt": 1481,
+        "laneAt": 1537,
+        "scoreboardAt": 2845,
+        "notes": "Opening rune overlay and Viktor mid matchup checked. Final scoreboard confirms 8/1/8. Own rank tier not visible in sampled client panels.",
+        "summonerSpellsAt": 1481,
+        "runeSource": "footage",
+        "runesAt": 1481,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 2846
+      }
+    },
+    {
+      "videoId": "aHNeI2OM65M",
+      "startSeconds": 2846,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 2,
+        "assists": 10
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "primaryStyle": 8100,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ]
+      },
+      "items": [
+        4645,
+        3089,
+        3175,
+        6655,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=aHNeI2OM65M&t=4678s",
+        "gameplayAt": 2848,
+        "laneAt": 2904,
+        "scoreboardAt": 4678,
+        "notes": "Opening rune page and Orianna matchup confirmed. Postgame Diamond IV 19 LP and the 14/2/10 victory scoreboard verified.",
+        "summonerSpellsAt": 2848,
+        "rankSource": "footage",
+        "rankAt": 4674,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 2848
+      }
+    },
+    {
+      "videoId": "aHNeI2OM65M",
+      "startSeconds": 4695,
+      "champion": "Yasuo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Leblanc",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 5
+      },
+      "runes": {
+        "secondaryStyle": 8400,
+        "primaryStyle": 8000,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8473,
+          8242
+        ],
+        "primary": [
+          8008,
+          9101,
+          9104,
+          8299
+        ]
+      },
+      "items": [
+        3031,
+        6333,
+        3153,
+        6673,
+        3006
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=aHNeI2OM65M&t=6473s",
+        "gameplayAt": 4697,
+        "laneAt": 4753,
+        "scoreboardAt": 6473,
+        "notes": "Opening rune page and LeBlanc mid matchup checked. Final scoreboard during nexus destruction confirms 8/6/5. Shieldbow icon verified against local item art. Defeat progression shows Diamond IV 0 LP.",
+        "summonerSpellsAt": 4697,
+        "rankSource": "footage",
+        "rankAt": 6484,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 4697
       }
     }
   ]
