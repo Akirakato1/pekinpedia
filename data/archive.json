@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:55:02.292Z",
+  "updatedAt": "2026-12-18T20:02:04.838Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16204,7 +16204,7 @@
       "title": "AP Ivern Mid but make Daisy be able to Solo Kill shocked my team | AP Kai'sa Mid, Pyke Support",
       "publishedAt": "2025-06-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ivern",
         "Kaisa",
@@ -16229,6 +16229,11 @@
           "seconds": 3434,
           "label": "Pyke but buy for vision clear (Against Annoying Teammate from Previous Game)"
         }
+      ],
+      "reviewedGameStarts": [
+        33,
+        1627,
+        3434
       ]
     },
     {
@@ -75067,6 +75072,169 @@
         "runesAt": 3797,
         "rankSource": "same-video",
         "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "P2KcK_waF-U",
+      "startSeconds": 33,
+      "champion": "Ivern",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 1,
+        "kills": 7,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "shards": [
+          5007,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "secondaryStyle": 8100,
+        "primary": [
+          8005,
+          8009,
+          9105,
+          8017
+        ]
+      },
+      "items": [
+        6653,
+        3171,
+        3118,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=P2KcK_waF-U&t=1626s",
+        "gameplayAt": 35,
+        "laneAt": 91,
+        "scoreboardAt": 1626,
+        "notes": "The edited rune page, opening lane and postgame scoreboard were checked. No rank tier was visible in the checked postgame client screens.",
+        "summonerSpellsAt": 38,
+        "runeSource": "footage",
+        "runesAt": 35,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "P2KcK_waF-U",
+      "startSeconds": 1627,
+      "champion": "Kaisa",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 7,
+        "kills": 8,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8313,
+          8316
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        4628,
+        3020
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=P2KcK_waF-U&t=3429s",
+        "gameplayAt": 1629,
+        "laneAt": 1685,
+        "scoreboardAt": 3429,
+        "notes": "Opening overlay and lane were checked against the defeat scoreboard. No rank tier was visible in the checked postgame client screens.",
+        "summonerSpellsAt": 1629,
+        "runeSource": "footage",
+        "runesAt": 1629,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "P2KcK_waF-U",
+      "startSeconds": 3434,
+      "champion": "Pyke",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "TahmKench",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 6,
+        "kills": 3,
+        "assists": 15
+      },
+      "runes": null,
+      "items": [
+        4643,
+        3176,
+        3869,
+        3179,
+        3814
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=P2KcK_waF-U&t=5861s",
+        "gameplayAt": 3436,
+        "laneAt": 3503,
+        "scoreboardAt": 5861,
+        "notes": "The early invade, bot lane and postgame victory scoreboard were checked. Hail of Blades and Resolve are visible in the scoreboard. The other games use different runes. No rank tier was visible in the checked client screens.",
+        "summonerSpellsAt": 3436,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3503,
+            "reason": "The sampled opening, invade, viewer comment and first wave did not provide a complete readable rune page. The visible keystone differs from the earlier games.",
+            "source": "https://www.youtube.com/watch?v=P2KcK_waF-U&t=3503s"
+          }
+        },
+        "rankSource": "assumed-master"
       }
     }
   ]
