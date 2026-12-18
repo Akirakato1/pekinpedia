@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:03:01.911Z",
+  "updatedAt": "2026-12-18T22:10:57.316Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17486,7 +17486,7 @@
       "title": "AP Ezreal One-Shots are back. Viewer Picks to Challenger | Sera Top, AP EZ Mid, Jhin Jungle, Kalista",
       "publishedAt": "2025-05-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Seraphine",
         "Ezreal",
@@ -17512,14 +17512,20 @@
         }
       ],
       "publishedTimestamp": "2025-05-13T02:09:47.000Z",
-      "durationSeconds": 6635
+      "durationSeconds": 6635,
+      "reviewedGameStarts": [
+        0,
+        1722,
+        3273,
+        4975
+      ]
     },
     {
       "id": "fmtXF9kfE4c",
       "title": "I am SO CLOSE to DIAMOND by playing ONLY VIEWER PICKS | Morg Mid, Soraka Top, Udyr Top, AP Smolder",
       "publishedAt": "2025-05-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Morgana",
         "Soraka",
@@ -17545,7 +17551,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-12T01:33:52.000Z",
-      "durationSeconds": 5140
+      "durationSeconds": 5140,
+      "reviewedGameStarts": [
+        0,
+        932,
+        2488,
+        3332
+      ]
     },
     {
       "id": "YhPoK6A-cvQ",
@@ -27148,136 +27160,469 @@
       "startSeconds": 0,
       "champion": "Seraphine",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Singed",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3040,
+        6653,
+        3116,
+        3158,
+        3041
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=Pc6I6YxBSNA&t=0s",
-        "label": "AP Seraphine Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=Pc6I6YxBSNA&t=1721s",
+        "label": "Final scoreboard",
+        "notes": "Opening edited rune overlay, opening spells, top lane against Singed, and final client scoreboard. Postgame honors and stats were checked; no readable own rank.",
+        "gameplayAt": 18,
+        "laneAt": 24,
+        "scoreboardAt": 1721,
+        "summonerSpellsAt": 18,
+        "runeSource": "footage",
+        "runesAt": 18,
+        "rankSource": "assumed-master"
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master"
     },
     {
       "videoId": "Pc6I6YxBSNA",
       "startSeconds": 1722,
       "champion": "Ezreal",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Vladimir",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3175,
+        3100,
+        4645
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=Pc6I6YxBSNA&t=1722s",
-        "label": "AP Ezreal Mid (Watch this - Trust)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=Pc6I6YxBSNA&t=3272s",
+        "label": "Final scoreboard",
+        "notes": "Opening edited rune overlay and postgame rune breakdown, starting spells, mid lane opponent, and final scoreboard. Own rank was not readable in the postgame sequence.",
+        "gameplayAt": 1724,
+        "laneAt": 1780,
+        "scoreboardAt": 3272,
+        "summonerSpellsAt": 1724,
+        "runeSource": "footage",
+        "runesAt": 1758,
+        "rankSource": "assumed-master"
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master"
     },
     {
       "videoId": "Pc6I6YxBSNA",
       "startSeconds": 3273,
       "champion": "Jhin",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Ekko",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 8,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8021,
+          9111,
+          9103,
+          8014
+        ],
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8347
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        6676,
+        3009,
+        3094
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=Pc6I6YxBSNA&t=3273s",
-        "label": "Jhin Jungle",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=Pc6I6YxBSNA&t=4974s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune overlay and spells, jungle opening and opposing jungler, final client scoreboard. The visible opponent profile is not evidence of PekinWoof's own rank.",
+        "gameplayAt": 3275,
+        "laneAt": 3331,
+        "scoreboardAt": 4974,
+        "summonerSpellsAt": 3275,
+        "runeSource": "footage",
+        "runesAt": 3275,
+        "rankSource": "assumed-master"
+      },
+      "role": "jungle",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "master"
     },
     {
       "videoId": "Pc6I6YxBSNA",
       "startSeconds": 4975,
       "champion": "Kalista",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Malzahar",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 9,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          9111,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8473,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3172,
+        3091,
+        3302,
+        3153
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=Pc6I6YxBSNA&t=4975s",
-        "label": "Kalista",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=Pc6I6YxBSNA&t=6633s",
+        "label": "Final scoreboard",
+        "notes": "Opening edited rune page and starting spells. Actual early bot lane against Malzahar, final scoreboard. Honors, progression, and postgame stats lacked readable own rank.",
+        "gameplayAt": 4977,
+        "laneAt": 5033,
+        "scoreboardAt": 6633,
+        "summonerSpellsAt": 4980,
+        "runeSource": "footage",
+        "runesAt": 4977,
+        "rankSource": "assumed-master"
+      },
+      "role": "bot",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master"
     },
     {
       "videoId": "fmtXF9kfE4c",
       "startSeconds": 0,
       "champion": "Morgana",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "TwistedFate",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 0,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8300,
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3020
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=fmtXF9kfE4c&t=0s",
-        "label": "Morgana Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=fmtXF9kfE4c&t=931s",
+        "label": "Final scoreboard",
+        "notes": "Opening edited rune page and spells; mid lane matchup and final scoreboard; Platinum II displayed.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 931,
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 931,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 2
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "fmtXF9kfE4c",
       "startSeconds": 932,
       "champion": "Soraka",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Camille",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 7,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8444,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6621,
+        3107,
+        3158,
+        6617
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=fmtXF9kfE4c&t=932s",
-        "label": "Soraka Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=fmtXF9kfE4c&t=2487s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune overlay and Flash/Barrier, top lane against Camille and final scoreboard. No readable own rank in this game's postgame sequence.",
+        "gameplayAt": 944,
+        "laneAt": 990,
+        "scoreboardAt": 2487,
+        "summonerSpellsAt": 944,
+        "runeSource": "footage",
+        "runesAt": 944,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 0
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "fmtXF9kfE4c",
       "startSeconds": 2488,
       "champion": "Udyr",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Sett",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 1,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8005,
+          8009,
+          9105,
+          8014
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8401,
+          8473
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6697,
+        1001
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=fmtXF9kfE4c&t=2488s",
-        "label": "Lethality Udyr Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=fmtXF9kfE4c&t=3331s",
+        "label": "Final scoreboard",
+        "notes": "Opening Teleport and Ghost, edited rune page, top lane against Sett, final scoreboard. Rank inherited from this upload.",
+        "gameplayAt": 2490,
+        "laneAt": 2546,
+        "scoreboardAt": 3331,
+        "summonerSpellsAt": 2490,
+        "runeSource": "footage",
+        "runesAt": 2506,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 0
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        12,
+        6
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "fmtXF9kfE4c",
       "startSeconds": 3332,
       "champion": "Smolder",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Ziggs",
+      "patch": "15.9.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 5,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        6653,
+        4629,
+        3158
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=fmtXF9kfE4c&t=3332s",
-        "label": "AP Smolder Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=fmtXF9kfE4c&t=5138s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune overlay and spells, mid lane against Ziggs, final scoreboard and Platinum III rank in the postgame client.",
+        "gameplayAt": 3337,
+        "laneAt": 3390,
+        "scoreboardAt": 5138,
+        "summonerSpellsAt": 3337,
+        "rankSource": "footage",
+        "rankAt": 5134,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 3337
+      },
+      "role": "mid",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "platinum"
     },
     {
       "videoId": "YhPoK6A-cvQ",
