@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:41:46.208Z",
+  "updatedAt": "2026-12-18T21:43:31.225Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17258,7 +17258,7 @@
       "title": "I made AP TWITCH MID VIABLE AGAIN? | Viewer Picks to Challenger | Poppy Jg, Twitch Mid, Renata Top",
       "publishedAt": "2025-05-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Poppy",
         "Twitch",
@@ -17279,7 +17279,12 @@
         }
       ],
       "publishedTimestamp": "2025-05-19T01:45:56.000Z",
-      "durationSeconds": 6065
+      "durationSeconds": 6065,
+      "reviewedGameStarts": [
+        0,
+        2491,
+        4266
+      ]
     },
     {
       "id": "weHdHlcMjaM",
@@ -25881,51 +25886,181 @@
       "startSeconds": 0,
       "champion": "Poppy",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Karthus",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 12,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          9923,
+          8143,
+          8137,
+          8105
+        ],
+        "secondary": [
+          9111,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6697,
+        3142,
+        3814,
+        3170,
+        6676,
+        6699
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=p0WQ6x3OeVg&t=0s",
-        "label": "Lethality Poppy Jungle",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=p0WQ6x3OeVg&t=2490s",
+        "label": "Final scoreboard",
+        "notes": "Rune overlay and spell icons, early jungle clear, final scoreboard with opposing Karthus jungle and six completed items. Own progression Diamond IV.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 2490,
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 2482,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 2
+      },
+      "role": "jungle",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "p0WQ6x3OeVg",
       "startSeconds": 2491,
       "champion": "Twitch",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Malzahar",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 3,
+        "assists": 22
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          9104
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3089,
+        3171,
+        4628
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=p0WQ6x3OeVg&t=2491s",
-        "label": "AP Twitch Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=p0WQ6x3OeVg&t=4265s",
+        "label": "Final scoreboard",
+        "notes": "Phase Rush rune overlay and Flash/Ghost. Early mid lane vs Malzahar; victory scoreboard confirms 14/3/22. Same-video Diamond rank fallback.",
+        "gameplayAt": 2493,
+        "laneAt": 2549,
+        "scoreboardAt": 4265,
+        "summonerSpellsAt": 2493,
+        "runeSource": "footage",
+        "runesAt": 2493,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "p0WQ6x3OeVg",
       "startSeconds": 4266,
       "champion": "Renata",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Yorick",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 0,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8473,
+          8453
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3107,
+        3158
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=p0WQ6x3OeVg&t=4266s",
-        "label": "Renata Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=p0WQ6x3OeVg&t=6063s",
+        "label": "Final scoreboard",
+        "notes": "Full opening rune overlay and spells, top lane vs Yorick. Final defeat scoreboard confirms 0/5/12 and three completed items. Same-video Diamond rank fallback.",
+        "gameplayAt": 4268,
+        "laneAt": 4324,
+        "scoreboardAt": 6063,
+        "summonerSpellsAt": 4268,
+        "runeSource": "footage",
+        "runesAt": 4271,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 0
+      },
+      "role": "top",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "weHdHlcMjaM",
