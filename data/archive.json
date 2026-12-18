@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2023-01-01",
-  "updatedAt": "2026-12-18T00:01:30.434Z",
+  "updatedAt": "2026-12-18T00:11:14.674Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -12007,7 +12007,7 @@
       "title": "When AP Chogath can Q into Ult and kill anyone with 1400 damage R",
       "publishedAt": "2025-11-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Chogath"
       ],
@@ -12030,6 +12030,14 @@
           "seconds": 3328,
           "label": "Arena God Run Chogath"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 5,
+        "Game 2": 1346
+      },
+      "reviewedGameStarts": [
+        5,
+        1346
       ]
     },
     {
@@ -12037,7 +12045,7 @@
       "title": "This is why Taliyah Mid is popular with Pro Players",
       "publishedAt": "2025-11-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Taliyah"
       ],
@@ -12052,6 +12060,9 @@
           "seconds": 1638,
           "label": "Arena Taliyah"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12059,7 +12070,7 @@
       "title": "Rylais first Brand Mid is extremely goofy but also insane",
       "publishedAt": "2025-10-31",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Brand"
       ],
@@ -12074,6 +12085,9 @@
           "seconds": 2047,
           "label": "Arena"
         }
+      ],
+      "reviewedGameStarts": [
+        0
       ]
     },
     {
@@ -12081,7 +12095,7 @@
       "title": "This is why everyone hates Yone Mid",
       "publishedAt": "2025-10-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Yone"
       ],
@@ -12104,6 +12118,14 @@
           "seconds": 2523,
           "label": "Game 2 (Scrapped Video)"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Game 1": 22,
+        "Game 2 (Scrapped Video)": 2524
+      },
+      "reviewedGameStarts": [
+        22,
+        2524
       ]
     },
     {
@@ -16084,21 +16106,40 @@
     {
       "id": "sLFolPKcLp8",
       "title": "The most ridiculous request so far | Lillia Mid Car Metaphors, Hwei Mid, CRIT Darius, Shroom Teemo",
-      "publishedAt": null,
+      "publishedAt": "2025-05-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Darius",
         "Hwei",
         "Lillia",
         "Teemo"
+      ],
+      "publishedTimestamp": "2025-05-26T02:21:18.000Z",
+      "durationSeconds": 8402,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Lillia Mid but explain her in Car Metaphors"
+        },
+        {
+          "seconds": 2133,
+          "label": "Hwei Mid but be extremely educational"
+        },
+        {
+          "seconds": 3619,
+          "label": "Full Crit Darius Top"
+        },
+        {
+          "seconds": 5890,
+          "label": "Shroom Teemo"
+        }
       ]
     },
     {
       "id": "C_it92eZ4eI",
       "title": "A viewer asked to return to Blue Card TF | Viewer Picks to Challenger | Zeri Mid, Rell Top, RPG Sion",
-      "publishedAt": "2025-05-24",
+      "publishedAt": "2025-05-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16124,12 +16165,14 @@
           "seconds": 5017,
           "label": "RPG Sion Top (Build like RPG Character)"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-25T01:25:23.000Z",
+      "durationSeconds": 7032
     },
     {
       "id": "B8RY6forbPU",
       "title": "MASTERS HERE I COME | Viewer Picks to Challenger | AP Nasus, Teemo Jg, Jhin Mid, Liss Sup, AP Kaisa",
-      "publishedAt": "2025-05-23",
+      "publishedAt": "2025-05-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16160,12 +16203,14 @@
           "seconds": 5824,
           "label": "AP Kaisa Mid"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-24T02:41:51.000Z",
+      "durationSeconds": 6691
     },
     {
       "id": "hybEEnzOiFI",
       "title": "Permashield Attack Speed Vi is hilarious | Viewer Picks to Challenger | Naafiri ADC, Aphelios, Nilah",
-      "publishedAt": "2025-05-22",
+      "publishedAt": "2025-05-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "partial",
       "champions": [
@@ -16191,7 +16236,9 @@
           "seconds": 4377,
           "label": "Nilah"
         }
-      ]
+      ],
+      "publishedTimestamp": "2025-05-23T02:19:45.000Z",
+      "durationSeconds": 6029
     },
     {
       "id": "MNx5tRRal_k",
@@ -66386,6 +66433,362 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 8
+      }
+    },
+    {
+      "videoId": "-E_mXXVc_0k",
+      "startSeconds": 0,
+      "champion": "Taliyah",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8141,
+          8135
+        ],
+        "secondary": [
+          8226,
+          8233
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        4646,
+        2503,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-E_mXXVc_0k&t=1618s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1618,
+        "notes": "Taliyah starts with Flash and Teleport and faces Sylas in mid at in-game 2:02. The last in-game scoreboard and 25.21 Ranked Solo/Duo postgame stats confirm 8/6/12 and a victory at 28:05. The finished inventory is Rabadon's Deathcap, Stormsurge, Blackfire Torch and Spellslinger's Shoes. Dark Seal and the trinket are excluded. The client advances from Honors to Advanced Details without a readable player rank. The subsequent Arena chapter shows Round 7 at 38:33 and Round 14 at 49:32.",
+        "summonerSpellsAt": 4,
+        "runeSource": "footage",
+        "runesAt": 4,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "zfPi59yjwHY",
+      "startSeconds": 0,
+      "champion": "Brand",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 6,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8304,
+          8410
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        3020,
+        6653,
+        8010
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=zfPi59yjwHY&t=2040s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 2040,
+        "notes": "Brand carries Flash and Ghost and his full rune overlay appears at 0:04. The early wave shows Ahri trading with him in mid at 1:55. His own progression shows Master at 10 LP. The 34:42 victory scoreboard records 7/6/18, the four finished items, Doran’s Ring and a Needlessly Large Rod component. The client footer shows patch 25.21. The remainder is Arena, with round six and round fourteen visible.",
+        "summonerSpellsAt": 0,
+        "rankSource": "footage",
+        "rankAt": 2038,
+        "runeSource": "footage",
+        "runesAt": 4
+      }
+    },
+    {
+      "videoId": "zYMru-kAbeQ",
+      "startSeconds": 5,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 0,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3041,
+        4646,
+        3170
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=zYMru-kAbeQ&t=1333s",
+        "gameplayAt": 5,
+        "laneAt": 64,
+        "scoreboardAt": 1333,
+        "finalHudAt": 1280,
+        "notes": "The short opening spoiler repeats Game 2's late pink-and-white Cho'Gath fight. The footage crossfades to Game 1 at 0:05, one second before the published marker. The different lineup and level-one fight mark the new game. The starting HUD shows Flash and Ignite, and the edited overlay shows the full rune page. Cho'Gath faces Katarina in mid at 01:53 in game. The late HUD and 22:20 Ranked Solo/Duo victory scoreboard verify kirby with hair's 8/0/4 and finished inventory. Doran's Ring and Oracle Lens are excluded. The Progression screen shows Master and the client shows patch 25.21.",
+        "summonerSpellsAt": 16,
+        "rankSource": "footage",
+        "rankAt": 1309,
+        "runeSource": "footage",
+        "runesAt": 29
+      }
+    },
+    {
+      "videoId": "zYMru-kAbeQ",
+      "startSeconds": 1346,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3009,
+        3089,
+        4646,
+        3135
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=zYMru-kAbeQ&t=3312s",
+        "gameplayAt": 1346,
+        "laneAt": 1388,
+        "scoreboardAt": 3312,
+        "finalHudAt": 3284,
+        "notes": "The Game 1 scoreboard remains at the published 22:25 marker. At 22:26 a fresh clock, lineup and opening inventory mark the new game. The starting HUD shows Flash and Barrier, and Cho'Gath faces Talon in mid at 01:59 in game. The late HUD and 33:46 Ranked Solo/Duo victory scoreboard verify kirby with hair's 12/3/9 and finished inventory. Dark Seal and Oracle Lens are excluded. The Progression screen shows Master and the client shows patch 25.21. The second opening through the first waves shows no full rune overlay. Both scoreboards show Hail of Blades and Sorcery, and the Doran's Ring starts show 744 maximum health, 27 ability power, 0.66 attack speed and 355 movement speed. Game 2 uses the same-video rune fallback. The final chapter is Arena in its first round, midpoint and closing rounds.",
+        "summonerSpellsAt": 1346,
+        "rankSource": "footage",
+        "rankAt": 3311,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 5
+      }
+    },
+    {
+      "videoId": "XG07QphDNdg",
+      "startSeconds": 22,
+      "champion": "Yone",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.21.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          9101,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3153,
+        6673,
+        3006
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=XG07QphDNdg&t=1390s",
+        "gameplayAt": 22,
+        "laneAt": 79,
+        "scoreboardAt": 1390,
+        "notes": "The level-one Yone cut is clean at t=22, after the teaser crossfade. Yone faces Azir mid at 2:08 in-game. Own progression shows Master, and the scoreboard confirms the 11/1/7 victory after 23:31 on client patch 25.21.",
+        "summonerSpellsAt": 28,
+        "rankSource": "footage",
+        "rankAt": 1387,
+        "runeSource": "footage",
+        "runesAt": 22
+      }
+    },
+    {
+      "videoId": "XG07QphDNdg",
+      "startSeconds": 2524,
+      "champion": "Yone",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Fizz",
+      "patch": null,
+      "kda": {
+        "assists": 8,
+        "kills": 7,
+        "deaths": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          9101,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3153,
+        6673,
+        3006
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=XG07QphDNdg&t=4110s",
+        "gameplayAt": 2524,
+        "laneAt": 2574,
+        "finalHudAt": 4110,
+        "notes": "The intervening chapter shows Arena combat rounds and its scoreboard. Its postgame cuts to a separate live level-one Rift game at t=2524. Yone faces Fizz mid at exactly 2:00 in-game. No separate full rune overlay appears in the sampled opening through t=2581. The final Tab at t=4110 shows 7/7/8 and the inventory. The blue Nexus destruction and red defeat animation immediately follow. This clip ends during the defeat animation before the client rank and patch appear.",
+        "summonerSpellsAt": 2530,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 22,
+        "runeSource": "same-video",
+        "runeFromSeconds": 22
       }
     }
   ]
