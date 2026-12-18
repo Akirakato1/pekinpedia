@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:18:52.614Z",
+  "updatedAt": "2026-12-18T18:22:03.277Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15394,9 +15394,11 @@
       "title": "When Ryze gets the quaternity of Lost Chapters and begins throwing nukes",
       "publishedAt": "2025-07-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Ryze"
+        "Ryze",
+        "Briar",
+        "Azir"
       ],
       "publishedTimestamp": "2025-07-10T03:14:11.000Z",
       "durationSeconds": 5118,
@@ -15413,6 +15415,11 @@
           "seconds": 3438,
           "label": "Azir Top and explain why buffs would be bad for him"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1760,
+        3438
       ]
     },
     {
@@ -70848,6 +70855,183 @@
         "rankAt": 4149,
         "runeSource": "footage",
         "runesAt": 2354
+      }
+    },
+    {
+      "videoId": "wXWmcAGyaXg",
+      "startSeconds": 0,
+      "champion": "Ryze",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 8,
+        "assists": 9,
+        "kills": 15
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8473,
+          8451
+        ],
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3040,
+        3111,
+        2503,
+        3118,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wXWmcAGyaXg&t=1759s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1759,
+        "notes": "Opening rune page including ability haste shard verified by zoom. Flash teleport; Azir mid. The in-video final client scoreboard matches the featured Ryze game, 15/8/9 plus five finished items. Large Rod excluded. Own tier absent from sampled frames, use same-video Master.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1760
+      }
+    },
+    {
+      "videoId": "wXWmcAGyaXg",
+      "startSeconds": 1760,
+      "champion": "Briar",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Camille",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 5,
+        "assists": 9,
+        "kills": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          9111,
+          9105,
+          8299
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3748,
+        3071,
+        3173,
+        6610
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wXWmcAGyaXg&t=3437s",
+        "gameplayAt": 1762,
+        "laneAt": 1818,
+        "scoreboardAt": 3437,
+        "notes": "Opening rune overlay Flash Ignite, Camille top lane. Final postgame scoreboard confirms 8/5/9 and four completed items including Chainlaced Crushers. Doran blade and Caulfield Warhammer excluded. Master progression at 3433.",
+        "summonerSpellsAt": 1762,
+        "rankSource": "footage",
+        "rankAt": 3433,
+        "runeSource": "footage",
+        "runesAt": 1762
+      }
+    },
+    {
+      "videoId": "wXWmcAGyaXg",
+      "startSeconds": 3438,
+      "champion": "Azir",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Aatrox",
+      "patch": "15.13.1",
+      "kda": {
+        "deaths": 4,
+        "assists": 8,
+        "kills": 7
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        3157,
+        3115,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wXWmcAGyaXg&t=5116s",
+        "gameplayAt": 3440,
+        "laneAt": 3496,
+        "scoreboardAt": 5116,
+        "notes": "Opening rune overlay and Flash Teleport. Aatrox top, confirmed by final scoreboard. Victory 7/4/8 and three finished items including upgraded boots. Two Large Rods excluded. Master progression 5112.",
+        "summonerSpellsAt": 3496,
+        "rankSource": "footage",
+        "rankAt": 5112,
+        "runeSource": "footage",
+        "runesAt": 3440
       }
     }
   ]
