@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T16:09:36.760Z",
+  "updatedAt": "2026-12-18T16:10:48.622Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18244,50 +18244,106 @@
     {
       "id": "eLsGhGZ0cjw",
       "title": "How to play Leblanc like a god (18 Kills, Multiple One-Shots, High Elo)",
-      "publishedAt": null,
+      "publishedAt": "2025-03-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-12T02:42:26.000Z",
+      "durationSeconds": 4063,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 1)"
+        },
+        {
+          "seconds": 8,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2337,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "VkHj884fDnM",
       "title": "Nidalee but my spear hits for 4750 since I have 1800 AP. (240% AP Ratio on Q?!)",
-      "publishedAt": null,
+      "publishedAt": "2025-03-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Nidalee"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-11T02:12:05.000Z",
+      "durationSeconds": 2848,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2)"
+        },
+        {
+          "seconds": 9,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1512,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "F6aAyuzfHpY",
       "title": "ARENA has NEVER BEEN BETTER. Finding Secret SHARDHOLDER ANVIL. Ezreal Ults EVERY 2 SECONDS & MORE.",
-      "publishedAt": null,
+      "publishedAt": "2025-03-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Ezreal"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-10T03:50:57.000Z",
+      "durationSeconds": 4133,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "13000 HP Vladimir"
+        },
+        {
+          "seconds": 1452,
+          "label": "Automatic Trueshot Barrage every 2 seconds"
+        },
+        {
+          "seconds": 2653,
+          "label": "No Item Shardholder 20+ Anvils"
+        }
+      ]
     },
     {
       "id": "nV-Rwx2OEaY",
       "title": "My Challenger teammate said to ff, but you never surrender with The Gar (Veigar)",
-      "publishedAt": null,
+      "publishedAt": "2025-03-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Veigar"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-03-09T03:20:57.000Z",
+      "durationSeconds": 4250,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Game 2)"
+        },
+        {
+          "seconds": 42,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1774,
+          "label": "Game 2 (Title Reference Game)"
+        }
+      ]
     },
     {
       "id": "Ojo2UVH4KjE",
