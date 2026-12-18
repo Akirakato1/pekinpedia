@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:54:34.317Z",
+  "updatedAt": "2026-12-18T21:59:20.863Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17408,7 +17408,7 @@
       "title": "WHAT AM I BEING ASKED TO PLAY? | Viewer Picks to Challenger | Panth Top, Trundle Jg, Bard, Quinn Sup",
       "publishedAt": "2025-05-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Pantheon",
         "Trundle",
@@ -17434,7 +17434,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-15T01:02:33.000Z",
-      "durationSeconds": 6868
+      "durationSeconds": 6868,
+      "reviewedGameStarts": [
+        0,
+        1567,
+        3330,
+        5071
+      ]
     },
     {
       "id": "exedoAuAqmI",
@@ -26655,68 +26661,242 @@
       "startSeconds": 0,
       "champion": "Pantheon",
       "lane": "top",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Shen",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8446,
+          8444
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6692,
+        3047,
+        3161,
+        3071
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=OcrQAKr-pCg&t=0s",
-        "label": "Panth Top",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=OcrQAKr-pCg&t=1566s",
+        "label": "Final scoreboard",
+        "notes": "Opening page/spells; Shen top early. Victory scoreboard confirms 9/2/3 and four completed items. Same-video Emerald fallback.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1566,
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1567
+      },
+      "role": "top",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "OcrQAKr-pCg",
       "startSeconds": 1567,
       "champion": "Trundle",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Diana",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 4,
+        "assists": 23
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8351,
+          8321,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3107,
+        3190,
+        4005,
+        3009,
+        3050
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=OcrQAKr-pCg&t=1567s",
-        "label": "Pillar Max Trundle Jungle (Must Watch imo)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=OcrQAKr-pCg&t=3329s",
+        "label": "Final scoreboard",
+        "notes": "Opening Glacial Augment page and spells with early jungle clear; own victory scoreboard confirms opponent Diana, 4/4/23, build, and promotion to Emerald II.",
+        "gameplayAt": 1569,
+        "laneAt": 1625,
+        "scoreboardAt": 3329,
+        "summonerSpellsAt": 1569,
+        "rankSource": "footage",
+        "rankAt": 3329,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 1569
+      },
+      "role": "jungle",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "OcrQAKr-pCg",
       "startSeconds": 3330,
       "champion": "Bard",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Soraka",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 4,
+        "assists": 24
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8100,
+        "primary": [
+          8360,
+          8321,
+          8313,
+          8347
+        ],
+        "secondary": [
+          8140,
+          8106
+        ],
+        "shards": [
+          5005,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3176,
+        3091,
+        3876,
+        6653
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=OcrQAKr-pCg&t=3330s",
-        "label": "Polypuff Unsealed Spellbook Bard",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "final-hud",
+        "source": "https://www.youtube.com/watch?v=OcrQAKr-pCg&t=5035s",
+        "label": "Final game HUD",
+        "notes": "Opening Spellbook overlay and Flash/Ignite before swaps. Soraka confirmed via target portrait at 3360 and ending honor screen. Late scoreboard at 5015 and HUD at 5035 show unchanged inventory and final 4/4/24. Forever Forward icon confirmed at 4960 before cooldown, Solstice Sleigh and core items confirmed from enlarged scoreboard. Same-video Emerald fallback.",
+        "gameplayAt": 3332,
+        "laneAt": 3360,
+        "finalHudAt": 5035,
+        "summonerSpellsAt": 3332,
+        "runeSource": "footage",
+        "runesAt": 3335,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1567
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "OcrQAKr-pCg",
       "startSeconds": 5071,
       "champion": "Quinn",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Galio",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 2,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3013,
+        3142,
+        3877,
+        6695,
+        3814
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=OcrQAKr-pCg&t=5071s",
-        "label": "Quinn Support (With ADC Rager)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=OcrQAKr-pCg&t=6866s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune overlay and spells, bot support against Galio alongside Twisted Fate. Own victory scoreboard confirms KDA, support item, and full items; Emerald II progression.",
+        "gameplayAt": 5073,
+        "laneAt": 5129,
+        "scoreboardAt": 6866,
+        "summonerSpellsAt": 5083,
+        "rankSource": "footage",
+        "rankAt": 6862,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 5083
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "exedoAuAqmI",
