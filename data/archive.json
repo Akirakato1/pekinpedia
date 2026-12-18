@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:23:46.130Z",
+  "updatedAt": "2026-12-18T20:27:01.423Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16431,10 +16431,11 @@
       "title": "I FOUND TYLER1. WHO WILL CARRY? ME OR HIM. | Tahm Top, Miss Fortune Mid, Diana Jungle",
       "publishedAt": "2025-06-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Diana",
-        "MissFortune"
+        "MissFortune",
+        "TahmKench"
       ],
       "publishedTimestamp": "2025-06-10T01:02:51.000Z",
       "durationSeconds": 5021,
@@ -16455,6 +16456,11 @@
           "seconds": 3597,
           "label": "Diana Jungle"
         }
+      ],
+      "reviewedGameStarts": [
+        25,
+        2150,
+        3597
       ]
     },
     {
@@ -76312,6 +76318,187 @@
         "rankDivision": 2,
         "runeSource": "footage",
         "runesAt": 4848
+      }
+    },
+    {
+      "videoId": "ssAghB9-01Q",
+      "startSeconds": 25,
+      "champion": "TahmKench",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gnar",
+      "patch": "15.11.1",
+      "kda": {
+        "deaths": 5,
+        "assists": 18,
+        "kills": 7
+      },
+      "runes": {
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8410
+        ],
+        "primary": [
+          8437,
+          8401,
+          8444,
+          8453
+        ],
+        "primaryStyle": 8400,
+        "shards": [
+          5005,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3084,
+        4633,
+        3068,
+        3047
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ssAghB9-01Q&t=2149s",
+        "gameplayAt": 27,
+        "laneAt": 83,
+        "scoreboardAt": 2149,
+        "notes": "Opening 25 seconds are a game-two spoiler. Tahm Kench top versus Gnar begins at 25. Final scoreboard confirms 7/5/18. No visible own rank tier in postgame panels.",
+        "summonerSpellsAt": 27,
+        "runeSource": "footage",
+        "runesAt": 27,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 3597
+      }
+    },
+    {
+      "videoId": "ssAghB9-01Q",
+      "startSeconds": 2150,
+      "champion": "MissFortune",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "15.11.1",
+      "kda": {
+        "deaths": 2,
+        "assists": 9,
+        "kills": 18
+      },
+      "runes": {
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8345
+        ],
+        "primary": [
+          8005,
+          8009,
+          9103,
+          8014
+        ],
+        "primaryStyle": 8000,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        3072,
+        3508,
+        3009,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ssAghB9-01Q&t=3596s",
+        "gameplayAt": 2152,
+        "laneAt": 2208,
+        "scoreboardAt": 3596,
+        "notes": "Opening overlay and Malzahar mid verified, final in-video match-history scoreboard confirms win and 18/2/9. Own rank tier was not displayed in checked postgame screens.",
+        "summonerSpellsAt": 2155,
+        "runeSource": "footage",
+        "runesAt": 2155,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 3597
+      }
+    },
+    {
+      "videoId": "ssAghB9-01Q",
+      "startSeconds": 3597,
+      "champion": "Diana",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Udyr",
+      "patch": "15.11.1",
+      "kda": {
+        "deaths": 3,
+        "assists": 11,
+        "kills": 14
+      },
+      "runes": {
+        "secondaryStyle": 8300,
+        "secondary": [
+          8304,
+          8347
+        ],
+        "primary": [
+          8010,
+          9111,
+          9104,
+          8014
+        ],
+        "primaryStyle": 8000,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3111,
+        8020,
+        4633,
+        3115
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ssAghB9-01Q&t=5019s",
+        "gameplayAt": 3599,
+        "laneAt": 3655,
+        "scoreboardAt": 5019,
+        "notes": "Opening rune page and own jungle clear confirmed. Udyr opposing jungle and final win scoreboard checked. Diamond II 98 LP visible.",
+        "summonerSpellsAt": 3602,
+        "rankSource": "footage",
+        "rankAt": 5015,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 3599
       }
     }
   ]
