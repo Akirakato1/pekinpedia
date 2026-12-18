@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:08:05.662Z",
+  "updatedAt": "2026-12-18T20:13:38.650Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16312,7 +16312,7 @@
       "title": "ONE WIN FROM MASTERS AND THIS HAPPENS... | No Cooldown Max CDR Ashe, Quinn Mid, Veigar Mid",
       "publishedAt": "2025-06-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ashe",
         "Quinn",
@@ -16337,6 +16337,11 @@
           "seconds": 3391,
           "label": "Veigar Mid but do Veigar quotes each kill"
         }
+      ],
+      "reviewedGameStarts": [
+        56,
+        1652,
+        3391
       ]
     },
     {
@@ -75585,6 +75590,171 @@
         "runesAt": 3347,
         "rankSource": "same-video",
         "rankFromSeconds": 1833
+      }
+    },
+    {
+      "videoId": "roLySDSA-u0",
+      "startSeconds": 56,
+      "champion": "Ashe",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Senna",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 13,
+        "assists": 19,
+        "deaths": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "secondaryStyle": 8000
+      },
+      "items": [
+        6697,
+        3171,
+        3042,
+        3071,
+        6696
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=roLySDSA-u0&t=1640s",
+        "gameplayAt": 58,
+        "laneAt": 114,
+        "scoreboardAt": 1640,
+        "notes": "Intro is a preview. Actual Ashe game starts at 56. Both teams and bot matchup confirmed in final scoreboard. The promotion screen reports Master and the scoreboard shows 13/3/19.",
+        "summonerSpellsAt": 61,
+        "rankSource": "footage",
+        "rankAt": 1627,
+        "runeSource": "footage",
+        "runesAt": 61
+      }
+    },
+    {
+      "videoId": "roLySDSA-u0",
+      "startSeconds": 1652,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Leblanc",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 10,
+        "assists": 7,
+        "deaths": 6
+      },
+      "runes": null,
+      "items": [
+        6698,
+        6676,
+        3013,
+        3031
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=roLySDSA-u0&t=3327s",
+        "gameplayAt": 1654,
+        "laneAt": 1671,
+        "finalHudAt": 3327,
+        "notes": "Game opens during the first wave against LeBlanc. The viewer comment during the previous postgame names Electrocute. Final HUD at 29:38 shows 10/6/7 with the same inventory before the victory animation. No readable rank tier in the checked postgame frames.",
+        "summonerSpellsAt": 1654,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1707,
+            "reason": "The early lane and first-wave interval had no readable full rune overlay. Electrocute is visibly different from Ashe and Veigar pages.",
+            "source": "https://www.youtube.com/watch?v=roLySDSA-u0&t=1707s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankFromSeconds": 56
+      }
+    },
+    {
+      "videoId": "roLySDSA-u0",
+      "startSeconds": 3391,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Heimerdinger",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 6,
+        "assists": 7,
+        "deaths": 2
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8369,
+          8304,
+          8345,
+          8347
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "secondaryStyle": 8200
+      },
+      "items": [
+        6657,
+        3089,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=roLySDSA-u0&t=4867s",
+        "gameplayAt": 3393,
+        "laneAt": 3449,
+        "scoreboardAt": 4867,
+        "notes": "The opening rune page and Heimerdinger mid matchup are confirmed. Master 61 LP and final scoreboard 6/2/7 are shown. Starting ring, Dark Seal and Aether Wisp excluded.",
+        "summonerSpellsAt": 3393,
+        "rankSource": "footage",
+        "rankAt": 4863,
+        "runeSource": "footage",
+        "runesAt": 3393
       }
     }
   ]
