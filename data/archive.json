@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T20:31:42.491Z",
+  "updatedAt": "2026-12-18T20:35:37.703Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16507,7 +16507,7 @@
       "title": "AD CRIT AHRI is INSANE. Charm into Crits then chase with ult | Azir Top, Bel'veth Support",
       "publishedAt": "2025-06-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ahri",
         "Azir",
@@ -16528,6 +16528,11 @@
           "seconds": 2881,
           "label": "Belveth Support"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1945,
+        2881
       ]
     },
     {
@@ -76675,6 +76680,185 @@
         "rankDivision": 2,
         "runeSource": "footage",
         "runesAt": 3599
+      }
+    },
+    {
+      "videoId": "pLbA4NouZf0",
+      "startSeconds": 0,
+      "champion": "Ahri",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Xayah",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 7,
+        "assists": 9
+      },
+      "runes": {
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8299
+        ],
+        "secondaryStyle": 8100,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8139,
+          8106
+        ],
+        "primaryStyle": 8000
+      },
+      "items": [
+        6675,
+        3172,
+        3032,
+        3031,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        1
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pLbA4NouZf0&t=1944s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1944,
+        "notes": "Ahri is the bot carry with Alistar support and lanes against Xayah. Opening rune page and final victory scoreboard verified. Promotion to Diamond III is visible.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1944,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "pLbA4NouZf0",
+      "startSeconds": 1945,
+      "champion": "Azir",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Chogath",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 4,
+        "assists": 1
+      },
+      "runes": {
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondaryStyle": 8200,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "primaryStyle": 8000
+      },
+      "items": [
+        3115,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pLbA4NouZf0&t=2880s",
+        "gameplayAt": 1947,
+        "laneAt": 2003,
+        "scoreboardAt": 2880,
+        "notes": "Opening rune overlay and ChoGath top lane checked. Final win scoreboard confirms 7/4/1. No own rank tier visible in sampled client screens.",
+        "summonerSpellsAt": 1947,
+        "runeSource": "footage",
+        "runesAt": 1947,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "pLbA4NouZf0",
+      "startSeconds": 2881,
+      "champion": "Belveth",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Pyke",
+      "patch": "15.11.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 7,
+        "assists": 7
+      },
+      "runes": {
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondaryStyle": 8300,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8306,
+          8347
+        ],
+        "primaryStyle": 8100
+      },
+      "items": [
+        3170,
+        3142,
+        3877,
+        3742
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pLbA4NouZf0&t=4531s",
+        "gameplayAt": 2883,
+        "laneAt": 2939,
+        "scoreboardAt": 4531,
+        "notes": "Opening fight, delayed rune overlay, support item and Pyke bot matchup verified. Final win scoreboard confirms 8/7/7. Components excluded and no own rank tier visible in sampled postgame screens.",
+        "summonerSpellsAt": 2886,
+        "runeSource": "footage",
+        "runesAt": 2900,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 0
       }
     }
   ]
