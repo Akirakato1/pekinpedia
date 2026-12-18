@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:27:20.842Z",
+  "updatedAt": "2026-12-18T17:34:51.026Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14991,9 +14991,10 @@
       "title": "When Blue Kayn gets 540 AD and the enemy clumps together...",
       "publishedAt": "2025-07-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Kayn"
+        "Kayn",
+        "Sivir"
       ],
       "publishedTimestamp": "2025-07-24T02:38:11.000Z",
       "durationSeconds": 3988,
@@ -15010,6 +15011,13 @@
           "seconds": 2067,
           "label": "Sivir ADC"
         }
+      ],
+      "verifiedChapterStarts": {
+        "Sivir ADC": 2069
+      },
+      "reviewedGameStarts": [
+        20,
+        2069
       ]
     },
     {
@@ -68971,6 +68979,128 @@
         "rankAt": 4115,
         "runeSource": "footage",
         "runesAt": 2326
+      }
+    },
+    {
+      "videoId": "T1EEYiVl1tQ",
+      "startSeconds": 20,
+      "champion": "Kayn",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Nunu",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 6,
+        "assists": 12
+      },
+      "runes": {
+        "primary": [
+          8128,
+          8143,
+          8140,
+          8135
+        ],
+        "primaryStyle": 8100,
+        "secondaryStyle": 8300,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8304,
+          8347
+        ]
+      },
+      "items": [
+        6701,
+        3142,
+        6696,
+        6694,
+        6697,
+        3814
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=T1EEYiVl1tQ&t=2043s",
+        "gameplayAt": 21,
+        "laneAt": 78,
+        "scoreboardAt": 2043,
+        "finalHudAt": 2040,
+        "notes": "Edited page and opening HUD checked; the honor screen at 2053 identifies opposing jungler Nunu & Willump. Opportunity is visible at 2005 before its cooldown masks the icon. Master progression at 2065.",
+        "summonerSpellsAt": 21,
+        "rankSource": "footage",
+        "rankAt": 2065,
+        "runeSource": "footage",
+        "runesAt": 21
+      }
+    },
+    {
+      "videoId": "T1EEYiVl1tQ",
+      "startSeconds": 2069,
+      "champion": "Sivir",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Lucian",
+      "patch": "15.14.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 5,
+        "assists": 13
+      },
+      "runes": {
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8233,
+          8236
+        ]
+      },
+      "items": [
+        6675,
+        3032,
+        3006,
+        3031,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=T1EEYiVl1tQ&t=3983s",
+        "gameplayAt": 2069,
+        "laneAt": 2125,
+        "scoreboardAt": 3983,
+        "notes": "Chapter begins during the previous progression screen; 2069 is the first clean sampled Sivir frame. Bot opponent Lucian and Nami lane with Sona allied. Final scoreboard confirms KDA and five qualifying items; Doran blade excluded. Master progression at 3974.",
+        "summonerSpellsAt": 2071,
+        "rankSource": "footage",
+        "rankAt": 3974,
+        "runeSource": "footage",
+        "runesAt": 2069
       }
     }
   ]
