@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T17:10:59.903Z",
+  "updatedAt": "2026-12-18T17:14:25.809Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14905,9 +14905,10 @@
       "title": "MEL MID BUT I DEAL TRUE DAMAGE WITH MAXIMUM MAGIC PEN",
       "publishedAt": "2025-07-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Mel"
+        "Mel",
+        "Vex"
       ],
       "publishedTimestamp": "2025-07-27T01:50:28.000Z",
       "durationSeconds": 4234,
@@ -14920,6 +14921,10 @@
           "seconds": 1978,
           "label": "Vex"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1978
       ]
     },
     {
@@ -68500,6 +68505,127 @@
         "rankAt": 3781,
         "runeSource": "footage",
         "runesAt": 1959
+      }
+    },
+    {
+      "videoId": "ppqsqHpAyfU",
+      "startSeconds": 0,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 5,
+        "assists": 4,
+        "kills": 19
+      },
+      "runes": {
+        "primary": [
+          8128,
+          8126,
+          8137,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ],
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "secondary": [
+          8009,
+          9105
+        ]
+      },
+      "items": [
+        4645,
+        3135,
+        4628,
+        4646,
+        3175
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ppqsqHpAyfU&t=1950s",
+        "gameplayAt": 3,
+        "laneAt": 58,
+        "scoreboardAt": 1950,
+        "notes": "Mel mid against Taliyah. The late scoreboard after the final death confirms 19/5/4 and the five finished items. The client confirms defeat; same-video rank fallback.",
+        "summonerSpellsAt": 3,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1978
+      }
+    },
+    {
+      "videoId": "ppqsqHpAyfU",
+      "startSeconds": 1978,
+      "champion": "Vex",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Yunara",
+      "patch": "15.14.1",
+      "kda": {
+        "deaths": 8,
+        "assists": 18,
+        "kills": 13
+      },
+      "runes": {
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "secondary": [
+          8226,
+          8210
+        ]
+      },
+      "items": [
+        3089,
+        4645,
+        3135,
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ppqsqHpAyfU&t=4189s",
+        "gameplayAt": 1981,
+        "laneAt": 2036,
+        "scoreboardAt": 4189,
+        "finalHudAt": 4198,
+        "notes": "Vex bot carry with Doran Ring, alongside Bard support, against Yunara. The final scoreboard and HUD before nexus destruction show 13/8/18 and the five completed items. Own victory lobby confirms Master.",
+        "summonerSpellsAt": 1981,
+        "rankSource": "footage",
+        "rankAt": 4231,
+        "runeSource": "footage",
+        "runesAt": 1981
       }
     }
   ]
