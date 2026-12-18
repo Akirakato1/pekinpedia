@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T22:57:24.620Z",
+  "updatedAt": "2026-12-18T22:58:07.970Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20132,26 +20132,46 @@
     {
       "id": "Lj3AMQj3Vzk",
       "title": "Want to make the enemy miserable? Leblanc.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Leblanc"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-05T04:45:52.000Z",
+      "durationSeconds": 3127,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Leblanc"
+        },
+        {
+          "seconds": 1496,
+          "label": "Bonus Warwick Jg"
+        }
+      ]
     },
     {
       "id": "U0--wLsT08k",
       "title": "The enemy picked 5 DASH CHAMPS. I picked Taliyah. Good Luck.",
-      "publishedAt": null,
+      "publishedAt": "2025-01-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Taliyah"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-01-04T04:19:28.000Z",
+      "durationSeconds": 3226,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1926,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "SE6jhN_mkvs",
