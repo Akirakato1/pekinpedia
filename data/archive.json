@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T18:45:31.181Z",
+  "updatedAt": "2026-12-18T18:47:02.084Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18894,51 +18894,89 @@
     {
       "id": "5o4sx8H765E",
       "title": "I took FULL MOVESPEED JANNA MID to HIGH ELO",
-      "publishedAt": null,
+      "publishedAt": "2025-02-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Janna"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-19T04:49:49.000Z",
+      "durationSeconds": 3507,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1463,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "ckdVPV0olzA",
       "title": "Enemy Mid had one of the biggest mental breakdowns I've ever seen | Zoe",
-      "publishedAt": null,
+      "publishedAt": "2025-02-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Zoe"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-18T06:31:54.000Z",
+      "durationSeconds": 2104,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview (Kayle Breakdown game)"
+        },
+        {
+          "seconds": 7,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1207,
+          "label": "Kayle Breakdown Game"
+        }
+      ]
     },
     {
       "id": "X6dZ1iPt-PY",
       "title": "How to win so hard on Hwei the enemy rages at their own mid laner",
-      "publishedAt": null,
+      "publishedAt": "2025-02-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Hwei"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-16T03:34:23.000Z",
+      "durationSeconds": 1717
     },
     {
       "id": "wM0u2UAfESs",
       "title": "Tank Cho'gath Mid is so busted that Fiora can't even kill him",
-      "publishedAt": null,
+      "publishedAt": "2025-02-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
       "status": "unreviewed",
-      "publishedLabel": "1y ago",
       "champions": [
         "Chogath",
         "Fiora"
       ],
-      "publicationYear": 2025
+      "publishedTimestamp": "2025-02-15T01:39:05.000Z",
+      "durationSeconds": 3109,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Preview"
+        },
+        {
+          "seconds": 15,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1754,
+          "label": "Game 2"
+        }
+      ]
     },
     {
       "id": "pORG9621vIg",
