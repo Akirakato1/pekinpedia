@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:27:16.758Z",
+  "updatedAt": "2026-12-18T19:30:16.938Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15942,7 +15942,7 @@
       "title": "Masters Elo is the absolute worst to play in",
       "publishedAt": "2025-06-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-06-24T02:41:23.000Z",
       "durationSeconds": 5326,
       "chapters": [
@@ -15958,6 +15958,16 @@
           "seconds": 3894,
           "label": "Zilean Top"
         }
+      ],
+      "champions": [
+        "TwistedFate",
+        "Briar",
+        "Zilean"
+      ],
+      "reviewedGameStarts": [
+        0,
+        2292,
+        3894
       ]
     },
     {
@@ -73817,6 +73827,184 @@
         "runesAt": 2449,
         "rankSource": "same-video",
         "rankFromSeconds": 20
+      }
+    },
+    {
+      "videoId": "YVn5rE6tJzI",
+      "startSeconds": 0,
+      "champion": "TwistedFate",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Braum",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 6,
+        "kills": 3,
+        "assists": 23
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondary": [
+          8009,
+          9105
+        ],
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3222,
+        3877,
+        3002,
+        3013,
+        3094
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=YVn5rE6tJzI&t=2287s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 2287,
+        "notes": "Opening rune overlay and Flash/Heal, support starter and Braum counterpart in bot lane. Defeat scoreboard and Master progression confirm the finish.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 2284,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "YVn5rE6tJzI",
+      "startSeconds": 2292,
+      "champion": "Briar",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Ryze",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 6,
+        "kills": 10,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondary": [
+          8444,
+          8453
+        ],
+        "secondaryStyle": 8400,
+        "primary": [
+          8005,
+          9111,
+          9105,
+          8299
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6698,
+        3111,
+        6676,
+        3071
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=YVn5rE6tJzI&t=3889s",
+        "gameplayAt": 2294,
+        "laneAt": 2350,
+        "scoreboardAt": 3889,
+        "notes": "Opening rune page and Flash/Ignite, Ryze top, final scoreboard and Master progression. Tunneler and Caulfield warhammer excluded.",
+        "summonerSpellsAt": 2294,
+        "rankSource": "footage",
+        "rankAt": 3878,
+        "runeSource": "footage",
+        "runesAt": 2297
+      }
+    },
+    {
+      "videoId": "YVn5rE6tJzI",
+      "startSeconds": 3894,
+      "champion": "Zilean",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Fiora",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 4,
+        "kills": 2,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondary": [
+          8009,
+          9105
+        ],
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4629,
+        3040,
+        3171
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=YVn5rE6tJzI&t=5304s",
+        "gameplayAt": 3896,
+        "laneAt": 3952,
+        "scoreboardAt": 5304,
+        "notes": "Opening rune page and Flash/Teleport, Fiora top, complete victory scoreboard. Starter and tome omitted. Postgame jumps from honor to scoreboard; own tier inherited within upload.",
+        "summonerSpellsAt": 3896,
+        "runeSource": "footage",
+        "runesAt": 3896,
+        "rankSource": "same-video",
+        "rankFromSeconds": 2292
       }
     }
   ]
