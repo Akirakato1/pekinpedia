@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:03:42.297Z",
+  "updatedAt": "2026-12-18T19:08:19.003Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15749,9 +15749,11 @@
       "title": "Never walk near a fed Aphelios Mid. You'll instantly explode.",
       "publishedAt": "2025-06-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Aphelios"
+        "Aphelios",
+        "Yone",
+        "Lux"
       ],
       "publishedTimestamp": "2025-06-30T03:10:21.000Z",
       "durationSeconds": 5430,
@@ -15768,6 +15770,11 @@
           "seconds": 3474,
           "label": "PTA Rocketbelt Korean Build Lux Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1861,
+        3474
       ]
     },
     {
@@ -72813,6 +72820,184 @@
         "rankAt": 4563,
         "runeSource": "footage",
         "runesAt": 3003
+      }
+    },
+    {
+      "videoId": "GUZ5XRo4t1w",
+      "startSeconds": 0,
+      "champion": "Aphelios",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 4,
+        "kills": 12,
+        "deaths": 5
+      },
+      "runes": {
+        "primary": [
+          8005,
+          9101,
+          9103,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200
+      },
+      "items": [
+        6676,
+        3036,
+        3031,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=GUZ5XRo4t1w&t=1860s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1860,
+        "notes": "Delayed opening rune overlay at 0:24, mid Orianna confirmed by early lane and honor screen, final client scoreboard and Master progression.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1854,
+        "runeSource": "footage",
+        "runesAt": 24
+      }
+    },
+    {
+      "videoId": "GUZ5XRo4t1w",
+      "startSeconds": 1861,
+      "champion": "Yone",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 1,
+        "kills": 8,
+        "deaths": 1
+      },
+      "runes": {
+        "primary": [
+          8008,
+          9101,
+          9104,
+          8299
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400
+      },
+      "items": [
+        3172,
+        3031,
+        6673,
+        3153
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=GUZ5XRo4t1w&t=3473s",
+        "gameplayAt": 1863,
+        "laneAt": 1919,
+        "scoreboardAt": 3473,
+        "notes": "Opening rune overlay, mid Yasuo, honor screen and final client scoreboard. Rank from earlier game.",
+        "summonerSpellsAt": 1863,
+        "runeSource": "footage",
+        "runesAt": 1863,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "GUZ5XRo4t1w",
+      "startSeconds": 3474,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.13.1",
+      "kda": {
+        "assists": 3,
+        "kills": 10,
+        "deaths": 4
+      },
+      "runes": {
+        "primary": [
+          8005,
+          8009,
+          9104,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8226,
+          8237
+        ],
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200
+      },
+      "items": [
+        3152,
+        4645,
+        3089,
+        3020,
+        4628
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=GUZ5XRo4t1w&t=5428s",
+        "gameplayAt": 3476,
+        "laneAt": 3532,
+        "scoreboardAt": 5428,
+        "notes": "Opening PTA rune overlay, mid Kayle, full final client scoreboard. Rank inherited from same upload.",
+        "summonerSpellsAt": 3476,
+        "runeSource": "footage",
+        "runesAt": 3476,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0
       }
     }
   ]
