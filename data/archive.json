@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:30:16.938Z",
+  "updatedAt": "2026-12-18T19:35:18.302Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -15975,9 +15975,11 @@
       "title": "When AP Lulu Top gets 950 Gold before minions spawn",
       "publishedAt": "2025-06-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Lulu"
+        "Lulu",
+        "Twitch",
+        "Karthus"
       ],
       "publishedTimestamp": "2025-06-23T00:36:41.000Z",
       "durationSeconds": 5894,
@@ -15994,6 +15996,11 @@
           "seconds": 4103,
           "label": "Karthus Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2344,
+        4103
       ]
     },
     {
@@ -74005,6 +74012,169 @@
         "runesAt": 3896,
         "rankSource": "same-video",
         "rankFromSeconds": 2292
+      }
+    },
+    {
+      "videoId": "a4jkJiqFeHA",
+      "startSeconds": 0,
+      "champion": "Lulu",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Nasus",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 7,
+        "kills": 9,
+        "assists": 24
+      },
+      "runes": null,
+      "items": [
+        3152,
+        6655,
+        3170,
+        8010
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=a4jkJiqFeHA&t=2295s",
+        "gameplayAt": 2,
+        "laneAt": 82,
+        "scoreboardAt": 2295,
+        "notes": "Opening invade, Flash/Ignite before cooldown, early top lane against Nasus at 2:00 in game, and final 38:39 victory scoreboard. Verdant Barrier and Oblivion Orb omitted. Full rune page not shown and postgame skips personal rank.",
+        "summonerSpellsAt": 2,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 60,
+            "reason": "Opening invade and its aftermath checked through first-wave laning at 88 seconds. The edited request comment appears, but no complete rune-page overlay is shown.",
+            "source": "https://www.youtube.com/watch?v=a4jkJiqFeHA&t=60s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "a4jkJiqFeHA",
+      "startSeconds": 2344,
+      "champion": "Twitch",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 4,
+        "kills": 11,
+        "assists": 10
+      },
+      "runes": {
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "primaryStyle": 8200,
+        "shards": [
+          5005,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8009,
+          9105
+        ]
+      },
+      "items": [
+        4628,
+        3115,
+        3158,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=a4jkJiqFeHA&t=4102s",
+        "gameplayAt": 2346,
+        "laneAt": 2402,
+        "scoreboardAt": 4102,
+        "notes": "Opening rune overlay and Flash/Ignite, Talon mid, full final victory scoreboard. Armguard and Dark Seal excluded. Own rank not readable in postgame.",
+        "summonerSpellsAt": 2346,
+        "runeSource": "footage",
+        "runesAt": 2346,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "a4jkJiqFeHA",
+      "startSeconds": 4103,
+      "champion": "Karthus",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kennen",
+      "patch": "15.12.1",
+      "kda": {
+        "deaths": 4,
+        "kills": 12,
+        "assists": 6
+      },
+      "runes": {
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8140,
+          8106
+        ],
+        "primaryStyle": 8100,
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondary": [
+          8224,
+          8236
+        ]
+      },
+      "items": [
+        3135,
+        4645,
+        3089,
+        2503,
+        3175
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        3
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=a4jkJiqFeHA&t=5892s",
+        "gameplayAt": 4105,
+        "laneAt": 4161,
+        "scoreboardAt": 5892,
+        "notes": "Opening rune page and Flash/Exhaust, Kennen mid, final defeat scoreboard. Personal progression tier is skipped in the short postgame.",
+        "summonerSpellsAt": 4118,
+        "runeSource": "footage",
+        "runesAt": 4105,
+        "rankSource": "assumed-master"
       }
     }
   ]
