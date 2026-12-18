@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T19:39:09.528Z",
+  "updatedAt": "2026-12-18T19:41:33.325Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -16041,7 +16041,7 @@
       "title": "My team was raging at my only Stacking Nasus Jungle but I'll show them why I was busy. | Aatrox Top",
       "publishedAt": "2025-06-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Aatrox",
         "Nasus"
@@ -16057,6 +16057,10 @@
           "seconds": 2289,
           "label": "Aatrox Top"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        2289
       ]
     },
     {
@@ -74361,6 +74365,123 @@
         "rankAt": 4303,
         "runeSource": "footage",
         "runesAt": 2688
+      }
+    },
+    {
+      "videoId": "ciRpnFI0lyQ",
+      "startSeconds": 0,
+      "champion": "Nasus",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "XinZhao",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 8,
+        "assists": 16
+      },
+      "runes": {
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5005,
+          5010,
+          5013
+        ],
+        "secondaryStyle": 8300,
+        "primaryStyle": 8000,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ]
+      },
+      "items": [
+        3078,
+        3110,
+        3065,
+        6610,
+        6333,
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ciRpnFI0lyQ&t=2288s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 2288,
+        "notes": "Opening rune overlay, Flash/Smite, jungle clear and final scoreboard with Xin Zhao opposing jungle. Own rank skipped between honor and graphs.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "ciRpnFI0lyQ",
+      "startSeconds": 2289,
+      "champion": "Aatrox",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gnar",
+      "patch": "15.12.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 2
+      },
+      "runes": {
+        "secondary": [
+          8444,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8400,
+        "primaryStyle": 8000,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8299
+        ]
+      },
+      "items": [
+        3161,
+        6610,
+        3174
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ciRpnFI0lyQ&t=3543s",
+        "gameplayAt": 2291,
+        "laneAt": 2347,
+        "scoreboardAt": 3543,
+        "notes": "Opening rune page and Flash/Ignite, Gnar top, full victory scoreboard. Starter and Phage excluded. Own rank is skipped in postgame; later player profile belongs to the opponent.",
+        "summonerSpellsAt": 2294,
+        "runeSource": "footage",
+        "runesAt": 2294,
+        "rankSource": "assumed-master"
       }
     }
   ]
