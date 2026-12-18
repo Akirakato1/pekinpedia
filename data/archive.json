@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:46:53.197Z",
+  "updatedAt": "2026-12-18T21:51:59.332Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17324,7 +17324,7 @@
       "title": "SHIELD HERO HWEI | 2 Hours of Viewer Picks to Challenger | AP Malph Mid, Shotgun Sona Mid, Naut Mid",
       "publishedAt": "2025-05-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Hwei",
         "Malphite",
@@ -17362,7 +17362,13 @@
         }
       ],
       "publishedTimestamp": "2025-05-17T02:48:58.000Z",
-      "durationSeconds": 8145
+      "durationSeconds": 8145,
+      "reviewedGameStarts": [
+        102,
+        2294,
+        4189,
+        5935
+      ]
     },
     {
       "id": "WUAPPtc8ESQ",
@@ -26270,69 +26276,196 @@
       "videoId": "5DznKSghgTI",
       "startSeconds": 102,
       "champion": "Hwei",
-      "lane": null,
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "lane": "bot",
+      "opponent": "Pyke",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 7,
+        "assists": 23
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3107,
+        6621,
+        3871,
+        3158,
+        6653
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=102s",
-        "label": "Shield Hero Hwei (Game Start)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=2118s",
+        "label": "Final scoreboard",
+        "notes": "Actual Hwei game starts at published Game Start chapter; earlier pregame and disclaimer excluded. Draven/Hwei bot against Miss Fortune/Pyke. Final scoreboard and HUD through 2137 confirm 5/7/23 and completed items; Redemption tooltip at 2128 confirms the cooldown-covered icon. Emerald III promotion.",
+        "gameplayAt": 104,
+        "laneAt": 160,
+        "scoreboardAt": 2118,
+        "summonerSpellsAt": 104,
+        "rankSource": "footage",
+        "rankAt": 2166,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 160,
+            "reason": "Pregame shows a named Summon Aery page and recommended third-party runes, but no full equipped rune page. Opening gameplay through first waves and postgame graphs do not show it.",
+            "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=160s"
+          }
+        }
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "5DznKSghgTI",
       "startSeconds": 2294,
       "champion": "Malphite",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Sylas",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 11
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        4646,
+        3118,
+        3020,
+        3115,
+        3135
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=2294s",
-        "label": "AP Malph Mid Thanks Richard (Game Start)",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=4188s",
+        "label": "Final scoreboard",
+        "notes": "Actual Malphite Game Start chapter, mid vs Sylas confirmed by early scoreboard and end client. Victory 13/3/11, five completed items, Emerald III progression.",
+        "gameplayAt": 2296,
+        "laneAt": 2352,
+        "scoreboardAt": 4188,
+        "summonerSpellsAt": 2296,
+        "rankSource": "footage",
+        "rankAt": 4184,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2352,
+            "reason": "Pregame and opening gameplay show no complete equipped rune page; first-game page unavailable. Comet is visible, but full selections are not.",
+            "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=2352s"
+          }
+        }
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "5DznKSghgTI",
       "startSeconds": 4189,
       "champion": "Sona",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Anivia",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 7
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        3040,
+        3175,
+        3100,
+        3041
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=4189s",
-        "label": "AP Shotgun Sona Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=5926s",
+        "label": "Final scoreboard",
+        "notes": "Sona mid against Anivia at the first wave; spells and final victory scoreboard confirm 6/3/7 and four completed items. Same-video Emerald fallback.",
+        "gameplayAt": 4191,
+        "laneAt": 4247,
+        "scoreboardAt": 5926,
+        "summonerSpellsAt": 4201,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 4247,
+            "reason": "Opening mid footage and end stats/scoreboard do not display the full rune page; no compatible first-game page was available.",
+            "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=4247s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 2294
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "5DznKSghgTI",
       "startSeconds": 5935,
       "champion": "Nautilus",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
+      "opponent": "Malphite",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 12,
+        "assists": 12
+      },
       "runes": null,
-      "items": null,
+      "items": [
+        6653,
+        6692,
+        6657,
+        3121,
+        3111
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=5935s",
-        "label": "Nautilus Mid But Shield Hero Build",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=8119s",
+        "label": "Final scoreboard",
+        "notes": "Nautilus mid vs Malphite, starting spells visible. Final in-game scoreboard at 8080 and postgame scoreboard confirm 7/12/12 and five completed items. Same-video Emerald fallback.",
+        "gameplayAt": 5937,
+        "laneAt": 5993,
+        "scoreboardAt": 8119,
+        "summonerSpellsAt": 5993,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 5993,
+            "reason": "Opening through first mid wave, early scoreboard, and postgame screens did not show an entire equipped rune page; first game also lacked one.",
+            "source": "https://www.youtube.com/watch?v=5DznKSghgTI&t=5993s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 2294
+      },
+      "role": "mid",
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald"
     },
     {
       "videoId": "WUAPPtc8ESQ",
