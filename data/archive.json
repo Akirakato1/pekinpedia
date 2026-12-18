@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T23:42:15.258Z",
+  "updatedAt": "2026-12-18T23:46:34.561Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18530,7 +18530,7 @@
       "title": "Fatherless Mid teaches you how to get validation and praise to fill the void of having no dad",
       "publishedAt": "2025-04-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-04-02T02:09:59.000Z",
       "durationSeconds": 2575,
       "chapters": [
@@ -18542,6 +18542,13 @@
           "seconds": 1637,
           "label": "Game 2"
         }
+      ],
+      "champions": [
+        "Zoe"
+      ],
+      "reviewedGameStarts": [
+        0,
+        1637
       ]
     },
     {
@@ -85833,6 +85840,111 @@
         "rankFromSeconds": 1927,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "q5axOvFr2s0",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Tryndamere",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6655,
+        4645,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=q5axOvFr2s0&t=1636s",
+        "gameplayAt": 2,
+        "laneAt": 42,
+        "scoreboardAt": 1636,
+        "notes": "Title uses a joke rather than champion name; footage shows Zoe. Opening invade precedes the full rune overlay. Tryndamere lanes mid, confirmed by final scoreboard. Victory and final KDA/items verified. Client patch 25.06. Own rank absent from checked postgame frames.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 36,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 1637
+      }
+    },
+    {
+      "videoId": "q5axOvFr2s0",
+      "startSeconds": 1637,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=q5axOvFr2s0&t=2573s",
+        "gameplayAt": 1639,
+        "laneAt": 1695,
+        "scoreboardAt": 2573,
+        "notes": "Ryze in mid, named on scoreboard. Final victory scoreboard confirms 4/0/2, Luden's and Sorcerer's Shoes. Progression shows Diamond III 90 LP.",
+        "summonerSpellsAt": 1673,
+        "rankSource": "footage",
+        "rankAt": 2533,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1673,
+            "reason": "No full overlay in checked opening. Scoreboard shows Electrocute with secondary Sorcery, incompatible with the first video's Precision page.",
+            "source": "https://www.youtube.com/watch?v=q5axOvFr2s0&t=1673s"
+          }
+        }
       }
     }
   ]
