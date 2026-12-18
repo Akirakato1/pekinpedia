@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T14:52:49.208Z",
+  "updatedAt": "2026-12-18T14:59:53.309Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -14064,7 +14064,7 @@
       "title": "Hwei is GOD TIER at DESTROYING LANE. Here's how I abuse it",
       "publishedAt": "2025-08-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
@@ -14079,6 +14079,10 @@
           "seconds": 1642,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1642
       ]
     },
     {
@@ -65118,6 +65122,127 @@
             "source": "https://www.youtube.com/watch?v=-NCbJ4e6jF4&t=2725s"
           }
         }
+      }
+    },
+    {
+      "videoId": "JIVjsRhsV6E",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 0,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3135,
+        2503,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JIVjsRhsV6E&t=1641s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1641,
+        "notes": "The opening edited page confirms Summon Aery, Manaflow Band, Transcendence, Scorch, Legend: Haste, Cut Down, attack speed, adaptive force and scaling health shards. Opening HUD confirms Flash and Teleport. Hwei lanes mid against Yone at 01:53, and the final 27:52 Ranked Solo/Duo victory scoreboard confirms Shiba Inu's 7/0/14 with Rabadon's Deathcap, Void Staff, Blackfire Torch and Sorcerer's Shoes; Dark Seal, Amplifying Tome and trinket excluded. His own progression shows Diamond I 28 LP; client patch 25.16.",
+        "summonerSpellsAt": 12,
+        "rankSource": "footage",
+        "rankAt": 1636,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 12
+      }
+    },
+    {
+      "videoId": "JIVjsRhsV6E",
+      "startSeconds": 1642,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.16.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        4628,
+        3175,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=JIVjsRhsV6E&t=3140s",
+        "gameplayAt": 1645,
+        "laneAt": 1700,
+        "finalHudAt": 3140,
+        "notes": "Hwei lanes mid against Kayle at 02:10 and her champion is confirmed by the honor screen. Flash and Teleport confirmed in opening HUD. No second full rune card through first-wave combat; the keystone and secondary tree match the first game's page. The final unobstructed HUD before Nexus destruction confirms 13/3/9, Blackfire Torch, Horizon Focus, Spellslinger's Shoes and Shadowflame; Doran's Ring, Needlessly Large Rod and trinket excluded. Horizon Focus is directly visible without its cooldown cover after respawn at 51:31 and remains in the same final slot. The 26:15 Ranked Solo/Duo victory and ControlMageEGirl's own Diamond I 79 LP progression are shown; patch 25.16. Both chapters verified.",
+        "summonerSpellsAt": 1645,
+        "rankSource": "footage",
+        "rankAt": 3162,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
