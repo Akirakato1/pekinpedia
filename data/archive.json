@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-18T21:26:41.917Z",
+  "updatedAt": "2026-12-18T21:31:14.967Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -17063,7 +17063,7 @@
       "title": "MASTERS HERE I COME | Viewer Picks to Challenger | AP Nasus, Teemo Jg, Jhin Mid, Liss Sup, AP Kaisa",
       "publishedAt": "2025-05-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "partial",
+      "status": "reviewed",
       "champions": [
         "Nasus",
         "Teemo",
@@ -17094,7 +17094,14 @@
         }
       ],
       "publishedTimestamp": "2025-05-24T02:41:51.000Z",
-      "durationSeconds": 6691
+      "durationSeconds": 6691,
+      "reviewedGameStarts": [
+        0,
+        1397,
+        2945,
+        4576,
+        5824
+      ]
     },
     {
       "id": "hybEEnzOiFI",
@@ -24670,85 +24677,296 @@
       "startSeconds": 0,
       "champion": "Nasus",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Yasuo",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 4,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9104
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3171,
+        6653
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=0s",
-        "label": "AP Nasus Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=1392s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune overlay, Flash and Ghost, Yasuo mid at 2:09, and victory scoreboard with 5/4/4. Same-video Diamond rank fallback.",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1392,
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1397
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "B8RY6forbPU",
       "startSeconds": 1397,
       "champion": "Teemo",
       "lane": "jungle",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "XinZhao",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8005,
+          9111,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8304,
+          8347
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3115,
+        3118,
+        3020
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=1397s",
-        "label": "Teemo Jungle",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=2944s",
+        "label": "Final scoreboard",
+        "notes": "Early jungle clear and spells, rune overlay, final own scoreboard with Xin Zhao in jungle and promotion to Diamond II.",
+        "gameplayAt": 1399,
+        "laneAt": 1455,
+        "scoreboardAt": 2944,
+        "summonerSpellsAt": 1409,
+        "rankSource": "footage",
+        "rankAt": 2944,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 1409
+      },
+      "role": "jungle",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "B8RY6forbPU",
       "startSeconds": 2945,
       "champion": "Jhin",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Qiyana",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8139,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8234,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        6697,
+        3047,
+        6676
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=2945s",
-        "label": "Jhin Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=4575s",
+        "label": "Final scoreboard",
+        "notes": "Rune overlay and spells; Qiyana in mid; victory scoreboard confirms KDA and finished items. Same-video Diamond fallback.",
+        "gameplayAt": 2947,
+        "laneAt": 3003,
+        "scoreboardAt": 4575,
+        "summonerSpellsAt": 2957,
+        "runeSource": "footage",
+        "runesAt": 2957,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1397
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "B8RY6forbPU",
       "startSeconds": 4576,
       "champion": "Lissandra",
-      "lane": "support",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "lane": "bot",
+      "opponent": "Braum",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3871,
+        4005,
+        3171
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=4576s",
-        "label": "Lissandra Support",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=5823s",
+        "label": "Final scoreboard",
+        "notes": "Early bot lane with Smolder and support starter item, opposing Ashe and Braum confirmed by honor screen at 5808. Rune overlay, spells and final scoreboard confirm build. Same-video Diamond fallback.",
+        "gameplayAt": 4578,
+        "laneAt": 4634,
+        "scoreboardAt": 5823,
+        "summonerSpellsAt": 4588,
+        "runeSource": "footage",
+        "runesAt": 4588,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1397
+      },
+      "role": "support",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "B8RY6forbPU",
       "startSeconds": 5824,
       "champion": "Kaisa",
       "lane": "mid",
-      "opponent": null,
-      "patch": null,
-      "kda": null,
-      "runes": null,
-      "items": null,
+      "opponent": "Lissandra",
+      "patch": "15.10.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8210,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3004,
+        1001
+      ],
       "evidence": {
-        "kind": "chapter",
-        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=5824s",
-        "label": "AP Kaisa Mid",
-        "notes": "The creator identifies this game in the video description."
-      }
+        "kind": "scoreboard",
+        "source": "https://www.youtube.com/watch?v=B8RY6forbPU&t=6689s",
+        "label": "Final scoreboard",
+        "notes": "Opening rune overlay and spells; Lissandra mid, confirmed by honor screen at 6674. Victory scoreboard shows Manamune and basic Boots; components excluded. Same-video Diamond fallback.",
+        "gameplayAt": 5826,
+        "laneAt": 5882,
+        "scoreboardAt": 6689,
+        "summonerSpellsAt": 5842,
+        "runeSource": "footage",
+        "runesAt": 5842,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 1397
+      },
+      "role": "mid",
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond"
     },
     {
       "videoId": "hybEEnzOiFI",
