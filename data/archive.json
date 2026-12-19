@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:05:22.078Z",
+  "updatedAt": "2026-12-19T01:07:59.680Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19517,7 +19517,7 @@
       "title": "I took FULL MOVESPEED JANNA MID to HIGH ELO",
       "publishedAt": "2025-02-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Janna"
       ],
@@ -19532,6 +19532,10 @@
           "seconds": 1463,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1463
       ]
     },
     {
@@ -90148,6 +90152,125 @@
         "rankAt": 2005,
         "runeSource": "footage",
         "runesAt": 3
+      }
+    },
+    {
+      "videoId": "5o4sx8H765E",
+      "startSeconds": 0,
+      "champion": "Janna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Gangplank",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 4,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8234,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3100,
+        3170
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5o4sx8H765E&t=1462s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1462,
+        "notes": "Janna plays mid versus Gangplank despite unconventional lineup, Doran's Ring start and Flash/Ignite. Aery edited rune panel. 24:57 victory scoreboard 1/4/14; starter, Dark Seal and Amplifying Tome excluded. Master 179 LP, client 25.S1.3.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1458,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "5o4sx8H765E",
+      "startSeconds": 1463,
+      "champion": "Janna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 5,
+        "assists": 26
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8234,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3170,
+        4005,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=5o4sx8H765E&t=3501s",
+        "gameplayAt": 1465,
+        "laneAt": 1521,
+        "scoreboardAt": 3501,
+        "notes": "Janna mid versus Mel, Flash/Ignite. No separate full edited rune overlay; final scoreboard confirms Aery/Precision. Final 34:55 victory scoreboard 4/5/26; Aether Wisp and Fiendish Codex excluded. Diamond IV 15 LP verified with supplementary progression screen.",
+        "summonerSpellsAt": 1521,
+        "rankSource": "footage",
+        "rankAt": 3499,
+        "rankDivision": 4,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
