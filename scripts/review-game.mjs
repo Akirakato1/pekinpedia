@@ -155,17 +155,22 @@ function asReviewedGame(review, original = {}, assets, window) {
 
   const incoming = review.evidence ?? {};
   const previous = original.evidence ?? {};
-  const { gameplayAt, laneAt, runesAt, scoreboardAt, finalHudAt, rankAt, notes, matchId, matchSource, summonerSpellsAt: observedSpellsAt } = { ...previous, ...incoming };
+  const { gameplayAt, laneAt, runesAt: observedRunesAt, scoreboardAt, finalHudAt, rankAt, notes, matchId, matchSource, summonerSpellsAt: observedSpellsAt } = { ...previous, ...incoming };
+  const runesFromMatch = incoming.runeSource === 'match-record';
+  const runesAt = runesFromMatch ? undefined : observedRunesAt;
   const spellsFromMatch = incoming.summonerSpellsSource === 'match-record';
   const summonerSpellsAt = summonerSpells == null || spellsFromMatch ? undefined : observedSpellsAt;
   const duringGame = [incoming.gameplayAt, incoming.laneAt, incoming.scoreboardAt, incoming.finalHudAt, incoming.summonerSpellsAt].filter(time => time !== undefined);
   const pregame = [incoming.runesAt, incoming.rankAt].filter(time => time !== undefined);
-  const supplementingFootage = footageKinds.has(previous.kind) && (Object.keys(incoming.unavailable ?? {}).length > 0 || spellsFromMatch);
+  const supplementingFootage = footageKinds.has(previous.kind) && (Object.keys(incoming.unavailable ?? {}).length > 0 || spellsFromMatch || runesFromMatch);
   requireValue(duringGame.length + pregame.length > 0 || supplementingFootage, 'Give at least one evidence timestamp in whole seconds from the start of the upload.');
   const within = (time, earliest) => time === undefined || (isTimestamp(time, earliest) && time <= window.end);
   requireValue([gameplayAt, laneAt, scoreboardAt, finalHudAt, summonerSpellsAt].every(time => within(time, review.startSeconds)) &&
     [runesAt, rankAt].every(time => within(time, window.pregameStart)), 'Evidence falls outside this game’s timestamp window. Check the upload seconds and neighboring game starts.');
-  requireValue((review.runes != null) === (incoming.runesAt !== undefined), 'Give the full rune page and runesAt together. Use gameplayAt to link other footage.');
+  requireValue(incoming.runeSource === undefined || incoming.runeSource === 'footage' || runesFromMatch, 'Use match-record for exact match rune selections or supply a footage timestamp.');
+  requireValue((review.runes != null) === (incoming.runesAt !== undefined || runesFromMatch), 'Give the full rune page with runesAt or an exact match record.');
+  requireValue(!runesFromMatch || (incoming.runesAt === undefined && typeof matchSource === 'string' && URL.canParse(matchSource) && new URL(matchSource).protocol === 'https:'),
+    'Match-record runes require the exact match source link without a footage timestamp.');
   requireValue(incoming.summonerSpellsSource === undefined || spellsFromMatch, 'Use match-record for summonerSpellsSource, or supply a footage timestamp.');
   requireValue((review.summonerSpells != null) === (incoming.summonerSpellsAt !== undefined || spellsFromMatch),
     'Give the two starting summoner spells with summonerSpellsAt or exact match evidence.');
@@ -204,8 +209,9 @@ function asReviewedGame(review, original = {}, assets, window) {
     delete evidence.rankFromSeconds;
   }
   if (review.runes) {
-    evidence.runeSource = 'footage';
-    evidence.runesAt = runesAt;
+    evidence.runeSource = runesFromMatch ? 'match-record' : 'footage';
+    if (runesFromMatch) delete evidence.runesAt;
+    else evidence.runesAt = runesAt;
     delete evidence.runePageAbsent;
     delete evidence.runeFromSeconds;
   } else if (review.runes === null && !runes) {
