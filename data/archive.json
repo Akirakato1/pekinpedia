@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:13:06.988Z",
+  "updatedAt": "2026-12-19T02:16:19.181Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20228,7 +20228,7 @@
       "title": "I read this Cassio like a book and tilted her for the rest of the game. Lux Mid",
       "publishedAt": "2025-01-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -20243,6 +20243,10 @@
           "seconds": 1261,
           "label": "Bonus Lux Game"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1261
       ]
     },
     {
@@ -93112,6 +93116,112 @@
             "at": 1158,
             "reason": "First Strike and Sorcery visible, full rune page and shards unavailable; first game uses a different primary tree.",
             "source": "https://www.youtube.com/watch?v=2N8j6tJMUb4&t=1158s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "cSCjVJWSZdg",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Cassiopeia",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 0,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=cSCjVJWSZdg&t=1260s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1260,
+        "notes": "Comet page on first overlay, Lux versus Cassiopeia mid. Client confirms 2/0/8 and full items; own tier not visible.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankDivision": 4,
+        "rankFromSeconds": 1261
+      }
+    },
+    {
+      "videoId": "cSCjVJWSZdg",
+      "startSeconds": 1261,
+      "champion": "Lux",
+      "lane": "top",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 2,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        4645,
+        6655,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=cSCjVJWSZdg&t=2614s",
+        "gameplayAt": 1263,
+        "laneAt": 1319,
+        "finalHudAt": 2614,
+        "notes": "Assigned mid in scoreboard, swapped to top against Aurora with Fiora mid. Own final HUD shows 5/2/7 after death, followed by victory and Diamond IV.",
+        "summonerSpellsAt": 1266,
+        "rankSource": "footage",
+        "rankAt": 2639,
+        "rankDivision": 4,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1266,
+            "reason": "Dark Harvest with Sorcery is visible and contradicts first game's Comet overlay. No complete second page or shards were shown.",
+            "source": "https://www.youtube.com/watch?v=cSCjVJWSZdg&t=1266s"
           }
         }
       }
