@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:30:30.953Z",
+  "updatedAt": "2026-12-19T01:31:55.060Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19701,7 +19701,7 @@
       "title": "KENNEN MID DAMAGE is WAY HIGHER than you think. You can One-Shot WITHOUT Ult.",
       "publishedAt": "2025-02-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Kennen"
       ],
@@ -19720,6 +19720,10 @@
           "seconds": 1692,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        9,
+        1692
       ]
     },
     {
@@ -90894,6 +90898,102 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "7ZWOzasS3cY",
+      "startSeconds": 9,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 5,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        4646,
+        3089,
+        3175,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=7ZWOzasS3cY&t=1691s",
+        "gameplayAt": 11,
+        "laneAt": 39,
+        "scoreboardAt": 1691,
+        "notes": "The initial preview is excluded; Kenny starts in mid at 9 and contests the river entrance against Aurora during the first wave. Aurora is identified in the gameplay and chat, Kayle is the enemy top. Client scoreboard confirms 14/5/7 and promotion to Diamond I. Amplifying Tome and Dark Seal are excluded.",
+        "summonerSpellsAt": 14,
+        "rankSource": "footage",
+        "rankAt": 1651,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1666,
+            "reason": "The opening overlay at 14 shows Cheap Shot, Sixth Sense and Transcendence, but the actual client rune tab shows Taste of Blood, Grisly Mementos and Absolute Focus with Dark Harvest, Ultimate Hunter and Axiom Arcanist. The actual page's shards cannot be verified.",
+            "source": "https://www.youtube.com/watch?v=7ZWOzasS3cY&t=1666s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "7ZWOzasS3cY",
+      "startSeconds": 1692,
+      "champion": "Kennen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        4645,
+        3157,
+        3175,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=7ZWOzasS3cY&t=3554s",
+        "gameplayAt": 1694,
+        "laneAt": 1734,
+        "scoreboardAt": 3554,
+        "notes": "Kennen lanes against Galio in mid and Flash/Ignite are visible. The final scoreboard shows 11/6/8. Excluded Dark Seal and Amplifying Tome. Diamond I is shown in the postgame progression.",
+        "summonerSpellsAt": 1750,
+        "rankSource": "footage",
+        "rankAt": 3546,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1734,
+            "reason": "Checked the opening through the first wave; no full rune overlay. Early scoreboard confirms Dark Harvest/Sorcery but the first game's overlay was contradicted by its client rune tab, so no verified full page can be inherited.",
+            "source": "https://www.youtube.com/watch?v=7ZWOzasS3cY&t=1734s"
+          }
+        }
       }
     }
   ]
