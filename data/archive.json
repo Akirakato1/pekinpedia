@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:29:29.554Z",
+  "updatedAt": "2026-12-19T01:30:30.953Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19675,7 +19675,7 @@
       "title": "AHRI is SO EASY to WIN and CARRY with! She has almost no weaknesses and simple to play",
       "publishedAt": "2025-02-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ahri"
       ],
@@ -19690,6 +19690,10 @@
           "seconds": 1371,
           "label": "Game 2 (1v9 Performance by me imo)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1371
       ]
     },
     {
@@ -90771,6 +90775,123 @@
         "rankSource": "footage",
         "rankAt": 3424,
         "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "e7MPxKRRJVo",
+      "startSeconds": 0,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4628,
+        3158,
+        3118
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=e7MPxKRRJVo&t=1370s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1370,
+        "notes": "The edited opening overlay shows Electrocute, Taste of Blood, Grisly Mementos, Ultimate Hunter, Manaflow Band, Transcendence, attack speed/adaptive/scaling health. Sylas is the opponent visible in mid. Final client scoreboard shows 6/3/13 and the finished inventory, excluding Dark Seal and Oblivion Orb. No personal tier was displayed in the checked ending.",
+        "summonerSpellsAt": 58,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "e7MPxKRRJVo",
+      "startSeconds": 1371,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 0,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4628,
+        3157,
+        3118,
+        3175,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=e7MPxKRRJVo&t=3193s",
+        "gameplayAt": 1373,
+        "laneAt": 1429,
+        "scoreboardAt": 3193,
+        "notes": "The separate second game has a new skin, account and lineup; Sylas again lanes mid. Opening scoreboard confirms Electrocute and Sorcery and the early HUD confirms Flash/Teleport. No additional rune overlay in the opening through first wave. End scoreboard shows 12/0/15; Oblivion Orb is excluded. No tier was visible in the checked ending.",
+        "summonerSpellsAt": 1383,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 0
       }
