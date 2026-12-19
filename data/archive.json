@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:06:10.262Z",
+  "updatedAt": "2026-12-19T00:07:50.468Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18742,7 +18742,7 @@
       "title": "Katevolved was not ready for my Fiddlesticks Mid. No corner of the map was safe.",
       "publishedAt": "2025-03-26",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fiddlesticks"
       ],
@@ -18761,6 +18761,10 @@
           "seconds": 2010,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        16,
+        2010
       ]
     },
     {
@@ -87196,6 +87200,121 @@
         "rankFromSeconds": 534,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "A1rlWhoxq50",
+      "startSeconds": 16,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        6653,
+        3118,
+        3020
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=A1rlWhoxq50&t=2009s",
+        "gameplayAt": 18,
+        "laneAt": 58,
+        "scoreboardAt": 2009,
+        "notes": "Opening scoreboard/edited rune overlay, Flash/Teleport, Azir mid 1:54. Defeat scoreboard 10/3/6 with four completed items including boots; two components excluded. No own rank shown.",
+        "summonerSpellsAt": 18,
+        "runeSource": "footage",
+        "runesAt": 21,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "A1rlWhoxq50",
+      "startSeconds": 2010,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "MasterYi",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 4,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        3118
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=A1rlWhoxq50&t=2913s",
+        "gameplayAt": 2015,
+        "laneAt": 2068,
+        "scoreboardAt": 2913,
+        "notes": "Flash/Teleport, Master Yi mid at 2:15. No full opening overlay and same Comet/Domination. Victory scoreboard 6/4/4, Sorcerer's Shoes and Malignance; starter/components excluded. No own rank tier visible.",
+        "summonerSpellsAt": 2015,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 16
       }
     }
   ]
