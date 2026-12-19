@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:19:52.978Z",
+  "updatedAt": "2026-12-19T02:21:10.405Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20198,7 +20198,7 @@
       "title": "MOVEMENT SPEED VEIGAR is SO FUN & STRONG. I had no idea until now.",
       "publishedAt": "2025-01-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -20221,6 +20221,11 @@
           "seconds": 2706,
           "label": "Game 3 (Is more entertaining than game 2)"
         }
+      ],
+      "reviewedGameStarts": [
+        21,
+        1654,
+        2706
       ]
     },
     {
@@ -93222,6 +93227,177 @@
             "at": 1266,
             "reason": "Dark Harvest with Sorcery is visible and contradicts first game's Comet overlay. No complete second page or shards were shown.",
             "source": "https://www.youtube.com/watch?v=cSCjVJWSZdg&t=1266s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "4SAcJuysaps",
+      "startSeconds": 21,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 7,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8139,
+          8105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3170,
+        3089,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4SAcJuysaps&t=1653s",
+        "gameplayAt": 23,
+        "laneAt": 79,
+        "scoreboardAt": 1653,
+        "notes": "Aery, Axiom Arcanist, Transcendence and Scorch overlay. Taste of Blood and Relentless Hunter; the selected haste, movement speed and scaling health shards have highlighted rings. Postgame Diamond III promotion.",
+        "summonerSpellsAt": 26,
+        "rankSource": "footage",
+        "rankAt": 1649,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 26
+      }
+    },
+    {
+      "videoId": "4SAcJuysaps",
+      "startSeconds": 1654,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ezreal",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8214,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8139,
+          8105
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        4646,
+        2065,
+        3170
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4SAcJuysaps&t=2683s",
+        "gameplayAt": 1656,
+        "laneAt": 1712,
+        "scoreboardAt": 2683,
+        "finalHudAt": 2680,
+        "notes": "Aery and Domination icons match first page. Final surrender scoreboard shows Stormsurge, Shurelya's Battlesong and Swiftmarch; Doran's Ring and Dark Seal excluded.",
+        "summonerSpellsAt": 1666,
+        "rankSource": "footage",
+        "rankAt": 2705,
+        "rankDivision": 3,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 21
+      }
+    },
+    {
+      "videoId": "4SAcJuysaps",
+      "startSeconds": 2706,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 0,
+        "assists": 4
+      },
+      "runes": null,
+      "items": [
+        3102,
+        4646,
+        2065,
+        3170,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4SAcJuysaps&t=4127s",
+        "gameplayAt": 2708,
+        "laneAt": 2764,
+        "scoreboardAt": 4127,
+        "finalHudAt": 4124,
+        "notes": "Viktor identified in honor screen. Final surrender scoreboard shows 14/0/4. Shurelya's Battlesong is obscured by its active cooldown late; confirmed individually in slot at 4089 and preserved through surrender. Diamond III promotion.",
+        "summonerSpellsAt": 2724,
+        "rankSource": "footage",
+        "rankAt": 4141,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2724,
+            "reason": "The starting scoreboard shows Dark Harvest and Sorcery, inconsistent with first game's Aery page; no complete new page.",
+            "source": "https://www.youtube.com/watch?v=4SAcJuysaps&t=2724s"
           }
         }
       }
