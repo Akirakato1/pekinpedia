@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:41:20.420Z",
+  "updatedAt": "2026-12-19T02:42:35.257Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20445,7 +20445,7 @@
       "title": "Want to play Leblanc like a god? Here is how.",
       "publishedAt": "2025-01-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -20464,6 +20464,10 @@
           "seconds": 960,
           "label": "Game 2 (Hard game)"
         }
+      ],
+      "reviewedGameStarts": [
+        8,
+        960
       ]
     },
     {
@@ -94230,6 +94234,124 @@
         "rankFromSeconds": 1683,
         "runeSource": "same-video",
         "runeFromSeconds": 24
+      }
+    },
+    {
+      "videoId": "00rkrZxarLs",
+      "startSeconds": 8,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8138,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=00rkrZxarLs&t=957s",
+        "gameplayAt": 10,
+        "laneAt": 66,
+        "scoreboardAt": 957,
+        "notes": "Patch 14.24 rune layout shows Eyeball Collection. Yone confirmed in lane and honor screen. Final 5/1/2 inventory has Luden's Companion and Sorcerer's Shoes, starter and components excluded. Rank Grandmaster.",
+        "summonerSpellsAt": 13,
+        "rankSource": "footage",
+        "rankAt": 951,
+        "runeSource": "footage",
+        "runesAt": 13
+      }
+    },
+    {
+      "videoId": "00rkrZxarLs",
+      "startSeconds": 960,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 1,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8138,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        6655,
+        3020,
+        4646,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=00rkrZxarLs&t=2745s",
+        "gameplayAt": 962,
+        "laneAt": 1018,
+        "scoreboardAt": 2745,
+        "notes": "Azir in mid. Same Electrocute/Sorcery shown on final scoreboard, which confirms 14/1/6 and five included items. Grandmaster rank in progression.",
+        "summonerSpellsAt": 1018,
+        "rankSource": "footage",
+        "rankAt": 2741,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 8
       }
     }
   ]
