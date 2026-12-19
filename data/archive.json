@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:32:00.767Z",
+  "updatedAt": "2026-12-19T00:34:27.755Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19127,7 +19127,7 @@
       "title": "Why does NO ONE PLAY KARMA MID. She is SO STRONG.",
       "publishedAt": "2025-03-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Karma"
       ],
@@ -19142,6 +19142,10 @@
           "seconds": 1578,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1578
       ]
     },
     {
@@ -88494,6 +88498,121 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 42
+      }
+    },
+    {
+      "videoId": "Ojo2UVH4KjE",
+      "startSeconds": 0,
+      "champion": "Karma",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4629,
+        3158,
+        3118
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ojo2UVH4KjE&t=1552s",
+        "gameplayAt": 12,
+        "laneAt": 58,
+        "scoreboardAt": 1552,
+        "notes": "Full edited rune overlay, Flash/Teleport, Sylas mid at 2:14. Victory 5/3/7 with three qualifying items; Oblivion Orb, Dark Seal and Needlessly Large Rod excluded. Later rank screen belongs to opponent.",
+        "summonerSpellsAt": 12,
+        "runeSource": "footage",
+        "runesAt": 12,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "Ojo2UVH4KjE",
+      "startSeconds": 1578,
+      "champion": "Karma",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        4645,
+        3171
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ojo2UVH4KjE&t=2895s",
+        "gameplayAt": 1583,
+        "laneAt": 1614,
+        "scoreboardAt": 2895,
+        "notes": "New lineup with Flash/Teleport and Yone mid at 1:56. No second edited full rune page and compatible Comet/Precision. Victory scoreboard 8/1/5 with three qualifying slots; starter and components excluded. Other player's profile shown in postgame, own rank not visible.",
+        "summonerSpellsAt": 1583,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
