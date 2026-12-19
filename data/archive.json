@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:32:21.463Z",
+  "updatedAt": "2026-12-19T02:33:57.438Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20380,7 +20380,7 @@
       "title": "MEL is SO BROKEN. 33 KILLS. 70k DAMAGE. (VERY EASY TO PLAY)",
       "publishedAt": "2025-01-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Mel"
       ],
@@ -20399,6 +20399,10 @@
           "seconds": 2011,
           "label": "Second Game"
         }
+      ],
+      "reviewedGameStarts": [
+        27,
+        2011
       ]
     },
     {
@@ -93948,6 +93952,101 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 25
+      }
+    },
+    {
+      "videoId": "yvgFv2N-9QE",
+      "startSeconds": 27,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lux",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 33,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": null,
+      "items": [
+        3089,
+        6655,
+        3175,
+        4628,
+        3135
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=yvgFv2N-9QE&t=2010s",
+        "gameplayAt": 29,
+        "laneAt": 85,
+        "scoreboardAt": 2010,
+        "notes": "PBE Custom Summoner's Rift on pre-release 25.S1.2. Lux mid. Client scoreboard confirms 33/3/11, 70,422 damage and finished items, excluding Needlessly Large Rod.",
+        "summonerSpellsAt": 39,
+        "rankSource": "footage",
+        "rankAt": 2010,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 39,
+            "reason": "Comet and Precision icons visible on scoreboard, but no complete rune page with shards in the sampled opening.",
+            "source": "https://www.youtube.com/watch?v=yvgFv2N-9QE&t=39s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "yvgFv2N-9QE",
+      "startSeconds": 2011,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 29,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        4645,
+        3175,
+        6655,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=yvgFv2N-9QE&t=3428s",
+        "gameplayAt": 2013,
+        "laneAt": 2069,
+        "scoreboardAt": 3428,
+        "notes": "PBE Custom Summoner's Rift, against Malzahar. End client confirms 29/1/7 and four finished items plus excluded Dark Seal and Amplifying Tome.",
+        "summonerSpellsAt": 2069,
+        "rankSource": "footage",
+        "rankAt": 3428,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2013,
+            "reason": "No full rune page or shards visible in either sampled opening. Comet and Precision shown on final scoreboard.",
+            "source": "https://www.youtube.com/watch?v=yvgFv2N-9QE&t=2013s"
+          }
+        }
       }
     }
   ]
