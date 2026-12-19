@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:01:39.926Z",
+  "updatedAt": "2026-12-19T00:06:10.262Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18768,7 +18768,7 @@
       "title": "SPEEDGATH is so OP that it makes ENEMY MID RAGEQUIT",
       "publishedAt": "2025-03-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-03-24T04:06:58.000Z",
       "durationSeconds": 4160,
       "chapters": [
@@ -18784,6 +18784,15 @@
           "seconds": 3500,
           "label": "Game 4 (Scrapped Cho Game - Enemy leaves but not because of me)"
         }
+      ],
+      "champions": [
+        "Chogath"
+      ],
+      "reviewedGameStarts": [
+        0,
+        534,
+        2179,
+        3500
       ]
     },
     {
@@ -86951,6 +86960,240 @@
         "rankSource": "footage",
         "rankAt": 3780,
         "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "TwhcOoVuEBw",
+      "startSeconds": 0,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Gragas",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 0,
+        "assists": 1
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        1001
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=TwhcOoVuEBw&t=533s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 533,
+        "notes": "Unlabeled first game begins immediately at 0. Full rune overlay, Flash/Ghost and Gragas mid at 2:11. Gragas leaves, ranked victory scoreboard in 9:17 shows 2/0/1 and Shurelya plus basic Boots; starter and consumable excluded. Rank unavailable in first ending.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 534
+      }
+    },
+    {
+      "videoId": "TwhcOoVuEBw",
+      "startSeconds": 534,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        4633,
+        4401,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=TwhcOoVuEBw&t=2178s",
+        "gameplayAt": 539,
+        "laneAt": 592,
+        "scoreboardAt": 2178,
+        "notes": "Second game with Flash/Ghost, Katarina mid by 2:13; no full new rune overlay and compatible Hail/Sorcery. Master progression and victory 11/2/3; Dark Seal and Winged Moonplate excluded.",
+        "summonerSpellsAt": 539,
+        "rankSource": "footage",
+        "rankAt": 2174,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "TwhcOoVuEBw",
+      "startSeconds": 2179,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3009,
+        4401
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=TwhcOoVuEBw&t=3499s",
+        "gameplayAt": 2184,
+        "laneAt": 2237,
+        "scoreboardAt": 3499,
+        "notes": "New lineup, Flash/Ghost, Vladimir mid 2:08. No full new rune overlay, same paths. Victory scoreboard 4/1/3 and three completed items, Dark Seal excluded. Rank fallback.",
+        "summonerSpellsAt": 2184,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 534,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "TwhcOoVuEBw",
+      "startSeconds": 3500,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 2,
+        "deaths": 1,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=TwhcOoVuEBw&t=4158s",
+        "gameplayAt": 3505,
+        "laneAt": 3558,
+        "scoreboardAt": 4158,
+        "notes": "Fourth game on another account, Flash/Ghost, no opening full overlay, compatible Hail/Sorcery. Talon is the visible lane opponent at 2:02 and again at 11:36 (the nominal mid player leaves; scoreboard lists Talon jungle). Ranked win 2/1/4 with Shurelya and Swifties. Rank not shown.",
+        "summonerSpellsAt": 3505,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 534,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       }
