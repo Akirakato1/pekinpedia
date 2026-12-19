@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:58:53.476Z",
+  "updatedAt": "2026-12-19T02:00:38.531Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19993,7 +19993,7 @@
       "title": "ORIANNA can LITERALLY ONE-SHOT. And she is meant for teamfighting?!",
       "publishedAt": "2025-01-29",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Orianna"
       ],
@@ -20012,6 +20012,10 @@
           "seconds": 1746,
           "label": "Game 2 (I Pop Off)"
         }
+      ],
+      "reviewedGameStarts": [
+        10,
+        1746
       ]
     },
     {
@@ -92229,6 +92233,128 @@
         "rankFromSeconds": 2167,
         "runeSource": "same-video",
         "runeFromSeconds": 14
+      }
+    },
+    {
+      "videoId": "gBmjrbmJ5gg",
+      "startSeconds": 10,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 5,
+        "assists": 21
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        4645,
+        4646,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=gBmjrbmJ5gg&t=1745s",
+        "gameplayAt": 12,
+        "laneAt": 68,
+        "scoreboardAt": 1745,
+        "notes": "Preview omitted. Opening rune selections visible in edited overlay: Aery, Manaflow Band, Transcendence, Scorch, Presence of Mind, Legend Haste with attack speed/adaptive/scaling health. Flash/Teleport and Ahri in mid. Final client scoreboard 9/5/21; excluded Needlessly Large Rod. No rank visible in checked ending.",
+        "summonerSpellsAt": 68,
+        "runeSource": "footage",
+        "runesAt": 15,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 1746
+      }
+    },
+    {
+      "videoId": "gBmjrbmJ5gg",
+      "startSeconds": 1746,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aatrox",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 2,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        3040,
+        3175,
+        3041,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=gBmjrbmJ5gg&t=3416s",
+        "gameplayAt": 1748,
+        "laneAt": 1782,
+        "scoreboardAt": 3416,
+        "notes": "New lineup; Orianna lanes mid versus Aatrox. Aery/Precision indicators match the first game and no separate rune overlay appears through opening and first wave; Flash/Teleport visible. Final 14/2/13 and promotion to Diamond III. Control Ward excluded.",
+        "summonerSpellsAt": 1782,
+        "rankSource": "footage",
+        "rankAt": 3412,
+        "rankDivision": 3,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 10
       }
     }
   ]
