@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:29:30.048Z",
+  "updatedAt": "2026-12-19T00:32:00.767Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19097,7 +19097,7 @@
       "title": "My Challenger teammate said to ff, but you never surrender with The Gar (Veigar)",
       "publishedAt": "2025-03-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -19116,6 +19116,10 @@
           "seconds": 1774,
           "label": "Game 2 (Title Reference Game)"
         }
+      ],
+      "reviewedGameStarts": [
+        42,
+        1774
       ]
     },
     {
@@ -88370,6 +88374,126 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 8
+      }
+    },
+    {
+      "videoId": "nV-Rwx2OEaY",
+      "startSeconds": 42,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        4646,
+        3041,
+        3009,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nV-Rwx2OEaY&t=1758s",
+        "gameplayAt": 47,
+        "laneAt": 100,
+        "scoreboardAt": 1758,
+        "notes": "Preview from game 2. Full first rune overlay and Flash/Teleport, Kayle mid at 2:21. Victory 11/3/7 and five completed items; Blighting Jewel excluded. Later profile visits display opponents' ranks.",
+        "summonerSpellsAt": 47,
+        "runeSource": "footage",
+        "runesAt": 47,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "nV-Rwx2OEaY",
+      "startSeconds": 1774,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Cassiopeia",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 6,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        4646,
+        3089,
+        3102,
+        3170,
+        3137
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nV-Rwx2OEaY&t=4240s",
+        "gameplayAt": 1776,
+        "laneAt": 1832,
+        "scoreboardAt": 4240,
+        "notes": "New game Flash/Teleport and Cassiopeia mid at 2:14. Opening lacked full edited page and compatible First Strike/Sorcery paths. Defeat scoreboard 10/6/11 with all six qualifying slots. No own rank shown.",
+        "summonerSpellsAt": 1776,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 42
       }
     }
   ]
