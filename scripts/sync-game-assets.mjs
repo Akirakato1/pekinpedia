@@ -145,7 +145,8 @@ function itemName({ name }) {
 }
 
 function classifyItem(item, id, patchItems, fullItemSheet) {
-  if (item.tags.includes('Boots')) return 'boots';
+  // Zephyr and Gunmetal Greaves share ID 3172 and lack the Boots tag in some patch data.
+  if (item.tags.includes('Boots') || id === 3172) return 'boots';
   const spriteEntry = fullItemSheet.items[id];
   if (spriteEntry?.name === itemName(item)) return 'complete';
   if (item.tags.includes('Consumable') || item.tags.includes('Trinket')) return 'other';

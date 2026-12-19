@@ -78,6 +78,7 @@ function validateBuild(game, assets, check, warn) {
     check(fitsPatch, `${id} ${item.name} is not a finished Summoner’s Rift item or boots for ${patch ?? 'any recorded patch'}`);
     if (snapshot?.kind === 'boots') boots += 1;
   }
+  check(boots <= 1, 'final build contains more than one pair of boots');
   check(items.length !== 7 || boots === 1, 'a seven-item final build must include exactly one pair of boots');
 }
 

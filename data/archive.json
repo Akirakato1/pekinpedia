@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T03:06:01.072Z",
+  "updatedAt": "2026-12-19T03:17:15.624Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -37353,11 +37353,11 @@
       "evidence": {
         "kind": "scoreboard",
         "label": "Final scoreboard",
-        "source": "https://www.youtube.com/watch?v=O8Ti7flqKrw&t=2286s",
+        "source": "https://www.youtube.com/watch?v=O8Ti7flqKrw&t=2240s",
         "gameplayAt": 15,
         "laneAt": 91,
-        "scoreboardAt": 2286,
-        "notes": "The 0:14 highlight still crossfades into the opening, which is clean at 0:15. The title’s Sona is the actual opposing mid champion, confirmed by the early lane and scoreboard. The six final item slots show completed items without boots. Arena confirmed at 38:16 and in a later round at 56:54.",
+        "scoreboardAt": 2240,
+        "notes": "The 0:14 highlight still crossfades into the opening, which is clean at 0:15. The title’s Sona is the actual opposing mid champion, confirmed by the early lane and scoreboard. Rechecked the six final items (all completed, no boots) in the in-game scoreboard and HUD at 37:19; the separate mid quest slot is excluded. Arena confirmed at 38:16 and in a later round at 56:54.",
         "rankSource": "footage",
         "rankAt": 2266,
         "runeSource": "footage",
@@ -37645,8 +37645,8 @@
       },
       "items": [
         6655,
-        4628,
-        6657,
+        2522,
+        3157,
         3040,
         3135,
         3089
@@ -37660,7 +37660,7 @@
         "gameplayAt": 20,
         "laneAt": 104,
         "scoreboardAt": 2994,
-        "notes": "The Baron highlight remains visible at 0:19. Clean level-one footage starts at 0:20. Yone is visible in the early mid wave. The final client reports Diamond IV and six completed items without boots. Arena confirmed at 50:04 and round 9 at 66:49.",
+        "notes": "The Baron highlight remains visible at 0:19. Clean level-one footage starts at 0:20. Yone is visible in the early mid wave. The final client reports Diamond IV and six completed items without boots. Rechecked all six item slots against the current item sprites: Luden’s Echo, Actualizer, Zhonya’s Hourglass, Seraph’s Embrace, Void Staff, and Rabadon’s Deathcap. Arena confirmed at 50:04 and round 9 at 66:49.",
         "rankSource": "footage",
         "rankAt": 2983,
         "rankDivision": 4,
@@ -43257,11 +43257,11 @@
       "evidence": {
         "kind": "scoreboard",
         "label": "Final scoreboard",
-        "source": "https://www.youtube.com/watch?v=Gdnyr9u9NFw&t=4272s",
+        "source": "https://www.youtube.com/watch?v=Gdnyr9u9NFw&t=4271s",
         "gameplayAt": 1406,
         "laneAt": 1480,
-        "scoreboardAt": 4272,
-        "notes": "The second game begins cleanly at 23:26. The final board shares First Strike and Sorcery, while the second account’s personal card shows Diamond II. All six final pieces are completed non-boot items. Arena confirmed at 1:11:22 and 1:23:38.",
+        "scoreboardAt": 4271,
+        "notes": "The second game begins cleanly at 23:26. The final board shares First Strike and Sorcery, while the second account’s personal card shows Diamond II. Rechecked all six completed non-boot items against patch-appropriate icon images in the client scoreboard at the end of 1:11:11, immediately before Arena. Arena confirmed at 1:11:22 and 1:23:38.",
         "rankSource": "footage",
         "rankAt": 4266,
         "rankDivision": 2,

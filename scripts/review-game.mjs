@@ -49,6 +49,7 @@ function validateItems(items, assets, patch, role) {
     requireValue(snapshot && finished.includes(snapshot.kind) && snapshot.inRift !== false, `${item.name} is not a finished Summoner’s Rift item or boots on this patch.`);
     if (snapshot.kind === 'boots') boots += 1;
   }
+  requireValue(boots <= 1, 'A final build can contain at most one pair of boots.');
   requireValue(items.length !== 7 || boots === 1, 'A seven-item final build must include exactly one pair of boots.');
 }
 
