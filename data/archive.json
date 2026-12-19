@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:11:51.791Z",
+  "updatedAt": "2026-12-19T02:13:06.988Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20170,9 +20170,11 @@
       "title": "You could never guess what elo this Hwei is correctly after seeing how badly I crush him",
       "publishedAt": "2025-01-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Hwei"
+        "Hwei",
+        "Xerath",
+        "TwistedFate"
       ],
       "publishedTimestamp": "2025-01-21T03:46:41.000Z",
       "durationSeconds": 3097,
@@ -20185,6 +20187,10 @@
           "seconds": 1156,
           "label": "Bonus Twisted Fate"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1156
       ]
     },
     {
@@ -93011,6 +93017,103 @@
         "rankFromSeconds": 0,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "2N8j6tJMUb4",
+      "startSeconds": 0,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 1
+      },
+      "runes": null,
+      "items": [
+        3089,
+        6655,
+        1001,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2N8j6tJMUb4&t=1155s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1155,
+        "notes": "Xerath mid against Hwei, postgame shows 9/1/1 and Diamond II promotion.",
+        "summonerSpellsAt": 58,
+        "rankSource": "footage",
+        "rankAt": 1130,
+        "rankDivision": 2,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 5,
+            "reason": "Arcane Comet and secondary Inspiration are identifiable, but no full page or shards are shown.",
+            "source": "https://www.youtube.com/watch?v=2N8j6tJMUb4&t=5s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "2N8j6tJMUb4",
+      "startSeconds": 1156,
+      "champion": "TwistedFate",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 3,
+        "assists": 11
+      },
+      "runes": null,
+      "items": [
+        3135,
+        3100,
+        3170,
+        6655,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2N8j6tJMUb4&t=3095s",
+        "gameplayAt": 1158,
+        "laneAt": 1192,
+        "scoreboardAt": 3095,
+        "notes": "TF mid versus Talon. Postgame Diamond III and 5/3/11 confirmed.",
+        "summonerSpellsAt": 1192,
+        "rankSource": "footage",
+        "rankAt": 3091,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1158,
+            "reason": "First Strike and Sorcery visible, full rune page and shards unavailable; first game uses a different primary tree.",
+            "source": "https://www.youtube.com/watch?v=2N8j6tJMUb4&t=1158s"
+          }
+        }
       }
     }
   ]
