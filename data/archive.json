@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:25:39.538Z",
+  "updatedAt": "2026-12-19T02:27:05.897Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20289,7 +20289,7 @@
       "title": "You won't believe who the highest winrate mid is for Season 15. It's Fiddlesticks",
       "publishedAt": "2025-01-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Fiddlesticks"
       ],
@@ -20308,6 +20308,10 @@
           "seconds": 1727,
           "label": "Game 1 (Explains Fiddle Mid more in depth)"
         }
+      ],
+      "reviewedGameStarts": [
+        11,
+        1727
       ]
     },
     {
@@ -93574,6 +93578,126 @@
             "source": "https://www.youtube.com/watch?v=t9oCUQ7-b1w&t=0s"
           }
         }
+      }
+    },
+    {
+      "videoId": "_SjJXD9ieSI",
+      "startSeconds": 11,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 2,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        8020,
+        6653,
+        3118,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_SjJXD9ieSI&t=1726s",
+        "gameplayAt": 13,
+        "laneAt": 69,
+        "scoreboardAt": 1726,
+        "notes": "Comet and Axiom Arcanist shown on overlay, plus Cheap Shot and Ultimate Hunter. Final client confirms Taliyah matchup and Diamond III promotion. Seeker's Armguard excluded.",
+        "summonerSpellsAt": 16,
+        "rankSource": "footage",
+        "rankAt": 1726,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 16
+      }
+    },
+    {
+      "videoId": "_SjJXD9ieSI",
+      "startSeconds": 1727,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Corki",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3118,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_SjJXD9ieSI&t=2971s",
+        "gameplayAt": 1729,
+        "laneAt": 1785,
+        "scoreboardAt": 2971,
+        "notes": "Corki identified in mid and honor screen at 2978. Comet/Domination compatible with first page. Final surrender scoreboard and own match-history card show 8/1/3; rank Emerald I promotion.",
+        "summonerSpellsAt": 1732,
+        "rankSource": "footage",
+        "rankAt": 2996,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 11
       }
     }
   ]
