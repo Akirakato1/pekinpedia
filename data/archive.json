@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:35:37.716Z",
+  "updatedAt": "2026-12-19T01:37:17.720Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19776,7 +19776,7 @@
       "title": "Riot Buffed Swain and now he's the highest winrate Mid Laner",
       "publishedAt": "2025-02-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Swain"
       ],
@@ -19795,6 +19795,10 @@
           "seconds": 1763,
           "label": "Game 1 (Explains how Swain works more in depth)"
         }
+      ],
+      "reviewedGameStarts": [
+        11,
+        1763
       ]
     },
     {
@@ -91180,6 +91184,125 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 9
+      }
+    },
+    {
+      "videoId": "nxke1UBYoco",
+      "startSeconds": 11,
+      "champion": "Swain",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Irelia",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 1,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3157,
+        3121,
+        3116,
+        3047
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nxke1UBYoco&t=1762s",
+        "gameplayAt": 13,
+        "laneAt": 69,
+        "scoreboardAt": 1762,
+        "notes": "The opening preview is a clip. First actual game begins at 11 with Irelia mid, Flash/Ghost. Rune overlay and actual postgame rune tab agree. Client scoreboard confirms 12/1/13 and finished items; excluded Amplifying Tome. Own rank unavailable in checked ending.",
+        "summonerSpellsAt": 16,
+        "runeSource": "footage",
+        "runesAt": 16,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "nxke1UBYoco",
+      "startSeconds": 1763,
+      "champion": "Swain",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 5,
+        "assists": 24
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3121,
+        6653,
+        3111,
+        4633,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nxke1UBYoco&t=3814s",
+        "gameplayAt": 1765,
+        "laneAt": 1821,
+        "scoreboardAt": 3814,
+        "notes": "Second chapter starts with a separate level-one skirmish. Swain then lanes versus Azir. Flash/Ghost on HUD. No second full rune overlay; the client rune tab confirms all six main runes match the first game, so its page is inherited. Client shows final 5/5/24 and finished inventory; excluded Doran's Ring. Own tier not readable in ending.",
+        "summonerSpellsAt": 1765,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 11
       }
     }
   ]
