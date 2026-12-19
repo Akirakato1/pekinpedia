@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T04:30:07.697Z",
+  "updatedAt": "2026-12-19T04:38:47.896Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,40 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "4pxL5w6_oZY",
+      "title": "This is how I CONSISTENTLY LAND GAME CHANGING HOOKS on BLITZCRANK",
+      "publishedAt": "2026-12-19",
+      "publishedTimestamp": "2026-12-19T03:57:56.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Blitzcrank"
+        },
+        {
+          "seconds": 1227,
+          "label": "Arena"
+        },
+        {
+          "seconds": 2767,
+          "label": "Bonus Sona Support (Older but nothings changed besides map color)"
+        }
+      ],
+      "champions": [
+        "Blitzcrank",
+        "Sona"
+      ],
+      "durationSeconds": 4515,
+      "verifiedChapterStarts": {
+        "Bonus Sona Support (Older but nothings changed besides map color)": 2769
+      },
+      "reviewedGameStarts": [
+        0,
+        2769
+      ]
+    },
     {
       "status": "reviewed",
       "id": "2n8V0UhbCnI",
@@ -95289,6 +95323,102 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "4pxL5w6_oZY",
+      "startSeconds": 0,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Senna",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 12
+      },
+      "runes": null,
+      "items": [
+        2065,
+        3118,
+        3869,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4pxL5w6_oZY&t=1193s",
+        "gameplayAt": 0,
+        "laneAt": 86,
+        "scoreboardAt": 1193,
+        "notes": "Blitzcrank has the support starter and lanes with Yunara against Ezreal and Senna. Flash and Ignite are shown on the starting HUD. Surrender, victory and 5/1/12 are confirmed; the same postgame account profile shows Solo/Duo Master. Verified the large final match-history inventory icons against the item sprites, cross-checked with the displayed scoreboard. Dark Seal, trinket and empty slot excluded. Arena appears at 1240 and 2700 and is excluded.",
+        "summonerSpellsAt": 9,
+        "rankSource": "footage",
+        "rankAt": 1191,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 86,
+            "reason": "The opening from the start through 1:56 of upload and the postgame client graphs and scoreboard were checked. No full rune-page overlay or shard selections are visible; the keystone alone is insufficient.",
+            "source": "https://www.youtube.com/watch?v=4pxL5w6_oZY&t=86s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "4pxL5w6_oZY",
+      "startSeconds": 2769,
+      "champion": "Sona",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Zilean",
+      "patch": "16.19.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 8,
+        "assists": 26
+      },
+      "runes": null,
+      "items": [
+        3009,
+        2530,
+        3877,
+        3121,
+        6620
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        7
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=4pxL5w6_oZY&t=4484s",
+        "gameplayAt": 2769,
+        "laneAt": 2830,
+        "scoreboardAt": 4484,
+        "notes": "The published 46:07 marker still shows the prior Arena scoreboard. First clean whole-second Sona game footage confirmed at 46:09. Sona plays support alongside Jhin against Aphelios and Zilean; Flash and Heal are chosen at the start. The older patch 26.19 is visible on the client. Final 4/8/26 victory scoreboard and Master 976 LP progression card verified. Matched the full inventory icons, including Bloodsong and Diadem of Songs; Bandleglass Mirror is a component and excluded.",
+        "summonerSpellsAt": 2773,
+        "rankSource": "footage",
+        "rankAt": 4477,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2820,
+            "reason": "The opening through the first wave and the postgame scoreboard and graph tabs were checked. Aery is visible, but no full rune page or shards are shown. The preceding game has a different champion and no verified rune page.",
+            "source": "https://www.youtube.com/watch?v=4pxL5w6_oZY&t=2820s"
+          }
+        }
       }
     }
   ]
