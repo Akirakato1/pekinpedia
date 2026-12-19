@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:56:54.704Z",
+  "updatedAt": "2026-12-19T00:58:44.542Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19420,7 +19420,7 @@
       "title": "Q into R. DEAD. This VEIGAR BUILD IS TOO FUN",
       "publishedAt": "2025-02-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -19439,6 +19439,10 @@
           "seconds": 1969,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        16,
+        1969
       ]
     },
     {
@@ -89715,6 +89719,125 @@
         "rankAt": 1921,
         "runeSource": "footage",
         "runesAt": 12
+      }
+    },
+    {
+      "videoId": "tevtiCwEI78",
+      "startSeconds": 16,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 3,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3170,
+        3089,
+        3137,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tevtiCwEI78&t=1968s",
+        "gameplayAt": 18,
+        "laneAt": 74,
+        "scoreboardAt": 1968,
+        "notes": "Veigar mid versus Ahri. Opening First Strike overlay with Flash/Teleport, Master 40 LP progression, 33:09 victory scoreboard 12/3/10. Dark Seal excluded; client 25.S1.3.",
+        "summonerSpellsAt": 21,
+        "rankSource": "footage",
+        "rankAt": 1964,
+        "runeSource": "footage",
+        "runesAt": 21
+      }
+    },
+    {
+      "videoId": "tevtiCwEI78",
+      "startSeconds": 1969,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "AurelionSol",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 1,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3089,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=tevtiCwEI78&t=3154s",
+        "gameplayAt": 1971,
+        "laneAt": 2027,
+        "scoreboardAt": 3154,
+        "notes": "Veigar mid versus Aurelion Sol, Flash/Teleport. No additional full edited rune overlay; matching First Strike/Sorcery in final scoreboard. Master progression and 20:27 victory, 6/1/6; Fiendish Codex, Dark Seal and Doran's Ring excluded.",
+        "summonerSpellsAt": 2027,
+        "rankSource": "footage",
+        "rankAt": 3139,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 16
       }
     }
   ]
