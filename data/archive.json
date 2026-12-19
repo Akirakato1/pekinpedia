@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:55:15.126Z",
+  "updatedAt": "2026-12-19T00:56:54.704Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19404,13 +19404,16 @@
       "title": "Making Yone suffer all game with my Leblanc",
       "publishedAt": "2025-02-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc",
         "Yone"
       ],
       "publishedTimestamp": "2025-02-24T07:02:01.000Z",
-      "durationSeconds": 1934
+      "durationSeconds": 1934,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "tevtiCwEI78",
@@ -89653,6 +89656,65 @@
         "runeSource": "footage",
         "runesAt": 3,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "OOv19hMy5h8",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        4645,
+        3175,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=OOv19hMy5h8&t=1932s",
+        "gameplayAt": 0,
+        "laneAt": 55,
+        "scoreboardAt": 1932,
+        "notes": "Single Rift match, LeBlanc versus Yone in mid, original Flash/Ignite and edited Electrocute overlay. Victory scoreboard 8/4/9 and four finished items, Dark Seal excluded. Supplemental progression confirms Master; client 25.S1.3.",
+        "summonerSpellsAt": 12,
+        "rankSource": "footage",
+        "rankAt": 1921,
+        "runeSource": "footage",
+        "runesAt": 12
       }
     }
   ]
