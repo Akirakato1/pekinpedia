@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T03:17:15.624Z",
+  "updatedAt": "2026-12-19T04:30:07.697Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -11,7 +11,7 @@
   ],
   "videos": [
     {
-      "status": "unreviewed",
+      "status": "reviewed",
       "id": "2n8V0UhbCnI",
       "title": "The most insane Jhin Mid NO ULT CD build you will ever see. 146 Ability Haste AND ULT RESETS.",
       "publishedAt": "2026-12-18",
@@ -33,6 +33,11 @@
       ],
       "champions": [
         "Jhin"
+      ],
+      "durationSeconds": 5322,
+      "reviewedGameStarts": [
+        0,
+        2136
       ]
     },
     {
@@ -95162,6 +95167,128 @@
             "source": "https://www.youtube.com/watch?v=HWnylaNO-IA&t=1885s"
           }
         }
+      }
+    },
+    {
+      "videoId": "2n8V0UhbCnI",
+      "startSeconds": 0,
+      "champion": "Jhin",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 20,
+        "deaths": 4,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8992,
+          8224,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3036,
+        3031,
+        2517,
+        6676,
+        6696,
+        6695
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2n8V0UhbCnI&t=2117s",
+        "gameplayAt": 0,
+        "laneAt": 42,
+        "scoreboardAt": 2117,
+        "notes": "The overlay shows Deathfire Touch and the full Sorcery/Precision page; postgame rune panel corroborates all six selections. Flash and Barrier are visible at the beginning. Yone is the mid-lane opponent and confirmed on the honor screen. All six completed items were checked against the current patch item images, including Serpent’s Fang in slot six. The separate mid quest icon is excluded. Victory and final KDA appear on the client scoreboard. The same account’s Master rank is visible in game two.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 2136
+      }
+    },
+    {
+      "videoId": "2n8V0UhbCnI",
+      "startSeconds": 2136,
+      "champion": "Jhin",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Viktor",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 4,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8992,
+          8224,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2517,
+        6696,
+        3036,
+        6676,
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2n8V0UhbCnI&t=3963s",
+        "gameplayAt": 2136,
+        "laneAt": 2217,
+        "scoreboardAt": 3963,
+        "notes": "Jhin plays bot carry with Galio against Viktor and Ivern. Flash and Barrier are visible on the starting HUD. No second full rune overlay appears in the opening; final scoreboard confirms Deathfire Touch and Precision as the secondary path. Personal victory card shows Master 846 LP. Final scoreboard corroborates KDA and all item slots; B. F. Sword and Pickaxe are components and excluded. Ionian Boots of Lucidity are confirmed in the separate completed bot-lane quest slot. Arena verified at 3975 and 5200, excluded.",
+        "summonerSpellsAt": 2154,
+        "rankSource": "footage",
+        "rankAt": 3955,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
