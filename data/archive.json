@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:27:05.897Z",
+  "updatedAt": "2026-12-19T02:30:16.051Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20334,12 +20334,16 @@
       "title": "This game was lost unless I could 1v9. Luckily I'm a Zoe god.",
       "publishedAt": "2025-01-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
       "publishedTimestamp": "2025-01-13T01:46:08.000Z",
-      "durationSeconds": 3937
+      "durationSeconds": 3937,
+      "reviewedGameStarts": [
+        13,
+        2292
+      ]
     },
     {
       "id": "TH4SmMq6Wts",
@@ -93698,6 +93702,127 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 11
+      }
+    },
+    {
+      "videoId": "iIbwHyxslnY",
+      "startSeconds": 13,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 5,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8137,
+          8105
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        4645,
+        3020,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=iIbwHyxslnY&t=2289s",
+        "gameplayAt": 13,
+        "laneAt": 55,
+        "scoreboardAt": 2289,
+        "notes": "Opening preview ends at 13. Electrocute overlay with Precision. Aurora in mid lane. Client scoreboard confirms 14/5/11 and Diamond II promotion.",
+        "summonerSpellsAt": 20,
+        "rankSource": "footage",
+        "rankAt": 2286,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 20
+      }
+    },
+    {
+      "videoId": "iIbwHyxslnY",
+      "startSeconds": 2292,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Veigar",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 4,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8137,
+          8105
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        6655,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=iIbwHyxslnY&t=3935s",
+        "gameplayAt": 2292,
+        "laneAt": 2335,
+        "scoreboardAt": 3935,
+        "notes": "Second game cut at 2292, Zoe lanes mid against Veigar despite enemy Riven's nominal mid role on postgame scoreboard. Electrocute and Precision compatible with first page. Finished inventory checked against final scoreboard, which shows 6/4/11 and Diamond II.",
+        "summonerSpellsAt": 2293,
+        "rankSource": "footage",
+        "rankAt": 3931,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 13
       }
     }
   ]
