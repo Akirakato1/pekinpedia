@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:33:57.438Z",
+  "updatedAt": "2026-12-19T02:41:20.420Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20410,7 +20410,7 @@
       "title": "PekinWoof destroys High Elo with XERATH for 1 HOUR",
       "publishedAt": "2025-01-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Xerath"
       ],
@@ -20433,6 +20433,11 @@
           "seconds": 3085,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        24,
+        1683,
+        3085
       ]
     },
     {
@@ -94047,6 +94052,184 @@
             "source": "https://www.youtube.com/watch?v=yvgFv2N-9QE&t=2013s"
           }
         }
+      }
+    },
+    {
+      "videoId": "KjSZCSwA7KY",
+      "startSeconds": 24,
+      "champion": "Xerath",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Kennen",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3020,
+        3041,
+        4628,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=KjSZCSwA7KY&t=1678s",
+        "gameplayAt": 26,
+        "laneAt": 60,
+        "scoreboardAt": 1678,
+        "notes": "Xerath farms bot lane with Nautilus support against Kennen and Braum. Honor screen confirms Kennen. The final scoreboard and rank card show 14/3/13 and Grandmaster.",
+        "summonerSpellsAt": 29,
+        "rankSource": "footage",
+        "rankAt": 1674,
+        "runeSource": "footage",
+        "runesAt": 29
+      }
+    },
+    {
+      "videoId": "KjSZCSwA7KY",
+      "startSeconds": 1683,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 1,
+        "assists": 19
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6653,
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=KjSZCSwA7KY&t=3059s",
+        "gameplayAt": 1685,
+        "laneAt": 1741,
+        "scoreboardAt": 3059,
+        "notes": "Mid against Galio, with final in-game scoreboard 16/1/19 and four completed items. Grandmaster 623 LP shown afterward. Opening Comet and Precision compatible with first page.",
+        "summonerSpellsAt": 1685,
+        "rankSource": "footage",
+        "rankAt": 3082,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 24
+      }
+    },
+    {
+      "videoId": "KjSZCSwA7KY",
+      "startSeconds": 3085,
+      "champion": "Xerath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 0,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8014
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=KjSZCSwA7KY&t=3911s",
+        "gameplayAt": 3087,
+        "laneAt": 3121,
+        "finalHudAt": 3911,
+        "notes": "Akshan confirmed in lane and honor screen. Enemy surrendered at 15:04, last HUD 3/0/4 with Luden's Companion and Sorcerer's Shoes; Doran's Ring excluded. Comet and Precision compatible with first page. Rank not available in own end screen.",
+        "summonerSpellsAt": 3090,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1683,
+        "runeSource": "same-video",
+        "runeFromSeconds": 24
       }
     }
   ]
