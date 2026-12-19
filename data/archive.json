@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:31:55.060Z",
+  "updatedAt": "2026-12-19T01:33:27.821Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19731,12 +19731,15 @@
       "title": "I had NO IDEA ANNIE was THIS STRONG. Carrying High Elo like it's nothing.",
       "publishedAt": "2025-02-09",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Annie"
       ],
       "publishedTimestamp": "2025-02-09T06:29:57.000Z",
-      "durationSeconds": 1606
+      "durationSeconds": 1606,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "g4OV_lMfbIg",
@@ -90994,6 +90997,64 @@
             "source": "https://www.youtube.com/watch?v=7ZWOzasS3cY&t=1734s"
           }
         }
+      }
+    },
+    {
+      "videoId": "NZYdCRJq9ag",
+      "startSeconds": 0,
+      "champion": "Annie",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8226,
+          8233
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3118,
+        3116,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=NZYdCRJq9ag&t=1604s",
+        "gameplayAt": 0,
+        "laneAt": 55,
+        "scoreboardAt": 1604,
+        "notes": "Continuous game clock and lineup across the chapterless upload; one Rift game. Opening page shows Electrocute, Cheap Shot, Grisly Mementos, Treasure Hunter, Manaflow Band and Absolute Focus, with adaptive/adaptive/scaling health. Flash/Ghost and Katarina in mid visible. End scoreboard shows 16/4/9; excluded Dark Seal and Blighting Jewel. No personal tier was readable in the sampled ending.",
+        "summonerSpellsAt": 3,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "assumed-master"
       }
     }
   ]
