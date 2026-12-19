@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:30:16.051Z",
+  "updatedAt": "2026-12-19T02:32:21.463Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20350,7 +20350,7 @@
       "title": "SHROOM TEEMO just got MORE DAMAGE from this NEW RUNE!",
       "publishedAt": "2025-01-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Teemo"
       ],
@@ -20369,6 +20369,10 @@
           "seconds": 1595,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        25,
+        1595
       ]
     },
     {
@@ -93823,6 +93827,127 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 13
+      }
+    },
+    {
+      "videoId": "TH4SmMq6Wts",
+      "startSeconds": 25,
+      "champion": "Teemo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Veigar",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 2,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8137,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        6653,
+        4645,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=TH4SmMq6Wts&t=1590s",
+        "gameplayAt": 27,
+        "laneAt": 83,
+        "scoreboardAt": 1590,
+        "notes": "Opening Dark Harvest page with Axiom Arcanist. Final scoreboard confirms Veigar matchup and 5/2/7; rank tier not shown.",
+        "summonerSpellsAt": 30,
+        "runeSource": "footage",
+        "runesAt": 30,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1595
+      }
+    },
+    {
+      "videoId": "TH4SmMq6Wts",
+      "startSeconds": 1595,
+      "champion": "Teemo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 7,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8126,
+          8137,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        4645,
+        3020,
+        3118
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=TH4SmMq6Wts&t=3090s",
+        "gameplayAt": 1597,
+        "laneAt": 1653,
+        "scoreboardAt": 3090,
+        "notes": "Mid versus Talon. The final runes tab at 3090 confirms Dark Harvest, Cheap Shot, Sixth Sense, Ultimate Hunter, Axiom Arcanist and Transcendence, matching first full page. Inventory and KDA verified on that tab and placement Emerald I.",
+        "summonerSpellsAt": 1619,
+        "rankSource": "footage",
+        "rankAt": 3094,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 25
       }
     }
   ]
