@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:27:37.609Z",
+  "updatedAt": "2026-12-19T00:29:30.048Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19069,7 +19069,7 @@
       "title": "ARENA has NEVER BEEN BETTER. Finding Secret SHARDHOLDER ANVIL. Ezreal Ults EVERY 2 SECONDS & MORE.",
       "publishedAt": "2025-03-10",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "excluded",
       "champions": [
         "Ezreal"
       ],
@@ -19088,7 +19088,9 @@
           "seconds": 2653,
           "label": "No Item Shardholder 20+ Anvils"
         }
-      ]
+      ],
+      "reviewedGameStarts": [],
+      "reviewNotes": "All three chapter segments are Arena. At 12:05 first Vladimir segment shows Arena round combat and 24:10 Arena result scoreboard. Second chapter begins 24:12, Arena augment choice 24:17, round combat 34:12 and Arena fifth-place scoreboard 44:11. Third begins 44:13 with Arena augment choice 44:18 and Shardholder Value Shard purchase at 56:30. No Summoner's Rift game in any chapter."
     },
     {
       "id": "nV-Rwx2OEaY",
