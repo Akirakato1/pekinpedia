@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:22:16.899Z",
+  "updatedAt": "2026-12-19T02:25:39.538Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20315,12 +20315,15 @@
       "title": "Hwei is still absolutely ridiculous in Season 15",
       "publishedAt": "2025-01-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
       "publishedTimestamp": "2025-01-15T03:34:50.000Z",
-      "durationSeconds": 1842
+      "durationSeconds": 1842,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "iIbwHyxslnY",
@@ -93523,6 +93526,54 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 16
+      }
+    },
+    {
+      "videoId": "t9oCUQ7-b1w",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 2,
+        "assists": 22
+      },
+      "runes": null,
+      "items": [
+        3089,
+        4645,
+        3175,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=t9oCUQ7-b1w&t=1818s",
+        "gameplayAt": 0,
+        "laneAt": 55,
+        "finalHudAt": 1818,
+        "notes": "Single uninterrupted game confirmed from start through final push. HUD shows 7/2/22 five seconds before game ends; Oblivion Orb excluded as component. Honor screen confirms Vladimir and progression screen Diamond IV.",
+        "summonerSpellsAt": 55,
+        "rankSource": "footage",
+        "rankAt": 1839,
+        "rankDivision": 4,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 0,
+            "reason": "Comet visible in opening and in-game scoreboard, but no complete rune overlay and shards shown in sampled opening.",
+            "source": "https://www.youtube.com/watch?v=t9oCUQ7-b1w&t=0s"
+          }
+        }
       }
     }
   ]
