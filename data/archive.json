@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:24:20.214Z",
+  "updatedAt": "2026-12-19T00:26:07.713Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19011,7 +19011,7 @@
       "title": "How to play Leblanc like a god (18 Kills, Multiple One-Shots, High Elo)",
       "publishedAt": "2025-03-12",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -19030,6 +19030,10 @@
           "seconds": 2337,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        8,
+        2337
       ]
     },
     {
@@ -88239,6 +88243,129 @@
         "rankFromSeconds": 17,
         "runeSource": "same-video",
         "runeFromSeconds": 17
+      }
+    },
+    {
+      "videoId": "eLsGhGZ0cjw",
+      "startSeconds": 8,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Xerath",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 18,
+        "deaths": 2,
+        "assists": 20
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        3157,
+        3089,
+        3041,
+        6655,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=eLsGhGZ0cjw&t=2296s",
+        "gameplayAt": 13,
+        "laneAt": 66,
+        "scoreboardAt": 2296,
+        "notes": "Preview belongs to first game. Full edited rune overlay and Flash/Teleport, Xerath mid in opening. Victory 18/2/20 and all six completed items. No own rank tier visible.",
+        "summonerSpellsAt": 13,
+        "runeSource": "footage",
+        "runesAt": 13,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 2337
+      }
+    },
+    {
+      "videoId": "eLsGhGZ0cjw",
+      "startSeconds": 2337,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 5,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        6655,
+        3020,
+        4645
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=eLsGhGZ0cjw&t=4061s",
+        "gameplayAt": 2342,
+        "laneAt": 2395,
+        "scoreboardAt": 4061,
+        "notes": "Second LeBlanc game, Flash/Ignite and Akali mid at 2:11. Opening no full edited page and same Electrocute/Sorcery. Defeat scoreboard shows 9/5/12 with four qualifying items; Dark Seal and Needlessly Large Rod excluded. Own client demoted to Diamond I.",
+        "summonerSpellsAt": 2395,
+        "rankSource": "footage",
+        "rankAt": 4061,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 8
       }
     }
   ]
