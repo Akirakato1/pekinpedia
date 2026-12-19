@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:44:23.680Z",
+  "updatedAt": "2026-12-19T00:46:52.638Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19273,7 +19273,7 @@
       "title": "Tank Veigar lets you tank entire teams and still one-shot their carry",
       "publishedAt": "2025-03-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -19292,6 +19292,10 @@
           "seconds": 1788,
           "label": "Game 1"
         }
+      ],
+      "reviewedGameStarts": [
+        14,
+        1788
       ]
     },
     {
@@ -89092,6 +89096,127 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 17
+      }
+    },
+    {
+      "videoId": "2Kedo52cvoA",
+      "startSeconds": 14,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 6,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3121,
+        3110,
+        8020,
+        3089,
+        3009
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2Kedo52cvoA&t=1787s",
+        "gameplayAt": 16,
+        "laneAt": 72,
+        "scoreboardAt": 1787,
+        "notes": "Veigar mid versus Yone, full First Strike rune overlay, Flash/Teleport. Demoted to Diamond IV and 30:20 defeat scoreboard show 9/6/9 and five completed items.",
+        "summonerSpellsAt": 19,
+        "rankSource": "footage",
+        "rankAt": 1787,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 19
+      }
+    },
+    {
+      "videoId": "2Kedo52cvoA",
+      "startSeconds": 1788,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8224,
+          8210
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3121,
+        3009,
+        3742
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2Kedo52cvoA&t=3207s",
+        "gameplayAt": 1790,
+        "laneAt": 1846,
+        "scoreboardAt": 3207,
+        "notes": "Veigar mid versus Malzahar at 2:15 game time, Flash/Teleport. Second opening has no separate full rune overlay; scoreboard matches First Strike/Sorcery. Final 24:24 victory scoreboard confirms 6/3/2 and promotion to Diamond III. Two Needlessly Large Rods and Dark Seal excluded.",
+        "summonerSpellsAt": 1846,
+        "rankSource": "footage",
+        "rankAt": 3207,
+        "rankDivision": 3,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 14
       }
     }
   ]
