@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:50:01.171Z",
+  "updatedAt": "2026-12-19T00:51:27.920Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19333,7 +19333,7 @@
       "title": "SPEEDGATH is 100% OP RIGHT NOW. Literally the HIGHEST WINRATE MID.",
       "publishedAt": "2025-02-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-02-28T03:20:06.000Z",
       "durationSeconds": 3454,
       "chapters": [
@@ -19345,6 +19345,13 @@
           "seconds": 1648,
           "label": "Game 2"
         }
+      ],
+      "champions": [
+        "Chogath"
+      ],
+      "reviewedGameStarts": [
+        0,
+        1648
       ]
     },
     {
@@ -89342,6 +89349,126 @@
         "rankFromSeconds": 23,
         "runeSource": "same-video",
         "runeFromSeconds": 23
+      }
+    },
+    {
+      "videoId": "msQiD3THlMU",
+      "startSeconds": 0,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8105
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        3742,
+        4401,
+        3176
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=msQiD3THlMU&t=1601s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1601,
+        "finalHudAt": 1605,
+        "notes": "Cho'Gath versus Viktor mid; supplemental opening overlay and Death Sworn Viktor scoreboard label confirm matchup and runes, Flash/Ghost. 9/1/11 before nexus explodes; final in-game scoreboard confirms Dead Man's Plate, Force of Nature, Forever Forward. Dark Seal and ward excluded. Master 6 LP and victory client shown.",
+        "summonerSpellsAt": 3,
+        "rankSource": "footage",
+        "rankAt": 1646,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "msQiD3THlMU",
+      "startSeconds": 1648,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Jayce",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 3,
+        "assists": 12
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8126,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3013,
+        4633,
+        3742,
+        4401
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=msQiD3THlMU&t=3452s",
+        "gameplayAt": 1650,
+        "laneAt": 1706,
+        "scoreboardAt": 3452,
+        "notes": "Cho'Gath versus Jayce mid, separate Hail of Blades edited rune page and Flash/Ghost. Diamond IV 75 LP, victory scoreboard with 12/3/12; Giant's Belt excluded.",
+        "summonerSpellsAt": 1653,
+        "rankSource": "footage",
+        "rankAt": 3444,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 1653
       }
     }
   ]
