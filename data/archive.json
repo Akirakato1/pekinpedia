@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:53:33.603Z",
+  "updatedAt": "2026-12-19T00:55:15.126Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19389,12 +19389,15 @@
       "title": "This is how I ALWAYS DOMINATE and GET FED as ZOE",
       "publishedAt": "2025-02-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
       "publishedTimestamp": "2025-02-25T03:36:08.000Z",
-      "durationSeconds": 1802
+      "durationSeconds": 1802,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "OOv19hMy5h8",
@@ -89591,6 +89594,65 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 21
+      }
+    },
+    {
+      "videoId": "vZdZvOHJxKc",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Swain",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3089,
+        3041,
+        4645,
+        3100,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=vZdZvOHJxKc&t=1800s",
+        "gameplayAt": 0,
+        "laneAt": 55,
+        "scoreboardAt": 1800,
+        "notes": "A single Rift match from start to victory. Zoe versus Swain in mid, original Flash/Ignite and edited Electrocute page. Final victory scoreboard 14/1/8, five finished items. Client version 25.S1.3 observed at end; own rank absent in sampled postgame, Master fallback.",
+        "summonerSpellsAt": 7,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "assumed-master"
       }
     }
   ]
