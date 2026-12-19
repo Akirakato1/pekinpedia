@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:26:07.713Z",
+  "updatedAt": "2026-12-19T00:27:37.609Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19041,7 +19041,7 @@
       "title": "Nidalee but my spear hits for 4750 since I have 1800 AP. (240% AP Ratio on Q?!)",
       "publishedAt": "2025-03-11",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "excluded",
       "champions": [
         "Nidalee"
       ],
@@ -19060,7 +19060,9 @@
           "seconds": 1512,
           "label": "Game 2"
         }
-      ]
+      ],
+      "reviewedGameStarts": [],
+      "reviewNotes": "The preview and both chapter segments are Arena. Game 1 starts at 0:09 with Arena augment selection, round 1 at 1:07 and 1st-place Arena scoreboard at 25:11. Game 2 starts at 25:12 with Arena augments at 25:14, round 1 at 26:10 and second-place Arena scoreboard at 47:26. No Summoner's Rift game in either chapter."
     },
     {
       "id": "F6aAyuzfHpY",
