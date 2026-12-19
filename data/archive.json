@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:42:27.221Z",
+  "updatedAt": "2026-12-19T00:44:23.680Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19243,7 +19243,7 @@
       "title": "I brought CAITLYN MID to PRO CHALLENGER ELO... 3 Pro Players in my game",
       "publishedAt": "2025-03-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Caitlyn"
       ],
@@ -19262,6 +19262,10 @@
           "seconds": 1774,
           "label": "Game 2 (Pro Player Game)"
         }
+      ],
+      "reviewedGameStarts": [
+        17,
+        1774
       ]
     },
     {
@@ -88968,6 +88972,126 @@
             "source": "https://www.youtube.com/watch?v=1_qeWPn1Njw&t=60s"
           }
         }
+      }
+    },
+    {
+      "videoId": "pOk1l3f26UY",
+      "startSeconds": 17,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 3
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        3170,
+        6676,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pOk1l3f26UY&t=1773s",
+        "gameplayAt": 19,
+        "laneAt": 75,
+        "scoreboardAt": 1773,
+        "notes": "Caitlyn mid versus Hwei; first-game opening edited runes and Flash/Barrier checked. 29:22 victory scoreboard 11/2/3 and finished items, excluding Doran's Blade and Cloak. Rank not visible in sampled first postgame; second game shows same account Master.",
+        "summonerSpellsAt": 22,
+        "runeSource": "footage",
+        "runesAt": 22,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1774
+      }
+    },
+    {
+      "videoId": "pOk1l3f26UY",
+      "startSeconds": 1774,
+      "champion": "Caitlyn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yasuo",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 7,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8347
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6673,
+        3036,
+        3009,
+        6676,
+        3031
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pOk1l3f26UY&t=3756s",
+        "gameplayAt": 1776,
+        "laneAt": 1832,
+        "scoreboardAt": 3756,
+        "notes": "Caitlyn mid versus Yasuo at 2:05 in-game; Flash/Barrier. No second full edited rune page; final scoreboard confirms same keystone and secondary path. Master 349 LP and 33:42 defeat scoreboard checked.",
+        "summonerSpellsAt": 1832,
+        "rankSource": "footage",
+        "rankAt": 3748,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 17
       }
     }
   ]
