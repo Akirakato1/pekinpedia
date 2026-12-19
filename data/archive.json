@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:09:49.116Z",
+  "updatedAt": "2026-12-19T02:10:41.674Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20114,7 +20114,7 @@
       "title": "I have MASTERED MEL MID. 24 Kills in HIGH ELO. Her Ult is so broken",
       "publishedAt": "2025-01-24",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Mel"
       ],
@@ -20133,6 +20133,10 @@
           "seconds": 1904,
           "label": "Game 2 (Boring game)"
         }
+      ],
+      "reviewedGameStarts": [
+        12,
+        1904
       ]
     },
     {
@@ -92787,6 +92791,101 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 15
+      }
+    },
+    {
+      "videoId": "3DoHtRMwZO0",
+      "startSeconds": 12,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Irelia",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 24,
+        "deaths": 2,
+        "assists": 6
+      },
+      "runes": null,
+      "items": [
+        4645,
+        3118,
+        4628,
+        3171,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3DoHtRMwZO0&t=1903s",
+        "gameplayAt": 14,
+        "laneAt": 70,
+        "scoreboardAt": 1903,
+        "notes": "Opening preview excluded. Mel lanes against Irelia, client confirms 24/2/6 and Diamond III.",
+        "summonerSpellsAt": 17,
+        "rankSource": "footage",
+        "rankAt": 1878,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 17,
+            "reason": "Opening gameplay and client show Comet and Domination but no complete rune page or shard choices could be read.",
+            "source": "https://www.youtube.com/watch?v=3DoHtRMwZO0&t=17s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "3DoHtRMwZO0",
+      "startSeconds": 1904,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Karma",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 1,
+        "assists": 3
+      },
+      "runes": null,
+      "items": [
+        3020,
+        3118
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3DoHtRMwZO0&t=2784s",
+        "gameplayAt": 1906,
+        "laneAt": 1962,
+        "scoreboardAt": 2784,
+        "notes": "Mel lanes against Karma. Postgame scoreboard confirms inventory and KDA.",
+        "summonerSpellsAt": 1909,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1909,
+            "reason": "Comet and Domination visible, full page and shard choices not shown in either sampled opening.",
+            "source": "https://www.youtube.com/watch?v=3DoHtRMwZO0&t=1909s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 12
       }
     }
   ]
