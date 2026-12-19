@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:17:05.736Z",
+  "updatedAt": "2026-12-19T01:25:15.786Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19641,7 +19641,7 @@
       "title": "I have created the ULTIMATE VEIGAR BUILD. My Ult kills from half HP and has NO COOLDOWN.",
       "publishedAt": "2025-02-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Veigar"
       ],
@@ -19660,6 +19660,10 @@
           "seconds": 1679,
           "label": "Game 1 (Still good game but not like game 2)"
         }
+      ],
+      "reviewedGameStarts": [
+        12,
+        1679
       ]
     },
     {
@@ -90536,6 +90540,113 @@
             "at": 1759,
             "reason": "Second opening does not show a full rune page; scoreboard confirms Arcane Comet with Domination, different from game one's Hail of Blades.",
             "source": "https://www.youtube.com/watch?v=wM0u2UAfESs&t=1759s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "2TgoPq5nxuI",
+      "startSeconds": 12,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 2,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8139,
+          8106
+        ],
+        "shards": [
+          5007,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2065,
+        3009,
+        3089,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2TgoPq5nxuI&t=1678s",
+        "gameplayAt": 14,
+        "laneAt": 70,
+        "scoreboardAt": 1678,
+        "notes": "Preview at 0 is a clip. The first actual chapter begins at 12; Taliyah in mid and Flash/Teleport on the HUD. The rune overlay and end-client runes agree. Final item slots confirmed on the rune tab and postgame scoreboard; Shattered Armguard and Dark Seal are excluded.",
+        "summonerSpellsAt": 17,
+        "rankSource": "footage",
+        "rankAt": 1674,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 17
+      }
+    },
+    {
+      "videoId": "2TgoPq5nxuI",
+      "startSeconds": 1679,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zilean",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 3,
+        "assists": 3
+      },
+      "runes": null,
+      "items": [
+        2065,
+        3040,
+        3170,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=2TgoPq5nxuI&t=3383s",
+        "gameplayAt": 1681,
+        "laneAt": 1721,
+        "scoreboardAt": 3383,
+        "notes": "The second chapter is a separate game and account; Zilean is visibly in mid. Final scoreboard shows 12/3/3 and promotion to Master. Blighting Jewel and Dark Seal are components and excluded.",
+        "summonerSpellsAt": 1697,
+        "rankSource": "footage",
+        "rankAt": 3368,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3393,
+            "reason": "Opening through the first wave lacks a full rune overlay. Postgame rune tab shows Comet, Axiom Arcanist, Transcendence, Gathering Storm, Taste of Blood and Ultimate Hunter but omits shards; Gathering Storm conflicts with the first game’s Scorch, so the first page cannot be inherited.",
+            "source": "https://www.youtube.com/watch?v=2TgoPq5nxuI&t=3393s"
           }
         }
       }
