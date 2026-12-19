@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:38:45.070Z",
+  "updatedAt": "2026-12-19T00:39:39.661Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19183,7 +19183,7 @@
       "title": "AZIR is UNDERRATED for CARRYING. Here's how I DOMINATE and CARRY HIGH ELO.",
       "publishedAt": "2025-03-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Azir"
       ],
@@ -19202,6 +19202,10 @@
           "seconds": 1850,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        19,
+        1850
       ]
     },
     {
@@ -88740,6 +88744,126 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 13
+      }
+    },
+    {
+      "videoId": "8LOZ-n5RvbE",
+      "startSeconds": 19,
+      "champion": "Azir",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Seraphine",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 3,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3115,
+        6653,
+        3111,
+        4633
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=8LOZ-n5RvbE&t=1834s",
+        "gameplayAt": 21,
+        "laneAt": 77,
+        "scoreboardAt": 1834,
+        "notes": "Azir versus Seraphine mid. Opening edited rune page and postgame runes tab confirm Lethal Tempo, Presence of Mind, Alacrity, Cut Down, Manaflow Band, Gathering Storm. Victory rune tab shows 7/3/14 and final inventory; Diamond I progression. Starter and Verdant Barrier excluded.",
+        "summonerSpellsAt": 24,
+        "rankSource": "footage",
+        "rankAt": 1849,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 24
+      }
+    },
+    {
+      "videoId": "8LOZ-n5RvbE",
+      "startSeconds": 1850,
+      "champion": "Azir",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8200,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8226,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3137,
+        3157,
+        3115,
+        3173
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=8LOZ-n5RvbE&t=3784s",
+        "gameplayAt": 1852,
+        "laneAt": 1908,
+        "scoreboardAt": 3784,
+        "notes": "Azir versus Talon mid; opening scoreboard confirms Flash/Teleport and compatible Lethal Tempo/Sorcery. No separate edited full page visible in second opening; same-video rune fallback. Promoted to Master after victory. Large Rod excluded.",
+        "summonerSpellsAt": 1908,
+        "rankSource": "footage",
+        "rankAt": 3776,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 19
       }
     }
   ]
