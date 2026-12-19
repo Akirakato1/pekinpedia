@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:10:41.674Z",
+  "updatedAt": "2026-12-19T02:11:51.791Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20144,7 +20144,7 @@
       "title": "Viktor is SO BROKEN he is almost ALWAYS BANNED. No one wants to face him.",
       "publishedAt": "2025-01-23",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Viktor"
       ],
@@ -20159,6 +20159,10 @@
           "seconds": 1101,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1101
       ]
     },
     {
@@ -92886,6 +92890,127 @@
         "rankSource": "same-video",
         "rankDivision": 3,
         "rankFromSeconds": 12
+      }
+    },
+    {
+      "videoId": "pZwz7csiwL0",
+      "startSeconds": 0,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 3,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8304,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        6653,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pZwz7csiwL0&t=1100s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1100,
+        "notes": "First Strike page appears on opening footage. Mid lane against Yone and Emerald I rank confirmed by own client.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1085,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "pZwz7csiwL0",
+      "startSeconds": 1101,
+      "champion": "Viktor",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Malzahar",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8304,
+          8313,
+          8316
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3100,
+        2503,
+        3175,
+        4645,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "emerald",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pZwz7csiwL0&t=2866s",
+        "gameplayAt": 1103,
+        "laneAt": 1119,
+        "scoreboardAt": 2866,
+        "notes": "Mel-free patch client 25.S1.1. Same First Strike and Sorcery icons as first game; no new complete rune page. Other player's profile is not his rank.",
+        "summonerSpellsAt": 1103,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
