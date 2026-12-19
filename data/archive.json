@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:14:24.798Z",
+  "updatedAt": "2026-12-19T00:16:32.705Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18871,9 +18871,10 @@
       "title": "My ADC was not liking my Jungling but I have Kha'zix Mid experience from over 10 years ago",
       "publishedAt": "2025-03-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Khazix"
+        "Khazix",
+        "Chogath"
       ],
       "publishedTimestamp": "2025-03-20T04:13:47.000Z",
       "durationSeconds": 2877,
@@ -18886,6 +18887,10 @@
           "seconds": 1618,
           "label": "Speedgath Mid"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1618
       ]
     },
     {
@@ -87600,6 +87605,102 @@
           }
         },
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "aeHK_iw4ILQ",
+      "startSeconds": 0,
+      "champion": "Khazix",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Elise",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": null,
+      "items": [
+        6694,
+        3142,
+        3171,
+        3814
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=aeHK_iw4ILQ&t=1617s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1617,
+        "notes": "Opening Smite/Flash confirmed in HUD, order Flash then Smite. Jungle pet and red buff clearing at 1:46 identify role; enemy jungler Elise confirmed in victory scoreboard, 13/4/6 and four completed items. The profile rank shown belongs to Elise.",
+        "summonerSpellsAt": 58,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2,
+            "reason": "No full edited rune overlay in the early invade and jungle clear; the final scoreboard shows only the keystone and secondary path.",
+            "source": "https://www.youtube.com/watch?v=aeHK_iw4ILQ&t=2s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1618
+      }
+    },
+    {
+      "videoId": "aeHK_iw4ILQ",
+      "startSeconds": 1618,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lux",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 0,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        2065,
+        3013,
+        3041,
+        3742
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=aeHK_iw4ILQ&t=2875s",
+        "gameplayAt": 1623,
+        "laneAt": 1676,
+        "scoreboardAt": 2875,
+        "notes": "Cho'Gath Flash/Ghost, Lux mid at 2:13. Victory and promotion to Diamond I, scoreboard 8/0/8 four completed items, starter excluded. Client patch 25.05.",
+        "summonerSpellsAt": 1623,
+        "rankSource": "footage",
+        "rankAt": 2860,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1623,
+            "reason": "No full rune overlay in opening checkpoints; Comet/Domination differs from the first game and no full page is verified.",
+            "source": "https://www.youtube.com/watch?v=aeHK_iw4ILQ&t=1623s"
+          }
+        }
       }
     }
   ]
