@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:43:16.464Z",
+  "updatedAt": "2026-12-19T01:45:07.511Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19867,7 +19867,7 @@
       "title": "I understand why Mel Mid is considered OP now",
       "publishedAt": "2025-02-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Mel"
       ],
@@ -19890,6 +19890,11 @@
           "seconds": 2922,
           "label": "Game 3"
         }
+      ],
+      "reviewedGameStarts": [
+        20,
+        2042,
+        2922
       ]
     },
     {
@@ -91613,6 +91618,187 @@
         "rankFromSeconds": 2023,
         "runeSource": "same-video",
         "runeFromSeconds": 18
+      }
+    },
+    {
+      "videoId": "3O7G3vU5ZW8",
+      "startSeconds": 20,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8014
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4629,
+        2503,
+        3089,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3O7G3vU5ZW8&t=2041s",
+        "gameplayAt": 22,
+        "laneAt": 78,
+        "scoreboardAt": 2041,
+        "notes": "Preview is a clip from game three. Mel starts the first distinct match at 20. Opening overlay shows Comet, Manaflow Band, Transcendence, Scorch, Legend Haste, Coup de Grace with ability haste/adaptive/scaling health. Viktor mid and Flash/Teleport confirmed. Final victory scoreboard shows 11/2/8 with Dark Seal and Hextech Alternator excluded. Own Master tier visible.",
+        "summonerSpellsAt": 25,
+        "rankSource": "footage",
+        "rankAt": 2037,
+        "runeSource": "footage",
+        "runesAt": 25
+      }
+    },
+    {
+      "videoId": "3O7G3vU5ZW8",
+      "startSeconds": 2042,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8014
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4629,
+        3020,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3O7G3vU5ZW8&t=2896s",
+        "gameplayAt": 2044,
+        "laneAt": 2100,
+        "scoreboardAt": 2896,
+        "finalHudAt": 2881,
+        "notes": "New match and account. Aurora in mid; Flash/Teleport and Comet indicators visible. No second full rune overlay through opening and lane. HUD at 48:01 shows three completed items and a control ward; team surrenders at 15:19 and victory overlay at 48:16 shows same final KDA 11/2/4. Own Diamond II and client 25.S1.2 visible.",
+        "summonerSpellsAt": 2100,
+        "rankSource": "footage",
+        "rankAt": 2921,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 20
+      }
+    },
+    {
+      "videoId": "3O7G3vU5ZW8",
+      "startSeconds": 2922,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Anivia",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 6,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8014
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4628,
+        3175,
+        4629,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=3O7G3vU5ZW8&t=4678s",
+        "gameplayAt": 2924,
+        "laneAt": 2980,
+        "scoreboardAt": 4678,
+        "notes": "Third match begins with a distinct lineup; Mel returns to mid against Anivia at 2:00 in-game. Flash/Teleport and Comet indicators visible, no full separate rune overlay in opening. Postgame scoreboard confirms 11/6/7, excluded Dark Seal and Needlessly Large Rod. Own rank absent in checked ending; same-video Diamond II fallback.",
+        "summonerSpellsAt": 2980,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 2042,
+        "runeSource": "same-video",
+        "runeFromSeconds": 20
       }
     }
   ]
