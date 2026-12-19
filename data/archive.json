@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T03:03:29.586Z",
+  "updatedAt": "2026-12-19T03:06:01.072Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20608,7 +20608,7 @@
       "title": "I can't believe how STRONG NUNU MID IS",
       "publishedAt": "2025-01-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Nunu"
       ],
@@ -20627,6 +20627,10 @@
           "seconds": 1555,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        16,
+        1555
       ]
     },
     {
@@ -20634,7 +20638,7 @@
       "title": "Ivern Mid but I just send Daisy to kill everyone for me",
       "publishedAt": "2025-01-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Ivern"
       ],
@@ -20653,6 +20657,10 @@
           "seconds": 1827,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        26,
+        1827
       ]
     }
   ],
@@ -94936,6 +94944,224 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "Y9UmttCWCUM",
+      "startSeconds": 16,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "AurelionSol",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 3,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8138,
+          8105
+        ],
+        "secondary": [
+          8234,
+          8232
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        3041,
+        3089,
+        4646,
+        3013
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Y9UmttCWCUM&t=1554s",
+        "gameplayAt": 18,
+        "laneAt": 133,
+        "scoreboardAt": 1554,
+        "notes": "Returned to mid after the opening level-one roam; Aurelion Sol visibly channels against Nunu in lane at 2:37 game time. Full rune overlay and starting spells checked. Own Master emblem and final victory scoreboard visible.",
+        "summonerSpellsAt": 46,
+        "rankSource": "footage",
+        "rankAt": 1554,
+        "runeSource": "footage",
+        "runesAt": 46
+      }
+    },
+    {
+      "videoId": "Y9UmttCWCUM",
+      "startSeconds": 1555,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8126,
+          8138,
+          8105
+        ],
+        "secondary": [
+          8234,
+          8232
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        4646,
+        6653,
+        3013
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Y9UmttCWCUM&t=3231s",
+        "gameplayAt": 1557,
+        "laneAt": 1613,
+        "scoreboardAt": 3231,
+        "notes": "Hwei visible in lane and named in the honor screen. Final client scoreboard verified; Master emblem. Dark Seal excluded. Electrocute and Sorcery match opening game; no second full rune page.",
+        "summonerSpellsAt": 1573,
+        "rankSource": "footage",
+        "rankAt": 3231,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 16
+      }
+    },
+    {
+      "videoId": "HWnylaNO-IA",
+      "startSeconds": 26,
+      "champion": "Ivern",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 1,
+        "assists": 11
+      },
+      "runes": null,
+      "items": [
+        4629,
+        3118,
+        3020,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=HWnylaNO-IA&t=1826s",
+        "gameplayAt": 28,
+        "laneAt": 84,
+        "scoreboardAt": 1826,
+        "finalHudAt": 1786,
+        "notes": "Mid Sylas confirmed on honor screen. Final HUD inventory immediately before nexus falls, KDA corroborated by client scoreboard before item cells load. Dark Seal omitted. No rank card visible before the client switches to graphs; next game shows account promoted to Diamond I.",
+        "summonerSpellsAt": 84,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 84,
+            "reason": "Opening through 2:25 of upload checked, and postgame graphs and scoreboard checked. No full rune overlay or selections shown.",
+            "source": "https://www.youtube.com/watch?v=HWnylaNO-IA&t=84s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankFromSeconds": 1827
+      }
+    },
+    {
+      "videoId": "HWnylaNO-IA",
+      "startSeconds": 1827,
+      "champion": "Ivern",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 0,
+        "assists": 15
+      },
+      "runes": null,
+      "items": [
+        4629,
+        3118,
+        3158,
+        3041,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=HWnylaNO-IA&t=3531s",
+        "gameplayAt": 1829,
+        "laneAt": 1885,
+        "finalHudAt": 3531,
+        "notes": "Mid Viktor confirmed on early lane and honor screen. Final readable HUD at 29:37 in-game just before nexus collapse; promotion card says Diamond I, confirming win. Amplifying Tome omitted. No full rune page shown.",
+        "summonerSpellsAt": 1832,
+        "rankSource": "footage",
+        "rankAt": 3567,
+        "runePageAbsent": true,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1885,
+            "reason": "Opening, initial scoreboard, and postgame checked; no full page shown and first game has no full page to inherit.",
+            "source": "https://www.youtube.com/watch?v=HWnylaNO-IA&t=1885s"
+          }
+        }
       }
     }
   ]
