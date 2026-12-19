@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:46:58.062Z",
+  "updatedAt": "2026-12-19T01:55:39.484Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19958,7 +19958,7 @@
       "title": "Zoe is one of the BEST SOLO Q MIDS. Here's how to DOMINATE with her.",
       "publishedAt": "2025-01-30",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -19977,6 +19977,10 @@
           "seconds": 1724,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        15,
+        1724
       ]
     },
     {
@@ -91919,6 +91923,127 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "nPGuetPmBHA",
+      "startSeconds": 15,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3020,
+        3157,
+        4645,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nPGuetPmBHA&t=1719s",
+        "gameplayAt": 17,
+        "laneAt": 73,
+        "scoreboardAt": 1719,
+        "finalHudAt": 1683,
+        "notes": "Opening preview is excluded. First actual match has Hwei mid and starting Flash/Ignite. Rune overlay shows Electrocute, Sudden Impact, Grisly Mementos, Relentless Hunter, Legend Haste and Cut Down, with attack speed/adaptive/flat health. Final HUD at nexus confirms 9/3/13 and finished items. Client scoreboard KDA agrees but item slots are still loading; Blasting Wand and Dark Seal excluded. No own rank in checked ending.",
+        "summonerSpellsAt": 17,
+        "runeSource": "footage",
+        "runesAt": 17,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 1724
+      }
+    },
+    {
+      "videoId": "nPGuetPmBHA",
+      "startSeconds": 1724,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Jayce",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 1,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        4645,
+        6655,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nPGuetPmBHA&t=3102s",
+        "gameplayAt": 1726,
+        "laneAt": 1754,
+        "scoreboardAt": 3102,
+        "notes": "Second distinct lineup and skin. Jayce is the mid opponent. Opening scoreboard confirms Flash/Ignite and Electrocute/Precision. No additional rune overlay through the first wave, so inherited verified first page. Client scoreboard confirms 13/1/2 and three finished items; Needlessly Large Rod and Dark Seal excluded. Own Diamond III progression and 25.S1.2 client visible.",
+        "summonerSpellsAt": 1726,
+        "rankSource": "footage",
+        "rankAt": 3098,
+        "rankDivision": 3,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 15
       }
     }
   ]
