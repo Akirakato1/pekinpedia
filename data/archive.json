@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:03:22.781Z",
+  "updatedAt": "2026-12-19T01:05:22.078Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19502,12 +19502,15 @@
       "title": "MISS FORTUNE MID is DEFINITELY HIDDEN OP. Easy, scales amazingly, almost unkillable.",
       "publishedAt": "2025-02-20",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "MissFortune"
       ],
       "publishedTimestamp": "2025-02-20T05:57:42.000Z",
-      "durationSeconds": 2018
+      "durationSeconds": 2018,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "5o4sx8H765E",
@@ -90085,6 +90088,66 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "8C98EFU5G0g",
+      "startSeconds": 0,
+      "champion": "MissFortune",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 4,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "secondaryStyle": 8200,
+        "primary": [
+          8369,
+          8321,
+          8345,
+          8316
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3031,
+        6694,
+        3072,
+        3508,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=8C98EFU5G0g&t=2015s",
+        "gameplayAt": 0,
+        "laneAt": 55,
+        "scoreboardAt": 2015,
+        "notes": "Single Rift match, Miss Fortune mid versus Ahri, original Flash/Teleport and full First Strike overlay. Master 29 LP progression and 34:16 victory scoreboard 15/4/11, five completed items; Serrated Dirk excluded. Client version 25.S1.3.",
+        "summonerSpellsAt": 7,
+        "rankSource": "footage",
+        "rankAt": 2005,
+        "runeSource": "footage",
+        "runesAt": 3
       }
     }
   ]
