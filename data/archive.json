@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:25:15.786Z",
+  "updatedAt": "2026-12-19T01:29:29.554Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19619,7 +19619,7 @@
       "title": "I went MEJAIS FIRST in HIGH ELO. And it was actually insane | Lux Mid",
       "publishedAt": "2025-02-14",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -19634,6 +19634,10 @@
           "seconds": 1885,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1885
       ]
     },
     {
@@ -90649,6 +90653,126 @@
             "source": "https://www.youtube.com/watch?v=2TgoPq5nxuI&t=3393s"
           }
         }
+      }
+    },
+    {
+      "videoId": "pORG9621vIg",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Fizz",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        4645,
+        3041,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pORG9621vIg&t=1884s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1884,
+        "notes": "Opening overlay shows Comet, Manaflow Band, Transcendence, Scorch, Cheap Shot and Ultimate Hunter. The client rune tab agrees. Fizz is in mid. Final scoreboard shows 7/1/9, two Needlessly Large Rod components excluded, and Master shown at 31:22.",
+        "summonerSpellsAt": 2,
+        "rankSource": "footage",
+        "rankAt": 1882,
+        "runeSource": "footage",
+        "runesAt": 2
+      }
+    },
+    {
+      "videoId": "pORG9621vIg",
+      "startSeconds": 1885,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Lissandra",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        3020,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=pORG9621vIg&t=3409s",
+        "gameplayAt": 1887,
+        "laneAt": 1943,
+        "scoreboardAt": 3409,
+        "finalHudAt": 3383,
+        "notes": "Opening through the first wave confirms Comet and Domination, but no full rune overlay. Flash/Teleport and the Lissandra matchup are visible. The 25-stack Mejai, Rabadon, Luden and Sorcerer's Shoes persist in the final inventory. The earlier clear HUD at 55:25 identifies the Verdant Barrier component before its cooldown obscures it; it remains in the same slot at the end. Postgame stats confirm 8/1/4 and Master is visible.",
+        "summonerSpellsAt": 1897,
+        "rankSource": "footage",
+        "rankAt": 3424,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
