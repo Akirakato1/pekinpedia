@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:00:38.531Z",
+  "updatedAt": "2026-12-19T02:02:06.164Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20023,7 +20023,7 @@
       "title": "Evelynn Mid is absolutely INSANE. Q + E can ONE SHOT WITHOUT ULT.",
       "publishedAt": "2025-01-28",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Evelynn"
       ],
@@ -20042,6 +20042,10 @@
           "seconds": 1853,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        11,
+        1853
       ]
     },
     {
@@ -92355,6 +92359,123 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 10
+      }
+    },
+    {
+      "videoId": "SwvdEyNwXro",
+      "startSeconds": 11,
+      "champion": "Evelynn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Warwick",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3100,
+        4645,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SwvdEyNwXro&t=1852s",
+        "gameplayAt": 13,
+        "laneAt": 69,
+        "scoreboardAt": 1852,
+        "notes": "Preview is labeled as a clip from a game outside this video, so not a complete game. First actual match begins at 11; Warwick in mid with Doran item, roster and lane confirm. Flash/Teleport and edited Electrocute/Sudden Impact/Grisly Mementos/Relentless Hunter, Absolute Focus/Gathering Storm and adaptive/adaptive/scaling health overlay. Final 19/3/9. Dark Seal and Blighting Jewel excluded. Postgame profile browsing shows other players' ranks; own tier not visible.",
+        "summonerSpellsAt": 16,
+        "runeSource": "footage",
+        "runesAt": 16,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "SwvdEyNwXro",
+      "startSeconds": 1853,
+      "champion": "Evelynn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 0,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        4645,
+        3100,
+        3041
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SwvdEyNwXro&t=3119s",
+        "gameplayAt": 1855,
+        "laneAt": 1911,
+        "scoreboardAt": 3119,
+        "notes": "Second game distinct account and lineup. Vladimir in mid; Flash/Teleport and Electrocute/Sorcery verified at start. No separate complete overlay in the opening. Final in-game scoreboard at nexus and the in-footage personal client history at 52:39 both show 15/0/4 and same finished items; Doran's Ring excluded. Own rank unavailable.",
+        "summonerSpellsAt": 1858,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 11
       }
     }
   ]
