@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:16:19.181Z",
+  "updatedAt": "2026-12-19T02:19:52.978Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -22737,18 +22737,18 @@
       "items": [
         3146,
         3157,
-        6655,
+        3175,
         4646,
         3100
       ],
       "evidence": {
         "kind": "scoreboard",
-        "source": "https://www.youtube.com/watch?v=JfE3oI5cf0U&t=3634s",
+        "source": "https://www.youtube.com/watch?v=JfE3oI5cf0U&t=3633s",
         "label": "Final scoreboard",
-        "notes": "First clean whole second after Game 1’s scoreboard. Twitch is named and shown in the early winter mid lane. No second full page. Electrocute and Sorcery match Game 1. Own victory card shows Challenger 2053 LP. The six inventory slots at the end hold the five included legendaries and Dark Seal. The separate mid-lane quest icon does not occupy the inventory. Arena verified at 1:00:45 and 1:16:55.",
+        "notes": "First clean whole second after Game 1’s scoreboard. Twitch is named and shown in the early winter mid lane. No second full page. Electrocute and Sorcery match Game 1. Own victory card shows Challenger 2053 LP. Rechecked the final client scoreboard at 1:00:33: the six inventory slots contain Hextech Gunblade, Zhonya’s Hourglass, Spellslinger’s Shoes, Stormsurge, Dark Seal and Lich Bane. Dark Seal and the separate mid-lane quest icon are excluded. Arena verified at 1:00:45 and 1:16:55.",
         "gameplayAt": 1965,
         "laneAt": 2037,
-        "scoreboardAt": 3634,
+        "scoreboardAt": 3633,
         "rankSource": "footage",
         "rankAt": 3614,
         "runePageAbsent": true,
