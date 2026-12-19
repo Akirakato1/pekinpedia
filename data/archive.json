@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:44:55.207Z",
+  "updatedAt": "2026-12-19T02:50:17.093Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20501,9 +20501,10 @@
       "title": "Ambessa Mid actually feels amazing to play",
       "publishedAt": "2025-01-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Ambessa"
+        "Ambessa",
+        "Zoe"
       ],
       "publishedTimestamp": "2025-01-06T05:28:14.000Z",
       "durationSeconds": 3220,
@@ -20516,6 +20517,10 @@
           "seconds": 1024,
           "label": "Bonus Zoe Game (Basically full Challenger Lobby. Doublelift on Enemy AD)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1024
       ]
     },
     {
@@ -94472,6 +94477,111 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "_5EVLNgMDLs",
+      "startSeconds": 0,
+      "champion": "Ambessa",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Seraphine",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8100,
+        "primary": [
+          8010,
+          9111,
+          9105,
+          8014
+        ],
+        "secondary": [
+          8143,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6699,
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=_5EVLNgMDLs&t=981s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "finalHudAt": 981,
+        "notes": "Conqueror page visible. Seraphine confirmed in mid and honor screen. Last HUD before game ends shows 5/1/2 and Voltaic Cyclosword/ Ionian Boots, excluding Doran's Shield, Refillable Potion and Long Sword. Grandmaster 564 LP.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1022,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "_5EVLNgMDLs",
+      "startSeconds": 1024,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Galio",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 6,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        3135,
+        6655,
+        3089,
+        4645,
+        3020
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=_5EVLNgMDLs&t=3216s",
+        "gameplayAt": 1026,
+        "laneAt": 1082,
+        "scoreboardAt": 3216,
+        "notes": "Galio mid identified in lane and honor screen. Defeat scoreboard confirms 16/6/7 and five finished items; Dark Seal excluded. Grandmaster 557 LP.",
+        "summonerSpellsAt": 1029,
+        "rankSource": "footage",
+        "rankAt": 3214,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1029,
+            "reason": "Electrocute and Sorcery shown; first game's Conqueror page is incompatible and no complete Zoe page appears.",
+            "source": "https://www.youtube.com/watch?v=_5EVLNgMDLs&t=1029s"
+          }
+        }
       }
     }
   ]
