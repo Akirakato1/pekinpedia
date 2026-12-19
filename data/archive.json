@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:55:39.484Z",
+  "updatedAt": "2026-12-19T01:58:53.476Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19928,7 +19928,7 @@
       "title": "Vel'koz Mid has NEVER BEEN BETTER. One of the highest winrate mids right now.",
       "publishedAt": "2025-02-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Velkoz"
       ],
@@ -19951,6 +19951,11 @@
           "seconds": 3466,
           "label": "Game 1 (Most Velkoz Basics explainations)"
         }
+      ],
+      "reviewedGameStarts": [
+        14,
+        2167,
+        3466
       ]
     },
     {
@@ -92044,6 +92049,186 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 15
+      }
+    },
+    {
+      "videoId": "EaKdS3yyRxI",
+      "startSeconds": 14,
+      "champion": "Velkoz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ambessa",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 5,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8321,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3157,
+        3020,
+        4628,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=EaKdS3yyRxI&t=2165s",
+        "gameplayAt": 16,
+        "laneAt": 72,
+        "scoreboardAt": 2165,
+        "notes": "Opening preview excluded. The opening overlay and actual postgame rune tab agree: Comet, Axiom Arcanist, Transcendence, Scorch, Cash Back and Biscuit Delivery with attack speed/adaptive/scaling health. Mid versus Ambessa, Flash/Teleport visible. Final client scoreboard shows 9/5/18; excluded Needlessly Large Rod. Own tier absent in sampled ending.",
+        "summonerSpellsAt": 25,
+        "runeSource": "footage",
+        "runesAt": 25,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 2167
+      }
+    },
+    {
+      "videoId": "EaKdS3yyRxI",
+      "startSeconds": 2167,
+      "champion": "Velkoz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8321,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        2503,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "final-hud",
+        "label": "Final game HUD",
+        "source": "https://www.youtube.com/watch?v=EaKdS3yyRxI&t=3434s",
+        "gameplayAt": 2169,
+        "laneAt": 2225,
+        "finalHudAt": 3434,
+        "notes": "Distinct second lineup; Aurora in mid, Flash/Teleport and Comet/Inspiration indicators. No fresh full rune overlay through first wave. Last HUD as Nexus falls shows 9/2/8; all final item slots readable in supplemental 57:14 frame, excluded Needlessly Large Rod and Amplifying Tome. Victory and Diamond I client progression verified.",
+        "summonerSpellsAt": 2225,
+        "rankSource": "footage",
+        "rankAt": 3464,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 14
+      }
+    },
+    {
+      "videoId": "EaKdS3yyRxI",
+      "startSeconds": 3466,
+      "champion": "Velkoz",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 2,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8229,
+          8224,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8321,
+          8345
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=EaKdS3yyRxI&t=4434s",
+        "gameplayAt": 3468,
+        "laneAt": 3524,
+        "scoreboardAt": 4434,
+        "notes": "Third actual match with new skin, account and lineup. Sylas in mid, Flash/Teleport and Comet/Inspiration visible. No separate full rune overlay through first wave. Final client scoreboard shows 5/2/2, excluded Doran's Ring, Dark Seal and two Fiendish Codex components. Own rank absent in sampled ending; same-video Diamond I fallback.",
+        "summonerSpellsAt": 3524,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 2167,
+        "runeSource": "same-video",
+        "runeFromSeconds": 14
       }
     }
   ]
