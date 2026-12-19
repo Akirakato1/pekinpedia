@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:20:14.633Z",
+  "updatedAt": "2026-12-19T00:22:14.879Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18950,7 +18950,7 @@
       "title": "Vladimir is one of the best Mids right now",
       "publishedAt": "2025-03-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Vladimir"
       ],
@@ -18969,6 +18969,11 @@
           "seconds": 3591,
           "label": "Game 3"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1177,
+        3591
       ]
     },
     {
@@ -87952,6 +87957,162 @@
         "rankFromSeconds": 0,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "725FbEXD-qo",
+      "startSeconds": 0,
+      "champion": "Vladimir",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 0,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8275,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8299
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3009,
+        4629,
+        4633
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=725FbEXD-qo&t=1176s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1176,
+        "notes": "Full opening rune overlay and Flash/Ghost, mid against Yone. Own Master progression and victory scoreboard 7/0/9 with three qualifying items, Doran's Ring and components excluded.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1168,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "725FbEXD-qo",
+      "startSeconds": 1177,
+      "champion": "Vladimir",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 4,
+        "assists": 13
+      },
+      "runes": null,
+      "items": [
+        4633,
+        3157,
+        4629,
+        3089,
+        3170
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=725FbEXD-qo&t=3590s",
+        "gameplayAt": 1182,
+        "laneAt": 1235,
+        "scoreboardAt": 3590,
+        "notes": "New game and account, Flash/Ghost, Mel mid at 1:57. Defeat and demotion to Diamond III, scoreboard 8/4/13 and five completed items. Dark Seal excluded.",
+        "summonerSpellsAt": 1235,
+        "rankSource": "footage",
+        "rankAt": 3586,
+        "rankDivision": 3,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1207,
+            "reason": "No complete second opening rune page and the Phase Rush keystone differs from the first game's Aery.",
+            "source": "https://www.youtube.com/watch?v=725FbEXD-qo&t=1207s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "725FbEXD-qo",
+      "startSeconds": 3591,
+      "champion": "Vladimir",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 5,
+        "assists": 8
+      },
+      "runes": null,
+      "items": [
+        3089,
+        3157,
+        3009,
+        4633,
+        4629
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=725FbEXD-qo&t=5842s",
+        "gameplayAt": 3596,
+        "laneAt": 3649,
+        "scoreboardAt": 5842,
+        "notes": "New game, Flash/Ghost, Akali mid in early wave and scoreboard at 2:10. Defeat 11/5/8 with five qualifying items, Fiendish Codex excluded. No rank shown.",
+        "summonerSpellsAt": 3615,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 3615,
+            "reason": "No full edited rune page in the third opening. Phase Rush shown on scoreboard differs from the verified first game’s Aery.",
+            "source": "https://www.youtube.com/watch?v=725FbEXD-qo&t=3615s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 1177
       }
     }
   ]
