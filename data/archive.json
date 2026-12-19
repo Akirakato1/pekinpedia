@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:33:27.821Z",
+  "updatedAt": "2026-12-19T01:35:37.716Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19746,7 +19746,7 @@
       "title": "QUINN MID is SO INSANE NOW AFTER THE BUFFS",
       "publishedAt": "2025-02-08",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Quinn"
       ],
@@ -19765,6 +19765,10 @@
           "seconds": 1964,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        9,
+        1964
       ]
     },
     {
@@ -91055,6 +91059,127 @@
         "runeSource": "footage",
         "runesAt": 3,
         "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "g4OV_lMfbIg",
+      "startSeconds": 9,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Qiyana",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 5,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6698,
+        3814,
+        6676,
+        3176,
+        3031,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=g4OV_lMfbIg&t=1963s",
+        "gameplayAt": 11,
+        "laneAt": 27,
+        "scoreboardAt": 1963,
+        "notes": "The preview is not another game. The opening overlay shows Electrocute, Sudden Impact, Grisly Mementos, Treasure Hunter, Absolute Focus, Gathering Storm and attack speed/adaptive/scaling health. The first mid matchup is Qiyana, with Flash/Ignite on the early HUD. Final victory scoreboard confirms 19/5/7 and all six completed items. No own tier appears in the checked first ending.",
+        "summonerSpellsAt": 14,
+        "runeSource": "footage",
+        "runesAt": 14,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1964
+      }
+    },
+    {
+      "videoId": "g4OV_lMfbIg",
+      "startSeconds": 1964,
+      "champion": "Quinn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 5,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6698,
+        3814,
+        6676,
+        3176
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=g4OV_lMfbIg&t=3365s",
+        "gameplayAt": 1966,
+        "laneAt": 2022,
+        "scoreboardAt": 3365,
+        "notes": "A new lineup and level-one jungle skirmish mark the next game; Quinn returns to mid against Akali by 33:42. Flash/Ignite on the starting HUD and Electrocute/Sorcery on the scoreboard. No separate rune overlay through the first wave, so the first game's page is inherited. Final scoreboard confirms 11/5/10, Doran's Blade excluded, and own Master 81 LP shown.",
+        "summonerSpellsAt": 1969,
+        "rankSource": "footage",
+        "rankAt": 3369,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 9
       }
     }
   ]
