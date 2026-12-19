@@ -13,7 +13,8 @@
   scroll-behavior: smooth;
 }
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; isolation: isolate; background: var(--bg); color: var(--ink); }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; isolation: isolate; background: var(--bg); color: var(--ink); }
+body > main { flex: 1 0 auto; }
 body::before {
   content: "";
   position: fixed;
@@ -49,10 +50,18 @@ button, select { color: inherit; }
 .channel-link svg { color: var(--violet); }
 .channel-link:hover, .footer a:hover { color: var(--violet); }
 
-.hero { position: relative; isolation: isolate; margin-top: 34px; border: 1px solid #323051; border-radius: 19px; background: radial-gradient(ellipse at 82% 52%, #3327577a 0, #201c3b3d 33%, transparent 67%), linear-gradient(112deg, #15172bfa 0%, #19182eeb 44%, #18162d63 100%); }
+.hero {
+  position: relative;
+  isolation: isolate;
+  margin-top: 34px;
+  border: 1px solid #323051;
+  border-radius: 19px;
+  background:
+    linear-gradient(90deg, #101222fc 0%, #101222ef 30%, #101222de 48%, #10122270 65%, #1012220d 88%),
+    url("assets/hero-wallpaper.webp") right 37% / cover no-repeat,
+    #101222;
+}
 .hero-content { position: relative; z-index: 1; padding: 37px 47px 39px; max-width: 680px; }
-.hero-portrait { position: absolute; right: 8.5%; top: 50%; transform: translateY(-50%); width: min(26.5%, 302px); aspect-ratio: 1; display: grid; place-items: center; border: 1px solid #9d84ec4d; border-radius: 50%; box-shadow: 0 0 0 18px #9d84ec0b, 0 0 0 39px #9d84ec07, 0 0 80px #6d4fe066; }
-.hero-portrait img { width: 85%; height: 85%; border: 1px solid #b8a3ec69; border-radius: 50%; object-fit: cover; box-shadow: 0 0 24px #151024a0; background: #241848; }
 .hero-label { margin: 0 0 13px; display: flex; align-items: center; gap: 8px; color: #d5caff; font-size: 11px; font-weight: 700; letter-spacing: .115em; text-transform: uppercase; }
 .hero-label > span:first-child { flex: 0 0 7px; width: 7px; height: 7px; border-radius: 50%; background: #a58aff; box-shadow: 0 0 9px #a58aff80; }
 .hero-label-divider { width: 1px; height: 11px; background: #877aab; margin-inline: 2px; }
@@ -278,7 +287,11 @@ dialog .toast { position: sticky; bottom: 0; margin-top: 10px; }
 @media (max-width: 840px) {
   .shell { width: calc(100% - 34px); }
   .hero-content { padding: 31px 28px; max-width: 570px; }
-  .hero-portrait { right: 6%; width: 24%; opacity: .65; }
+  .hero {
+    background-image:
+      linear-gradient(90deg, #101222fc 0%, #101222ef 40%, #101222c7 64%, #10122236 100%),
+      url("assets/hero-wallpaper.webp");
+  }
   .archive-columns { grid-template-columns: minmax(0, 1fr); }
   .builds { grid-row: 2; }
 }
@@ -293,7 +306,11 @@ dialog .toast { position: sticky; bottom: 0; margin-top: 10px; }
   body::before { opacity: .85; }
   .hero { margin-top: 18px; }
   .hero-content { padding: 24px 15px 22px; }
-  .hero-portrait { top: 32%; right: 8%; opacity: .30; }
+  .hero {
+    background-image:
+      linear-gradient(90deg, #101222f5 0%, #101222dc 55%, #101222a8 100%),
+      url("assets/hero-wallpaper.webp");
+  }
   .hero h1 { font-size: clamp(2.7rem, 11vw, 3.45rem); }
   .hero-label { font-size: 9px; gap: 4px; }
   .hero-description { font-size: 13px; }
@@ -392,6 +409,9 @@ dialog .toast { position: sticky; bottom: 0; margin-top: 10px; }
 .about-panel p, .about-panel dd { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
 .about-features { display: grid; gap: 13px; margin: 0; }
 .about-features dt { margin-bottom: 2px; font-size: 14px; font-weight: 700; }
+.about-panel a { color: var(--violet); text-decoration: underline; text-underline-offset: 2px; }
+.about-panel a:hover { color: var(--ink); }
+.about-panel .credits-note { margin-top: 15px; }
 
 .favorites-view .hero,
 .favorites-view .archive-filters,
