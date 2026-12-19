@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:39:06.880Z",
+  "updatedAt": "2026-12-19T01:41:57.982Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19806,7 +19806,7 @@
       "title": "Riot BUFFED EVELYNN MID. Now she's EVEN MORE INSANE.",
       "publishedAt": "2025-02-06",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Evelynn"
       ],
@@ -19821,6 +19821,10 @@
           "seconds": 1570,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1570
       ]
     },
     {
@@ -91303,6 +91307,126 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 11
+      }
+    },
+    {
+      "videoId": "7Oj203LCuaU",
+      "startSeconds": 0,
+      "champion": "Evelynn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3041,
+        3175,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=7Oj203LCuaU&t=1568s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1568,
+        "notes": "Opening overlay shows Electrocute, Sudden Impact, Grisly Mementos, Relentless Hunter, Absolute Focus and Gathering Storm, with adaptive/adaptive/scaling health. Evelynn lanes mid against Sylas with Flash/Teleport. Final HUD and client scoreboard agree on 9/3/6 and the four completed items; Doran's Ring excluded. Diamond II progression visible.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1565,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "7Oj203LCuaU",
+      "startSeconds": 1570,
+      "champion": "Evelynn",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Zed",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 1,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        3041,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=7Oj203LCuaU&t=2712s",
+        "gameplayAt": 1572,
+        "laneAt": 1628,
+        "scoreboardAt": 2712,
+        "notes": "New lineup, skin and account. Early HUD shows Flash/Teleport and scoreboard Electrocute/Sorcery; no full rune overlay through first wave, so inherited first game page. Zed in mid. Final client scoreboard confirms 13/1/6; excluded Doran's Ring, Refillable Potion and Needlessly Large Rod. Diamond IV shown.",
+        "summonerSpellsAt": 1575,
+        "rankSource": "footage",
+        "rankAt": 2704,
+        "rankDivision": 4,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
