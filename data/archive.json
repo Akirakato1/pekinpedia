@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:13:11.596Z",
+  "updatedAt": "2026-12-19T00:14:24.798Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18839,10 +18839,11 @@
       "title": "I beat Gwen too hard on Warwick and she got mad about it",
       "publishedAt": "2025-03-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Gwen",
-        "Warwick"
+        "Warwick",
+        "Ezreal"
       ],
       "publishedTimestamp": "2025-03-21T05:40:02.000Z",
       "durationSeconds": 3887,
@@ -18859,6 +18860,10 @@
           "seconds": 2162,
           "label": "AP Ezreal Attempt with potential wintrading Rakan"
         }
+      ],
+      "reviewedGameStarts": [
+        4,
+        2162
       ]
     },
     {
@@ -87502,6 +87507,99 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 21
+      }
+    },
+    {
+      "videoId": "qlC35jzhUSY",
+      "startSeconds": 4,
+      "champion": "Warwick",
+      "lane": "top",
+      "role": "top",
+      "opponent": "Gwen",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 9,
+        "assists": 9
+      },
+      "runes": null,
+      "items": [
+        6631,
+        6609,
+        3173,
+        3153,
+        3053
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qlC35jzhUSY&t=2113s",
+        "gameplayAt": 28,
+        "laneAt": 40,
+        "scoreboardAt": 2113,
+        "notes": "Warwick top vs Gwen at 1:53 and 2:10. Flash/Barrier in opening. Actual victory scoreboard at 35:13 on the upload shows 17/9/9 and five completed items; Ruby Crystal excluded. The following edited replay belongs to the same game.",
+        "summonerSpellsAt": 28,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 28,
+            "reason": "The checked opening from 6 to 62 seconds does not contain a full rune overlay. The final scoreboard confirms only keystone and secondary path.",
+            "source": "https://www.youtube.com/watch?v=qlC35jzhUSY&t=28s"
+          }
+        },
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "qlC35jzhUSY",
+      "startSeconds": 2162,
+      "champion": "Ezreal",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 2,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        4645,
+        3100,
+        6655,
+        3020
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qlC35jzhUSY&t=3855s",
+        "gameplayAt": 2164,
+        "laneAt": 2220,
+        "scoreboardAt": 3855,
+        "notes": "New game, Flash/Teleport and Hwei mid at 2:08. Defeat scoreboard at 64:15 shows 4/2/2 with four finished items; later match history belongs to Rakan. No own rank tier readable.",
+        "summonerSpellsAt": 2164,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 2167,
+            "reason": "No full edited rune page in the opening checkpoints. First Strike/Sorcery is visible but the individual runes and shards cannot be verified.",
+            "source": "https://www.youtube.com/watch?v=qlC35jzhUSY&t=2167s"
+          }
+        },
+        "rankSource": "assumed-master"
       }
     }
   ]
