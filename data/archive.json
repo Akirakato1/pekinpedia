@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:21:10.405Z",
+  "updatedAt": "2026-12-19T02:22:16.899Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20259,7 +20259,7 @@
       "title": "THE BEST MID to MAKE THE ENEMIES FLAME EACH OTHER. Leblanc.",
       "publishedAt": "2025-01-17",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -20278,6 +20278,10 @@
           "seconds": 1626,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        16,
+        1626
       ]
     },
     {
@@ -93400,6 +93404,125 @@
             "source": "https://www.youtube.com/watch?v=4SAcJuysaps&t=2724s"
           }
         }
+      }
+    },
+    {
+      "videoId": "VJiz_6nTal8",
+      "startSeconds": 16,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 14,
+        "deaths": 1,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        3020,
+        6655,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VJiz_6nTal8&t=1625s",
+        "gameplayAt": 18,
+        "laneAt": 40,
+        "scoreboardAt": 1625,
+        "notes": "Taliyah visible in lane and Electrocute page shown on opening. Other account's profile is excluded from rank; own rank unreadable.",
+        "summonerSpellsAt": 40,
+        "runeSource": "footage",
+        "runesAt": 21,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1626
+      }
+    },
+    {
+      "videoId": "VJiz_6nTal8",
+      "startSeconds": 1626,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.1.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 0,
+        "assists": 2
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=VJiz_6nTal8&t=2467s",
+        "gameplayAt": 1628,
+        "laneAt": 1684,
+        "scoreboardAt": 2467,
+        "notes": "Taliyah again confirmed by early portrait and surrender chat. Electrocute and Sorcery compatible with first page. In-game final scoreboard inventory shows Luden's Companion and Sorcerer's Shoes, with components and starters excluded; Diamond I progression.",
+        "summonerSpellsAt": 1631,
+        "rankSource": "footage",
+        "rankAt": 2492,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 16
       }
     }
   ]
