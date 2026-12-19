@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:34:27.755Z",
+  "updatedAt": "2026-12-19T00:38:45.070Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19153,7 +19153,7 @@
       "title": "Mundo Mid casually one taps the enemy adc while ignoring any damage the enemy does to him",
       "publishedAt": "2025-03-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-03-07T03:48:07.000Z",
       "durationSeconds": 3729,
       "chapters": [
@@ -19169,6 +19169,13 @@
           "seconds": 2128,
           "label": "Game 1 (More on how Mundo works)"
         }
+      ],
+      "champions": [
+        "DrMundo"
+      ],
+      "reviewedGameStarts": [
+        13,
+        2128
       ]
     },
     {
@@ -88613,6 +88620,126 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "nmEG1vmCtG8",
+      "startSeconds": 13,
+      "champion": "DrMundo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Hwei",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8000,
+        "primary": [
+          8437,
+          8446,
+          8444,
+          8451
+        ],
+        "secondary": [
+          9111,
+          8299
+        ],
+        "shards": [
+          5005,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        3084,
+        3009,
+        2501,
+        3083
+      ],
+      "result": "win",
+      "summonerSpells": [
+        12,
+        6
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nmEG1vmCtG8&t=2127s",
+        "gameplayAt": 15,
+        "laneAt": 71,
+        "scoreboardAt": 2127,
+        "notes": "Mundo versus Hwei in mid; full rune overlay, starting Teleport/Ghost, Grandmaster profile and 35:13 victory scoreboard checked. Pickaxe excluded.",
+        "summonerSpellsAt": 43,
+        "rankSource": "footage",
+        "rankAt": 2119,
+        "runeSource": "footage",
+        "runesAt": 19
+      }
+    },
+    {
+      "videoId": "nmEG1vmCtG8",
+      "startSeconds": 2128,
+      "champion": "DrMundo",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8400,
+        "secondaryStyle": 8000,
+        "primary": [
+          8437,
+          8446,
+          8444,
+          8451
+        ],
+        "secondary": [
+          9111,
+          8299
+        ],
+        "shards": [
+          5005,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3748,
+        3084,
+        3083,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        12,
+        6
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=nmEG1vmCtG8&t=3727s",
+        "gameplayAt": 2130,
+        "laneAt": 2186,
+        "scoreboardAt": 3727,
+        "notes": "Mundo versus Talon mid; opening scoreboard and HUD confirm Teleport/Ghost and matching Grasp page. No second edited full page during opening samples; same-video rune fallback. Promoted to Master on victory scoreboard.",
+        "summonerSpellsAt": 2186,
+        "rankSource": "footage",
+        "rankAt": 3727,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 13
       }
     }
   ]
