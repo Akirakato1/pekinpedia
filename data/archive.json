@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:58:44.542Z",
+  "updatedAt": "2026-12-19T01:01:04.053Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19450,7 +19450,7 @@
       "title": "This is how I ALWAYS DOMINATE with LUX MID in HIGH ELO",
       "publishedAt": "2025-02-22",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lux"
       ],
@@ -19465,6 +19465,10 @@
           "seconds": 1724,
           "label": "Game 1"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1724
       ]
     },
     {
@@ -89838,6 +89842,127 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 16
+      }
+    },
+    {
+      "videoId": "w6bHEmISPKw",
+      "startSeconds": 0,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 0,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        6655,
+        4646,
+        3041,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=w6bHEmISPKw&t=1723s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1723,
+        "notes": "Lux mid versus Yone, Comet edited rune page, Flash/Barrier. 29:05 victory scoreboard 13/0/10, Amplifying Tome excluded. Own rank not visible after honor and graph supplement; other profiles in footage belong to different players. Client 25.04.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1724
+      }
+    },
+    {
+      "videoId": "w6bHEmISPKw",
+      "startSeconds": 1724,
+      "champion": "Lux",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 3,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        4646,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=w6bHEmISPKw&t=2800s",
+        "gameplayAt": 1726,
+        "laneAt": 1782,
+        "scoreboardAt": 2800,
+        "notes": "Lux mid versus Ahri, Flash/Teleport. No second edited full page in opening; scoreboard shows matching Comet/Domination. Diamond I progression and 18:35 victory scoreboard 6/3/6, Doran's Ring excluded. Earlier recording uses client 25.S1.3.",
+        "summonerSpellsAt": 1782,
+        "rankSource": "footage",
+        "rankAt": 2775,
+        "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
