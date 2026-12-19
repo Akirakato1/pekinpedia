@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:41:05.712Z",
+  "updatedAt": "2026-12-19T00:42:27.221Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19228,9 +19228,15 @@
       "title": "This is how Challenger Mids try to win \"Unwinnable\" games",
       "publishedAt": "2025-03-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "publishedTimestamp": "2025-03-04T04:09:55.000Z",
-      "durationSeconds": 1637
+      "durationSeconds": 1637,
+      "champions": [
+        "Zoe"
+      ],
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "pOk1l3f26UY",
@@ -88914,6 +88920,52 @@
             "at": 25,
             "reason": "No complete edited rune page during the opening 0–90s samples; final client scoreboard displays only keystone and secondary tree.",
             "source": "https://www.youtube.com/watch?v=fjC8UIDioTo&t=25s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "1_qeWPn1Njw",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 7,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        4645,
+        3100,
+        3020
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=1_qeWPn1Njw&t=1595s",
+        "gameplayAt": 0,
+        "laneAt": 60,
+        "scoreboardAt": 1595,
+        "notes": "Single Rift match, Zoe mid versus Yone at 2:15 match time. Flash and Ignite are the original D/F picks. Final scoreboard and defeat overlay show 6/7/7; finished Shadowflame, Lich Bane and Sorcerer's Shoes, excluding components and Dark Seal. Master 0 LP and client 25.04 visible after game.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1632,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 60,
+            "reason": "No full rune overlay during opening gameplay; postgame client shows damage graph and progress only, and scoreboard exposes only partial rune information.",
+            "source": "https://www.youtube.com/watch?v=1_qeWPn1Njw&t=60s"
           }
         }
       }
