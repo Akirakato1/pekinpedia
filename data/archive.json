@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:53:00.131Z",
+  "updatedAt": "2026-12-19T02:55:44.431Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20555,7 +20555,7 @@
       "title": "The enemy picked 5 DASH CHAMPS. I picked Taliyah. Good Luck.",
       "publishedAt": "2025-01-04",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Taliyah"
       ],
@@ -20570,6 +20570,10 @@
           "seconds": 1926,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1926
       ]
     },
     {
@@ -94692,6 +94696,124 @@
             "source": "https://www.youtube.com/watch?v=Lj3AMQj3Vzk&t=1501s"
           }
         }
+      }
+    },
+    {
+      "videoId": "U0--wLsT08k",
+      "startSeconds": 0,
+      "champion": "Taliyah",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Yasuo",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 6,
+        "assists": 25
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8321,
+          8345
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3089,
+        3137,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=U0--wLsT08k&t=1925s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1925,
+        "notes": "Taliyah farms bot with Senna against Yasuo/Nautilus. Phase Rush overlay rechecked with Cash Back and Biscuit Delivery. Client confirms 12/6/25 and Master 56 LP.",
+        "summonerSpellsAt": 58,
+        "rankSource": "footage",
+        "rankAt": 1890,
+        "runeSource": "footage",
+        "runesAt": 3
+      }
+    },
+    {
+      "videoId": "U0--wLsT08k",
+      "startSeconds": 1926,
+      "champion": "Taliyah",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ryze",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 3,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8300,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8321,
+          8345
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        4645,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=U0--wLsT08k&t=3224s",
+        "gameplayAt": 1928,
+        "laneAt": 1984,
+        "scoreboardAt": 3224,
+        "notes": "Ryze confirmed in mid lane and honor screen at 3195. Phase Rush and Inspiration match first page. Final client scoreboard confirms 8/3/7. No own tier visible in this game; opponent profile excluded.",
+        "summonerSpellsAt": 1928,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
