@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:07:59.680Z",
+  "updatedAt": "2026-12-19T01:12:52.306Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19543,7 +19543,7 @@
       "title": "Enemy Mid had one of the biggest mental breakdowns I've ever seen | Zoe",
       "publishedAt": "2025-02-18",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zoe"
       ],
@@ -19562,6 +19562,10 @@
           "seconds": 1207,
           "label": "Kayle Breakdown Game"
         }
+      ],
+      "reviewedGameStarts": [
+        7,
+        1207
       ]
     },
     {
@@ -90271,6 +90275,98 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "ckdVPV0olzA",
+      "startSeconds": 7,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Chogath",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": null,
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ckdVPV0olzA&t=1206s",
+        "gameplayAt": 9,
+        "laneAt": 65,
+        "scoreboardAt": 1206,
+        "notes": "Zoe mid versus Cho'Gath, Flash/Ignite. 20:29 victory scoreboard 3/1/7, only Luden's Companion and Sorcerer's Shoes finished. Own rank absent; supplemental profile checks show other players, not own. Same-video rank fallback.",
+        "summonerSpellsAt": 9,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1206,
+            "reason": "The edited Electrocute overlay at 0:09 conflicts with the actual Dark Harvest keystone in the final scoreboard. Full in-game rune choices cannot be verified.",
+            "source": "https://www.youtube.com/watch?v=ckdVPV0olzA&t=1206s"
+          }
+        },
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 1207
+      }
+    },
+    {
+      "videoId": "ckdVPV0olzA",
+      "startSeconds": 1207,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Kayle",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 1,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        6655,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=ckdVPV0olzA&t=2102s",
+        "gameplayAt": 1209,
+        "laneAt": 1249,
+        "scoreboardAt": 2102,
+        "notes": "Zoe mid versus Kayle, Flash/Ignite; 15:18 victory scoreboard 3/1/2, Doran's Ring excluded. Promoted to Diamond I.",
+        "summonerSpellsAt": 1225,
+        "rankSource": "footage",
+        "rankAt": 2102,
+        "rankDivision": 1,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1225,
+            "reason": "Second-game opening shows the Electrocute/Precision setup only in partial scoreboard form. The previous game’s overlay was inconsistent with its own actual keystone, and no full page is verified for either game.",
+            "source": "https://www.youtube.com/watch?v=ckdVPV0olzA&t=1225s"
+          }
+        }
       }
     }
   ]
