@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:02:06.164Z",
+  "updatedAt": "2026-12-19T02:03:53.470Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20053,7 +20053,7 @@
       "title": "Did Riot go too far with the Mel nerfs?",
       "publishedAt": "2025-01-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Mel"
       ],
@@ -20068,6 +20068,10 @@
           "seconds": 1915,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1915
       ]
     },
     {
@@ -92476,6 +92480,124 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 11
+      }
+    },
+    {
+      "videoId": "kb5qBajdpe4",
+      "startSeconds": 0,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 6,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3089,
+        3158,
+        4645,
+        6655,
+        4629
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=kb5qBajdpe4&t=1914s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1914,
+        "notes": "Opening edited overlay confirms Comet, Manaflow Band, Transcendence, Scorch, Cheap Shot and Ultimate Hunter with adaptive/adaptive/scaling health. Syndra mid and Flash/Teleport. Final scoreboard shows 12/6/4 defeat and five completed items. No own rank visible in sampled ending.",
+        "summonerSpellsAt": 2,
+        "runeSource": "footage",
+        "runesAt": 2,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "kb5qBajdpe4",
+      "startSeconds": 1915,
+      "champion": "Mel",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Azir",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 6,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        4629,
+        2503,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=kb5qBajdpe4&t=3756s",
+        "gameplayAt": 1917,
+        "laneAt": 1973,
+        "scoreboardAt": 3756,
+        "notes": "Second account and lineup; Azir lanes in mid. Early Flash/Teleport and Comet indicators and end scoreboard Sorcery/Domination compatible with first page. No second full overlay through first wave. Final victory scoreboard shows 11/6/8; Dark Seal excluded. No own rank in checked ending, client patch 25.S1.2.",
+        "summonerSpellsAt": 1933,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
