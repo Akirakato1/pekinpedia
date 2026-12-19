@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:51:27.920Z",
+  "updatedAt": "2026-12-19T00:53:33.603Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19359,7 +19359,7 @@
       "title": "Everyone forgot about One Punch Full AP Galio. I'll make them remember",
       "publishedAt": "2025-02-27",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Galio"
       ],
@@ -19378,6 +19378,10 @@
           "seconds": 2070,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        21,
+        2070
       ]
     },
     {
@@ -89469,6 +89473,124 @@
         "rankDivision": 4,
         "runeSource": "footage",
         "runesAt": 1653
+      }
+    },
+    {
+      "videoId": "QOqgL7mhheY",
+      "startSeconds": 21,
+      "champion": "Galio",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "TwistedFate",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 6,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8226,
+          8233
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3100,
+        4646,
+        3175,
+        4645,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=QOqgL7mhheY&t=2069s",
+        "gameplayAt": 23,
+        "laneAt": 79,
+        "scoreboardAt": 2069,
+        "notes": "Galio actually lanes mid against Twisted Fate despite bottom-listed client role. Opening Electrocute overlay and Flash/Teleport checked. 35:04 victory scoreboard shows 19/6/11 and final completed items. Dark Seal excluded; own rank not visible in sampled client progression/graph.",
+        "summonerSpellsAt": 26,
+        "runeSource": "footage",
+        "runesAt": 26,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "QOqgL7mhheY",
+      "startSeconds": 2070,
+      "champion": "Galio",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 6,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8226,
+          8233
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        8020,
+        8010,
+        3175,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=QOqgL7mhheY&t=4008s",
+        "gameplayAt": 2072,
+        "laneAt": 2128,
+        "scoreboardAt": 4008,
+        "notes": "Galio mid versus Mel, Flash/Teleport, opening scoreboard Electrocute/Sorcery; no separate full overlay in sampled opening, so same-video rune fallback. 32:31 victory scoreboard shows 9/6/14; Dark Seal and large rod excluded. Own rank not shown; shown Challenger profile is opposing Mel, not PekinWoof.",
+        "summonerSpellsAt": 2075,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 21
       }
     }
   ]
