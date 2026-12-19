@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:39:39.661Z",
+  "updatedAt": "2026-12-19T00:41:05.712Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19213,12 +19213,15 @@
       "title": "Trying out REWORKED NAAFIRI. Her ULT and W were SWAPPED!",
       "publishedAt": "2025-03-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Naafiri"
       ],
       "publishedTimestamp": "2025-03-05T00:18:45.000Z",
-      "durationSeconds": 2112
+      "durationSeconds": 2112,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "1_qeWPn1Njw",
@@ -88864,6 +88867,55 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 19
+      }
+    },
+    {
+      "videoId": "fjC8UIDioTo",
+      "startSeconds": 0,
+      "champion": "Naafiri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Naafiri",
+      "patch": "15.6.1",
+      "kda": {
+        "kills": 24,
+        "deaths": 7,
+        "assists": 11
+      },
+      "runes": null,
+      "items": [
+        6698,
+        3814,
+        6694,
+        3161,
+        3026,
+        6333
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=fjC8UIDioTo&t=2110s",
+        "gameplayAt": 0,
+        "laneAt": 60,
+        "scoreboardAt": 2110,
+        "notes": "Single PBE Summoner’s Rift Normal (Swiftplay) mirror matchup, checked throughout the footage. Naafiri mid versus Naafiri; Flash/Teleport early HUD. Final 35:56 defeat scoreboard explicitly labels this unranked mode, PBE patch 25.06, and six finished items with no boots.",
+        "summonerSpellsAt": 25,
+        "rankSource": "footage",
+        "rankAt": 2110,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 25,
+            "reason": "No complete edited rune page during the opening 0–90s samples; final client scoreboard displays only keystone and secondary tree.",
+            "source": "https://www.youtube.com/watch?v=fjC8UIDioTo&t=25s"
+          }
+        }
       }
     }
   ]
