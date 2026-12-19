@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:12:52.306Z",
+  "updatedAt": "2026-12-19T01:13:47.953Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19573,12 +19573,15 @@
       "title": "How to win so hard on Hwei the enemy rages at their own mid laner",
       "publishedAt": "2025-02-16",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Hwei"
       ],
       "publishedTimestamp": "2025-02-16T03:34:23.000Z",
-      "durationSeconds": 1717
+      "durationSeconds": 1717,
+      "reviewedGameStarts": [
+        0
+      ]
     },
     {
       "id": "wM0u2UAfESs",
@@ -90367,6 +90370,65 @@
             "source": "https://www.youtube.com/watch?v=ckdVPV0olzA&t=1225s"
           }
         }
+      }
+    },
+    {
+      "videoId": "X6dZ1iPt-PY",
+      "startSeconds": 0,
+      "champion": "Hwei",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akshan",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 1,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=X6dZ1iPt-PY&t=1700s",
+        "gameplayAt": 0,
+        "laneAt": 55,
+        "scoreboardAt": 1700,
+        "notes": "Single Rift match, Hwei mid versus Akshan, edited Aery rune page and Flash/Teleport. Supplemental postgame progression confirms Diamond II 84 LP; victory scoreboard 9/1/16; Doran's Ring, Haunting Guise and Fated Ashes excluded. Client 25.S1.3.",
+        "summonerSpellsAt": 7,
+        "rankSource": "footage",
+        "rankAt": 1694,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 3
       }
     }
   ]
