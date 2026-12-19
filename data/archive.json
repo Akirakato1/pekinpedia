@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:13:47.953Z",
+  "updatedAt": "2026-12-19T01:17:05.736Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19588,7 +19588,7 @@
       "title": "Tank Cho'gath Mid is so busted that Fiora can't even kill him",
       "publishedAt": "2025-02-15",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Chogath",
         "Fiora"
@@ -19608,6 +19608,10 @@
           "seconds": 1754,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        15,
+        1754
       ]
     },
     {
@@ -90429,6 +90433,111 @@
         "rankDivision": 2,
         "runeSource": "footage",
         "runesAt": 3
+      }
+    },
+    {
+      "videoId": "wM0u2UAfESs",
+      "startSeconds": 15,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 2,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          9923,
+          8126,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5010,
+          5001
+        ]
+      },
+      "items": [
+        2502,
+        3084,
+        3174,
+        3075
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wM0u2UAfESs&t=1753s",
+        "gameplayAt": 17,
+        "laneAt": 73,
+        "scoreboardAt": 1753,
+        "notes": "Cho'Gath mid versus Katarina (Fiora was top). Hail of Blades overlay and Flash/Ignite. 29:23 victory scoreboard 6/2/6, Ruby Crystal excluded; supplementary Master 39 LP progression. Client 25.S1.3.",
+        "summonerSpellsAt": 20,
+        "rankSource": "footage",
+        "rankAt": 1751,
+        "runeSource": "footage",
+        "runesAt": 20
+      }
+    },
+    {
+      "videoId": "wM0u2UAfESs",
+      "startSeconds": 1754,
+      "champion": "Chogath",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.3.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 3,
+        "assists": 2
+      },
+      "runes": null,
+      "items": [
+        3084,
+        3009,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=wM0u2UAfESs&t=3107s",
+        "gameplayAt": 1756,
+        "laneAt": 1812,
+        "scoreboardAt": 3107,
+        "notes": "Cho'Gath mid versus Taliyah, Flash/Ignite. 23:19 victory scoreboard 5/3/2, Doran's Ring excluded. Master 62 LP visible at supplemental postgame.",
+        "summonerSpellsAt": 1759,
+        "rankSource": "footage",
+        "rankAt": 3102,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1759,
+            "reason": "Second opening does not show a full rune page; scoreboard confirms Arcane Comet with Domination, different from game one's Hail of Blades.",
+            "source": "https://www.youtube.com/watch?v=wM0u2UAfESs&t=1759s"
+          }
+        }
       }
     }
   ]
