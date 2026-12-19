@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:03:53.470Z",
+  "updatedAt": "2026-12-19T02:09:49.116Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20079,7 +20079,7 @@
       "title": "AP KOG'MAW MID does SO MUCH DAMAGE. Literally more than my entire team combined.",
       "publishedAt": "2025-01-25",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "KogMaw"
       ],
@@ -20102,6 +20102,11 @@
           "seconds": 3806,
           "label": "Game 3"
         }
+      ],
+      "reviewedGameStarts": [
+        15,
+        1634,
+        3806
       ]
     },
     {
@@ -92598,6 +92603,190 @@
         "rankSource": "assumed-master",
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "GY4RwWqhDIw",
+      "startSeconds": 15,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Talon",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        3040,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=GY4RwWqhDIw&t=1633s",
+        "gameplayAt": 17,
+        "laneAt": 73,
+        "scoreboardAt": 1633,
+        "notes": "The opening overlay and postgame scoreboard identify the runes and completed inventory; the client shows a Diamond III promotion.",
+        "summonerSpellsAt": 17,
+        "rankSource": "footage",
+        "rankAt": 1625,
+        "rankDivision": 3,
+        "runeSource": "footage",
+        "runesAt": 17
+      }
+    },
+    {
+      "videoId": "GY4RwWqhDIw",
+      "startSeconds": 1634,
+      "champion": "KogMaw",
+      "lane": "mid",
+      "role": "bot",
+      "opponent": "Brand",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 15,
+        "deaths": 7,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3135,
+        3020,
+        3118,
+        3040,
+        4645
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=GY4RwWqhDIw&t=3805s",
+        "gameplayAt": 1636,
+        "laneAt": 1692,
+        "scoreboardAt": 3805,
+        "notes": "Kog'Maw lanes mid against Brand, while the postgame scoreboard assigns him the bot role and Zeri mid. Comet and Precision are compatible with the opening page. Own tier was not shown in this game.",
+        "summonerSpellsAt": 1646,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 3,
+        "rankFromSeconds": 15,
+        "runeSource": "same-video",
+        "runeFromSeconds": 15
+      }
+    },
+    {
+      "videoId": "GY4RwWqhDIw",
+      "startSeconds": 3806,
+      "champion": "KogMaw",
+      "lane": "top",
+      "role": "bot",
+      "opponent": "Jhin",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 8,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3116,
+        3175,
+        6653,
+        4645,
+        3040
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=GY4RwWqhDIw&t=6060s",
+        "gameplayAt": 3811,
+        "laneAt": 3836,
+        "scoreboardAt": 6060,
+        "finalHudAt": 6056,
+        "notes": "Assigned bot carry, Kog'Maw lanes top with Nami against Jhin and Thresh. The final scoreboard confirms 13/8/7 and the winning completed inventory. The client shows Diamond IV.",
+        "summonerSpellsAt": 3811,
+        "rankSource": "footage",
+        "rankAt": 6081,
+        "rankDivision": 4,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 15
       }
     }
   ]
