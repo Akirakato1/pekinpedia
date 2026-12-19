@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:50:17.093Z",
+  "updatedAt": "2026-12-19T02:53:00.131Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20528,9 +20528,10 @@
       "title": "Want to make the enemy miserable? Leblanc.",
       "publishedAt": "2025-01-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
-        "Leblanc"
+        "Leblanc",
+        "Warwick"
       ],
       "publishedTimestamp": "2025-01-05T04:45:52.000Z",
       "durationSeconds": 3127,
@@ -20543,6 +20544,10 @@
           "seconds": 1496,
           "label": "Bonus Warwick Jg"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1496
       ]
     },
     {
@@ -94580,6 +94585,111 @@
             "at": 1029,
             "reason": "Electrocute and Sorcery shown; first game's Conqueror page is incompatible and no complete Zoe page appears.",
             "source": "https://www.youtube.com/watch?v=_5EVLNgMDLs&t=1029s"
+          }
+        }
+      }
+    },
+    {
+      "videoId": "Lj3AMQj3Vzk",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 2,
+        "assists": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8138,
+          8105
+        ],
+        "secondary": [
+          8210,
+          8237
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        4645,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Lj3AMQj3Vzk&t=1495s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1495,
+        "notes": "Rechecked overlay at 3 seconds: Electrocute, Sudden Impact, Eyeball Collection, Relentless Hunter, Transcendence, Scorch and adaptive/adaptive/scaling health. Mid versus Yone; final scoreboard 8/2/4. Own rank not shown; other player's profile ignored.",
+        "summonerSpellsAt": 3,
+        "runeSource": "footage",
+        "runesAt": 3,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1496
+      }
+    },
+    {
+      "videoId": "Lj3AMQj3Vzk",
+      "startSeconds": 1496,
+      "champion": "Warwick",
+      "lane": "jungle",
+      "role": "jungle",
+      "opponent": "Nocturne",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 2,
+        "assists": 6
+      },
+      "runes": null,
+      "items": [
+        6631,
+        3153,
+        3053,
+        3047
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        11
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Lj3AMQj3Vzk&t=3125s",
+        "gameplayAt": 1498,
+        "laneAt": 1554,
+        "scoreboardAt": 3125,
+        "notes": "Warwick clears jungle and faces Nocturne confirmed by postgame. Client verifies 12/2/6 and Master rank.",
+        "summonerSpellsAt": 1554,
+        "rankSource": "footage",
+        "rankAt": 3121,
+        "unavailable": {
+          "runes": {
+            "checked": true,
+            "at": 1501,
+            "reason": "No complete Warwick page or shards in the sampled opening. Precision displayed and not compatible with LeBlanc's page.",
+            "source": "https://www.youtube.com/watch?v=Lj3AMQj3Vzk&t=1501s"
           }
         }
       }
