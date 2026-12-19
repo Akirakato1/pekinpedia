@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:42:35.257Z",
+  "updatedAt": "2026-12-19T02:44:55.207Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20475,7 +20475,7 @@
       "title": "I HATE AKALI. Because she is OP. Here let me show you.",
       "publishedAt": "2025-01-07",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Akali"
       ],
@@ -20490,6 +20490,10 @@
           "seconds": 890,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        890
       ]
     },
     {
@@ -94352,6 +94356,122 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 8
+      }
+    },
+    {
+      "videoId": "qe9xAJoKn90",
+      "startSeconds": 0,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 0,
+        "assists": 0
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8400,
+        "primary": [
+          8112,
+          8143,
+          8138,
+          8106
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3020,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qe9xAJoKn90&t=889s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 889,
+        "notes": "Electrocute and Resolve opening overlay on 14.24, Ahri in mid. Final scoreboard shows 8/0/0 with Sorcerer's Shoes and Stormsurge; Grandmaster rank.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 881,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "qe9xAJoKn90",
+      "startSeconds": 890,
+      "champion": "Akali",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 3,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8400,
+        "primary": [
+          8112,
+          8143,
+          8138,
+          8106
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3152,
+        4645,
+        3111
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "grandmaster",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qe9xAJoKn90&t=2428s",
+        "gameplayAt": 892,
+        "laneAt": 948,
+        "scoreboardAt": 2428,
+        "notes": "Syndra identified in mid and honor screen. Electrocute and Resolve icons compatible with first page. Final scoreboard 12/3/6, Rocketbelt, Shadowflame, Mercury's Treads. Grandmaster rank.",
+        "summonerSpellsAt": 895,
+        "rankSource": "footage",
+        "rankAt": 2420,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
