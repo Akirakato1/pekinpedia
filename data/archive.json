@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:41:57.982Z",
+  "updatedAt": "2026-12-19T01:43:16.464Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19832,7 +19832,7 @@
       "title": "Triple Bomb makes Zilean Mid so much fun to play",
       "publishedAt": "2025-02-05",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zilean"
       ],
@@ -19855,6 +19855,11 @@
           "seconds": 3581,
           "label": "Game 2 (A game.)"
         }
+      ],
+      "reviewedGameStarts": [
+        18,
+        2023,
+        3581
       ]
     },
     {
@@ -91427,6 +91432,187 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "skPuzP2qNWY",
+      "startSeconds": 18,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 8,
+        "assists": 24
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3137,
+        4629,
+        2503,
+        3020,
+        4628
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=skPuzP2qNWY&t=2020s",
+        "gameplayAt": 20,
+        "laneAt": 76,
+        "scoreboardAt": 2020,
+        "notes": "Preview is excluded. First actual game begins at 18, Aurora in mid. Opening overlay confirms Aery, Manaflow Band, Transcendence, Scorch, Presence of Mind, Legend Haste, attack speed/adaptive/scaling health; starting Flash/Teleport. Edited zoom hides the final HUD; a supplemental frame at the postgame scoreboard shows 11/8/24 and five finished items, Amplifying Tome excluded. Diamond II shown.",
+        "summonerSpellsAt": 23,
+        "rankSource": "footage",
+        "rankAt": 2018,
+        "rankDivision": 2,
+        "runeSource": "footage",
+        "runesAt": 23
+      }
+    },
+    {
+      "videoId": "skPuzP2qNWY",
+      "startSeconds": 2023,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 2,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        3040,
+        4629
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=skPuzP2qNWY&t=3576s",
+        "gameplayAt": 2028,
+        "laneAt": 2059,
+        "scoreboardAt": 3576,
+        "notes": "The second edited chapter has a new account, skin and lineup. Viktor lanes in mid. Early HUD has Aery and Precision rune indicators and Flash/Teleport, no separate full rune page through first wave. Postgame scoreboard shows 3/2/13, Diamond II promotion, three completed items; excluded Doran's Ring and Fiendish Codex. Client footer shows 25.S1.2.",
+        "summonerSpellsAt": 2035,
+        "rankSource": "footage",
+        "rankAt": 3555,
+        "rankDivision": 2,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 18
+      }
+    },
+    {
+      "videoId": "skPuzP2qNWY",
+      "startSeconds": 3581,
+      "champion": "Zilean",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Diana",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 6,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3040,
+        4629,
+        3020
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=skPuzP2qNWY&t=5297s",
+        "gameplayAt": 3583,
+        "laneAt": 3639,
+        "scoreboardAt": 5297,
+        "notes": "Third distinct game; Diana in mid and Flash/Teleport visible in early HUD. No full new rune overlay; Aery and Precision indicators compatible with first page. Final scoreboard shows 8/6/14 loss with two rods and Dark Seal excluded. No rank screen visible in checked ending; same-video Diamond II fallback. Client shows 25.S1.2.",
+        "summonerSpellsAt": 3593,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 2,
+        "rankFromSeconds": 2023,
+        "runeSource": "same-video",
+        "runeFromSeconds": 18
       }
     }
   ]
