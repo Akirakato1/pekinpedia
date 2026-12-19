@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:45:07.511Z",
+  "updatedAt": "2026-12-19T01:46:58.062Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19902,7 +19902,7 @@
       "title": "Literally no one plays Zyra Mid in High Elo. But I will.",
       "publishedAt": "2025-02-02",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Zyra"
       ],
@@ -19917,6 +19917,10 @@
           "seconds": 1664,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1664
       ]
     },
     {
@@ -91799,6 +91803,122 @@
         "rankFromSeconds": 2042,
         "runeSource": "same-video",
         "runeFromSeconds": 20
+      }
+    },
+    {
+      "videoId": "eNjDNB1Nfqc",
+      "startSeconds": 0,
+      "champion": "Zyra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8139,
+          8105
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        6653,
+        3116
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=eNjDNB1Nfqc&t=1663s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1663,
+        "notes": "Opening includes the level-one invade and edited rune overlay. Comet, Manaflow Band, Transcendence, Scorch, Taste of Blood, Relentless Hunter with adaptive/adaptive/scaling health. Yone is in mid and Flash/Teleport visible. Final scoreboard shows 9/3/17; Doran's Ring excluded. Own tier is not visible in the checked ending.",
+        "summonerSpellsAt": 12,
+        "runeSource": "footage",
+        "runesAt": 12,
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "eNjDNB1Nfqc",
+      "startSeconds": 1664,
+      "champion": "Zyra",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Nunu",
+      "patch": "15.2.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 3,
+        "assists": 13
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8100,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8139,
+          8105
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        2503,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=eNjDNB1Nfqc&t=3392s",
+        "gameplayAt": 1666,
+        "laneAt": 1722,
+        "scoreboardAt": 3392,
+        "notes": "New skin, lineup and account. Nunu & Willump are the actual mid-lane matchup. Flash/Teleport and Comet/Domination visible. No new full rune overlay through the first wave. Final scoreboard shows 7/3/13 with completed items and boots; excluded Oblivion Orb, Dark Seal and Blasting Wand. No rank screen visible in sampled ending.",
+        "summonerSpellsAt": 1669,
+        "runePageAbsent": true,
+        "rankSource": "assumed-master",
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
