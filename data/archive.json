@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T02:55:44.431Z",
+  "updatedAt": "2026-12-19T03:03:29.586Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -20581,7 +20581,7 @@
       "title": "I beat Irelia so badly her team told her to never play again. That's the power of Swain Mid.",
       "publishedAt": "2025-01-03",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Irelia",
         "Swain"
@@ -20597,6 +20597,10 @@
           "seconds": 1293,
           "label": "Game 1"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1293
       ]
     },
     {
@@ -94812,6 +94816,124 @@
         "runePageAbsent": true,
         "rankSource": "same-video",
         "rankFromSeconds": 0,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "SE6jhN_mkvs",
+      "startSeconds": 0,
+      "champion": "Swain",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Irelia",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        4629,
+        3116,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SE6jhN_mkvs&t=1291s",
+        "gameplayAt": 0,
+        "laneAt": 58,
+        "scoreboardAt": 1291,
+        "notes": "The chapter called Game 2 is first in the edit. Opening rune overlay, mid Irelia, starting Flash/Teleport, final client row and Master rank emblem checked. Doran’s Ring excluded.",
+        "summonerSpellsAt": 58,
+        "rankSource": "footage",
+        "rankAt": 1291,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "SE6jhN_mkvs",
+      "startSeconds": 1293,
+      "champion": "Swain",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "14.24.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 2,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8429,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3111,
+        4629,
+        2503
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SE6jhN_mkvs&t=2159s",
+        "gameplayAt": 1295,
+        "laneAt": 1351,
+        "scoreboardAt": 2159,
+        "notes": "Mid Ahri confirmed by early lane and chat. Same Conqueror and Resolve as opening game on final scoreboard; no second full page. Master progression card and winning scoreboard verified. Doran’s Ring excluded.",
+        "summonerSpellsAt": 1351,
+        "rankSource": "footage",
+        "rankAt": 2155,
+        "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
       }
