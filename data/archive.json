@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:01:04.053Z",
+  "updatedAt": "2026-12-19T01:03:22.781Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19476,7 +19476,7 @@
       "title": "Riot BUFFED DIANA MID. She didn't even need buffs but I'll take the free wins",
       "publishedAt": "2025-02-21",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Diana"
       ],
@@ -19491,6 +19491,10 @@
           "seconds": 1961,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1961
       ]
     },
     {
@@ -89960,6 +89964,124 @@
         "rankSource": "footage",
         "rankAt": 2775,
         "rankDivision": 1,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
+      }
+    },
+    {
+      "videoId": "dZM2C1_PGP8",
+      "startSeconds": 0,
+      "champion": "Diana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Cassiopeia",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 7,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8444,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3157,
+        3175,
+        4633,
+        6653
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=dZM2C1_PGP8&t=1960s",
+        "gameplayAt": 2,
+        "laneAt": 58,
+        "scoreboardAt": 1960,
+        "notes": "Diana mid versus Cassiopeia, edited Conqueror page and Flash/Teleport. 33:22 victory scoreboard 10/7/10, finished items, excluding Amplifying Tome/Dark Seal. Diamond IV 45 LP progression.",
+        "summonerSpellsAt": 5,
+        "rankSource": "footage",
+        "rankAt": 1945,
+        "rankDivision": 4,
+        "runeSource": "footage",
+        "runesAt": 5
+      }
+    },
+    {
+      "videoId": "dZM2C1_PGP8",
+      "startSeconds": 1961,
+      "champion": "Diana",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 4,
+        "deaths": 3,
+        "assists": 5
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8400,
+        "primary": [
+          8010,
+          8009,
+          9105,
+          8299
+        ],
+        "secondary": [
+          8444,
+          8453
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6653,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=dZM2C1_PGP8&t=2905s",
+        "gameplayAt": 1963,
+        "laneAt": 2019,
+        "scoreboardAt": 2905,
+        "notes": "Diana mid against Sylas, Flash/Teleport. No second edited rune page; scoreboard confirms matching Conqueror/Resolve. 16:12 victory scoreboard, two completed items and components excluded. Supplemental progression shows Master 225 LP.",
+        "summonerSpellsAt": 2019,
+        "rankSource": "footage",
+        "rankAt": 2875,
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 0
