@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:46:52.638Z",
+  "updatedAt": "2026-12-19T00:50:01.171Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -19303,7 +19303,7 @@
       "title": "I had NO IDEA that GAREN MID is THIS STRONG AND FUN",
       "publishedAt": "2025-03-01",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Garen"
       ],
@@ -19322,6 +19322,10 @@
           "seconds": 1399,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        23,
+        1399
       ]
     },
     {
@@ -89217,6 +89221,127 @@
         "runePageAbsent": true,
         "runeSource": "same-video",
         "runeFromSeconds": 14
+      }
+    },
+    {
+      "videoId": "-KtZxN_7yM8",
+      "startSeconds": 23,
+      "champion": "Garen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 7,
+        "deaths": 1,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8230,
+          8224,
+          8234,
+          8236
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6631,
+        3046,
+        3009,
+        3742
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-KtZxN_7yM8&t=1398s",
+        "gameplayAt": 25,
+        "laneAt": 81,
+        "scoreboardAt": 1398,
+        "notes": "Garen mid against Katarina, opening edited Phase Rush page and Flash/Ignite checked. Diamond I progression at 81 LP. 7/1/6, 23:30 victory scoreboard; Doran's Shield excluded.",
+        "summonerSpellsAt": 28,
+        "rankSource": "footage",
+        "rankAt": 1373,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 28
+      }
+    },
+    {
+      "videoId": "-KtZxN_7yM8",
+      "startSeconds": 1399,
+      "champion": "Garen",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Orianna",
+      "patch": "15.4.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 7
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8400,
+        "primary": [
+          8230,
+          8224,
+          8234,
+          8236
+        ],
+        "secondary": [
+          8444,
+          8451
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6631,
+        3033,
+        3046,
+        3009
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        6
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=-KtZxN_7yM8&t=3342s",
+        "gameplayAt": 1401,
+        "laneAt": 1457,
+        "scoreboardAt": 3342,
+        "notes": "Garen mid against Orianna; Flash/Ghost. No second edited full rune page; final scoreboard shows Phase Rush with Resolve. Own tier not shown in supplemental 3308–3314 or final client samples; visible profile was the opponent. Same-video rank fallback per archive rules. 32:43 victory scoreboard checked, components excluded.",
+        "summonerSpellsAt": 1457,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 23,
+        "runeSource": "same-video",
+        "runeFromSeconds": 23
       }
     }
   ]
