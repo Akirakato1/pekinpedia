@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:16:32.705Z",
+  "updatedAt": "2026-12-19T00:18:29.816Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18898,7 +18898,7 @@
       "title": "How to play NEW LEBLANC like a Challenger",
       "publishedAt": "2025-03-19",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Leblanc"
       ],
@@ -18913,6 +18913,10 @@
           "seconds": 1650,
           "label": "Game 2 (How to 1v9 as Leblanc)"
         }
+      ],
+      "reviewedGameStarts": [
+        0,
+        1650
       ]
     },
     {
@@ -87701,6 +87705,128 @@
             "source": "https://www.youtube.com/watch?v=aeHK_iw4ILQ&t=1623s"
           }
         }
+      }
+    },
+    {
+      "videoId": "CG2splcXiMY",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 19,
+        "deaths": 2,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4645,
+        6655,
+        3135,
+        3041,
+        3020
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=CG2splcXiMY&t=1649s",
+        "gameplayAt": 5,
+        "laneAt": 58,
+        "scoreboardAt": 1649,
+        "notes": "PBE custom Summoner's Rift, client displays 25.07. Opening full overlay, Flash/Ignite, Sylas mid at 2:06. Victory 19/2/9, five completed items. Same PBE account confirmed as unranked later in upload.",
+        "summonerSpellsAt": 5,
+        "runeSource": "footage",
+        "runesAt": 5,
+        "rankSource": "same-video",
+        "rankFromSeconds": 1650
+      }
+    },
+    {
+      "videoId": "CG2splcXiMY",
+      "startSeconds": 1650,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Syndra",
+      "patch": "15.7.1",
+      "kda": {
+        "kills": 24,
+        "deaths": 5,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3102,
+        6655,
+        4645,
+        3135,
+        4646,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "unranked",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=CG2splcXiMY&t=4517s",
+        "gameplayAt": 1655,
+        "laneAt": 1708,
+        "scoreboardAt": 4517,
+        "notes": "Second custom Rift game in same PBE client. Flash/Ignite and visible Syndra matchup in the opening and lane. No second full overlay with compatible Electrocute/Sorcery. Victory 24/5/15 with six completed items and no boots; own profile explicitly shows Solo/Duo Unranked.",
+        "summonerSpellsAt": 1662,
+        "rankSource": "footage",
+        "rankAt": 4557,
+        "runePageAbsent": true,
+        "runeSource": "same-video",
+        "runeFromSeconds": 0
       }
     }
   ]
