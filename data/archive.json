@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T01:37:17.720Z",
+  "updatedAt": "2026-12-19T01:39:06.880Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -91027,7 +91027,7 @@
           8112,
           8126,
           8140,
-          8135
+          8105
         ],
         "secondary": [
           8226,
@@ -91058,7 +91058,7 @@
         "gameplayAt": 0,
         "laneAt": 55,
         "scoreboardAt": 1604,
-        "notes": "Continuous game clock and lineup across the chapterless upload; one Rift game. Opening page shows Electrocute, Cheap Shot, Grisly Mementos, Treasure Hunter, Manaflow Band and Absolute Focus, with adaptive/adaptive/scaling health. Flash/Ghost and Katarina in mid visible. End scoreboard shows 16/4/9; excluded Dark Seal and Blighting Jewel. No personal tier was readable in the sampled ending.",
+        "notes": "Continuous game clock and lineup across the chapterless upload; one Rift game. Opening page shows Electrocute, Cheap Shot, Grisly Mementos, Relentless Hunter, Manaflow Band and Absolute Focus, with adaptive/adaptive/scaling health. Flash/Ghost and Katarina in mid visible. End scoreboard shows 16/4/9; excluded Dark Seal and Blighting Jewel. No personal tier was readable in the sampled ending.",
         "summonerSpellsAt": 3,
         "runeSource": "footage",
         "runesAt": 3,
