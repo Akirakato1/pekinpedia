@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T00:22:14.879Z",
+  "updatedAt": "2026-12-19T00:24:20.214Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -18981,7 +18981,7 @@
       "title": "No one expects to get SOLO KILLED by LULU MID over and over. Now they know fear.",
       "publishedAt": "2025-03-13",
       "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
-      "status": "unreviewed",
+      "status": "reviewed",
       "champions": [
         "Lulu"
       ],
@@ -19000,6 +19000,10 @@
           "seconds": 1805,
           "label": "Game 2"
         }
+      ],
+      "reviewedGameStarts": [
+        17,
+        1805
       ]
     },
     {
@@ -88113,6 +88117,128 @@
         "rankSource": "same-video",
         "rankDivision": 3,
         "rankFromSeconds": 1177
+      }
+    },
+    {
+      "videoId": "qeBQnGIqeKU",
+      "startSeconds": 17,
+      "champion": "Lulu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Akali",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 2,
+        "assists": 16
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        4629,
+        3158,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qeBQnGIqeKU&t=1804s",
+        "gameplayAt": 22,
+        "laneAt": 75,
+        "scoreboardAt": 1804,
+        "notes": "Preview belongs to second game. Full rune overlay and Flash/Ignite, first blood on Akali mid at 2:08. Own Diamond I and victory scoreboard 9/2/16, four qualifying items. Needlessly Large Rod excluded.",
+        "summonerSpellsAt": 22,
+        "rankSource": "footage",
+        "rankAt": 1800,
+        "rankDivision": 1,
+        "runeSource": "footage",
+        "runesAt": 22
+      }
+    },
+    {
+      "videoId": "qeBQnGIqeKU",
+      "startSeconds": 1805,
+      "champion": "Lulu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "15.5.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 4,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8237
+        ],
+        "secondary": [
+          8009,
+          9105
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        4629,
+        3100,
+        6653,
+        6655,
+        3158
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "diamond",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=qeBQnGIqeKU&t=3747s",
+        "gameplayAt": 1807,
+        "laneAt": 1863,
+        "scoreboardAt": 3747,
+        "notes": "New lineup. Flash/Teleport, Taliyah mid at 2:14. No edited full overlay in opening with same Aery/Precision paths. Victory scoreboard 10/4/9 and five completed items; Dark Seal excluded. Rank screen belongs to another player.",
+        "summonerSpellsAt": 1807,
+        "runePageAbsent": true,
+        "rankSource": "same-video",
+        "rankDivision": 1,
+        "rankFromSeconds": 17,
+        "runeSource": "same-video",
+        "runeFromSeconds": 17
       }
     }
   ]
