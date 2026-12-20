@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-19T06:08:05.253Z",
+  "updatedAt": "2026-12-20T05:23:27.663Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,39 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "vzbpNWctlwA",
+      "title": "This is why NO ONE likes FACING LEBLANC. ONE SHOT from over MULTIPLE WALLS on a LOW CD.",
+      "publishedAt": "2026-12-20",
+      "publishedTimestamp": "2026-12-20T04:14:08.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1908,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3495,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Leblanc"
+      ],
+      "durationSeconds": 4765,
+      "verifiedChapterStarts": {
+        "Game 2": 1909
+      },
+      "reviewedGameStarts": [
+        0,
+        1909
+      ]
+    },
     {
       "status": "reviewed",
       "id": "4pxL5w6_oZY",
@@ -95444,6 +95477,126 @@
         "matchId": "NA1_5654467919",
         "matchSource": "https://kpm.gg/lol/na/Shiba%20lnu-NA1?match=NA1_5654467919",
         "runeSource": "match-record"
+      }
+    },
+    {
+      "videoId": "vzbpNWctlwA",
+      "startSeconds": 0,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "16.24.1",
+      "kda": {
+        "deaths": 2,
+        "assists": 13,
+        "kills": 17
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8210,
+          8236
+        ]
+      },
+      "items": [
+        3135,
+        3157,
+        4646,
+        3175,
+        6655
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=vzbpNWctlwA&t=1908s",
+        "gameplayAt": 0,
+        "laneAt": 90,
+        "scoreboardAt": 1908,
+        "finalHudAt": 1850,
+        "notes": "Shiba lnu#NA1 (North America), match played 2026-12-20. The edited opening rune page at 0:05 and Flash/Ignite HUD match the exact public match record. LeBlanc faces Viktor in mid at 2:05 in-game. The final 31:29 victory scoreboard confirms 17/2/13, all ten champions and players, and the completed inventory including both Spellslinger's Shoes and Luden's Echo. Dark Seal and Farsight Alteration excluded. Client patch 26.24. The postgame checks did not show his own rank tier; the exact match record reports Master, 1242 LP before the game.",
+        "matchId": "NA1_5701948462",
+        "matchSource": "https://kpm.gg/lol/na/Shiba%20lnu-NA1?match=NA1_5701948462",
+        "summonerSpellsSource": "match-record",
+        "runeSource": "match-record",
+        "rankSource": "assumed-master"
+      }
+    },
+    {
+      "videoId": "vzbpNWctlwA",
+      "startSeconds": 1909,
+      "champion": "Leblanc",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ekko",
+      "patch": "16.23.1",
+      "kda": {
+        "deaths": 4,
+        "assists": 6,
+        "kills": 7
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8105
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8200,
+        "secondary": [
+          8210,
+          8236
+        ]
+      },
+      "items": [
+        3157,
+        4646,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=vzbpNWctlwA&t=3494s",
+        "gameplayAt": 1909,
+        "laneAt": 1994,
+        "scoreboardAt": 3494,
+        "finalHudAt": 3437,
+        "notes": "Shiba lnu#NA1 (North America), match played 2026-11-20. The chapter at 31:48 shows game one's final scoreboard; first whole second of game two at 31:49. Opening Flash/Ignite and Ekko matchup in mid are confirmed. Exact public match record corroborated by the 26:13 victory and 7/4/6, all ten champion and player names in the scoreboard, and final inventory. Complete runes including shards are from that match. Spellslinger's Shoes, Zhonya's Hourglass and Stormsurge retained; Dark Seal, Doran's Ring, empty slot and ward excluded. Client patch 26.23. Postgame shows opponent Radon's profile, but no clear own rank; the exact record reports Master, 903 LP before the game. Arena at 58:20 and through the final Arena scoreboard at 1:19:13 is excluded.",
+        "matchId": "NA1_5683497401",
+        "matchSource": "https://kpm.gg/lol/na/Shiba%20lnu-NA1?match=NA1_5683497401",
+        "summonerSpellsSource": "match-record",
+        "runeSource": "match-record",
+        "rankSource": "assumed-master"
       }
     }
   ]
