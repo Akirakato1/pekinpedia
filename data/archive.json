@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-20T05:23:27.663Z",
+  "updatedAt": "2026-12-21T09:00:22.245Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,27 @@
     }
   ],
   "videos": [
+    {
+      "status": "unreviewed",
+      "id": "XJup0CZQn6c",
+      "title": "I took AP XIN ZHAO MID to HIGH ELO. CRAZY BURST AND HEALING makes him SO HARD to deal with",
+      "publishedAt": "2026-12-21",
+      "publishedTimestamp": "2026-12-21T05:02:42.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Xin"
+        },
+        {
+          "seconds": 1985,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "XinZhao"
+      ]
+    },
     {
       "status": "reviewed",
       "id": "vzbpNWctlwA",
