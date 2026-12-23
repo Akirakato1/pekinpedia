@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-23T05:26:31.713Z",
+  "updatedAt": "2026-12-23T07:24:27.443Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,39 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "cJg3r_MiSjc",
+      "title": "NUNU MID is one of the BEST OFF-META MIDS. Insane ROAMS and HUGE DAMAGE.",
+      "publishedAt": "2026-12-23",
+      "publishedTimestamp": "2026-12-23T03:47:52.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1500,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3314,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Nunu"
+      ],
+      "durationSeconds": 4892,
+      "verifiedChapterStarts": {
+        "Game 2": 1501
+      },
+      "reviewedGameStarts": [
+        0,
+        1501
+      ]
+    },
     {
       "status": "reviewed",
       "id": "ZmJLGQ1AlFw",
@@ -95878,6 +95911,139 @@
           1444,
           1666
         ]
+      }
+    },
+    {
+      "videoId": "cJg3r_MiSjc",
+      "startSeconds": 0,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Ahri",
+      "patch": "16.24.1",
+      "kda": {
+        "deaths": 3,
+        "kills": 7,
+        "assists": 9
+      },
+      "runes": {
+        "secondary": [
+          8224,
+          8234
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ],
+        "secondaryStyle": 8200,
+        "primaryStyle": 8100,
+        "primary": [
+          8112,
+          8126,
+          8137,
+          8105
+        ]
+      },
+      "items": [
+        4646,
+        3175,
+        3152
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          673,
+          804,
+          1284
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=cJg3r_MiSjc&t=1499s",
+        "gameplayAt": 5,
+        "laneAt": 120,
+        "scoreboardAt": 1499,
+        "finalHudAt": 1465,
+        "notes": "Lillia Hoof Pics#NA1 (North America), match played 2026-12-23. Nunu faces Ahri in mid. Flash and Ignite are visible at the opening. The edited overlay at 0:05 shows flat health, while the exact match record confirms the scaling health shard. The 25:08 victory client scoreboard confirms 7/3/9, all ten players and champions, and the final inventory. The match timeline confirms Stormsurge, Sorcerer's Shoes automatically upgraded to Spellslinger's Shoes, then Hextech Rocketbelt. No completed items were sold or undone. The rank tier is not shown on the captured first-game ending.",
+        "matchId": "NA1_5703797979",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5703797979",
+        "summonerSpellsSource": "match-record",
+        "runeSource": "match-record",
+        "rankSource": "same-video",
+        "rankFromSeconds": 1501
+      }
+    },
+    {
+      "videoId": "cJg3r_MiSjc",
+      "startSeconds": 1501,
+      "champion": "Nunu",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 7,
+        "assists": 12,
+        "deaths": 4
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondary": [
+          8224,
+          8234
+        ],
+        "secondaryStyle": 8200,
+        "shards": [
+          5008,
+          5008,
+          5011
+        ],
+        "primary": [
+          8112,
+          8126,
+          8137,
+          8105
+        ]
+      },
+      "items": [
+        3175,
+        4646,
+        3152,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          489,
+          866,
+          1379,
+          1719
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=cJg3r_MiSjc&t=3297s",
+        "gameplayAt": 1501,
+        "laneAt": 1610,
+        "scoreboardAt": 3297,
+        "notes": "Lillia Hoof Pics#NA1 (North America), match played 2026-12-23. The 25:00 chapter marker still shows the prior scoreboard; the second game starts at the first clean whole second 25:01. Flash and Ignite are visible at 25:01. Aurora is visible near mid at 25:40 and Nunu is in mid lane at 26:50. The exact record confirms all rune selections and shards and the final 7/4/12 victory. The 54:57 in-game scoreboard and 55:12 client progression corroborate the ten champions, final inventory, 30:29 duration and Master 560 LP. The purchase timeline confirms Sorcerer's Shoes automatically upgraded to Spellslinger's Shoes, followed by Stormsurge, Hextech Rocketbelt and Banshee's Veil. The remaining chapter beginning at 55:14 is Arena and excluded.",
+        "matchId": "NA1_5703813402",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5703813402",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 3312,
+        "runeSource": "match-record"
       }
     }
   ]
