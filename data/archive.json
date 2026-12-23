@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-22T09:23:28.254Z",
+  "updatedAt": "2026-12-23T05:26:31.713Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -21534,9 +21534,9 @@
       },
       "items": [
         3146,
-        4646,
         3175,
-        3041
+        3041,
+        4646
       ],
       "evidence": {
         "kind": "scoreboard",
@@ -21552,7 +21552,14 @@
         "gameplayAt": 0,
         "runeSource": "footage",
         "runesAt": 5,
-        "summonerSpellsSource": "match-record"
+        "summonerSpellsSource": "match-record",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          629,
+          768,
+          961,
+          1137
+        ]
       },
       "result": "win",
       "rank": "master",
@@ -21595,9 +21602,9 @@
       },
       "items": [
         3146,
+        3175,
         4646,
         3100,
-        3175,
         3135
       ],
       "evidence": {
@@ -21614,6 +21621,14 @@
         "gameplayAt": 1591,
         "runePageAbsent": true,
         "summonerSpellsSource": "match-record",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          735,
+          852,
+          1164,
+          1289,
+          1785
+        ],
         "runeSource": "same-video",
         "runeFromSeconds": 0
       },
@@ -21658,10 +21673,10 @@
       },
       "items": [
         3748,
-        3181,
         3172,
         3073,
         2512,
+        3181,
         3053
       ],
       "result": "win",
@@ -21679,7 +21694,16 @@
         "laneAt": 82,
         "rankAt": 2239,
         "runesAt": 5,
-        "summonerSpellsSource": "match-record"
+        "summonerSpellsSource": "match-record",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          664,
+          816,
+          1264,
+          1460,
+          1742,
+          2168
+        ]
       },
       "rank": "master",
       "role": "mid",
@@ -21721,8 +21745,8 @@
       },
       "items": [
         3748,
-        3073,
         3172,
+        3073,
         2512
       ],
       "result": "win",
@@ -21740,7 +21764,14 @@
         "gameplayAt": 2283,
         "laneAt": 2369,
         "rankAt": 3779,
-        "summonerSpellsSource": "match-record"
+        "summonerSpellsSource": "match-record",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          767,
+          855,
+          1036,
+          1308
+        ]
       },
       "rank": "master",
       "role": "mid",
@@ -58908,12 +58939,19 @@
         "laneAt": 116,
         "scoreboardAt": 1374,
         "finalHudAt": 1349,
-        "notes": "Ivern lanes against Kai’Sa in mid at 2:00 in-game. The postgame scoreboard shows a 13/0/6 victory. The final inventory was cross-checked against the public match record using the KDA, duration, and both lineups. No rank tier was readable in the postgame footage checked.",
+        "notes": "Ivern lanes against Kai’Sa in mid at 2:00 in-game. The postgame scoreboard shows a 13/0/6 victory. The final inventory was cross-checked against the public match record using the KDA, duration, and both lineups. No rank tier was readable in the postgame footage checked. Exact match ID cross-checked against the public OP.GG match by 13/0/6, 22:35 and all ten lineups. KPM timeline verifies completion order, including Ionian Boots of Lucidity purchase and automatic Crimson Lucidity upgrade.",
         "runeSource": "footage",
         "runesAt": 30,
         "rankSource": "assumed-master",
-        "matchSource": "https://op.gg/lol/summoners/na/Lillia%20Hoof%20Pics-NA1/matches/GxPAupm-wDkUtBQGikueOk4FKhrtF88S8HIpuxmj1fM%3D/1797470546000",
-        "summonerSpellsAt": 28
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5700090720",
+        "summonerSpellsAt": 28,
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          567,
+          568,
+          911
+        ],
+        "matchId": "NA1_5700090720"
       },
       "summonerSpells": [
         4,
@@ -58953,9 +58991,9 @@
         ]
       },
       "items": [
-        3157,
         3118,
-        3171
+        3171,
+        3157
       ],
       "result": "win",
       "rank": "master",
@@ -58966,11 +59004,17 @@
         "gameplayAt": 1379,
         "laneAt": 1393,
         "scoreboardAt": 2963,
-        "notes": "The 22:58 chapter marker still shows the first game’s scoreboard. The next game is visible at 22:59. Ivern faces Fizz in mid from the first wave. No separate full rune panel appeared in the opening checkpoints. The final scoreboard shows a 4/4/13 victory. The final inventory was cross-checked against the public match record using the KDA, duration, and both lineups. The postgame footage checked did not show a readable rank tier. The later Arena chapter was excluded.",
+        "notes": "The 22:58 chapter marker still shows the first game’s scoreboard. The next game is visible at 22:59. Ivern faces Fizz in mid from the first wave. No separate full rune panel appeared in the opening checkpoints. The final scoreboard shows a 4/4/13 victory. The final inventory was cross-checked against the public match record using the KDA, duration, and both lineups. The postgame footage checked did not show a readable rank tier. The later Arena chapter was excluded. Malignance is completed at 36:03 (13:40 in-game) while basic boots remain equipped. At 36:05 Crimson Lucidity is equipped and Zhonya is absent. The final scoreboard at 49:23 confirms Zhonya as the remaining completed item.",
         "runePageAbsent": true,
         "rankSource": "assumed-master",
         "matchSource": "https://op.gg/lol/summoners/na/ControlMageEGirl-NA1/matches/GxPAupm-wDn1A0HkrK_qlEuTMS2sb4WEwuyVHW2l0As%3D/1797475447000",
         "summonerSpellsAt": 1379,
+        "itemOrderSource": "footage",
+        "itemOrderAt": [
+          2163,
+          2165,
+          2963
+        ],
         "runeSource": "same-video",
         "runeFromSeconds": 28
       },
@@ -95319,11 +95363,11 @@
         ]
       },
       "items": [
-        3036,
-        3031,
-        2517,
         6676,
         6696,
+        3031,
+        2517,
+        3036,
         6695
       ],
       "result": "win",
@@ -95339,12 +95383,23 @@
         "gameplayAt": 0,
         "laneAt": 42,
         "scoreboardAt": 2117,
-        "notes": "The overlay shows Deathfire Touch and the full Sorcery/Precision page; postgame rune panel corroborates all six selections. Flash and Barrier are visible at the beginning. Yone is the mid-lane opponent and confirmed on the honor screen. All six completed items were checked against the current patch item images, including Serpent’s Fang in slot six. The separate mid quest icon is excluded. Victory and final KDA appear on the client scoreboard. The same account’s Master rank is visible in game two.",
+        "notes": "The overlay shows Deathfire Touch and the full Sorcery/Precision page; postgame rune panel corroborates all six selections. Flash and Barrier are visible at the beginning. Yone is the mid-lane opponent and confirmed on the honor screen. All six completed items were checked against the current patch item images, including Serpent’s Fang in slot six. The separate mid quest icon is excluded. Victory and final KDA appear on the client scoreboard. The same account’s Master rank is visible in game two. Exact match for Lillia Hoof Pics#NA1 verified by 35:27, 20/4/13 and both complete player/champion lineups. The item timeline confirms removal and subsequent sale of the upgraded Crimson Lucidity boots before the final item purchase.",
         "summonerSpellsAt": 5,
         "runeSource": "footage",
         "runesAt": 5,
         "rankSource": "same-video",
-        "rankFromSeconds": 2136
+        "rankFromSeconds": 2136,
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          661,
+          914,
+          1194,
+          1493,
+          2035,
+          2049
+        ],
+        "matchId": "NA1_5700634365",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5700634365"
       }
     },
     {
@@ -95380,11 +95435,11 @@
         ]
       },
       "items": [
-        2517,
-        6696,
-        3036,
         6676,
-        3158
+        6696,
+        3158,
+        3036,
+        2517
       ],
       "result": "win",
       "summonerSpells": [
@@ -95399,11 +95454,21 @@
         "gameplayAt": 2136,
         "laneAt": 2217,
         "scoreboardAt": 3963,
-        "notes": "Jhin plays bot carry with Galio against Viktor and Ivern. Flash and Barrier are visible on the starting HUD. No second full rune overlay appears in the opening; final scoreboard confirms Deathfire Touch and Precision as the secondary path. Personal victory card shows Master 846 LP. Final scoreboard corroborates KDA and all item slots; B. F. Sword and Pickaxe are components and excluded. Ionian Boots of Lucidity are confirmed in the separate completed bot-lane quest slot. Arena verified at 3975 and 5200, excluded.",
+        "notes": "Jhin plays bot carry with Galio against Viktor and Ivern. Flash and Barrier are visible on the starting HUD. No second full rune overlay appears in the opening; final scoreboard confirms Deathfire Touch and Precision as the secondary path. Personal victory card shows Master 846 LP. Final scoreboard corroborates KDA and all item slots; B. F. Sword and Pickaxe are components and excluded. Ionian Boots of Lucidity are confirmed in the separate completed bot-lane quest slot. Arena verified at 3975 and 5200, excluded. Exact match for Lillia Hoof Pics#NA1 verified by 30:26, 19/4/14 and both complete player/champion lineups. The item timeline confirms Ionian Boots of Lucidity purchased and retained in the separate bot quest slot.",
         "summonerSpellsAt": 2154,
         "rankSource": "footage",
         "rankAt": 3955,
         "runePageAbsent": true,
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          601,
+          929,
+          960,
+          1275,
+          1640
+        ],
+        "matchId": "NA1_5700651686",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5700651686",
         "runeSource": "same-video",
         "runeFromSeconds": 0
       }
@@ -95442,9 +95507,9 @@
       },
       "items": [
         2065,
-        3118,
+        3009,
         3869,
-        3009
+        3118
       ],
       "result": "win",
       "summonerSpells": [
@@ -95465,7 +95530,14 @@
         "rankAt": 1191,
         "matchId": "NA1_5697430289",
         "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5697430289",
-        "runeSource": "match-record"
+        "runeSource": "match-record",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          643,
+          768,
+          781,
+          1131
+        ]
       }
     },
     {
@@ -95502,10 +95574,10 @@
       },
       "items": [
         3009,
-        2530,
         3877,
         3121,
-        6620
+        6620,
+        2530
       ],
       "result": "win",
       "summonerSpells": [
@@ -95526,7 +95598,15 @@
         "rankAt": 4477,
         "matchId": "NA1_5654467919",
         "matchSource": "https://kpm.gg/lol/na/Shiba%20lnu-NA1?match=NA1_5654467919",
-        "runeSource": "match-record"
+        "runeSource": "match-record",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          474,
+          750,
+          876,
+          1243,
+          1475
+        ]
       }
     },
     {
@@ -95562,11 +95642,11 @@
         ]
       },
       "items": [
-        3135,
-        3157,
-        4646,
+        6655,
         3175,
-        6655
+        4646,
+        3135,
+        3157
       ],
       "result": "win",
       "summonerSpells": [
@@ -95587,7 +95667,15 @@
         "matchSource": "https://kpm.gg/lol/na/Shiba%20lnu-NA1?match=NA1_5701948462",
         "summonerSpellsSource": "match-record",
         "runeSource": "match-record",
-        "rankSource": "assumed-master"
+        "rankSource": "assumed-master",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          591,
+          730,
+          1080,
+          1398,
+          1729
+        ]
       }
     },
     {
@@ -95623,9 +95711,9 @@
         ]
       },
       "items": [
-        3157,
         4646,
-        3175
+        3175,
+        3157
       ],
       "result": "win",
       "summonerSpells": [
@@ -95646,7 +95734,13 @@
         "matchSource": "https://kpm.gg/lol/na/Shiba%20lnu-NA1?match=NA1_5683497401",
         "summonerSpellsSource": "match-record",
         "runeSource": "match-record",
-        "rankSource": "assumed-master"
+        "rankSource": "assumed-master",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          744,
+          963,
+          1403
+        ]
       }
     },
     {
@@ -95683,9 +95777,9 @@
       },
       "items": [
         3146,
-        3100,
         3171,
-        3089
+        3089,
+        3100
       ],
       "result": "win",
       "summonerSpells": [
@@ -95707,7 +95801,14 @@
         "summonerSpellsSource": "match-record",
         "rankSource": "footage",
         "rankAt": 1980,
-        "runeSource": "match-record"
+        "runeSource": "match-record",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          701,
+          766,
+          1117,
+          1641
+        ]
       }
     },
     {
@@ -95743,10 +95844,10 @@
         ]
       },
       "items": [
-        3089,
         6655,
         3175,
         3100,
+        3089,
         3135
       ],
       "result": "win",
@@ -95768,7 +95869,15 @@
         "matchSource": "https://kpm.gg/lol/na/Shiba%20lnu-NA1?match=NA1_5703106184",
         "summonerSpellsSource": "match-record",
         "runeSource": "match-record",
-        "rankSource": "assumed-master"
+        "rankSource": "assumed-master",
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          547,
+          735,
+          1085,
+          1444,
+          1666
+        ]
       }
     }
   ]

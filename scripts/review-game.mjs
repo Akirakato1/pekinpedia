@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { withArchiveWrite } from './archive-write.mjs';
+import { itemOrderError, sameItemSet } from './item-order.mjs';
 
 const archivePath = new URL('../data/archive.json', import.meta.url);
 const assetsPath = new URL('../data/game-assets.json', import.meta.url);
@@ -132,7 +133,17 @@ function accounted(game) {
 function asReviewedGame(review, original = {}, assets, window) {
   requireValue(review.mode === 'summoners-rift', 'Confirm Summoner’s Rift with "mode": "summoners-rift".');
   const fields = { ...original, ...review };
-  const { champion, lane = null, opponent = null, patch = null, kda = null, items = null, result = null, summonerSpells } = fields;
+  const { champion, lane = null, opponent = null, patch = null, kda = null, result = null, summonerSpells } = fields;
+  let { items = null } = fields;
+  const incoming = review.evidence ?? {};
+  const previous = original.evidence ?? {};
+  const orderSupplied = Object.hasOwn(incoming, 'itemOrderSource');
+  const inventoryMatches = sameItemSet(original.items, items);
+  const changedMatchId = incoming.matchId && previous.matchId && incoming.matchId !== previous.matchId;
+  const changedMatchSource = previous.itemOrderSource === 'match-timeline' && incoming.matchSource &&
+    incoming.matchSource !== previous.matchSource && !(incoming.matchId && incoming.matchId === previous.matchId);
+  const changedMatch = changedMatchId || changedMatchSource;
+  if (!orderSupplied && previous.itemOrderSource && inventoryMatches && !changedMatch) items = original.items;
   const normalizedRole = typeof fields.role === 'string' ? fields.role.trim().toLowerCase() : fields.role;
   const role = normalizedRole === 'adc' ? 'bot' : normalizedRole;
   const observedRank = typeof review.rank === 'string' ? review.rank.toLowerCase().replace(/[\s-]+/g, '') : review.rank;
@@ -153,8 +164,6 @@ function asReviewedGame(review, original = {}, assets, window) {
   const recordedRunes = review.runes ?? (original.evidence?.runeSource === 'same-video' ? null : original.runes);
   const runes = recordedRunes == null ? null : validateRunes(recordedRunes, assets, patch);
 
-  const incoming = review.evidence ?? {};
-  const previous = original.evidence ?? {};
   const { gameplayAt, laneAt, runesAt: observedRunesAt, scoreboardAt, finalHudAt, rankAt, notes, matchId, matchSource, summonerSpellsAt: observedSpellsAt } = { ...previous, ...incoming };
   const runesFromMatch = incoming.runeSource === 'match-record';
   const runesAt = runesFromMatch ? undefined : observedRunesAt;
@@ -162,7 +171,7 @@ function asReviewedGame(review, original = {}, assets, window) {
   const summonerSpellsAt = summonerSpells == null || spellsFromMatch ? undefined : observedSpellsAt;
   const duringGame = [incoming.gameplayAt, incoming.laneAt, incoming.scoreboardAt, incoming.finalHudAt, incoming.summonerSpellsAt].filter(time => time !== undefined);
   const pregame = [incoming.runesAt, incoming.rankAt].filter(time => time !== undefined);
-  const supplementingFootage = footageKinds.has(previous.kind) && (Object.keys(incoming.unavailable ?? {}).length > 0 || spellsFromMatch || runesFromMatch);
+  const supplementingFootage = footageKinds.has(previous.kind) && (Object.keys(incoming.unavailable ?? {}).length > 0 || spellsFromMatch || runesFromMatch || orderSupplied);
   requireValue(duringGame.length + pregame.length > 0 || supplementingFootage, 'Give at least one evidence timestamp in whole seconds from the start of the upload.');
   const within = (time, earliest) => time === undefined || (isTimestamp(time, earliest) && time <= window.end);
   requireValue([gameplayAt, laneAt, scoreboardAt, finalHudAt, summonerSpellsAt].every(time => within(time, review.startSeconds)) &&
@@ -186,7 +195,20 @@ function asReviewedGame(review, original = {}, assets, window) {
   requireValue(matchId == null || typeof matchId === 'string', 'The optional match ID must be text.');
   requireValue(matchSource == null || (typeof matchSource === 'string' && URL.canParse(matchSource) && new URL(matchSource).protocol === 'https:'), 'Use an HTTPS URL for optional match corroboration.');
 
+  requireValue(orderSupplied || (incoming.itemOrderSeconds === undefined && incoming.itemOrderAt === undefined), 'Item order checkpoints require an explicit itemOrderSource.');
+  requireValue(!orderSupplied || incoming.itemOrderSource === null || Array.isArray(review.items), 'Supply the final items in verified completion order.');
+  requireValue(incoming.itemOrderSource !== null || (incoming.itemOrderSeconds === undefined && incoming.itemOrderAt === undefined), 'Retracting item order also removes its checkpoints.');
   const evidence = { ...previous };
+  if (orderSupplied || !inventoryMatches || changedMatch) {
+    delete evidence.itemOrderSource;
+    delete evidence.itemOrderSeconds;
+    delete evidence.itemOrderAt;
+  }
+  if (orderSupplied && incoming.itemOrderSource !== null) {
+    evidence.itemOrderSource = incoming.itemOrderSource;
+    if (incoming.itemOrderSeconds !== undefined) evidence.itemOrderSeconds = incoming.itemOrderSeconds;
+    if (incoming.itemOrderAt !== undefined) evidence.itemOrderAt = incoming.itemOrderAt;
+  }
   const previousScoreboard = previous.kind === 'scoreboard' && scoreboardAt === undefined;
   const sourceAt = scoreboardAt ?? finalHudAt ?? runesAt ?? laneAt ?? gameplayAt ?? summonerSpellsAt ?? rankAt;
   const kind = scoreboardAt !== undefined || previousScoreboard ? 'scoreboard' : finalHudAt !== undefined ? 'final-hud' : 'video';
@@ -197,6 +219,8 @@ function asReviewedGame(review, original = {}, assets, window) {
     ...(finalHudAt !== undefined && { finalHudAt }), ...(notes && { notes }),
     ...(matchId && { matchId }), ...(matchSource && { matchSource }),
   });
+  const orderProblem = itemOrderError(items, evidence, review.startSeconds, window.end);
+  requireValue(orderProblem === null, orderProblem);
   if (summonerSpells == null || spellsFromMatch) delete evidence.summonerSpellsAt;
   else if (incoming.summonerSpellsAt !== undefined) evidence.summonerSpellsAt = summonerSpellsAt;
   if (spellsFromMatch) evidence.summonerSpellsSource = 'match-record';

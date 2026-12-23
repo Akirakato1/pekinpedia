@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { isDeepStrictEqual } from 'node:util';
+import { itemOrderError } from './item-order.mjs';
 
 const evidenceKinds = ['chapter', 'chapter-context', 'video', 'scoreboard', 'final-hud'];
 const reviewKinds = new Set(['video', 'scoreboard', 'final-hud']);
@@ -131,6 +132,8 @@ function checkEvidence(game, getGame, firstGame, pregameStart, nextStart, check,
       reviewKinds.has(evidence.kind) && summonerSpellsAt !== undefined, 'summoner spells require selections and a gameplay footage checkpoint');
   }
   if (kda != null || items != null || result != null) check(finalKinds.has(evidence.kind), 'final KDA, inventory, or result lacks final-game evidence');
+  const orderProblem = itemOrderError(items, evidence, startSeconds, nextStart);
+  check(orderProblem === null, orderProblem);
   checkUnavailable(game, pregameStart, nextStart, check);
   if (!reviewKinds.has(evidence.kind)) {
     check(time === startSeconds, 'chapter link differs from the game start');
@@ -284,6 +287,8 @@ async function main() {
   for (const field of ['rankSource', 'runeSource']) {
     console.log(`${field}: ${Object.entries(breakdown(field)).map(([source, entries]) => `${source}=${entries.length}`).join(', ')}`);
   }
+  const orderedItems = Object.groupBy(archive.games.filter(game => game.evidence?.itemOrderSource), game => game.evidence.itemOrderSource);
+  console.log(`Verified item completion orders: ${Object.entries(orderedItems).map(([source, games]) => `${source}=${games.length}`).join(', ') || 'none'}`);
   const populated = ['lane', 'opponent', 'kda', 'runes', 'items', 'rank', 'patch', 'result', 'summonerSpells'];
   console.log(`Recorded fields: ${populated.map(field => `${field}=${archive.games.filter(game => game[field] != null).length}`).join(', ')}`);
   console.log(`Checked unavailable: ${[...reviewableFields].map(field => `${field}=${archive.games.filter(game => unavailable(game, field)).length}`).join(', ')}`);

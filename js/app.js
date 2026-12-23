@@ -1,6 +1,6 @@
 import { checkRunePage, copyItemSet, copyRunePage, createItemSet, downloadItemSet, formatRunePage } from './client-import.js';
 import { installGameTooltips } from './game-tooltips.js';
-import { copyMatchImage } from './match-share.js?v=share-rune-board';
+import { copyMatchImage } from './match-share.js?v=item-completion';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#champion-input');
@@ -175,8 +175,17 @@ function itemMeta(id, patch) {
   return { ...latest, name: past.name, icon: `https://ddragon.leagueoflegends.com/cdn/${patch.split('.').length === 2 ? `${patch}.1` : patch}/img/item/${id}.png`, sprite: null };
 }
 
-function itemsRow(items, patch, size = 25) {
-  return (items || []).map(id => tooltipIcon(itemMeta(id, patch), size, 'items', patch)).join('');
+function hasItemCompletionOrder(game) {
+  return game.items?.length > 0 && ['match-timeline', 'footage'].includes(game.evidence?.itemOrderSource);
+}
+
+function itemsRow(items, patch, size = 25, ordered = false) {
+  return (items || []).map((id, index) => {
+    const item = tooltipIcon(itemMeta(id, patch), size, 'items', patch);
+    return ordered && index > 0
+      ? `<span class="item-order-step"><span class="item-order-arrow" aria-hidden="true">→</span>${item}</span>`
+      : item;
+  }).join('');
 }
 
 function itemReviewLabel({ items, evidence }) {
@@ -393,6 +402,7 @@ function matchDetails(game, video) {
   const date = video.publishedAt || video.publishedTimestamp ? `Upload date · ${videoDate(video, true)}` : 'Upload date pending';
   const runeLayout = runes && runeBoardLayout(runes, patch);
   const runeNote = evidence?.unavailable?.runes?.reason ?? 'Rune selections are pending review.';
+  const orderedItems = hasItemCompletionOrder(game);
   const itemNote = Array.isArray(items) ? 'The final inventory had no finished items or boots.'
     : evidence?.unavailable?.items?.reason ?? 'Finished items are pending review.';
   const title = `${championName(champion)}${matchup}`;
@@ -410,6 +420,7 @@ function matchDetails(game, video) {
         date, patch, kda,
         spells: summonerSpellEntries(game), runeBoard: runeLayout,
         items: (items || []).map(id => itemMeta(id, patch)),
+        orderedItems,
         itemNote: itemReviewLabel(game),
         spellNote: missingSpells?.checked ? 'Summoner spells unavailable' : 'Summoner spells pending',
         runeNote: evidence?.unavailable?.runes?.checked ? 'Rune selections unavailable' : 'Rune selections pending',
@@ -434,7 +445,7 @@ function matchDetails(game, video) {
       </div>
     </div>
     <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runeLayout, patch) + runeActions(runes, champion) : `<p>${escape(runeNote)}</p>`}
-    <h3>Finished items and boots</h3>${items?.length ? `<div class="match-items">${itemsRow(items, patch, 34)}</div>${itemActions(items, champion, timeLabel(game.startSeconds), { showQuestUpgradeNote: false })}` : `<p>${escape(itemNote)}</p>`}
+    <h3>Finished items and boots</h3>${items?.length ? `${orderedItems ? '<p class="build-caption">Completion order</p>' : ''}<div class="match-items" role="group" aria-label="${orderedItems ? 'Items in completion order' : 'Finished items and boots'}">${itemsRow(items, patch, 34, orderedItems)}</div>${itemActions(items, champion, timeLabel(game.startSeconds), { showQuestUpgradeNote: false })}` : `<p>${escape(itemNote)}</p>`}
   </div>`, game);
 }
 
@@ -455,7 +466,7 @@ function matchRow(game) {
         ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</span>
       <span class="match-summoners">${summonerSpellIcons(spells, 18)}</span>
     </div>
-    <span class="match-items" role="group" aria-label="Finished items and boots">${items?.length ? itemsRow(items, patch, 22) : `<span class="stat-label">${itemReviewLabel(game)}</span>`}</span>
+    <span class="match-items" role="group" aria-label="${hasItemCompletionOrder(game) ? 'Items in completion order' : 'Finished items and boots'}">${items?.length ? itemsRow(items, patch, 22) : `<span class="stat-label">${itemReviewLabel(game)}</span>`}</span>
     ${thumbnail(video, game.startSeconds)}
   </article>`;
 }
@@ -499,7 +510,13 @@ function championBuilds(champion, games) {
     const representative = mostUsedShards?.[0] ?? group[0];
     const { runes, patch, evidence } = representative;
     const byItemSet = groupBy(group.filter(game => game.items?.length), game => JSON.stringify([...game.items].sort((a, b) => a - b)));
-    const variants = byItemSet.map(games => `<div class="build-variant"><p class="build-caption">${countText(games.length, 'game')}</p><div class="match-items">${itemsRow(games[0].items, games[0].patch, 25)}</div>${itemActions(games[0].items, champion, runeName(runes?.primary?.[0]))}</div>`).join('');
+    const variants = byItemSet.map(games => {
+      const verified = games.filter(hasItemCompletionOrder).toSorted(compareArchiveOrder);
+      const [mostUsedOrder] = groupBy(verified, game => JSON.stringify(game.items));
+      const example = mostUsedOrder?.[0] ?? games[0];
+      const orderLabel = mostUsedOrder ? ` · Completion order verified in ${countText(mostUsedOrder.length, 'game')}` : '';
+      return `<div class="build-variant"><p class="build-caption">${countText(games.length, 'game')}${orderLabel}</p><div class="match-items" role="group" aria-label="${mostUsedOrder ? 'Items in completion order' : 'Finished items and boots'}">${itemsRow(example.items, example.patch, 25, Boolean(mostUsedOrder))}</div>${itemActions(example.items, champion, runeName(runes?.primary?.[0]))}</div>`;
+    }).join('');
     const missingItemGroups = groupBy(group.filter(game => !game.items?.length), itemReviewLabel);
     const itemNotes = missingItemGroups.map(games => `<p class="build-caption">${itemReviewLabel(games[0])} · ${countText(games.length, 'game')}</p>`).join('');
     const missingRuneLabel = evidence?.unavailable?.runes?.checked ? 'Rune page unavailable' : 'Rune page pending';

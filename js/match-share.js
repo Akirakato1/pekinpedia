@@ -77,8 +77,9 @@ export async function renderMatchImage(match) {
   const runeRows = Math.max(0, ...runeColumns.map(column => column.rows.length));
   const runeStep = 31;
   const runeHeight = runeRows ? 59 + runeRows * runeStep : 62;
-  const itemRows = Math.ceil(match.items.length / 2);
-  const itemStep = 26;
+  const orderedItems = Boolean(match.orderedItems && match.items.length);
+  const itemRows = orderedItems ? match.items.length : Math.ceil(match.items.length / 2);
+  const itemStep = orderedItems ? 34 : 26;
   const itemsHeight = itemRows ? 43 + itemRows * itemStep : 62;
   const height = Math.max(buildY + runeHeight, itemsY + itemsHeight) + margin;
   canvas.width = width * 2;
@@ -230,8 +231,26 @@ export async function renderMatchImage(match) {
   }
 
   box(itemsX, itemsY, itemsPanelWidth, itemsHeight, color.panel, 10, color.line);
-  text('Finished items and boots', itemsX + 12, itemsY + 11, 16, { weight: 700 });
-  if (itemRows) {
+  text(orderedItems ? 'Item completion order' : 'Finished items and boots', itemsX + 12, itemsY + 11, 16, { weight: 700 });
+  if (orderedItems) {
+    match.items.forEach((item, index) => {
+      const x = itemsX + 12;
+      const y = itemsY + 36 + index * itemStep;
+      token(item, x, y, itemsPanelWidth - 24, 22);
+      if (index < match.items.length - 1) {
+        // Connect each completed item to the following one in the verified sequence.
+        ctx.strokeStyle = color.muted;
+        ctx.lineWidth = 1.3;
+        ctx.beginPath();
+        ctx.moveTo(x + 11, y + 23);
+        ctx.lineTo(x + 11, y + 31);
+        ctx.moveTo(x + 8, y + 28);
+        ctx.lineTo(x + 11, y + 31);
+        ctx.lineTo(x + 14, y + 28);
+        ctx.stroke();
+      }
+    });
+  } else if (itemRows) {
     const itemColumn = (itemsPanelWidth - 24) / 2;
     match.items.forEach((item, index) => {
       token(item, itemsX + 12 + index % 2 * itemColumn, itemsY + 36 + Math.floor(index / 2) * itemStep, itemColumn - 5, 22);
