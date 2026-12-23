@@ -1,6 +1,6 @@
 import { checkRunePage, copyItemSet, copyRunePage, createItemSet, downloadItemSet, formatRunePage } from './client-import.js';
 import { installGameTooltips } from './game-tooltips.js';
-import { copyMatchImage } from './match-share.js?v=item-completion';
+import { copyMatchImage } from './match-share.js?v=wide-video-title';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#champion-input');

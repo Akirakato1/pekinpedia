@@ -62,16 +62,18 @@ export async function renderMatchImage(match) {
   const previewWidth = thumbnailWidth + 2 * frame;
   const previewHeight = thumbnail ? thumbnailHeight + 2 * frame : 42;
   const previewX = width - margin - previewWidth;
+  const previewTitleWidth = 400;
   const previewTitleSize = 14;
   const previewTitleLine = 17;
   const canvas = document.createElement('canvas');
   const ctx = canvas.getContext('2d');
   ctx.font = `700 ${previewTitleSize}px ${shareFont}`;
-  const videoTitle = wrapTitle(ctx, match.videoTitle || 'YouTube video', previewWidth);
+  const videoTitle = wrapTitle(ctx, match.videoTitle || 'YouTube video', previewTitleWidth);
+  const matchupOffset = Math.max(0, videoTitle.length - 2) * previewTitleLine;
   const previewY = margin + videoTitle.length * previewTitleLine + 7;
   const statsWidth = match.spells.length ? 202 : 322;
   const statsHeight = 34;
-  const statsY = match.rank ? 159 : 140;
+  const statsY = (match.rank ? 159 : 140) + matchupOffset;
   const buildY = statsY + statsHeight + 12;
   const itemsY = Math.max(buildY, previewY + previewHeight + 12);
   const runeRows = Math.max(0, ...runeColumns.map(column => column.rows.length));
@@ -154,6 +156,8 @@ export async function renderMatchImage(match) {
   glyph(brand, margin, margin, 28, true);
   text(brand.name, margin + 37, margin + 3, 21, { weight: 700 });
 
+  ctx.save();
+  ctx.translate(0, matchupOffset);
   glyph(match.champion, margin, 62, 48, true);
   if (match.opponent) {
     glyph(match.opponent, margin + 55, 68, 36, true);
@@ -175,9 +179,14 @@ export async function renderMatchImage(match) {
   }
   text(match.date, titleX, match.rank ? 135 : 115, 12, { ink: color.muted, max: detailsRight - titleX });
 
+  ctx.restore();
+
+  ctx.save();
+  ctx.textAlign = 'right';
   videoTitle.forEach((line, index) => {
-    text(line, previewX, margin + index * previewTitleLine, previewTitleSize, { weight: 700, max: previewWidth });
+    text(line, width - margin, margin + index * previewTitleLine, previewTitleSize, { weight: 700, max: previewTitleWidth });
   });
+  ctx.restore();
   box(previewX, previewY, previewWidth, previewHeight, '#3b3352', 10, '#766593');
   if (thumbnail) {
     ctx.save();
