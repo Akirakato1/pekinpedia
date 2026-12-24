@@ -464,7 +464,8 @@ function matchRow(game) {
       ${icon(assets.champions[champion], 41, '', true)}
       <strong class="match-name">${escape(championName(champion))}</strong>
       ${roleIcon(position, true)}
-      <span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span>
+      <span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small></span>
+      ${rankBadge(game)}
     </button>
     <div class="match-middle">
       <span class="match-body">${opponent ? `<span class="matchup"><span class="matchup-prefix">VS</span>${icon(assets.champions[opponent], 19, '', true)}<span>${escape(championName(opponent))}</span></span>` : '<span class="stat-label">Matchup pending</span>'}
