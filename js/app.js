@@ -460,7 +460,12 @@ function matchRow(game) {
   const label = [`Details for ${championName(champion)} at ${timeLabel(game.startSeconds)}`, roles[position], opponent && `versus ${championName(opponent)}`, kda && `${kda.kills} kills, ${kda.deaths} deaths, ${kda.assists} assists`, rankLabel(game), date, ...spells.map(spell => spell.name)].filter(Boolean).join(', ');
   return `<article class="match ${resultClass}" data-action="${detail}">
     ${favoriteButton(game)}
-    <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">${icon(assets.champions[champion], 41, '', true)}<span><span class="match-name"><strong>${escape(championName(champion))}</strong>${roleIcon(position, true)}</span><span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span></span></button>
+    <button class="match-identity" type="button" aria-haspopup="dialog" aria-label="${escape(label)}">
+      ${icon(assets.champions[champion], 41, '', true)}
+      <strong class="match-name">${escape(championName(champion))}</strong>
+      ${roleIcon(position, true)}
+      <span class="match-meta"><small title="YouTube upload date">${escape(date)}${patch ? ` · ${escape(patch.split('.').slice(0, 2).join('.'))}` : ''}</small>${rankBadge(game)}</span>
+    </button>
     <div class="match-middle">
       <span class="match-body">${opponent ? `<span class="matchup"><span class="matchup-prefix">VS</span>${icon(assets.champions[opponent], 19, '', true)}<span>${escape(championName(opponent))}</span></span>` : '<span class="stat-label">Matchup pending</span>'}
         ${kda ? `<span class="stat-main">${kda.kills} / <span class="death">${kda.deaths}</span> / ${kda.assists}</span>` : '<small>KDA pending</small>'}</span>
