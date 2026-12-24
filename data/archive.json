@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-23T07:24:27.443Z",
+  "updatedAt": "2026-12-24T03:23:53.854Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,40 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "AcAd8SyQvFc",
+      "title": "AHRI is BROKEN EVERY PATCH. Almost 0 DOWNSIDES. THE MOST PLAYED MID, HIGH WINRATE (EVERY PATCH)",
+      "publishedAt": "2026-12-24",
+      "publishedTimestamp": "2026-12-24T02:55:42.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 1692,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 3252,
+          "label": "Arena (Bravery Wednesday)"
+        }
+      ],
+      "champions": [
+        "Ahri"
+      ],
+      "durationSeconds": 4543,
+      "verifiedChapterStarts": {
+        "Game 1": 1693,
+        "Arena (Bravery Wednesday)": 3283
+      },
+      "reviewedGameStarts": [
+        0,
+        1693
+      ]
+    },
     {
       "status": "reviewed",
       "id": "cJg3r_MiSjc",
@@ -96043,6 +96077,140 @@
         "summonerSpellsSource": "match-record",
         "rankSource": "footage",
         "rankAt": 3312,
+        "runeSource": "match-record"
+      }
+    },
+    {
+      "videoId": "AcAd8SyQvFc",
+      "startSeconds": 0,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 16,
+        "deaths": 2,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        3100,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          647,
+          649,
+          1045,
+          1360
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=AcAd8SyQvFc&t=1692s",
+        "gameplayAt": 0,
+        "laneAt": 86,
+        "scoreboardAt": 1692,
+        "finalHudAt": 1650,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 23 UTC. Ahri faces Aurora in mid at 1:58 in game. The opening HUD shows Flash and Ignite and the edited rune page agrees with the match record. The 28:07 win, 16/2/9, all ten champions and the inventory agree across the game and client scoreboards. Master 523 LP is visible at 28:07 in the upload. Blackfire Torch and Sorcerer's Shoes were purchased two seconds apart. The shoes upgraded to Spellslinger's Shoes through the mid quest, followed by Lich Bane and Shadowflame. The other two slots hold Needlessly Large Rods. The chapter labeled Game 1 at 28:12 still shows this scoreboard. The next game is visible at 28:13.",
+        "matchId": "NA1_5704297379",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5704297379",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 1687,
+        "runeSource": "match-record"
+      }
+    },
+    {
+      "videoId": "AcAd8SyQvFc",
+      "startSeconds": 1693,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8128,
+          8139,
+          8140,
+          8106
+        ],
+        "secondary": [
+          8226,
+          8210
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        3100
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          762,
+          763,
+          1210
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=AcAd8SyQvFc&t=3282s",
+        "gameplayAt": 1693,
+        "laneAt": 1782,
+        "scoreboardAt": 3282,
+        "finalHudAt": 3252,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 24 UTC. Ahri starts with Flash and Ignite and faces Vladimir in mid at 2:00 in game. The game HUD and client scoreboard agree with the 26:43 victory, 5/1/6 and the matched lineups. Master 550 LP is visible at 54:40. The purchase timeline shows Blackfire Torch, Sorcerer's Shoes immediately upgraded to Spellslinger's Shoes, then Lich Bane. The remaining inventory contains Doran's Ring, Dark Seal and a Needlessly Large Rod. At the published Arena marker of 54:12 the Rift game is still underway. Its scoreboard is visible through 54:42 and Arena begins at 54:43.",
+        "matchId": "NA1_5704373197",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5704373197",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 3280,
         "runeSource": "match-record"
       }
     }
