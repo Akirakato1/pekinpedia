@@ -2,7 +2,7 @@
 
 A static archive of Summoner’s Rift games from [PekinWoof’s main YouTube channel](https://www.youtube.com/@PekinWoof/videos), starting in 2025. Search by champion and filter by season or role to find timestamped games, indexed uploads, recorded rune pages, and finished items and boots. The archive labels the footage behind each review and marks details the footage could not establish.
 
-The archive covers uploads from January 1, 2025 UTC onward. The 2025 historical backfill is being reviewed, and new uploads continue to be indexed.
+The archive covers uploads from January 1, 2025 UTC onward. Where available, match details include timestamped tips from PekinWoof’s commentary. Copy image adds the same advice to the build card.
 
 ## Run locally
 
@@ -25,7 +25,7 @@ node scripts/sync-game-assets.mjs
 
 [`data/archive.json`](data/archive.json) contains the upload index and per-game evidence. Games use the publication time of their upload. Historical rows can have a date without an exact time. A confirmed publication year can be recorded as `publicationYear` while the exact UTC upload day is pending. Each reviewed game uses the YouTube ID and start time as its identity. Include the game patch when known so older rune and item records use the appropriate metadata. Rank and rune pages carried over from other games in an upload retain their source, and the Master fallback is labeled as assumed.
 
-The [game review guide](docs/reviewing-games.md) explains how to capture evidence from the video and update the archive with `node scripts/review-game.mjs`.
+The [game review guide](docs/reviewing-games.md) explains how to capture evidence from the video, [review transcript tips](docs/reviewing-games.md#tips-from-the-commentary) and update the archive with `node scripts/review-game.mjs`.
 
 Run `node scripts/audit-archive.mjs` to check game boundaries, patch-specific builds, and source provenance and report the remaining review coverage. The Pages workflow runs this check before publishing.
 

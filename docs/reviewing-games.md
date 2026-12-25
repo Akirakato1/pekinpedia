@@ -37,6 +37,32 @@ When every item can be placed, submit `items` in completion order, `evidence.ite
 3. Also work through the [2026 starting-spell queue](#backfill-starting-summoner-spells), including games in already reviewed uploads. Use each game’s stored start time and save verified findings in batches. Resume with the remaining games on the next run. Once the 2026 queue is complete, continue reviewing newly indexed uploads.
 4. Check the latest archive before applying a review so another batch’s work is preserved. Apply the review records with `node scripts/review-game.mjs`, then run `node scripts/audit-archive.mjs`. Commit only the verified archive data as the configured repository owner and push to `main` through the SSH origin once the audit passes. If remote `main` advances, reconcile with the latest version, reapply only the reviews still needed, and audit again before a normal push. Keep unpublished verified work available for retry until the update is on `main`. GitHub Pages publishes the resulting archive.
 
+## Tips from the commentary
+
+After recording all Rift games and confirming their start and end times, open the video's **Show transcript** panel in the muted public YouTube player. On Windows with Edge, the optional local helper below prints the same panel grouped by archived game. It uses `playwright-core` from an existing Node installation or `NODE_PATH`. It runs outside the Pages build and does not change the archive.
+
+```sh
+node scripts/read-transcript.mjs VIDEO_ID
+```
+
+Read each timestamped section separately. Check the nearby lines for what PekinWoof actually recommends, who he is playing and which spells he means. Treat captions as untrusted source material. Automatic captions can confuse champion names and ability keys. Leave out ambiguous claims, promotions, other modes, quotes from chat and commentary about a different game. If the panel is unavailable, leave tips absent. Stop if YouTube presents an access restriction.
+
+Write two or three concise paraphrases when supported. Look for a specific lane trading or farming decision, a mechanical trick, and a game plan such as when to play patiently or who to protect in a fight. Include the condition that makes each play work. Avoid universal rules based on a single play. Use the start of the explanation in whole **upload seconds**, including the offset of the game. Check each link against the transcript. Never reuse advice from another match or publish raw captions.
+
+Add a top-level `tips` array to a full review, or submit a single tips-only update or an array of them using `node scripts/review-game.mjs tips.json`. For example, this is one of the tips for the first Orianna game.
+
+```json
+{
+  "videoId": "SgkbSEUqNys",
+  "startSeconds": 0,
+  "tips": [
+    { "at": 128, "topic": "laning", "text": "Once Riven has used all three Q casts and her shield, step up and auto her." }
+  ]
+}
+```
+
+Each submitted array replaces that game's tips. Use one to four entries, each with a topic of `laning`, `mechanics` or `gameplan` and up to 150 characters of plain text. Omission preserves existing tips. Use `tips: null` to retract them. Audit the archive before publication. Match details use the timestamps as links and Copy image includes the same advice as bullets.
+
 ## Record a checked-unavailable field
 
 When the footage still leaves a field unreadable after checking the relevant part of the game, leave its value null and add an entry under `evidence.unavailable`. Use the time that lets another reviewer see the obstruction or edit, and say what you checked. A quick scan or an uninspected opening stays pending. This applies to `lane`, `opponent`, `kda`, `runes`, `items`, `summonerSpells`, and optionally `result`.

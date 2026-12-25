@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { isDeepStrictEqual } from 'node:util';
+import { gameTipsError } from './game-tips.mjs';
 import { itemOrderError } from './item-order.mjs';
 
 const evidenceKinds = ['chapter', 'chapter-context', 'video', 'scoreboard', 'final-hud'];
@@ -227,6 +228,8 @@ function audit(archive, assets) {
       const key = gameKey(id, game.startSeconds);
       const issue = (valid, message) => check(valid, `${key}: ${message}`);
       const note = message => warnings.push(`${key}: ${message}`);
+      const tipProblem = gameTipsError(game, video, matches);
+      issue(tipProblem === null, tipProblem);
       issue(game.opponent == null || known(assets.champions, game.opponent), 'unknown opponent');
       issue([game.lane, game.role].every(value => value == null || lanes.includes(value)), 'invalid lane or role');
       issue(game.kda == null || ['kills', 'deaths', 'assists'].every(field => whole(game.kda[field])), 'invalid KDA');
@@ -289,7 +292,7 @@ async function main() {
   }
   const orderedItems = Object.groupBy(archive.games.filter(game => game.evidence?.itemOrderSource), game => game.evidence.itemOrderSource);
   console.log(`Verified item completion orders: ${Object.entries(orderedItems).map(([source, games]) => `${source}=${games.length}`).join(', ') || 'none'}`);
-  const populated = ['lane', 'opponent', 'kda', 'runes', 'items', 'rank', 'patch', 'result', 'summonerSpells'];
+  const populated = ['lane', 'opponent', 'kda', 'runes', 'items', 'rank', 'patch', 'result', 'summonerSpells', 'tips'];
   console.log(`Recorded fields: ${populated.map(field => `${field}=${archive.games.filter(game => game[field] != null).length}`).join(', ')}`);
   console.log(`Checked unavailable: ${[...reviewableFields].map(field => `${field}=${archive.games.filter(game => unavailable(game, field)).length}`).join(', ')}`);
   for (const warning of warnings) console.warn(`Warning: ${warning}`);

@@ -1,5 +1,7 @@
 import { readFile } from 'node:fs/promises';
+import { isDeepStrictEqual } from 'node:util';
 import { withArchiveWrite } from './archive-write.mjs';
+import { gameTipsError } from './game-tips.mjs';
 import { itemOrderError, sameItemSet } from './item-order.mjs';
 
 const archivePath = new URL('../data/archive.json', import.meta.url);
@@ -304,14 +306,59 @@ function reviewedStarts(review) {
   return review.expectedGameStarts.toSorted((a, b) => a - b);
 }
 
+function tipsOnly(review) {
+  return review?.tips !== undefined &&
+    Object.keys(review).every(key => ['videoId', 'startSeconds', 'mode', 'tips'].includes(key));
+}
+
+function withTips(game, tips) {
+  const updated = { ...game };
+  if (tips === null) delete updated.tips;
+  else if (tips !== undefined) updated.tips = tips;
+  return updated;
+}
+
+// Update tips in one write without changing footage, fallbacks or upload status.
+async function reviewTips(reviews) {
+  requireValue(reviews.length && reviews.every(tipsOnly), 'A batch must contain only tips updates.');
+  await withArchiveWrite(archivePath, async (archive, save) => {
+    const videos = new Map(archive.videos.map(video => [video.id, video]));
+    const games = Map.groupBy(archive.games, game => game.videoId);
+    const seen = new Set();
+    const updates = new Map();
+    for (const review of reviews) {
+      const { videoId, startSeconds, mode, tips } = review;
+      const key = `${videoId}:${startSeconds}`;
+      requireValue(mode === undefined || mode === 'summoners-rift', `${key}: Tips require a Summoner’s Rift game.`);
+      const matches = games.get(videoId) ?? [];
+      const originals = matches.filter(game => game.startSeconds === startSeconds);
+      const original = originals[0];
+      requireValue(videos.has(videoId) && isTimestamp(startSeconds) && originals.length === 1 && accounted(original),
+        `${key}: Specify a single reviewed game before submitting tips alone.`);
+      requireValue(!seen.has(original), `${key}: Duplicate tips update.`);
+      seen.add(original);
+      const updated = withTips(original, tips);
+      const problem = gameTipsError(updated, videos.get(videoId), matches);
+      requireValue(problem === null, `${key}: ${problem}`);
+      if (!isDeepStrictEqual(original.tips, updated.tips)) updates.set(original, updated);
+    }
+    if (updates.size) {
+      archive.games = archive.games.map(game => updates.get(game) ?? game);
+      archive.updatedAt = new Date().toISOString();
+      await save();
+    }
+    console.log(`Updated tips for ${updates.size} of ${reviews.length} games.`);
+  });
+}
+
 async function main() {
   const reviewPath = process.argv[2];
   requireValue(reviewPath && process.argv.length === 3, 'Usage: node scripts/review-game.mjs <review.json>');
-  const [assetsJson, reviewJson] = await Promise.all([
-    readFile(assetsPath, 'utf8'), readFile(reviewPath, 'utf8'),
-  ]);
-  const assets = JSON.parse(assetsJson);
+  const reviewJson = await readFile(reviewPath, 'utf8');
   const review = JSON.parse(reviewJson.replace(/^\uFEFF/, ''));
+  if (Array.isArray(review)) return reviewTips(review);
+  if (tipsOnly(review)) return reviewTips([review]);
+  const assets = JSON.parse(await readFile(assetsPath, 'utf8'));
   requireValue(review && typeof review === 'object' && !Array.isArray(review), 'Review must be a JSON object.');
   requireValue(review.videoComplete === undefined || typeof review.videoComplete === 'boolean', 'videoComplete must be true or false.');
   const expected = reviewedStarts(review);
@@ -335,6 +382,7 @@ async function main() {
     }
     const games = archive.games.filter(game => game.videoId === video.id);
     if (review.mode === 'no-summoners-rift') {
+      requireValue(review.tips === undefined, 'Tips can only be attached to Summoner’s Rift games.');
       requireValue(expected?.length === 0 && games.length === 0, 'Mark an upload with no Summoner’s Rift games using videoComplete: true and expectedGameStarts: []. Resolve any existing game entries first.');
       requireValue(typeof review.evidence?.notes === 'string' && review.evidence.notes.trim(), 'Record what was seen when excluding an upload.');
       video.status = 'excluded';
@@ -357,10 +405,15 @@ async function main() {
     const otherGames = games.filter(game => game !== original);
     requireValue(!otherGames.some(game => game.startSeconds === review.startSeconds), 'Another game already uses the corrected timestamp.');
 
-    const verified = asReviewedGame(review, original, assets, evidenceWindow(review.startSeconds, video, otherGames));
+    const verified = withTips(asReviewedGame(review, original, assets, evidenceWindow(review.startSeconds, video, otherGames)), review.tips);
+    const updatedGames = [...otherGames, verified];
+    // A corrected start or chapter can also shorten a neighboring game.
+    for (const game of updatedGames) {
+      const problem = gameTipsError(game, video, updatedGames);
+      requireValue(problem === null, problem);
+    }
     if (original) archive.games[archive.games.indexOf(original)] = verified;
     else archive.games.push(verified);
-    const updatedGames = [...otherGames, verified];
     video.champions = [...new Set([...(video.champions ?? []), verified.champion])];
     applyVideoFallbacks(updatedGames, assets);
     for (const game of otherGames.filter(game => game.evidence.unavailable)) {

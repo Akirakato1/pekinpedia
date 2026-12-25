@@ -1,6 +1,7 @@
 
 const shareFont = 'Segoe UI, sans-serif';
 const brand = { name: 'Pekinpedia', icon: 'assets/channel-avatar.webp' };
+export const tipTopics = { laning: 'Laning', gameplan: 'Game plan', mechanics: 'Mechanics' };
 const color = {
   text: '#f1efff', muted: '#b9b8d5', line: '#474467',
   panel: '#1b1d33', backdrop: '#101123',
@@ -24,10 +25,10 @@ function loadImage(source) {
   });
 }
 
-function wrapTitle(ctx, title, width) {
+function wrapText(ctx, value, width) {
   const lines = [];
   let line = '';
-  for (const word of title.trim().split(/\s+/u)) {
+  for (const word of value.trim().split(/\s+/u)) {
     const next = line ? `${line} ${word}` : word;
     if (line && ctx.measureText(next).width > width) {
       lines.push(line);
@@ -68,7 +69,7 @@ export async function renderMatchImage(match) {
   const canvas = document.createElement('canvas');
   const ctx = canvas.getContext('2d');
   ctx.font = `700 ${previewTitleSize}px ${shareFont}`;
-  const videoTitle = wrapTitle(ctx, match.videoTitle || 'YouTube video', previewTitleWidth);
+  const videoTitle = wrapText(ctx, match.videoTitle || 'YouTube video', previewTitleWidth);
   const matchupOffset = Math.max(0, videoTitle.length - 2) * previewTitleLine;
   const previewY = margin + videoTitle.length * previewTitleLine + 7;
   const statsWidth = match.spells.length ? 202 : 322;
@@ -83,7 +84,20 @@ export async function renderMatchImage(match) {
   const itemRows = orderedItems ? match.items.length : Math.ceil(match.items.length / 2);
   const itemStep = orderedItems ? 34 : 26;
   const itemsHeight = itemRows ? 43 + itemRows * itemStep : 62;
-  const height = Math.max(buildY + runeHeight, itemsY + itemsHeight) + margin;
+  const buildBottom = Math.max(buildY + runeHeight, itemsY + itemsHeight);
+  const tipsY = buildBottom + panelGap;
+  const tipSize = 14;
+  const tipLine = 18;
+  const tipGap = 6;
+  const tipTextX = margin + 110;
+  const tipTextWidth = width - margin - 12 - tipTextX;
+  ctx.font = `500 ${tipSize}px ${shareFont}`;
+  const tips = (match.tips ?? []).map(({ topic, text }) => ({
+    label: tipTopics[topic], lines: wrapText(ctx, text, tipTextWidth),
+  }));
+  const tipRowsHeight = tips.reduce((sum, tip) => sum + tip.lines.length * tipLine + tipGap, 0);
+  const tipsHeight = 36 + tipRowsHeight - tipGap + 12;
+  const height = (tips.length ? tipsY + tipsHeight : buildBottom) + margin;
   canvas.width = width * 2;
   canvas.height = height * 2;
   ctx.scale(2, 2);
@@ -266,6 +280,22 @@ export async function renderMatchImage(match) {
     });
   } else {
     text(match.itemNote, itemsX + 12, itemsY + 36, 13, { ink: color.muted, max: itemsPanelWidth - 24 });
+  }
+
+  if (tips.length) {
+    ctx.lineWidth = 1;
+    box(margin, tipsY, width - 2 * margin, tipsHeight, color.panel, 10, color.line);
+    text('PekinWoof’s tips', margin + 12, tipsY + 11, 16, { weight: 700 });
+    let y = tipsY + 36;
+    for (const { label, lines } of tips) {
+      box(margin + 13, y + 5, 6, 6, '#b59aff', 3);
+      text(label, margin + 26, y, tipSize, { weight: 700, ink: '#e4d8af', max: 76 });
+      for (const line of lines) {
+        text(line, tipTextX, y, tipSize, { max: tipTextWidth });
+        y += tipLine;
+      }
+      y += tipGap;
+    }
   }
 
   return new Promise((resolve, reject) => {

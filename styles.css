@@ -298,6 +298,16 @@ dialog.match-dialog { overflow: auto; scrollbar-width: none; }
 .dialog-copy a { color: var(--violet); text-decoration: underline; }
 .dialog-copy h3 { margin: 16px 0 6px; font-size: 15px; }
 .dialog-copy ul { padding-left: 21px; }
+.match-tips h3 { color: var(--ink); scroll-margin-top: 12px; }
+.match-tips ul { list-style: none; margin: 0; padding: 0; }
+.match-tips li { display: grid; grid-template-columns: 6px minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 9px 0; border-top: 1px solid #30334c; }
+.match-tips li:last-child { padding-bottom: 0; }
+.match-tips li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--violet); transform: translateY(-2px); }
+.match-tips strong { color: #e4d8af; margin-right: 5px; }
+.match-tips li div { overflow-wrap: anywhere; }
+.match-tips a { display: inline-flex; align-items: center; gap: 5px; padding: 3px 7px; border-radius: 5px; background: #292843; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; text-decoration: none; white-space: nowrap; }
+.match-tips a span { font-size: 9px; }
+.match-tips a:hover { color: white; background: #444070; }
 .match-overview { display: grid; grid-template-columns: minmax(0, 195px) minmax(0, 1fr); align-items: center; gap: 15px; }
 .match-overview .thumbnail { width: 100%; }
 .match-overview .thumbnail-play { width: 46px; height: 34px; }

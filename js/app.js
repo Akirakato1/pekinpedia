@@ -1,6 +1,6 @@
 import { checkRunePage, copyItemSet, copyRunePage, createItemSet, downloadItemSet, formatRunePage } from './client-import.js';
 import { installGameTooltips } from './game-tooltips.js';
-import { copyMatchImage } from './match-share.js?v=wide-video-title';
+import { copyMatchImage, tipTopics } from './match-share.js?v=match-tips';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#champion-input');
@@ -317,6 +317,7 @@ function openDialog(title, markup, game) {
     favorite.hidden = !game;
   }
   if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
 }
 
 function copyFallback(title, text) {
@@ -392,6 +393,21 @@ function runeProvenance(game) {
   return '';
 }
 
+function matchTips({ videoId, tips }) {
+  if (!tips?.length) return '';
+  const rows = tips.map(({ topic, text, at }) => {
+    const time = timeLabel(at);
+    return `<li>
+      <div><strong>${tipTopics[topic]}</strong> ${escape(text)}</div>
+      <a href="${escape(youtube(videoId, at))}" ${external} aria-label="Watch PekinWoof explain this tip at ${time}"><span aria-hidden="true">▶</span>${time}</a>
+    </li>`;
+  });
+  return `<section class="match-tips" aria-labelledby="tips-title">
+    <h3 id="tips-title" tabindex="-1">PekinWoof’s tips</h3>
+    <ul role="list">${rows.join('')}</ul>
+  </section>`;
+}
+
 function matchDetails(game, video) {
   const { champion, opponent, kda, runes, items, patch, evidence } = game;
   const matchup = opponent ? ` vs. ${championName(opponent)}` : '';
@@ -406,6 +422,11 @@ function matchDetails(game, video) {
   const itemNote = Array.isArray(items) ? 'The final inventory had no finished items or boots.'
     : evidence?.unavailable?.items?.reason ?? 'Finished items are pending review.';
   const title = `${championName(champion)}${matchup}`;
+  const jumpToTips = game.tips?.length && register(() => {
+    const heading = $('#tips-title');
+    heading.focus({ preventScroll: true });
+    heading.scrollIntoView({ block: 'start' });
+  });
   const shareImage = register(async () => {
     const button = dialog.querySelector(`[data-action="${shareImage}"]`);
     if (!button || button.disabled) return;
@@ -417,7 +438,7 @@ function matchDetails(game, video) {
         title, champion: assets.champions[champion], opponent: assets.champions[opponent],
         role: roles[position] && { name: roles[position], icon: `assets/roles/${position}.svg` },
         rank: rank && { name: rank, icon: `assets/ranks/${game.rank}.webp` },
-        date, patch, kda,
+        date, patch, kda, tips: game.tips,
         spells: summonerSpellEntries(game), runeBoard: runeLayout,
         items: (items || []).map(id => itemMeta(id, patch)),
         orderedItems,
@@ -441,11 +462,15 @@ function matchDetails(game, video) {
         ${role || details ? `<p class="match-context">${role}${details ? `<span>${escape(details)}</span>` : ''}</p>` : ''}
         ${spells ? `<p>${spells}</p>` : missingSpells?.checked ? `<p>${escape(missingSpells.reason || 'Summoner spells unavailable.')}</p>` : ''}
         <p class="match-meta">${escape(date)}${rankBadge(game, true)}</p>
-        <div class="actions"><button type="button" class="action" data-action="${shareImage}">Copy image</button></div>
+        <div class="actions">
+          <button type="button" class="action" data-action="${shareImage}">Copy image</button>
+          ${jumpToTips ? `<button type="button" class="action" data-action="${jumpToTips}" aria-controls="tips-title">${countText(game.tips.length, 'tip')} ↓</button>` : ''}
+        </div>
       </div>
     </div>
     <h3>Rune page</h3>${runes ? runeProvenance(game) + runeBoard(runeLayout, patch) + runeActions(runes, champion) : `<p>${escape(runeNote)}</p>`}
     <h3>Finished items and boots</h3>${items?.length ? `${orderedItems ? '<p class="build-caption">Completion order</p>' : ''}<div class="match-items" role="group" aria-label="${orderedItems ? 'Items in completion order' : 'Finished items and boots'}">${itemsRow(items, patch, 34, orderedItems)}</div>${itemActions(items, champion, timeLabel(game.startSeconds), { showQuestUpgradeNote: false })}` : `<p>${escape(itemNote)}</p>`}
+    ${matchTips(game)}
   </div>`, game);
 }
 
