@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-24T03:23:53.854Z",
+  "updatedAt": "2026-12-25T03:22:00.848Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,41 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "SgkbSEUqNys",
+      "title": "This RIVEN got SO TILTED from losing to my Orianna she RAN IT DOWN MID. No exaggeration Rage Inting",
+      "publishedAt": "2026-12-25",
+      "publishedTimestamp": "2026-12-25T02:49:25.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1399,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3312,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Orianna",
+        "Riven"
+      ],
+      "durationSeconds": 4816,
+      "verifiedChapterStarts": {
+        "Game 2": 1400,
+        "Arena": 3313
+      },
+      "reviewedGameStarts": [
+        0,
+        1400
+      ]
+    },
     {
       "status": "reviewed",
       "id": "AcAd8SyQvFc",
@@ -96208,6 +96243,144 @@
         "notes": "Lillia Hoof Pics#NA1 (North America), December 24 UTC. Ahri starts with Flash and Ignite and faces Vladimir in mid at 2:00 in game. The game HUD and client scoreboard agree with the 26:43 victory, 5/1/6 and the matched lineups. Master 550 LP is visible at 54:40. The purchase timeline shows Blackfire Torch, Sorcerer's Shoes immediately upgraded to Spellslinger's Shoes, then Lich Bane. The remaining inventory contains Doran's Ring, Dark Seal and a Needlessly Large Rod. At the published Arena marker of 54:12 the Rift game is still underway. Its scoreboard is visible through 54:42 and Arena begins at 54:43.",
         "matchId": "NA1_5704373197",
         "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5704373197",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 3280,
+        "runeSource": "match-record"
+      }
+    },
+    {
+      "videoId": "SgkbSEUqNys",
+      "startSeconds": 0,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Riven",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3175,
+        2503,
+        4646,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          410,
+          639,
+          847,
+          1267
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SgkbSEUqNys&t=1399s",
+        "gameplayAt": 0,
+        "laneAt": 100,
+        "scoreboardAt": 1399,
+        "finalHudAt": 1316,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 24 UTC. Orianna opens with Flash and Teleport. The rune overlay at 0:06 agrees with the match record. Riven is opposite Orianna mid at 2:13 in game. The honor screen at 22:09 and the final scoreboard confirm both lineups, the 22:36 win and 10/2/8. The progression screen shows Master at 22:13. The timeline for participant 3 matches the account by PUUID. Sorcerer's Shoes purchased at 6:50 upgraded to Spellslinger's Shoes at 9:34 through the mid quest. Blackfire Torch, Stormsurge and Rabadon's Deathcap followed. Dark Seal and an empty slot account for the remaining slots. The Game 2 marker at 23:19 still shows this scoreboard. The next game starts at 23:20.",
+        "matchId": "NA1_5704353386",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5704353386",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 1333,
+        "runeSource": "match-record"
+      }
+    },
+    {
+      "videoId": "SgkbSEUqNys",
+      "startSeconds": 1400,
+      "champion": "Orianna",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Corki",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 3,
+        "assists": 15
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        4646,
+        3157,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          732,
+          733,
+          1048,
+          1509,
+          1814
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SgkbSEUqNys&t=3300s",
+        "gameplayAt": 1400,
+        "laneAt": 1476,
+        "scoreboardAt": 3300,
+        "finalHudAt": 3267,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 24 UTC. The clock resets to 0:44 at 23:20 with Flash and Teleport visible. Orianna faces Corki mid at 2:00 in game. The 31:57 victory, 10/3/15, both lineups and all six slots match the scoreboard at 55:00. Master appears briefly during the progression animation at 54:40 before advanced details open. The timeline for participant 3 matches the account by PUUID. Blackfire Torch completed at 12:12, followed by Sorcerer's Shoes at 12:13, immediately upgraded to Spellslinger's Shoes after the earlier mid quest. Stormsurge, Zhonya's Hourglass and Rabadon's Deathcap followed. The sixth slot is Dark Seal. The Arena marker at 55:12 still shows the Rift scoreboard. Arena starts at 55:13 and is excluded.",
+        "matchId": "NA1_5704881143",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5704881143",
         "summonerSpellsSource": "match-record",
         "rankSource": "footage",
         "rankAt": 3280,
