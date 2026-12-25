@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-25T07:41:35.037Z",
+  "updatedAt": "2026-12-25T08:00:22.193Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -30694,7 +30694,7 @@
       "champion": "Leblanc",
       "lane": "mid",
       "role": "mid",
-      "opponent": "Gwen",
+      "opponent": "Shen",
       "patch": "16.21.1",
       "kda": {
         "kills": 14,
@@ -30733,9 +30733,9 @@
         "label": "Final scoreboard",
         "source": "https://www.youtube.com/watch?v=oH41A94pM18&t=1702s",
         "gameplayAt": 5,
-        "laneAt": 123,
+        "laneAt": 85,
         "scoreboardAt": 1702,
-        "notes": "Gwen solos the mid wave under her tower. The ranked postgame shows 14/4/8 and Master 914 LP. The next segment shows Arena augments.",
+        "notes": "LeBlanc pressures Shen under his mid tower at 2:04 in game. The minimap shows Shen in mid, matching the opening commentary and the Shen pings. The ranked postgame shows 14/4/8 and Master 914 LP. The next segment shows Arena augments.",
         "rankSource": "footage",
         "rankAt": 1693,
         "runeSource": "footage",
@@ -30745,6 +30745,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 23,
+          "topic": "laning",
+          "text": "Trade autos at level one and use W to proc Electrocute. Snap back within four seconds to get out safely."
+        },
+        {
+          "at": 737,
+          "topic": "mechanics",
+          "text": "Against a passive laner, dash into range with W, press Q for a quick hit and back out."
+        },
+        {
+          "at": 1538,
+          "topic": "gameplan",
+          "text": "Split push by repeatedly chipping down the defender. Use your dashes to escape if more enemies show up."
+        }
       ]
     },
     {
@@ -30805,6 +30822,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 538,
+          "topic": "laning",
+          "text": "After a bad trade, keep hitting the wave. Warwick’s passive makes it easy to heal back to half health."
+        },
+        {
+          "at": 63,
+          "topic": "mechanics",
+          "text": "Wait out Shen’s attack block before biting. He can block Q entirely, wasting a big chunk of your mana."
+        },
+        {
+          "at": 882,
+          "topic": "gameplan",
+          "text": "Split push to force a duel. If several enemies come to stop you, you can use your ult to escape."
+        }
       ]
     },
     {
@@ -30944,6 +30978,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 65,
+          "topic": "laning",
+          "text": "Poke Hwei with either wing of Q. He can usually walk out of the tornado in the middle."
+        },
+        {
+          "at": 82,
+          "topic": "mechanics",
+          "text": "Charge W as damage comes in. You take less damage while charging and can taunt anyone who stays in range."
+        },
+        {
+          "at": 1799,
+          "topic": "gameplan",
+          "text": "When Jhin has no Flash, follow Hecarim’s engage with your ult to keep him locked down."
+        }
       ]
     },
     {
@@ -31149,6 +31200,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 79,
+          "topic": "laning",
+          "text": "Bully Malphite whenever he steps up early. As Heartsteel increases your size, your Q reaches farther."
+        },
+        {
+          "at": 891,
+          "topic": "mechanics",
+          "text": "Time Q to start just before Devour forces you to spit the enemy out so the tongue lands as they emerge."
+        },
+        {
+          "at": 945,
+          "topic": "gameplan",
+          "text": "Once you’re tanky enough to survive their focus, group and take the front line so your team can fight behind you."
+        }
       ]
     },
     {
@@ -31207,6 +31275,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 260,
+          "topic": "laning",
+          "text": "Turn Q off once the cloud is down. You still get the last hit if your minions kill a poisoned target."
+        },
+        {
+          "at": 64,
+          "topic": "mechanics",
+          "text": "Ground an enemy with W to deny dashes and blinks. Fling them into the puddle to root them, too."
+        },
+        {
+          "at": 241,
+          "topic": "gameplan",
+          "text": "Look for roams where you can run into a side lane and fling the enemy back toward your teammate."
+        }
       ]
     },
     {
@@ -31265,6 +31350,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 82,
+          "topic": "laning",
+          "text": "Trade with Q and E together to trigger Electrocute. If Veigar stays in range, use autos for another passive proc."
+        },
+        {
+          "at": 127,
+          "topic": "mechanics",
+          "text": "Close the gap with W’s stealth and speed. E slows the enemy but also pushes you away from them."
+        },
+        {
+          "at": 944,
+          "topic": "gameplan",
+          "text": "Approach in stealth, then ult into a group and hit Q and E. Leave the weakened enemies for your team to finish."
+        }
       ]
     },
     {
@@ -31323,6 +31425,18 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 402,
+          "topic": "laning",
+          "text": "Keep trades with Yone short. Step up for E and Q, then back away and wait for him to use his shield."
+        },
+        {
+          "at": 865,
+          "topic": "gameplan",
+          "text": "Take a side lane once bot moves mid. Kassadin can duel there and still use Riftwalk to escape danger."
+        }
       ]
     },
     {
@@ -31383,6 +31497,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 73,
+          "topic": "laning",
+          "text": "Use repeated Tumble attacks to push Sylas out of lane. Keep trades short because you die quickly if caught."
+        },
+        {
+          "at": 345,
+          "topic": "mechanics",
+          "text": "Use the repeated stealth from Tumble during Final Hour to reposition between attacks and kite."
+        },
+        {
+          "at": 1013,
+          "topic": "gameplan",
+          "text": "Play front to back in teamfights. Even with a big farm lead, hunting solo picks can get you killed."
+        }
       ]
     },
     {
@@ -31485,6 +31616,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 38,
+          "topic": "laning",
+          "text": "Wait for Ahri to spend W on a trade, then aim your W while she lacks the movement speed to dodge."
+        },
+        {
+          "at": 48,
+          "topic": "mechanics",
+          "text": "Cast E on a target already burning from W. The extra spread can reach Ahri even if she’s standing farther back."
+        },
+        {
+          "at": 447,
+          "topic": "gameplan",
+          "text": "After finishing Rylai’s, look for roams. A single spell can slow someone enough to cut off their retreat to turret."
+        }
       ]
     },
     {
@@ -31812,6 +31960,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 1522,
+          "topic": "laning",
+          "text": "Fight Yone near your traps or once he spends Q3. Wait for those openings to pressure him."
+        },
+        {
+          "at": 1184,
+          "topic": "mechanics",
+          "text": "Place a trap under a target your teammate locks down to set up an empowered Headshot."
+        },
+        {
+          "at": 766,
+          "topic": "gameplan",
+          "text": "Pick up Last Whisper early if Nasus and Udyr are stacking armor. Expect to spend fights hitting them."
+        }
       ]
     },
     {
@@ -32720,6 +32885,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 237,
+          "topic": "laning",
+          "text": "Save Q to pressure Yone from outside his reach. Spend it on farm only when you’re being pushed off the wave."
+        },
+        {
+          "at": 116,
+          "topic": "mechanics",
+          "text": "Dash backward with E when Yone gets too close for the sweet spot of Q."
+        },
+        {
+          "at": 1245,
+          "topic": "gameplan",
+          "text": "Use R to secure the first kill. It extends your ultimate and refreshes the speed boost to chase the next target."
+        }
       ]
     },
     {
@@ -33291,6 +33473,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 247,
+          "topic": "laning",
+          "text": "If Syndra misses her spells but is too healthy to kill, consider lasering the wave to crash it and reset."
+        },
+        {
+          "at": 842,
+          "topic": "mechanics",
+          "text": "Cast upgraded Q on a minion when enemies are nearby. The speed helps you dodge skills or chase."
+        },
+        {
+          "at": 1059,
+          "topic": "gameplan",
+          "text": "Account for enemy assassins before committing to a fight so they can’t surprise you from a flank."
+        }
       ]
     },
     {
@@ -33970,6 +34169,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 14,
+          "topic": "laning",
+          "text": "Keep autoing through Viktor’s first trade to build venom stacks. The extra poison can swing the exchange."
+        },
+        {
+          "at": 432,
+          "topic": "gameplan",
+          "text": "Play for the Deathcap spike on AP Twitch. E’s magic damage relies on AP scaling and has no base damage."
+        }
       ]
     },
     {
@@ -34259,6 +34470,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 63,
+          "topic": "laning",
+          "text": "Start E to trade back against LeBlanc’s mobility, then cast it on burning minions to spread the damage."
+        },
+        {
+          "at": 874,
+          "topic": "mechanics",
+          "text": "Use Brand’s ult even when LeBlanc’s passive triggers. The flames can bounce between her and her clone."
+        },
+        {
+          "at": 33,
+          "topic": "gameplan",
+          "text": "If lane goes badly, keep looking for teamfights. Brand’s passive burn and Liandry’s still apply heavy pressure."
+        }
       ]
     },
     {
@@ -34304,6 +34532,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 22,
+          "text": "Punish Kassadin for walking up to farm. Even taking a few minion hits can be worth it when he has no Teleport."
+        },
+        {
+          "topic": "mechanics",
+          "at": 345,
+          "text": "Activate Profane Hydra during Vault. The active goes off mid-dash, adding burst while you’re still next to the target."
+        },
+        {
+          "topic": "gameplan",
+          "at": 378,
+          "text": "If Viego spends his ultimate on a failed gank, take the reset and buy. He now has less pressure on the other lanes."
+        }
       ]
     },
     {
@@ -34349,6 +34594,23 @@
       "summonerSpells": [
         4,
         1
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 909,
+          "text": "Consider Cleanse against Zoe. Vault makes your path predictable, giving her an easy line for Bubble."
+        },
+        {
+          "topic": "mechanics",
+          "at": 939,
+          "text": "Sidestep the mage’s return spell as soon as you land from Vault, then keep autoing to win the extended trade."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1582,
+          "text": "With Edge of Night ready, walk up to Zoe for an auto trade. She has to break the shield before Bubble can stop you."
+        }
       ]
     },
     {
@@ -34762,6 +35024,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 346,
+          "topic": "laning",
+          "text": "Keep some energy in reserve when farming. Spending it all on the wave leaves you unable to fight Zed."
+        },
+        {
+          "at": 581,
+          "topic": "mechanics",
+          "text": "When E marks Zed under his turret, wait before recasting. You don’t have to follow the mark immediately."
+        },
+        {
+          "at": 1021,
+          "topic": "gameplan",
+          "text": "Use Akali’s mobility to flank and catch Nidalee or Aurelion Sol before they have time to scale."
+        }
       ]
     },
     {
@@ -35457,6 +35736,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 68,
+          "topic": "laning",
+          "text": "Watch for Syndra’s Q into E as you step up to farm. Look for a spell pickup to give you the speed to chase her."
+        },
+        {
+          "at": 731,
+          "topic": "mechanics",
+          "text": "With enough haste, you can cast Q alongside bubble. Its cooldown starts on cast, so Q can return before they wake."
+        },
+        {
+          "at": 1754,
+          "topic": "gameplan",
+          "text": "At level 16, use R’s short cooldown to keep peeking over walls for enemies you can catch out."
+        }
       ]
     },
     {
@@ -35514,6 +35810,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 24,
+          "topic": "laning",
+          "text": "Stand away from your minions so Veigar can’t Q both you and the wave. Poke him as he steps up to farm."
+        },
+        {
+          "at": 144,
+          "topic": "mechanics",
+          "text": "With Flash down, dash out as Veigar starts casting his cage. Spirit Rush needs to clear the edge before it forms."
+        },
+        {
+          "at": 510,
+          "topic": "gameplan",
+          "text": "Once Blackfire Torch is finished, look for another kill on Veigar when R comes back up to extend your lead."
+        }
       ]
     },
     {
@@ -35560,6 +35873,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1164,
+          "topic": "laning",
+          "text": "Chip Viktor down with Q before level six. Aim for both passes to set up an Ignite all-in once you have R."
+        },
+        {
+          "at": 1246,
+          "topic": "gameplan",
+          "text": "Look for picks to open teamfights. Use your dashes to get an angle for Charm."
+        }
       ]
     },
     {
@@ -36323,6 +36648,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 326,
+          "topic": "laning",
+          "text": "Save E for Sylas’s dash in lane. Press it immediately to run back, and only use it to farm when alone."
+        },
+        {
+          "at": 612,
+          "topic": "mechanics",
+          "text": "Cast W during the dash from R. Starting the cast while you close the gap makes the shot easier to land."
+        },
+        {
+          "at": 280,
+          "topic": "gameplan",
+          "text": "Build enough haste to land a second W before Plasma expires. The first hit cuts W’s cooldown."
+        }
       ]
     },
     {
@@ -37105,6 +37447,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 69,
+          "topic": "laning",
+          "text": "Angle Q around the wave so Xerath takes the first hit. Passing through a minion first costs you damage."
+        },
+        {
+          "at": 84,
+          "topic": "mechanics",
+          "text": "Slow Xerath with your shadow’s E, then land both shurikens to trigger Electrocute."
+        },
+        {
+          "at": 396,
+          "topic": "gameplan",
+          "text": "Recall to finish your first lethality item promptly. The completed item gives far more burst than its components."
+        }
       ]
     },
     {
@@ -37166,6 +37525,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 29,
+          "topic": "laning",
+          "text": "Look for Press the Attack when Yone steps up to farm early, but back off if Bone Plating triggers."
+        },
+        {
+          "at": 8,
+          "topic": "mechanics",
+          "text": "Slow with W and keep attacking to stack poison. E hits hardest once the target has six stacks."
+        },
+        {
+          "at": 1498,
+          "topic": "gameplan",
+          "text": "Spread poison across several enemies in a teamfight so repeated E casts can burst them all together."
+        }
       ]
     },
     {
@@ -37215,6 +37591,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 25,
+          "text": "Put three points in Q to get through Viktor’s tough early lane while you build the 100 AP needed to evolve W."
+        },
+        {
+          "topic": "mechanics",
+          "at": 940,
+          "text": "Build enough ability haste to hit a second W before Plasma expires. That lets the follow-up shot detonate the stacks."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1434,
+          "text": "If enemies are watching for your W, pull back and keep poking. Give your poke comp time before anyone commits."
+        }
       ]
     },
     {
@@ -37561,6 +37954,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 41,
+          "topic": "laning",
+          "text": "Look to hit the caster minions with both passes of Q, but give up the early shove if Talon can punish you."
+        },
+        {
+          "at": 246,
+          "topic": "mechanics",
+          "text": "Keep trades short. Use E and Q to trigger Ekko’s three-hit passive, then use the speed to disengage."
+        },
+        {
+          "at": 1529,
+          "topic": "gameplan",
+          "text": "Watch for Talon holding his burst until after you rewind. If he waits, he can still kill you as you come out."
+        }
       ]
     },
     {
@@ -37733,6 +38143,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 285,
+          "topic": "laning",
+          "text": "Follow up your poke with W autos whenever you can. E alone doesn’t deal enough damage to win lane."
+        },
+        {
+          "at": 319,
+          "topic": "mechanics",
+          "text": "Aim R at enemies below 40% health for double damage. Repeated casts get expensive, so pace your shots."
+        },
+        {
+          "at": 1370,
+          "topic": "gameplan",
+          "text": "Fight front to back, then use the range of your ult to pick off low-health enemies as they retreat."
+        }
       ]
     },
     {
@@ -38176,6 +38603,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 446,
+          "topic": "laning",
+          "text": "When Fizz uses E, back off until he lands. He maxes it first, so taking the hit costs a lot of health."
+        },
+        {
+          "at": 354,
+          "topic": "mechanics",
+          "text": "At level nine, use the lower Q cost to repeat Q, step outside the passive ring, then auto."
+        },
+        {
+          "at": 1320,
+          "topic": "gameplan",
+          "text": "Aim for Miss Fortune or Fizz in teamfights. Zac and Nautilus have too much magic resist to be good burst targets."
+        }
       ]
     },
     {
@@ -38356,6 +38800,18 @@
       "summonerSpells": [
         4,
         11
+      ],
+      "tips": [
+        {
+          "at": 69,
+          "topic": "mechanics",
+          "text": "Mark targets with a spear or trap before going cougar. The mark extends Pounce range and lets you use it again sooner."
+        },
+        {
+          "at": 412,
+          "topic": "gameplan",
+          "text": "Look for a long spear when the enemy jungler has no Flash and is boxed into the objective pit."
+        }
       ]
     },
     {
@@ -38476,6 +38932,18 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 149,
+          "topic": "laning",
+          "text": "When Ahri runs low on mana, shove and Teleport back quickly to punish her recall or keep her stuck in lane."
+        },
+        {
+          "at": 1823,
+          "topic": "gameplan",
+          "text": "During a siege, pressure defenders away from your minions. Keeping the wave alive lets you hit the turret."
+        }
       ]
     },
     {
@@ -38656,6 +39124,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 188,
+          "topic": "laning",
+          "text": "If minions block your Q, use E to cross the wave and follow up with an empowered auto into W."
+        },
+        {
+          "at": 500,
+          "topic": "mechanics",
+          "text": "Consider Rocketbelt when you need help reaching targets. The extra dash makes it easier to ult without Flash."
+        },
+        {
+          "at": 1600,
+          "topic": "gameplan",
+          "text": "Try Banshee’s Veil on a flank. Its spell shield can block Twisted Fate’s reveal and keep your position hidden."
+        }
       ]
     },
     {
@@ -38959,6 +39444,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 33,
+          "topic": "laning",
+          "text": "Farm early waves by screaming minions into a wall. Going berserk with W risks chasing Mel under her turret."
+        },
+        {
+          "at": 113,
+          "topic": "mechanics",
+          "text": "If Mel catches you with a spell, channel E as the damage arrives to reduce the hit."
+        },
+        {
+          "at": 1239,
+          "topic": "gameplan",
+          "text": "After landing R, use W if it secures a quick kill. Saving it for a second frenzy can cost you the first target."
+        }
       ]
     },
     {
@@ -39777,6 +40279,23 @@
       "summonerSpells": [
         74,
         712
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 215,
+          "text": "On Classic Gangplank, save Q for last-hits whenever you can. Each minion killed with it earns bonus gold."
+        },
+        {
+          "topic": "mechanics",
+          "at": 268,
+          "text": "In Classic, keep autoing to slow a fleeing target with your passive, then use E for the speed to stay on them."
+        },
+        {
+          "topic": "gameplan",
+          "at": 810,
+          "text": "When you can afford a big buy and fights are breaking out, recall and join your team instead of staying for top tower."
+        }
       ]
     },
     {
@@ -40105,6 +40624,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 87,
+          "text": "Use Blue Card to refill mana between trades. When you’re ready to fight Gnar, lock Gold Card instead."
+        },
+        {
+          "topic": "mechanics",
+          "at": 813,
+          "text": "Double-tap W during an auto to reset the attack and get a second hit quickly when the card color doesn’t matter."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1518,
+          "text": "While the enemy has Baron, pressure a side lane hard enough to draw them away and spend their buff catching waves."
+        }
       ]
     },
     {
@@ -40286,6 +40822,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 69,
+          "topic": "laning",
+          "text": "Harass Yone with W early and add autos while he lets you hit him for free."
+        },
+        {
+          "at": 1329,
+          "topic": "mechanics",
+          "text": "From far enough away, cast Q then E while Q travels. E applies the burn in time for Q to stun."
+        },
+        {
+          "at": 775,
+          "topic": "gameplan",
+          "text": "With Rylai’s and ability haste, keep enemies burning. Max Q second to stun them repeatedly in fights."
+        }
       ]
     },
     {
@@ -41038,6 +41591,18 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 27,
+          "topic": "laning",
+          "text": "Follow a spell hit with a passive auto before Viktor casts Q so his shield can’t absorb the damage."
+        },
+        {
+          "at": 1007,
+          "topic": "gameplan",
+          "text": "When ahead, fish for picks over walls from fog of war. Commit your burst once Comet confirms the hit."
+        }
       ]
     },
     {
@@ -41098,6 +41663,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 1360,
+          "topic": "laning",
+          "text": "When Ahri runs low on mana, deny an easy recall. Aim E as she steps up to the wave."
+        },
+        {
+          "at": 2568,
+          "topic": "mechanics",
+          "text": "Break Edge of Night before Fiddlesticks goes for the fear so his crowd control gets through."
+        },
+        {
+          "at": 2815,
+          "topic": "gameplan",
+          "text": "Push mid first when you lack vision. Matching Kayn in top lane can leave your team unable to get wards down."
+        }
       ]
     },
     {
@@ -41578,6 +42160,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 9,
+          "text": "Let the wave arrive before you walk up to Hwei. Without minion cover, he can hit you before you get in range."
+        },
+        {
+          "topic": "gameplan",
+          "at": 293,
+          "text": "Even with bot lane pushed up, wait until your mid wave actually crashes. Flying out early costs too much farm."
+        }
       ]
     },
     {
@@ -41638,6 +42232,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 1395,
+          "text": "After losing Flash to a gank, farm safely and trigger Harrier on a minion for the attack speed."
+        },
+        {
+          "topic": "mechanics",
+          "at": 2262,
+          "text": "Angle Vault so the fixed-distance bounce carries you back over a wall. It can get you out even when you’re slowed."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1488,
+          "text": "Watch where Aatrox is moving. If he’s ready to fight, rotating to join him can turn a likely death into a two-for-one."
+        }
       ]
     },
     {
@@ -41697,6 +42308,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 7,
+          "topic": "laning",
+          "text": "Back off as soon as you land a short trade. Lucian and Nami can beat Pyke and Jinx in an extended fight early."
+        },
+        {
+          "at": 410,
+          "topic": "mechanics",
+          "text": "Dash with E before you activate W. Casting E second cuts off the movement speed from camouflage."
+        },
+        {
+          "at": 156,
+          "topic": "gameplan",
+          "text": "Use W’s speed to roam early, then look for back-to-back executes in fights to share gold with allies."
+        }
       ]
     },
     {
@@ -41744,6 +42372,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1216,
+          "topic": "laning",
+          "text": "Be picky about hooking Leona. Pulling a tanky engage support straight onto your carry can backfire."
+        },
+        {
+          "at": 2565,
+          "topic": "gameplan",
+          "text": "Lay your three wards in a line across one quadrant to spot rotations before anyone gets caught."
+        }
       ]
     },
     {
@@ -42075,6 +42715,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 36,
+          "topic": "laning",
+          "text": "Keep your distance until Aurelion Sol uses Q, then walk up and poke him repeatedly."
+        },
+        {
+          "at": 315,
+          "topic": "mechanics",
+          "text": "When Talon heads for a wall, knock him away with Satchel Charge to cut off his escape."
+        },
+        {
+          "at": 143,
+          "topic": "gameplan",
+          "text": "During a siege, keep throwing spells to zone defenders. Each cast also brings your empowered turret hit back sooner."
+        }
       ]
     },
     {
@@ -42138,6 +42795,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 1446,
+          "topic": "laning",
+          "text": "Time Q for Viktor’s last-hit animation or when he stands in the wave so the bomb is easier to land."
+        },
+        {
+          "at": 1662,
+          "topic": "mechanics",
+          "text": "When ahead, you can take a close fight. Q has less travel time up close, giving enemies less time to dodge."
+        },
+        {
+          "at": 2050,
+          "topic": "gameplan",
+          "text": "Clear the side wave and regroup to siege. Keep poking under the tower until they feel forced to engage."
+        }
       ]
     },
     {
@@ -42196,6 +42870,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 51,
+          "topic": "laning",
+          "text": "Use your range advantage to pressure Anivia before level six. Watch for a stun setting up a gank."
+        },
+        {
+          "at": 548,
+          "topic": "mechanics",
+          "text": "Hide a trap behind the turret. The tower can obscure it from the defender’s camera angle."
+        },
+        {
+          "at": 818,
+          "topic": "gameplan",
+          "text": "Build crit for this burst setup. It scales the Headshot after a trap and the damage on your ultimate."
+        }
       ]
     },
     {
@@ -42257,6 +42948,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 1291,
+          "topic": "laning",
+          "text": "If Lux lands E, back out of auto range. Trading one more shot lets her trigger her passive."
+        },
+        {
+          "at": 1457,
+          "topic": "mechanics",
+          "text": "Place a trap under Braum’s stun. He holds the target in place long enough for the trap to arm."
+        },
+        {
+          "at": 2470,
+          "topic": "gameplan",
+          "text": "Fight around your own traps. Even opponents trying to dodge them can slip up and take a huge hit."
+        }
       ]
     },
     {
@@ -42316,6 +43024,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 157,
+          "topic": "laning",
+          "text": "Max E for more frequent burst trades. It’s easier to follow W with a blink than to land Q through the wave."
+        },
+        {
+          "at": 478,
+          "topic": "mechanics",
+          "text": "Detonate W with a spell to refund its mana cost. Repeated missed marks are what drain your mana."
+        },
+        {
+          "at": 878,
+          "topic": "gameplan",
+          "text": "Shove, sweep the jungle and start your ult from fog. Enemies who see the long windup can sidestep it."
+        }
       ]
     },
     {
@@ -42376,6 +43101,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1226,
+          "topic": "laning",
+          "text": "Fire Q between minions to catch Aurora off guard. Your shorter cooldown gives you more chances to trade."
+        },
+        {
+          "at": 1406,
+          "topic": "mechanics",
+          "text": "To shove before a reset, keep hitting the wave with Q so your passive attack speed stays up."
+        },
+        {
+          "at": 1421,
+          "topic": "gameplan",
+          "text": "Walk toward top just as you clear the wave, then recall. Lingering vision can sell Aurora on a fake roam."
+        }
       ]
     },
     {
@@ -42555,6 +43297,18 @@
       "summonerSpells": [
         4,
         3
+      ],
+      "tips": [
+        {
+          "at": 602,
+          "topic": "laning",
+          "text": "For a quick trade into Kayle, hit one Q and shield with W. You can come out ahead even under her turret."
+        },
+        {
+          "at": 887,
+          "topic": "gameplan",
+          "text": "Snap back with E as enemies commit their crowd control. At high ranks you can go in again in the same fight."
+        }
       ]
     },
     {
@@ -42615,6 +43369,23 @@
       "summonerSpells": [
         4,
         3
+      ],
+      "tips": [
+        {
+          "at": 1370,
+          "topic": "laning",
+          "text": "Back out of auto range as soon as Viktor lands Q. Denying the empowered follow-up keeps the trade manageable."
+        },
+        {
+          "at": 2427,
+          "topic": "mechanics",
+          "text": "Chain R off the Q3 knockup to lock down squishy targets before they can fight back."
+        },
+        {
+          "at": 1594,
+          "topic": "gameplan",
+          "text": "Even after a rough lane, farm toward two items. Yone’s crit scaling can turn a teamfight at that point."
+        }
       ]
     },
     {
@@ -43640,6 +44411,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 7,
+          "topic": "laning",
+          "text": "Look for your lead before Zed hits six. Once he has R, he can burst you even if you’re ahead."
+        },
+        {
+          "at": 375,
+          "topic": "mechanics",
+          "text": "Mimic E to chain two roots. The extra time holding someone in place lets you cast another rotation."
+        },
+        {
+          "at": 1204,
+          "topic": "gameplan",
+          "text": "Even late, use W to get in range for Q and snap back. Repeated hits put targets in kill range."
+        }
       ]
     },
     {
@@ -43700,6 +44488,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1854,
+          "topic": "laning",
+          "text": "Punish Zed for using his shadow near your ally. Land E and mimic it to chain him twice."
+        },
+        {
+          "at": 2459,
+          "topic": "mechanics",
+          "text": "Land E before activating Zhonya’s. If the tether holds, the chain still deals damage during stasis."
+        },
+        {
+          "at": 2476,
+          "topic": "gameplan",
+          "text": "When far ahead, wait in an unwarded side brush to catch someone walking back to lane after respawning."
+        }
       ]
     },
     {
@@ -43759,6 +44564,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 26,
+          "topic": "laning",
+          "text": "When Sylas closes the gap, hit him with Q at point-blank range so more bolts connect."
+        },
+        {
+          "at": 127,
+          "topic": "mechanics",
+          "text": "Cast W after landing E to cover its long delay, or put it in a fleeing enemy’s path to force them back."
+        },
+        {
+          "at": 896,
+          "topic": "gameplan",
+          "text": "Throw W into distant fights. You can gain permanent health from both the hit and the enemy’s death."
+        }
       ]
     },
     {
@@ -43820,6 +44642,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 1497,
+          "topic": "laning",
+          "text": "If Sylas starts Q, step up for Q and autos at level one. He has no dash yet to punish you."
+        },
+        {
+          "at": 1979,
+          "topic": "mechanics",
+          "text": "If Sylas jumps in while he can’t steal your R, activate it to outheal him in the duel."
+        },
+        {
+          "at": 2543,
+          "topic": "gameplan",
+          "text": "Against a team of assassins, follow Rylai’s with Zhonya’s to survive their burst in fights."
+        }
       ]
     },
     {
@@ -43998,6 +44837,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 17,
+          "topic": "laning",
+          "text": "Aim Q around Naafiri’s wave. Each minion the ball passes through reduces the damage she takes."
+        },
+        {
+          "at": 648,
+          "topic": "mechanics",
+          "text": "Cast W as soon as Q connects. The two spells land together reliably, and the burst grows as you rank up W."
+        },
+        {
+          "at": 1356,
+          "topic": "gameplan",
+          "text": "Keep early pressure manageable, then play more aggressively at one item when you can cast spells repeatedly."
+        }
       ]
     },
     {
@@ -44058,6 +44914,18 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 1482,
+          "topic": "laning",
+          "text": "Measure your early lead in missed farm. Pressure Kassadin off last hits since a solo kill is unlikely."
+        },
+        {
+          "at": 2609,
+          "topic": "gameplan",
+          "text": "After Deathcap, look for a multi-target Shockwave in fights while Kassadin is farming toward level 16."
+        }
       ]
     },
     {
@@ -44116,6 +44984,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 92,
+          "topic": "laning",
+          "text": "Fear Orianna before starting your drain. If she trades back, a second drain can recover the health."
+        },
+        {
+          "at": 683,
+          "topic": "mechanics",
+          "text": "After ulting from fog, cast Q for double damage on the feared target, then silence them so they can’t Flash."
+        },
+        {
+          "at": 84,
+          "topic": "gameplan",
+          "text": "At six, use your effigies as sweepers to check for vision before channeling your ult out of sight."
+        }
       ]
     },
     {
@@ -44177,6 +45062,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1480,
+          "topic": "laning",
+          "text": "Poke with E and a few autos, then step back before Vex can land the last hit for Electrocute."
+        },
+        {
+          "at": 2079,
+          "topic": "mechanics",
+          "text": "After ulting onto Vex, keep chasing until she spends her fear. Starting W early lets her interrupt the drain."
+        },
+        {
+          "at": 2676,
+          "topic": "gameplan",
+          "text": "Deny vision around Baron and be ready to turn on anyone who walks in. Twitch without Cleanse is a Flash-Q target."
+        }
       ]
     },
     {
@@ -44576,6 +45478,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 16,
+          "topic": "laning",
+          "text": "Look for a level-two Electrocute trade if Syndra oversteps while Ezreal’s passive gives you extra attack speed."
+        },
+        {
+          "at": 726,
+          "topic": "mechanics",
+          "text": "With red buff, land Q on Syndra to slow her and make it easier to follow up with your burst."
+        },
+        {
+          "at": 322,
+          "topic": "gameplan",
+          "text": "Reassess your kill threat once Gunblade is complete. Its extra burst can turn a short trade into a kill."
+        }
       ]
     },
     {
@@ -44636,6 +45555,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1427,
+          "topic": "laning",
+          "text": "Watch for Orianna walking up to ward raptors at level one. Pantheon’s targeted stun lets you run her down."
+        },
+        {
+          "at": 1530,
+          "topic": "mechanics",
+          "text": "With Doran’s Blade, you can E forward and trade autos early even without setting up a W mark."
+        },
+        {
+          "at": 2825,
+          "topic": "gameplan",
+          "text": "Prioritize three-item Zeri in fights. Left alone, she can run through multiple teammates."
+        }
       ]
     },
     {
@@ -45012,6 +45948,18 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 174,
+          "topic": "laning",
+          "text": "Poke as Talon last-hits. Once he spends his abilities, weave in autos while he can’t trigger his bleed."
+        },
+        {
+          "at": 1232,
+          "topic": "gameplan",
+          "text": "Use a CS lead to leave lane for picks or dragon. You can afford to give back some farm for a bigger play."
+        }
       ]
     },
     {
@@ -45071,6 +46019,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 1937,
+          "topic": "laning",
+          "text": "Shove when LeBlanc spends W. If she jumps back in, walk into your wave to make the chain hard to land."
+        },
+        {
+          "at": 1560,
+          "topic": "mechanics",
+          "text": "Aim Lux’s snare at LeBlanc as she dashes forward. Catch her there and you can burst her back."
+        },
+        {
+          "at": 2798,
+          "topic": "gameplan",
+          "text": "Clear the wave with E and back well away when your team resets. Don’t keep pressing the lane alone."
+        }
       ]
     },
     {
@@ -45327,6 +46292,23 @@
       "summonerSpells": [
         4,
         3
+      ],
+      "tips": [
+        {
+          "at": 468,
+          "topic": "laning",
+          "text": "Ward Katarina’s route out of mid after she shoves. Even doubling back to dodge vision costs her roam time."
+        },
+        {
+          "at": 375,
+          "topic": "mechanics",
+          "text": "Consider attack speed boots even on lethality Jinx. A faster W cast makes your poke easier to land."
+        },
+        {
+          "at": 67,
+          "topic": "gameplan",
+          "text": "Rely on autos in lane and save the W poke strategy for sieges, where it’s easier to land with teammates nearby."
+        }
       ]
     },
     {
@@ -45374,6 +46356,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 1548,
+          "topic": "laning",
+          "text": "Trade with rockets early for the extra reach. Switch to minigun when you want attack speed and can get close."
+        },
+        {
+          "at": 2181,
+          "topic": "mechanics",
+          "text": "With Runaan’s, aim rockets at grouped enemies. Each extra bolt splashes too, so the damage can overlap."
+        },
+        {
+          "at": 1621,
+          "topic": "gameplan",
+          "text": "At three items, stay safe until your first passive reset. Tagging the target before it dies is enough."
+        }
       ]
     },
     {
@@ -45553,6 +46552,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 9,
+          "topic": "laning",
+          "text": "Trade autos while Vladimir draws minion fire, then back off before he can hit you with empowered Q."
+        },
+        {
+          "at": 1401,
+          "topic": "mechanics",
+          "text": "When a pursuer keeps sidestepping, hold Q until they’re too close to dodge. A miss lets them run you down."
+        },
+        {
+          "at": 948,
+          "topic": "gameplan",
+          "text": "Keep enough distance to Flash Hecarim’s ult. If he gets behind you, he can knock you into his team."
+        }
       ]
     },
     {
@@ -45612,6 +46628,18 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 1938,
+          "topic": "laning",
+          "text": "Farm from range when Fizz has his shark. Stepping up for the wave gives him a chance to kill you."
+        },
+        {
+          "at": 2679,
+          "topic": "gameplan",
+          "text": "Move your camera once you cast Lux’s R. Watching the laser land won’t change the shot and can cost you elsewhere."
+        }
       ]
     },
     {
@@ -45789,6 +46817,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 43,
+          "topic": "laning",
+          "text": "Poke Zed with Q and auto the marked target for a double strike that gives you a little health back."
+        },
+        {
+          "at": 78,
+          "topic": "mechanics",
+          "text": "Tap W for a quick trade, or hold it when locking your target down for longer matters more."
+        },
+        {
+          "at": 265,
+          "topic": "gameplan",
+          "text": "Even from behind, fight for the first reset on a fed carry so you can take over their champion."
+        }
       ]
     },
     {
@@ -45849,6 +46894,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1561,
+          "topic": "laning",
+          "text": "Wait for level three against Xerath. Once you can hide in the mist, look to catch him for an all-in."
+        },
+        {
+          "at": 1867,
+          "topic": "gameplan",
+          "text": "Even after a difficult start, look to fight around Wukong’s ultimate so you have an opening to go in."
+        }
       ]
     },
     {
@@ -46027,6 +47084,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 122,
+          "topic": "laning",
+          "text": "Wait for Ekko to blink onto you with E, then bubble him before he can trigger his passive and speed away."
+        },
+        {
+          "at": 616,
+          "topic": "mechanics",
+          "text": "With a spell pickup ready, follow your bubble into close range. Zoe’s W can trigger Deathfire Touch, too."
+        },
+        {
+          "at": 1017,
+          "topic": "gameplan",
+          "text": "Shove bot deep before rotating. Once the wave is pushing, group with your team to start the objective."
+        }
       ]
     },
     {
@@ -46086,6 +47160,18 @@
       "summonerSpells": [
         4,
         3
+      ],
+      "tips": [
+        {
+          "at": 1569,
+          "topic": "laning",
+          "text": "Be selective with Bubble against Katarina. Missing leaves you vulnerable, and even a hit can be hard to punish."
+        },
+        {
+          "at": 2051,
+          "topic": "gameplan",
+          "text": "Poke Katarina low enough that she hesitates to follow, then rotate first to give your team the advantage."
+        }
       ]
     },
     {
@@ -46505,6 +47591,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 24,
+          "topic": "laning",
+          "text": "Stealth as your minions get low. When Syndra steps up to farm, sidestep Q and open up with autos."
+        },
+        {
+          "at": 250,
+          "topic": "mechanics",
+          "text": "Stack poison with autos before using E. Add Ignite to finish an enemy who would barely survive the burst."
+        },
+        {
+          "at": 1117,
+          "topic": "gameplan",
+          "text": "Against tanks, keep reapplying poison. Its true damage lets AP Twitch kill them without rushing Void Staff."
+        }
       ]
     },
     {
@@ -46566,6 +47669,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1637,
+          "topic": "laning",
+          "text": "Start E against Fizz to punish him if he commits to a full Electrocute trade at level one."
+        },
+        {
+          "at": 1915,
+          "topic": "mechanics",
+          "text": "Return to mid in stealth after Fizz spends E. Look for the kill while his escape is down."
+        },
+        {
+          "at": 3443,
+          "topic": "gameplan",
+          "text": "Save Zhonya’s and summoners for the dive. Surviving and repositioning can waste both Fizz and Nocturne ults."
+        }
       ]
     },
     {
@@ -46625,6 +47745,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 28,
+          "topic": "laning",
+          "text": "Farm at range until level three against Viktor. Having E available lets you dash after landing your nails."
+        },
+        {
+          "at": 223,
+          "topic": "mechanics",
+          "text": "Near a turret, land your nails before you dash. Hit E, then quickly use the second E to get out of tower range."
+        },
+        {
+          "at": 1049,
+          "topic": "gameplan",
+          "text": "Aim R at enemies your teammates are fighting. They can trigger executes and earn you stacks while you hit someone else."
+        }
       ]
     },
     {
@@ -46684,6 +47821,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1938,
+          "topic": "laning",
+          "text": "Consider early anti-heal if you fall behind Vladimir. It limits his sustain between uses of Ignite."
+        },
+        {
+          "at": 2224,
+          "topic": "mechanics",
+          "text": "Wait for Vladimir to spend pool when his Flash is down, then check the execute threshold and throw your ult."
+        },
+        {
+          "at": 2294,
+          "topic": "gameplan",
+          "text": "Look for fights after finishing Lich Bane. Its extra on-hit damage pairs well with your dagger burst."
+        }
       ]
     },
     {
@@ -47104,6 +48258,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 112,
+          "topic": "laning",
+          "text": "If W misses Yone, stay at range and stick to autos. Wait for the next mark before committing to a trade."
+        },
+        {
+          "at": 1195,
+          "topic": "mechanics",
+          "text": "Throw W into a brush and listen. If the shot makes a sound and disappears early, it hit a hidden target."
+        },
+        {
+          "at": 875,
+          "topic": "gameplan",
+          "text": "Look for W on a fragile carry like Jinx. A single mark can set up enough burst to kill her in one combo."
+        }
       ]
     },
     {
@@ -47164,6 +48335,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1730,
+          "topic": "laning",
+          "text": "Build passive stacks by hitting the wave with Q, then land W into E and Q to trade with extra attack speed."
+        },
+        {
+          "at": 3169,
+          "topic": "gameplan",
+          "text": "Look for one of two openings in teamfights on burst Ezreal. Line up a multi-target R or pick off one enemy."
+        }
       ]
     },
     {
@@ -47223,6 +48406,18 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 31,
+          "topic": "laning",
+          "text": "Wait for Vladimir’s empowered Q to expire, then step up to poke with a rock."
+        },
+        {
+          "at": 1237,
+          "topic": "gameplan",
+          "text": "During a Baron siege in a side lane, use Weaver’s Wall behind the defenders to cut off their retreat."
+        }
       ]
     },
     {
@@ -47283,6 +48478,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 1692,
+          "topic": "laning",
+          "text": "Aim Q through low minions. Let the first rocks last-hit and the rest catch Sylas hiding behind the wave."
+        },
+        {
+          "at": 1649,
+          "topic": "mechanics",
+          "text": "Use W to throw enemies through E. The forced movement triggers the stun even if they never dash."
+        },
+        {
+          "at": 3227,
+          "topic": "gameplan",
+          "text": "Look to wall off enemies who lack a dash. Cutting their escape route can force Flash."
+        }
       ]
     },
     {
@@ -47460,6 +48672,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 26,
+          "topic": "laning",
+          "text": "Throw Q through the wave as Viktor steps up. He risks taking the return hit and drawing minion fire if he trades."
+        },
+        {
+          "at": 760,
+          "topic": "mechanics",
+          "text": "Before diving, check if you can secure a takedown. Ahri gets a heal and another ult dash to help her escape."
+        },
+        {
+          "at": 1355,
+          "topic": "gameplan",
+          "text": "Use R as a fight breaks out. The cooldown starts on the first cast, so it’s already ticking while you dash."
+        }
       ]
     },
     {
@@ -47520,6 +48749,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1723,
+          "topic": "laning",
+          "text": "Freeze while Nasus has no Teleport. Even if holding the wave costs health, a recall will cost him farm."
+        },
+        {
+          "at": 2631,
+          "topic": "gameplan",
+          "text": "Push for objectives such as dragon to get ahead before Nasus’s permanent Q stacks take over."
+        }
       ]
     },
     {
@@ -47650,7 +48891,7 @@
       "champion": "Nunu",
       "lane": "mid",
       "role": "mid",
-      "opponent": "Leblanc",
+      "opponent": "Zed",
       "patch": "16.21.1",
       "kda": {
         "kills": 11,
@@ -47689,9 +48930,9 @@
         "label": "Final scoreboard",
         "source": "https://www.youtube.com/watch?v=bQkF_hh-ZoI&t=1667s",
         "gameplayAt": 0,
-        "laneAt": 5,
+        "laneAt": 75,
         "scoreboardAt": 1667,
-        "notes": "Early mid footage and voiced mid matchup with LeBlanc. Full rune overlay and own victory progression showing Master 596 LP at 27:07.049. Dark Seal and Doran’s Ring are excluded.",
+        "notes": "Nunu trades with Zed in the mid wave. Zed’s portrait and shadow are visible at 1:15 in the upload. Full rune overlay and own victory progression showing Master 596 LP at 27:07.049. Dark Seal and Doran’s Ring are excluded.",
         "rankSource": "footage",
         "rankAt": 1627,
         "runeSource": "footage",
@@ -47701,6 +48942,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 125,
+          "topic": "laning",
+          "text": "At level one, roll W into the caster minions and recast as the snowball touches them to clear the back line."
+        },
+        {
+          "at": 710,
+          "topic": "gameplan",
+          "text": "Sweep a brush before setting up an ambush. Let enemies walk into a fully charged ult for huge damage."
+        }
       ]
     },
     {
@@ -47762,6 +49015,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1688,
+          "topic": "laning",
+          "text": "If Talon hangs back, roll into the wave. Dodge the return of his W to deny his three-hit bleed."
+        },
+        {
+          "at": 1909,
+          "topic": "mechanics",
+          "text": "Start W as Talon dashes at you with Q. He jumps straight into the knockup and struggles to finish his combo."
+        },
+        {
+          "at": 2465,
+          "topic": "gameplan",
+          "text": "Shove mid and rotate immediately. Keep rolling to fights in other lanes to spread your lead."
+        }
       ]
     },
     {
@@ -47984,6 +49254,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 179,
+          "topic": "laning",
+          "text": "Trade after Syndra uses her stun, but expect her to hit back hard before you finish Lich Bane."
+        },
+        {
+          "at": 200,
+          "topic": "mechanics",
+          "text": "To shove, nail the caster minions, detonate with E and use the reset to dash back to safety."
+        },
+        {
+          "at": 350,
+          "topic": "gameplan",
+          "text": "Leave lane for early skirmishes. E resets let you chase down multiple kills even with few items."
+        }
       ]
     },
     {
@@ -48044,6 +49331,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 918,
+          "topic": "laning",
+          "text": "Farm until level two. Aurora only needs one auto after both Q hits to trigger her passive if you run at her."
+        },
+        {
+          "at": 1651,
+          "topic": "mechanics",
+          "text": "With enough nails on Aurora to kill, delay E and check that R lands. She may Flash out of the combo."
+        },
+        {
+          "at": 2399,
+          "topic": "gameplan",
+          "text": "Put nails into the wave and detonate them with E to clear it quickly and buy time to roam."
+        }
       ]
     },
     {
@@ -48104,6 +49408,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 123,
+          "topic": "laning",
+          "text": "Hook Senna when she steps up to cancel Jhin’s recall. A delayed base could cost him a wave against a freeze."
+        },
+        {
+          "at": 243,
+          "topic": "mechanics",
+          "text": "Watch how your target dodges. If they keep walking straight, stop aiming your hooks for a sidestep."
+        },
+        {
+          "at": 1414,
+          "topic": "gameplan",
+          "text": "Look for hooks that lead to a turret or neutral objective. Even burning Flash before a fight has value."
+        }
       ]
     },
     {
@@ -48163,6 +49484,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1705,
+          "topic": "laning",
+          "text": "Hook Leona when Ezreal is too far away to help her. Pulling her in with him nearby can backfire."
+        },
+        {
+          "at": 2061,
+          "topic": "mechanics",
+          "text": "Throw fewer hooks at Ezreal while he has his blink. An unexpected hook can catch him slow to react."
+        },
+        {
+          "at": 2501,
+          "topic": "gameplan",
+          "text": "Set up vision around objectives, then sit on it to catch a flanker or hook whoever walks in first."
+        }
       ]
     },
     {
@@ -48341,6 +49679,23 @@
       "summonerSpells": [
         4,
         3
+      ],
+      "tips": [
+        {
+          "at": 60,
+          "topic": "laning",
+          "text": "When using E on a turret, hold the last hit if the blast would clip Kassadin and draw turret aggro."
+        },
+        {
+          "at": 28,
+          "topic": "mechanics",
+          "text": "Stack E with autos until it bursts early. Fully detonating the charge gives you another Rocket Jump."
+        },
+        {
+          "at": 358,
+          "topic": "gameplan",
+          "text": "If Kassadin keeps jumping out of kill range, hit his turret, push him back again and repeat."
+        }
       ]
     },
     {
@@ -48400,6 +49755,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 1704,
+          "topic": "laning",
+          "text": "Let Alistar start the fight, then counter with Lulu. Jumping in first gives him an easy combo."
+        },
+        {
+          "at": 1657,
+          "topic": "mechanics",
+          "text": "After jumping in, stack E with autos and abilities. Detonating the charge resets W so you can jump back out."
+        },
+        {
+          "at": 2440,
+          "topic": "gameplan",
+          "text": "Put E on towers when sieging. Tristana can turn a lead into quick turret damage."
+        }
       ]
     },
     {
@@ -48460,6 +49832,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 39,
+          "topic": "laning",
+          "text": "Wear Locke down with repeated Qs before looking for a solo kill. Orianna’s early poke adds up slowly."
+        },
+        {
+          "at": 90,
+          "topic": "mechanics",
+          "text": "Aim Q so the enemy champion is the first target hit. The ball deals less damage after passing through minions."
+        },
+        {
+          "at": 909,
+          "topic": "gameplan",
+          "text": "Follow Leona or Wukong’s engage with Shockwave, then W. The pull sets up W on several squishy targets."
+        }
       ]
     },
     {
@@ -48519,6 +49908,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 1711,
+          "topic": "laning",
+          "text": "Poke Yone with Q before level three. After that, he can shield and use E to trade with Q3 ready."
+        },
+        {
+          "at": 1972,
+          "topic": "mechanics",
+          "text": "When Yone stands between you and the ball, bring it back through him for another hit."
+        },
+        {
+          "at": 2726,
+          "topic": "gameplan",
+          "text": "When ahead, look for grouped carries. One Shockwave combo can take out both squishy targets."
+        }
       ]
     },
     {
@@ -48567,6 +49973,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 83,
+          "topic": "laning",
+          "text": "Try stepping forward to dodge Cassiopeia’s Q while farming stacks. Backing up can put you right in it."
+        },
+        {
+          "at": 1333,
+          "topic": "mechanics",
+          "text": "Cage enemies in narrow spaces where there’s little room to dodge, then drop W and Q into the gap."
+        },
+        {
+          "at": 1487,
+          "topic": "gameplan",
+          "text": "Once you’ve stacked enough AP, a single Q can trigger your movement speed rune and help you escape a gank."
+        }
       ]
     },
     {
@@ -48616,6 +50039,18 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 1757,
+          "topic": "laning",
+          "text": "Ward to spot Singed’s roams and keep farming under your turret. Following him can cost too much CS."
+        },
+        {
+          "at": 1894,
+          "topic": "gameplan",
+          "text": "Keep chipping Singed down even if you can’t kill him. Forcing recalls stops him from helping other lanes."
+        }
       ]
     },
     {
@@ -48795,6 +50230,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 16,
+          "topic": "laning",
+          "text": "Auto Yasuo after each dash to collect the bonus passive damage. There’s no cooldown on marking him again."
+        },
+        {
+          "at": 306,
+          "topic": "mechanics",
+          "text": "Save E for when your fear is ready. Poke with Q on its own while you wait."
+        },
+        {
+          "at": 408,
+          "topic": "gameplan",
+          "text": "Aim R at a priority target you can burst down, then use the reset to pick off the next one."
+        }
       ]
     },
     {
@@ -48854,6 +50306,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1747,
+          "topic": "laning",
+          "text": "Sidestep Akshan’s Q and deny his third hit. Without the shield, you can trade back on even terms."
+        },
+        {
+          "at": 2216,
+          "topic": "mechanics",
+          "text": "Consider Luden’s over Malignance when you want extra damage on Vex’s basic spells as well as her ult."
+        },
+        {
+          "at": 2920,
+          "topic": "gameplan",
+          "text": "Look for R as Tristana jumps in or Akshan swings forward. Their dashes give Vex chances to trigger her passive."
+        }
       ]
     },
     {
@@ -48912,6 +50381,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 153,
+          "topic": "laning",
+          "text": "Stay at the edge of XP range and farm from afar. If Fizz walks at you, poke him with Q."
+        },
+        {
+          "at": 9,
+          "topic": "mechanics",
+          "text": "Don’t rely on the cage alone to stop Fizz. He can jump over the wall while untargetable with E."
+        },
+        {
+          "at": 1384,
+          "topic": "gameplan",
+          "text": "Play slow around your bruisers in fights. Stay close enough for them to lock down anyone who dives you."
+        }
       ]
     },
     {
@@ -48973,6 +50459,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 1746,
+          "topic": "laning",
+          "text": "Trade a few autos while Syndra’s Q is down, then back out before she has it ready again."
+        },
+        {
+          "at": 2486,
+          "topic": "mechanics",
+          "text": "If caught in a side lane, cage yourself and follow the stun with W and Q to trigger your movement speed rune."
+        },
+        {
+          "at": 2001,
+          "topic": "gameplan",
+          "text": "When mana runs low, spend it stacking AP on the wave. Poking Syndra can leave you too dry to stack."
+        }
       ]
     },
     {
@@ -49185,6 +50688,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 190,
+          "topic": "laning",
+          "text": "Let Malphite use Q before committing W. The speed he steals can otherwise get him out of the chains."
+        },
+        {
+          "at": 82,
+          "topic": "mechanics",
+          "text": "Time your later Qs with the pull into the center of W. The second and third swings hit hardest."
+        },
+        {
+          "at": 1216,
+          "topic": "gameplan",
+          "text": "Block Malphite’s approach to your team. Forcing him to ult early takes away the enemy’s big engage."
+        }
       ]
     },
     {
@@ -49245,6 +50765,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 2057,
+          "topic": "laning",
+          "text": "Max Q first into Vayne so you can farm at range while the wave comes back, even on tank Cho’Gath."
+        },
+        {
+          "at": 3193,
+          "topic": "mechanics",
+          "text": "Use all three E autos on high-health targets. Every Feast stack increases the percent health damage per hit."
+        },
+        {
+          "at": 2922,
+          "topic": "gameplan",
+          "text": "Once you have six minion stacks, use Feast on champions, dragon or Baron to keep stacking."
+        }
       ]
     },
     {
@@ -49474,6 +51011,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 51,
+          "text": "If Jayce gets level two first, wait for your own level two so you can Bubble him when he jumps in."
+        },
+        {
+          "topic": "mechanics",
+          "at": 70,
+          "text": "Keep weaving in passive autos against Jayce. Those repeated hits can win the trade even when your spells miss."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1042,
+          "text": "Set up early at dragon for a better Bubble angle. Let Talon reach the backline while you look for sleeps."
+        }
       ]
     },
     {
@@ -49521,6 +51075,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 1840,
+          "text": "When Anivia leaves without Teleport, stick to last-hits so she loses farm while you save for a better buy."
+        },
+        {
+          "topic": "mechanics",
+          "at": 2029,
+          "text": "When you need to clear quickly, aim for the back row of minions first."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1728,
+          "text": "Don’t commit to a kill just because Anivia is low. Zoe struggles to finish the egg once her initial burst is spent."
+        }
       ]
     },
     {
@@ -49580,6 +51151,18 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 26,
+          "topic": "laning",
+          "text": "Move away from dying minions. Taliyah’s first rock can kill your cover and the next four can hit you."
+        },
+        {
+          "at": 150,
+          "topic": "gameplan",
+          "text": "Consider Rod of Ages over Luden’s against Talon. Early kill pressure costs you the health to survive his burst."
+        }
       ]
     },
     {
@@ -49640,6 +51223,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 1934,
+          "topic": "laning",
+          "text": "While Kayle is melee, line up Q to hit a minion and her together. Aim for ten stacks a minute early."
+        },
+        {
+          "at": 2346,
+          "topic": "mechanics",
+          "text": "Once Kayle is caged, keep W’s circle inside the cage edge to leave her less room to dodge."
+        },
+        {
+          "at": 3039,
+          "topic": "gameplan",
+          "text": "Late game, look for a clean W into Q on whoever you can catch. That combo can kill most targets outright."
+        }
       ]
     },
     {
@@ -49701,6 +51301,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 14,
+          "text": "Push Lux under tower early. If she steps past the wave to auto you, your caster minions can punish her."
+        },
+        {
+          "topic": "mechanics",
+          "at": 49,
+          "text": "Watch which minion Lux wants next. Center W on her as she stops to last-hit for the extra damage."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1090,
+          "text": "When your team is split up, skip the rotation into a fight where getting caught on the way would kill you."
+        }
       ]
     },
     {
@@ -49709,7 +51326,7 @@
       "champion": "Xerath",
       "lane": "mid",
       "role": "mid",
-      "opponent": "Lux",
+      "opponent": "Anivia",
       "patch": "16.14.1",
       "kda": {
         "kills": 7,
@@ -49752,7 +51369,7 @@
         "gameplayAt": 1759,
         "laneAt": 1844,
         "scoreboardAt": 3771,
-        "notes": "This second game has a different Lux player, identified by model and the early target callouts. No full page appears in the second opening and its scoreboard shows the first game’s First Strike and Sorcery paths. The personal progression shows Master at 567 LP. Arena round 1 appears at 1:03:39 and round 8 at 1:18:38.",
+        "notes": "Xerath lanes against Anivia at 30:44 in the upload. The selected target at 31:30 confirms Anivia, matching the commentary about her egg. No full page appears in the second opening and its scoreboard shows the first game’s First Strike and Sorcery paths. The personal progression shows Master at 567 LP. Arena round 1 appears at 1:03:39 and round 8 at 1:18:38.",
         "rankSource": "footage",
         "rankAt": 3769,
         "runePageAbsent": true,
@@ -49763,6 +51380,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 2048,
+          "text": "Keep trades short and at max range. Even trades favor Anivia while she still has her egg and can keep dealing damage."
+        },
+        {
+          "topic": "mechanics",
+          "at": 1885,
+          "text": "When it’s safe to step in, use your passive auto on a champion for twice the mana you’d get from hitting a minion."
+        },
+        {
+          "topic": "gameplan",
+          "at": 3528,
+          "text": "After a few picks, take Baron if Lux can clear the whole wave from safety and stop a push to end."
+        }
       ]
     },
     {
@@ -49882,6 +51516,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 66,
+          "topic": "laning",
+          "text": "Hold your spells to punish Sylas when he dives. If he spends E dodging your slow, he loses his way in."
+        },
+        {
+          "at": 1322,
+          "topic": "mechanics",
+          "text": "Aim R to force a retreating enemy to sidestep. Even a miss can give your teammates time to catch up."
+        },
+        {
+          "at": 866,
+          "topic": "gameplan",
+          "text": "After shoving mid, look for a play top if the bot fight is already decided by the time you can arrive."
+        }
       ]
     },
     {
@@ -49943,6 +51594,23 @@
       "summonerSpells": [
         4,
         1
+      ],
+      "tips": [
+        {
+          "at": 1899,
+          "topic": "laning",
+          "text": "Wait for Twisted Fate to step up for a last hit, cast as he commits, then auto to trigger Lux’s passive."
+        },
+        {
+          "at": 2016,
+          "topic": "mechanics",
+          "text": "Cleanse the gold card and check Twisted Fate’s health. If he’s low, you can turn the dive with one combo."
+        },
+        {
+          "at": 2823,
+          "topic": "gameplan",
+          "text": "Watch the jungle brush after a wave gets shoved. Urgot can wait there to catch you rotating and kill you with a flip."
+        }
       ]
     },
     {
@@ -50124,6 +51792,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 407,
+          "topic": "laning",
+          "text": "Wait out Syndra’s stun and Senna’s mist before closing the gap. Then you have room for repeated autos."
+        },
+        {
+          "at": 308,
+          "topic": "mechanics",
+          "text": "Use E to start the chase, then activate R to reset E and dash after the target."
+        },
+        {
+          "at": 832,
+          "topic": "gameplan",
+          "text": "With Runaan’s, attack grouped enemies. The extra bolts spread your damage through the whole cluster."
+        }
       ]
     },
     {
@@ -50184,6 +51869,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 2081,
+          "topic": "laning",
+          "text": "For a short trade, attack, dash with E and attack again to get the extra magic damage on the second hit."
+        },
+        {
+          "at": 2171,
+          "topic": "mechanics",
+          "text": "Save your uncharged right-click for targets near death. It does little damage until they reach execute range."
+        },
+        {
+          "at": 3169,
+          "topic": "gameplan",
+          "text": "Fit a Last Whisper upgrade into your crit build. Even an enemy’s base armor gives penetration plenty of value."
+        }
       ]
     },
     {
@@ -50483,6 +52185,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 91,
+          "topic": "laning",
+          "text": "Trade autos at level two even if you both drop to half. A level lead and a W hit can turn that into a kill."
+        },
+        {
+          "at": 118,
+          "topic": "mechanics",
+          "text": "Focus repeated Qs on a single minion to hit level three first and punish Sylas before he levels up."
+        },
+        {
+          "at": 1542,
+          "topic": "gameplan",
+          "text": "Fight from W–Q range. You can threaten a kill every time W comes back without blinking deep into the fight."
+        }
       ]
     },
     {
@@ -50543,6 +52262,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1928,
+          "topic": "laning",
+          "text": "Follow a Q hit with a few autos. Even before level two, that short sequence can take a chunk out of Sylas."
+        },
+        {
+          "at": 2866,
+          "topic": "mechanics",
+          "text": "Anticipate Sylas’s counterattack. If he jumps at you after your combo, he has to come in a straight line."
+        },
+        {
+          "at": 3517,
+          "topic": "gameplan",
+          "text": "Wait for allied crowd control before blinking forward. Otherwise Kha’Zix can reset his jump and land on you."
+        }
       ]
     },
     {
@@ -51074,6 +52810,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 20,
+          "topic": "laning",
+          "text": "Hit all three melee minions with your passive to get the first shove and make farming harder for Veigar."
+        },
+        {
+          "at": 475,
+          "topic": "mechanics",
+          "text": "Clip minions with a wing of Q and aim the center at your opponent to push and poke in one cast."
+        },
+        {
+          "at": 1229,
+          "topic": "gameplan",
+          "text": "Set up vision at objectives when your team’s ults are ready and make the enemy walk into you."
+        }
       ]
     },
     {
@@ -51135,6 +52888,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1796,
+          "topic": "laning",
+          "text": "Aim Q through the whole wave to break Veigar’s freeze. You can afford some poke to get the crash."
+        },
+        {
+          "at": 2105,
+          "topic": "mechanics",
+          "text": "Track Veigar’s Flash. When it’s down, cast R on Jarvan as he ults Veigar to chain your crowd control."
+        },
+        {
+          "at": 2429,
+          "topic": "gameplan",
+          "text": "With the stronger early team, lock down objectives while ahead so Veigar has less room to outscale you."
+        }
       ]
     },
     {
@@ -51301,6 +53071,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 168,
+          "topic": "laning",
+          "text": "Keep poking Lissandra with bombs. Enough repeated hits put her in range of a solo kill."
+        },
+        {
+          "at": 742,
+          "topic": "mechanics",
+          "text": "Double-bomb a caster minion next to your opponent. Killing it detonates both bombs immediately."
+        },
+        {
+          "at": 1849,
+          "topic": "gameplan",
+          "text": "When fed in a side lane, bait a two-man dive. Stun the divers as you cast R on yourself to turn the fight."
+        }
       ]
     },
     {
@@ -51361,6 +53148,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 2008,
+          "topic": "laning",
+          "text": "Punish Jayce with a double bomb when he jumps toward you with hammer Q."
+        },
+        {
+          "at": 2198,
+          "topic": "mechanics",
+          "text": "If Jayce tries to freeze, keep double-bombing the wave to break it as your mana pool grows."
+        },
+        {
+          "at": 3076,
+          "topic": "gameplan",
+          "text": "Play around Zeri in fights. Keep her alive first, then speed her up so she can chase down stragglers."
+        }
       ]
     },
     {
@@ -51421,6 +53225,18 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 35,
+          "topic": "laning",
+          "text": "Watch your low-health minions and throw E as Viktor last-hits. Stay out of range of the auto after his Q."
+        },
+        {
+          "at": 1160,
+          "topic": "gameplan",
+          "text": "Keep your distance in fights. If a fight is lost, disengage so you’re still alive to clear the next wave."
+        }
       ]
     },
     {
@@ -51481,6 +53297,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 2302,
+          "topic": "laning",
+          "text": "Once Viktor is in kill range and can’t burst you back, stand in front of the wave to punish him for farming."
+        },
+        {
+          "at": 2749,
+          "topic": "mechanics",
+          "text": "Follow Lee Sin’s kick with E into R. His displacement can line up both spells on a carry like Draven."
+        },
+        {
+          "at": 2261,
+          "topic": "gameplan",
+          "text": "Look for fights around objectives against teams with several marksmen. Lux has plenty of targets she can burst."
+        }
       ]
     },
     {
@@ -51663,6 +53496,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 29,
+          "topic": "laning",
+          "text": "If Lux is guaranteed to proc her passive, trade an auto back. Doran’s Blade still gives you solid damage."
+        },
+        {
+          "at": 110,
+          "topic": "mechanics",
+          "text": "Mark Lux with W and E forward. Use the attack speed from landing spells to weave in autos, then finish with Q."
+        },
+        {
+          "at": 1705,
+          "topic": "gameplan",
+          "text": "Run Gathering Storm on AP Ezreal to keep threatening one-shots as the game goes late."
+        }
       ]
     },
     {
@@ -51722,6 +53572,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1950,
+          "topic": "laning",
+          "text": "Before using E without a W mark, find an angle where Zed is the closest target so the bolt hits him."
+        },
+        {
+          "at": 2554,
+          "topic": "mechanics",
+          "text": "Respect Zed’s R after six. He can dodge the E bolt that would normally detonate your W mark."
+        },
+        {
+          "at": 2941,
+          "topic": "gameplan",
+          "text": "Burst squishy targets with Gunblade and Ignite. Zed’s armor boots do little against this AP build."
+        }
       ]
     },
     {
@@ -51782,6 +53649,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 88,
+          "topic": "laning",
+          "text": "Use Q and two autos to proc Electrocute at levels one and two. Look for the Ignite all-in at three."
+        },
+        {
+          "at": 1553,
+          "topic": "mechanics",
+          "text": "Mark turrets with W before you auto them. Its AP scaling lets one hit take a big chunk of the tower."
+        },
+        {
+          "at": 1066,
+          "topic": "gameplan",
+          "text": "Bring Sweeper to objective fights. Look for an unseen angle to burst someone in the jungle."
+        }
       ]
     },
     {
@@ -51842,6 +53726,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2160,
+          "topic": "laning",
+          "text": "Track the jungler before blinking in for a trade. Even with E maxed, the cooldown leaves you exposed to ganks."
+        },
+        {
+          "at": 2325,
+          "topic": "mechanics",
+          "text": "Try R to finish a low LeBlanc. If she spends a dash or Flash dodging it, look for a follow-up E trade."
+        },
+        {
+          "at": 3149,
+          "topic": "gameplan",
+          "text": "Drop the chase after missing your spells near dragon. A pick on Twitch just before it spawns is worth more."
+        }
       ]
     },
     {
@@ -52023,6 +53924,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 79,
+          "topic": "laning",
+          "text": "Angle Q so its split can last-hit two minions. The mana refund covers roughly the cost of the cast."
+        },
+        {
+          "at": 268,
+          "topic": "mechanics",
+          "text": "Trigger your three-hit passive before channeling R so the beam deals true damage from the start."
+        },
+        {
+          "at": 646,
+          "topic": "gameplan",
+          "text": "Keep clear of divers and line up W and R through grouped enemies. Vel’Koz struggles to peel for himself."
+        }
       ]
     },
     {
@@ -52031,7 +53949,7 @@
       "champion": "Velkoz",
       "lane": "mid",
       "role": "mid",
-      "opponent": "Hwei",
+      "opponent": "Smolder",
       "patch": "16.20.1",
       "kda": {
         "kills": 12,
@@ -52072,9 +53990,9 @@
         "label": "Final game HUD",
         "source": "https://www.youtube.com/watch?v=v-o5X7MV-Xo&t=5884s",
         "gameplayAt": 3673,
-        "laneAt": 3687,
+        "laneAt": 3770,
         "finalHudAt": 5884,
-        "notes": "A second Rift game begins after Arena, under the creator’s Bonus Scrapped Velkoz Mid chapter. Hwei is visible in mid and is identified in chat. No second full rune page or personal rank screen is shown. The final live HUD shows 12/5/11, and the allied Nexus explodes at 5887.43 before the video cuts to black. Patch is inferred from the upload window.",
+        "notes": "A second Rift game begins after Arena, under the creator’s Bonus Scrapped Velkoz Mid chapter. Vel’Koz trades with Smolder mid at 1:02:50 and 1:05:25 in the upload. The selected portrait and opening commentary confirm Smolder. No second full rune page or personal rank screen is shown. The final live HUD shows 12/5/11, and the allied Nexus explodes at 5887.43 before the video cuts to black. Patch is inferred from the upload window.",
         "runePageAbsent": true,
         "rankSource": "same-video",
         "rankFromSeconds": 0,
@@ -52085,6 +54003,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 3925,
+          "topic": "laning",
+          "text": "Look for a knockup if Smolder keeps walking up as you approach six. You may have enough damage without using R."
+        },
+        {
+          "at": 5540,
+          "topic": "mechanics",
+          "text": "Send out Q before you ult. The beam’s slow can hold the target in the path of your projectile."
+        },
+        {
+          "at": 4722,
+          "topic": "gameplan",
+          "text": "Before the soul fight, wait for your team to group. You need your allies’ crowd control and your poke together."
+        }
       ]
     },
     {
@@ -52145,6 +54080,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 40,
+          "topic": "laning",
+          "text": "If Locke lands his daggers, stay out of auto range to deny the detonation and keep farming."
+        },
+        {
+          "at": 25,
+          "topic": "mechanics",
+          "text": "Land an auto after dashing with E, even on a minion. Getting that hit shortens the cooldown."
+        },
+        {
+          "at": 233,
+          "topic": "gameplan",
+          "text": "When enemies crowd into your mist, aim Q and R through several at once. The extra passive healing can turn a fight."
+        }
       ]
     },
     {
@@ -52205,6 +54157,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2377,
+          "topic": "laning",
+          "text": "At six, let Tristana push close to your turret. Slow her with R so you have a long lane to chase her down."
+        },
+        {
+          "at": 3743,
+          "topic": "gameplan",
+          "text": "Before dragon, push a top wave and rotate, or keep pressuring top to draw someone away from your team."
+        }
       ]
     },
     {
@@ -52445,6 +54409,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 56,
+          "topic": "laning",
+          "text": "Mix Q between autos and save your fourth shot for a wounded target to get more missing-health damage."
+        },
+        {
+          "at": 874,
+          "topic": "mechanics",
+          "text": "Trap the enemy’s path and have W ready. Root them over the trap so it explodes as you step up for a fourth shot."
+        },
+        {
+          "at": 1248,
+          "topic": "gameplan",
+          "text": "Ping your approach so teammates know to engage. The moment you land a root, open up with your ult."
+        }
       ]
     },
     {
@@ -52505,6 +54486,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 2224,
+          "topic": "laning",
+          "text": "Aim Q at low minions near Swain. Killing them on the way makes the bounce hit him harder."
+        },
+        {
+          "at": 2434,
+          "topic": "mechanics",
+          "text": "Root enemies on top of your traps to keep them there long enough for the delayed explosion."
+        },
+        {
+          "at": 2615,
+          "topic": "gameplan",
+          "text": "When Swain gives you mid priority, check the side lanes for low targets you can finish with Curtain Call."
+        }
       ]
     },
     {
@@ -52566,6 +54564,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 332,
+          "topic": "laning",
+          "text": "Trade with Q and hold bubble for Locke’s jump. Give him space while bubble is down."
+        },
+        {
+          "at": 1202,
+          "topic": "mechanics",
+          "text": "Use dropped spells quickly for extra W damage. Keep one in reserve if you need the mobility."
+        },
+        {
+          "at": 1425,
+          "topic": "gameplan",
+          "text": "Once you have a lead at one or two items, hunt for picks around the next objective before the fight starts."
+        }
       ]
     },
     {
@@ -52627,6 +54642,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2226,
+          "topic": "laning",
+          "text": "Watch for Sylas’s chain and throw your bubble as he casts it. His engage gives you a clear shot."
+        },
+        {
+          "at": 2336,
+          "topic": "mechanics",
+          "text": "Ignite a wounded Sylas early in the all-in to cut his W healing, then pick up any spells he burns to escape."
+        },
+        {
+          "at": 3959,
+          "topic": "gameplan",
+          "text": "Use soul point to force a fight. An enemy team that’s behind has to risk losing a fight or giving up soul."
+        }
       ]
     },
     {
@@ -52804,6 +54836,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 68,
+          "topic": "laning",
+          "text": "Poke Katarina repeatedly with E. When you can step up, add Q and the empowered auto."
+        },
+        {
+          "at": 211,
+          "topic": "mechanics",
+          "text": "Upgrade E first to clear waves, then Q for the movement speed that lets you kite."
+        },
+        {
+          "at": 708,
+          "topic": "gameplan",
+          "text": "Play for objective fights around level 11. Drop Gravity Field on yourself to catch anyone who dives you."
+        }
       ]
     },
     {
@@ -52866,6 +54915,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 2178,
+          "topic": "laning",
+          "text": "Save Q for trading with Ahri. Follow with an auto while the shield absorbs some of her return damage."
+        },
+        {
+          "at": 4102,
+          "topic": "mechanics",
+          "text": "Use Zhonya’s as Ahri dashes in, before her charm can land. Your storm keeps dealing damage during stasis."
+        },
+        {
+          "at": 2838,
+          "topic": "gameplan",
+          "text": "Hold your ult if your team can already finish Jarvan. Save the storm for someone who will survive the first burst."
+        }
       ]
     },
     {
@@ -53106,6 +55172,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 16,
+          "topic": "laning",
+          "text": "Secure the melee minions and crash the wave against Nunu. He wants to shove repeatedly and roam."
+        },
+        {
+          "at": 1349,
+          "topic": "mechanics",
+          "text": "When Nunu rolls in, aim Charm at him to interrupt the snowball and open up a window for autos."
+        },
+        {
+          "at": 71,
+          "topic": "gameplan",
+          "text": "On AD Ahri, use ult dashes to peel for yourself and keep attacking to stack Lethal Tempo in fights."
+        }
       ]
     },
     {
@@ -53154,6 +55237,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 2051,
+          "topic": "laning",
+          "text": "Keep trades short against Akshan. If he wastes his swing, punish with an auto and W."
+        },
+        {
+          "at": 2480,
+          "topic": "mechanics",
+          "text": "Charm Zac midair to stop his jump. Cast as you see him coming so Charm lands before the knockup."
+        },
+        {
+          "at": 3753,
+          "topic": "gameplan",
+          "text": "Disengage after killing Zac and Yone if Akshan can finish you. Giving him that kill revives them both."
+        }
       ]
     },
     {
@@ -53670,6 +55770,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 97,
+          "topic": "laning",
+          "text": "Shroud as soon as Cassiopeia lands Q so she can’t keep hitting you with E while you’re poisoned."
+        },
+        {
+          "at": 1336,
+          "topic": "mechanics",
+          "text": "Mark your shroud with E before hitting the turret. Recast to escape before Cassiopeia locks you down."
+        },
+        {
+          "at": 1536,
+          "topic": "gameplan",
+          "text": "Set up on a flank before the fight. Akali can catch a target or clean up from an unexpected angle."
+        }
       ]
     },
     {
@@ -53731,6 +55848,18 @@
       "summonerSpells": [
         4,
         1
+      ],
+      "tips": [
+        {
+          "at": 2457,
+          "topic": "laning",
+          "text": "At six, all-in when Zoe steps forward and misses her bubble. You can also go in if you have Cleanse."
+        },
+        {
+          "at": 3439,
+          "topic": "gameplan",
+          "text": "Against auto attackers, stay in shroud until your abilities come back. They need you to show yourself to hit you."
+        }
       ]
     },
     {
@@ -53792,6 +55921,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 156,
+          "topic": "laning",
+          "text": "If you hook Braum in lane, knock him up immediately and back away before he can turn the trade."
+        },
+        {
+          "at": 565,
+          "topic": "mechanics",
+          "text": "Fit in autos while your ult is ready. Each one adds a shock, and a few hits add up quickly."
+        },
+        {
+          "at": 2151,
+          "topic": "gameplan",
+          "text": "With an inhibitor down, wait for someone to answer the super minions before looking for a fight."
+        }
       ]
     },
     {
@@ -53852,6 +55998,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2283,
+          "topic": "laning",
+          "text": "Hold Q at level one if the angle is poor. Missing gives Jinx and Karma 20 seconds to pressure your carry."
+        },
+        {
+          "at": 2370,
+          "topic": "mechanics",
+          "text": "Aim just past the edge of a minion. A champion’s wider hitbox can still catch the hook from behind it."
+        },
+        {
+          "at": 2562,
+          "topic": "gameplan",
+          "text": "After buying early Swifties, path through mid to set up vision and keep your roam options open."
+        }
       ]
     },
     {
@@ -53913,6 +56076,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 37,
+          "topic": "laning",
+          "text": "Consider starting E into Vex. Dash onto her as she casts to dodge the spell and start a close trade."
+        },
+        {
+          "at": 1404,
+          "topic": "gameplan",
+          "text": "Look for a multi-target ult in the jungle, but spend it on Xerath alone if that secures a key kill."
+        }
       ]
     },
     {
@@ -53962,6 +56137,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2555,
+          "topic": "laning",
+          "text": "If Sylas dives you, stay hidden in grass Q long enough for turret damage to ramp up before hitting back."
+        },
+        {
+          "at": 2666,
+          "topic": "mechanics",
+          "text": "Start trades with E, then weave in autos and swap elements to finish targets with Conqueror."
+        },
+        {
+          "at": 3490,
+          "topic": "gameplan",
+          "text": "Look for fights at dragon. Your ultimate can stun across the river even when enemies are far from a wall."
+        }
       ]
     },
     {
@@ -54022,6 +56214,18 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 62,
+          "topic": "laning",
+          "text": "Bounce Q onto Galio to soften him up. Land the fourth shot once he’s hurt for more missing-health damage."
+        },
+        {
+          "at": 898,
+          "topic": "gameplan",
+          "text": "Avoid dueling a faster marksman until you can kill in a few crits. They can keep shooting while you reload."
+        }
       ]
     },
     {
@@ -54081,6 +56285,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 2537,
+          "topic": "laning",
+          "text": "Bounce Q through low minions into Zeri. Each minion the grenade kills increases the poke damage."
+        },
+        {
+          "at": 2979,
+          "topic": "mechanics",
+          "text": "On movement-speed Jhin, count on the fourth shot for a guaranteed crit speed boost if the first three miss out."
+        },
+        {
+          "at": 2819,
+          "topic": "gameplan",
+          "text": "If walking into a fight is unsafe, use Curtain Call from range. Its shots hit harder as enemies get low."
+        }
       ]
     },
     {
@@ -54089,7 +56310,7 @@
       "champion": "Leblanc",
       "lane": "mid",
       "role": "mid",
-      "opponent": "Karthus",
+      "opponent": "Viktor",
       "patch": "16.17.1",
       "kda": {
         "kills": 19,
@@ -54130,9 +56351,9 @@
         "label": "Final scoreboard",
         "source": "https://www.youtube.com/watch?v=q9G5zBCGeMw&t=2578s",
         "gameplayAt": 0,
-        "laneAt": 50,
+        "laneAt": 90,
         "scoreboardAt": 2578,
-        "notes": "LeBlanc faces Karthus in the mid wave. Her own Progression shows Grandmaster 1,190 LP. The victory board verifies all six completed items and the final KDA. Patch is inferred from the upload window.",
+        "notes": "LeBlanc faces Viktor in the mid wave at 1:59 in game. His selected portrait agrees with the opening commentary. Her own Progression shows Grandmaster 1,190 LP. The victory board verifies all six completed items and the final KDA. Patch is inferred from the upload window.",
         "rankSource": "footage",
         "rankAt": 2563,
         "runeSource": "footage",
@@ -54142,6 +56363,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 68,
+          "topic": "laning",
+          "text": "Use W to get in range for Q into E and trigger Electrocute. The dash itself doesn’t need to hit."
+        },
+        {
+          "at": 248,
+          "topic": "mechanics",
+          "text": "Stay in chain range until E roots. A large part of the spell’s damage comes from the second hit."
+        },
+        {
+          "at": 1039,
+          "topic": "gameplan",
+          "text": "When even, look for a full-health all-in before you get poked down. You need to land the whole combo."
+        }
       ]
     },
     {
@@ -54203,6 +56441,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 3037,
+          "topic": "laning",
+          "text": "Walk at Syndra to bait out her stun before dashing in. Even the push from E can stop your W."
+        },
+        {
+          "at": 2898,
+          "topic": "mechanics",
+          "text": "Use Mimic to chunk Syndra in a short trade, then back out. Look to finish her with your next R."
+        },
+        {
+          "at": 4384,
+          "topic": "gameplan",
+          "text": "Pressure enemies from across walls in teamfights. LeBlanc can contribute even when allies deal most of the damage."
+        }
       ]
     },
     {
@@ -54264,6 +56519,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 55,
+          "text": "Step up for minions just after Zoe spends Q. Even if Bubble lands, she won’t have her usual follow-up."
+        },
+        {
+          "topic": "mechanics",
+          "at": 333,
+          "text": "Take easy last-hits with autos and save Q for the minions that would be harder to collect."
+        },
+        {
+          "topic": "gameplan",
+          "at": 2396,
+          "text": "Before spending R on a possible solo kill, check whether you’ll need those shots to hold off the next push."
+        }
       ]
     },
     {
@@ -54311,6 +56583,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 3172,
+          "text": "When Ahri walks up for a W trade, aim Q at her approach. Back off if you miss and play around her long early W cooldown."
+        },
+        {
+          "topic": "mechanics",
+          "at": 3281,
+          "text": "Lead with W when Ahri is hard to hit. The slow makes it easier to line up Q."
+        },
+        {
+          "topic": "gameplan",
+          "at": 4587,
+          "text": "Help damage Baron from over the wall, but keep enough mana to catch anyone coming in to contest."
+        }
       ]
     },
     {
@@ -54370,6 +56659,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 96,
+          "topic": "laning",
+          "text": "For kill pressure in lane, use a short Q and weave in an auto before you redirect it."
+        },
+        {
+          "at": 438,
+          "topic": "mechanics",
+          "text": "Save bubble for Zed’s R. Aim behind yourself, opposite the side he jumped from, to catch his reappearance."
+        },
+        {
+          "at": 1250,
+          "topic": "gameplan",
+          "text": "With the haste build, poke before committing. A six-second bubble cooldown gives you repeated chances to catch someone."
+        }
       ]
     },
     {
@@ -54430,6 +56736,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 1526,
+          "topic": "laning",
+          "text": "Hit Vex with a short Q and back off. Staying for autos gives her time to trigger Electrocute and win the trade."
+        },
+        {
+          "at": 2250,
+          "topic": "mechanics",
+          "text": "Disappear as a bot fight starts, then wait on the safe route Vex is likely to take to match your roam."
+        },
+        {
+          "at": 2927,
+          "topic": "gameplan",
+          "text": "Set up early at dragon and keep throwing bubbles over the walls. Any of the five enemies is a good target."
+        }
       ]
     },
     {
@@ -55089,6 +57412,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 106,
+          "topic": "laning",
+          "text": "Hold the wave near your turret when Cho’Gath is low. Spending a potion can be worth keeping him in kill range."
+        },
+        {
+          "at": 80,
+          "topic": "mechanics",
+          "text": "Send E through a minion first. The longer root on Cho’Gath makes it easier to land multiple bursts of Q."
+        },
+        {
+          "at": 521,
+          "topic": "gameplan",
+          "text": "Save a melee minion disguise before roaming. Walk into a side lane disguised to set up a surprise gank."
+        }
       ]
     },
     {
@@ -55137,6 +57477,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2202,
+          "topic": "laning",
+          "text": "Stay behind minions against Hwei. Give up a last hit if stepping in front would give him an easy Q."
+        },
+        {
+          "at": 3733,
+          "topic": "mechanics",
+          "text": "Chip away until a root into Q can finish the kill. If only you have Flash, use it to secure the ult."
+        },
+        {
+          "at": 3740,
+          "topic": "gameplan",
+          "text": "When behind, look for an ult that catches several enemies in a teamfight. Solo bursts work better once fed."
+        }
       ]
     },
     {
@@ -55533,6 +57890,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 247,
+          "topic": "laning",
+          "text": "Stick to short trades against Nasus. Land Q, detonate the marks and back off to repeat the sequence."
+        },
+        {
+          "at": 66,
+          "topic": "mechanics",
+          "text": "Stack daggers before triggering them with an auto or E. More hits increase both the slow and the burst."
+        },
+        {
+          "at": 43,
+          "topic": "gameplan",
+          "text": "Consider Conqueror for teamfights when you’re unlikely to burst Nasus down with Electrocute."
+        }
       ]
     },
     {
@@ -55578,6 +57952,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1524,
+          "topic": "laning",
+          "text": "An element at level one gives away Qiyana’s W start. Threaten Electrocute when she walks up to last-hit."
+        },
+        {
+          "at": 1976,
+          "topic": "gameplan",
+          "text": "When you have the damage to burst Lillia in one combo, take a sweeper and look for her in her jungle."
+        }
       ]
     },
     {
@@ -55635,6 +58021,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 804,
+          "topic": "laning",
+          "text": "Hold your fear when Yone can jump on you. Spending it to clear the wave gives him a free opening."
+        },
+        {
+          "at": 84,
+          "topic": "mechanics",
+          "text": "Fear with E first, then land Q and an auto to trigger Electrocute before they can dodge."
+        },
+        {
+          "at": 622,
+          "topic": "gameplan",
+          "text": "Choose a first target you can burst down. Use the eight-second reset window on R to keep jumping between kills."
+        }
       ]
     },
     {
@@ -55695,6 +58098,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1015,
+          "topic": "laning",
+          "text": "Give up a few last hits to dodge Ezreal’s Q. Farming gets easier once you have more levels in your spells."
+        },
+        {
+          "at": 1524,
+          "topic": "mechanics",
+          "text": "When taking a risky turret plate, avoid spending fear on the wave. You may need it if Viego ganks."
+        },
+        {
+          "at": 2369,
+          "topic": "gameplan",
+          "text": "Against several tanks, consider Liandry’s. Vex’s usual burst build struggles to finish high-health targets."
+        }
       ]
     },
     {
@@ -55873,6 +58293,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 58,
+          "topic": "laning",
+          "text": "Step in for a short auto trade when Zed spends Q. It comes back fast, so skip a risky Electrocute proc."
+        },
+        {
+          "at": 24,
+          "topic": "mechanics",
+          "text": "Keep E available to dodge Zed’s ultimate. Your own abilities have long cooldowns early on."
+        },
+        {
+          "at": 1008,
+          "topic": "gameplan",
+          "text": "With Zhonya’s, engage with R and E to burst a target. Use stasis when enemies collapse to buy time for E."
+        }
       ]
     },
     {
@@ -55934,6 +58371,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1916,
+          "topic": "laning",
+          "text": "Prioritize dodging Ahri’s charm even if you take other damage. Getting caught sets her up for a worse trade."
+        },
+        {
+          "at": 1998,
+          "topic": "mechanics",
+          "text": "If Ahri steps back into reach, start E and Flash to catch her. Check your damage and rune cooldowns first."
+        },
+        {
+          "at": 2985,
+          "topic": "gameplan",
+          "text": "If chasing Pyke means walking into fog before dragon, regroup on your team’s side of the fight."
+        }
       ]
     },
     {
@@ -55995,6 +58449,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 155,
+          "topic": "laning",
+          "text": "Wait for the pink glow from Gragas’s W to fade before triggering Electrocute so he takes the full burst."
+        },
+        {
+          "at": 1765,
+          "topic": "mechanics",
+          "text": "Hit Q first to break Banshee’s Veil so the spell shield won’t absorb your burst."
+        },
+        {
+          "at": 1738,
+          "topic": "gameplan",
+          "text": "Save R for the middle of the teamfight if a long shot at Elise is uncertain. A miss costs a long cooldown."
+        }
       ]
     },
     {
@@ -56056,6 +58527,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2240,
+          "topic": "laning",
+          "text": "Poke Locke with Q and autos until level three. Then mark him with W, E forward and auto for Electrocute."
+        },
+        {
+          "at": 2463,
+          "topic": "mechanics",
+          "text": "Angle W around the turret when Locke farms under it. The turret can take the mark meant for him."
+        },
+        {
+          "at": 2679,
+          "topic": "gameplan",
+          "text": "Recall as soon as you can finish Gunblade. Ezreal uses both stats, giving you a chance to burst someone in one combo."
+        }
       ]
     },
     {
@@ -56117,6 +58605,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 61,
+          "topic": "laning",
+          "text": "As Viktor steps up, use Q to last-hit and absorb magic damage. The early shield matters more than the poke."
+        },
+        {
+          "at": 260,
+          "topic": "mechanics",
+          "text": "Hit a champion with W when you’re low on mana. It refunds more on champions and can pay for another Riftwalk."
+        },
+        {
+          "at": 32,
+          "topic": "gameplan",
+          "text": "Stack mana so you can keep casting Riftwalk in fights. Each successive jump hits harder but costs more."
+        }
       ]
     },
     {
@@ -56178,6 +58683,18 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 1971,
+          "topic": "laning",
+          "text": "Watch your own low minions and step away from them before Zed aims a shuriken to last-hit."
+        },
+        {
+          "at": 3304,
+          "topic": "gameplan",
+          "text": "When the enemy groups to push and leaves a side lane empty, trade towers and take solo XP toward level 16."
+        }
       ]
     },
     {
@@ -56333,6 +58850,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 57,
+          "topic": "laning",
+          "text": "Keep hitting the wave, use Q for last hits and back up when Viktor walks forward to trade."
+        },
+        {
+          "at": 518,
+          "topic": "mechanics",
+          "text": "When ganked, use R on a Plasma-marked enemy and land as far from the threat as possible."
+        },
+        {
+          "at": 1379,
+          "topic": "gameplan",
+          "text": "For a long-range pick, R forward before firing the next W to shorten its travel time and trigger Plasma."
+        }
       ]
     },
     {
@@ -56392,6 +58926,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 1698,
+          "topic": "laning",
+          "text": "Dodge Locke’s nails and wait out the last one before stepping up to Q and auto as he farms."
+        },
+        {
+          "at": 1985,
+          "topic": "mechanics",
+          "text": "Work toward Luden’s early for the ability power you need to evolve W."
+        },
+        {
+          "at": 2985,
+          "topic": "gameplan",
+          "text": "When ahead, poke enemies out with W before they can fight. Skip the passive proc if diving in could cost your life."
+        }
       ]
     },
     {
@@ -56804,6 +59355,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 76,
+          "text": "Last-hit from range until level three. Syndra can land Q through minions while your early trades are still weak."
+        },
+        {
+          "topic": "mechanics",
+          "at": 69,
+          "text": "Mark Syndra with W before blinking in. Arcane Shift targets the marked champion, so both AP ratios hit her."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1710,
+          "text": "After winning a teamfight, check if you can end immediately. AP Ezreal’s W can tear through several towers in one push."
+        }
       ]
     },
     {
@@ -56853,6 +59421,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 1811,
+          "text": "Auto Zed as he steps up for a last-hit. It’s easier to pressure him while he’s still melee and below level six."
+        },
+        {
+          "topic": "mechanics",
+          "at": 1959,
+          "text": "When your spells are coming back up, keep walking forward. You can pop W with an auto if you don’t need to blink."
+        },
+        {
+          "topic": "gameplan",
+          "at": 2319,
+          "text": "Once Zed is low enough to die to E, shove hard and hit his tower. Staying to defend puts him in kill range."
+        }
       ]
     },
     {
@@ -56911,6 +59496,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 31,
+          "topic": "laning",
+          "text": "Chain your root with Lux’s in bot lane. One hit sets up the other, especially if they skipped Cleanse."
+        },
+        {
+          "at": 69,
+          "topic": "mechanics",
+          "text": "Drop W on the wave to keep shoving. Champions can walk out, but the pool hits harder as targets lose health."
+        },
+        {
+          "at": 546,
+          "topic": "gameplan",
+          "text": "Consider burn items for teamfights. Just one tick of Morgana’s pool is enough to apply the burn."
+        }
       ]
     },
     {
@@ -56973,6 +59575,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 957,
+          "topic": "laning",
+          "text": "Save the first W for the arriving wave so you can push and trigger Comet on a champion with one cast."
+        },
+        {
+          "at": 1178,
+          "topic": "mechanics",
+          "text": "After saving an ally with Black Shield, back off from the next fight. Its cooldown is long early on."
+        },
+        {
+          "at": 2077,
+          "topic": "gameplan",
+          "text": "Control the enemy jungle together. Catch anyone rotating in and keep an escape route open against flanks."
+        }
       ]
     },
     {
@@ -57534,6 +60153,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 24,
+          "topic": "laning",
+          "text": "When Yone steps up early, put E on him, auto once and back off to keep the trade short."
+        },
+        {
+          "at": 350,
+          "topic": "mechanics",
+          "text": "Cast E before R to refresh it, then land Q as the suppression ends to keep the damage ticking."
+        },
+        {
+          "at": 499,
+          "topic": "gameplan",
+          "text": "Aim Q through grouped enemies in fights. With enough haste you can silence several of them every few seconds."
+        }
       ]
     },
     {
@@ -57579,6 +60215,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 1804,
+          "topic": "laning",
+          "text": "When Syndra spends Q, step up to punish her instead of automatically putting your damage into the wave."
+        },
+        {
+          "at": 2225,
+          "topic": "mechanics",
+          "text": "Use your passive shield to absorb Syndra’s stun and keep pushing even if she clears the Voidlings."
+        },
+        {
+          "at": 1906,
+          "topic": "gameplan",
+          "text": "For a shove-focused start, consider Sapphire Crystal. The extra mana increases what you get back as E spreads."
+        }
       ]
     },
     {
@@ -57626,6 +60279,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 4206,
+          "topic": "laning",
+          "text": "Use W after putting E on the wave. Your fragile Voidlings chew through minions marked by E."
+        },
+        {
+          "at": 4183,
+          "topic": "mechanics",
+          "text": "When E is ticking on Yasuo, land Q to refresh the damage and silence him at the same time."
+        },
+        {
+          "at": 5573,
+          "topic": "gameplan",
+          "text": "Keep casting Q into teamfights. A two-second silence can leave a target unable to respond before they die."
+        }
       ]
     },
     {
@@ -57686,6 +60356,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 51,
+          "topic": "laning",
+          "text": "Start E into melee opponents like Riven. Landing both halves of the chain can win the level-one trade."
+        },
+        {
+          "at": 251,
+          "topic": "mechanics",
+          "text": "When Riven goes in, chain her twice and weave in autos to soften her up for a kill."
+        },
+        {
+          "at": 707,
+          "topic": "gameplan",
+          "text": "After losing your lead on LeBlanc, wait for a fresh opening. Forcing a play to win it back can dig a deeper hole."
+        }
       ]
     },
     {
@@ -57748,6 +60435,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1848,
+          "topic": "laning",
+          "text": "If early autos leave Yone low, race him to level two even at the cost of a last hit. Then zone him off the wave."
+        },
+        {
+          "at": 1867,
+          "topic": "mechanics",
+          "text": "When already ahead, step up for an auto and Q. Each small hit brings Yone closer to dying to a full combo."
+        },
+        {
+          "at": 2552,
+          "topic": "gameplan",
+          "text": "Call off the chase if your combo misses. LeBlanc has little to contribute until her spells come back."
+        }
       ]
     },
     {
@@ -57928,6 +60632,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 127,
+          "topic": "laning",
+          "text": "If Nautilus hooks Senna near your turret, use his pull forward to grab him into turret range."
+        },
+        {
+          "at": 61,
+          "topic": "mechanics",
+          "text": "Line up narrow hooks from Blitzcrank’s right hand and time the shot for the moment a minion dies."
+        },
+        {
+          "at": 962,
+          "topic": "gameplan",
+          "text": "Ward the enemy jungle before Herald. Seeing who comes to contest gives you a clean angle for a hook."
+        }
       ]
     },
     {
@@ -57987,6 +60708,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1358,
+          "topic": "laning",
+          "text": "Walk forward to bluff a hook even on cooldown. Delaying the enemy recall buys Zeri more free farm."
+        },
+        {
+          "at": 1248,
+          "topic": "mechanics",
+          "text": "Q comes from your right hand. Aim just past a minion’s edge or wait for it to die to open a hook angle."
+        },
+        {
+          "at": 1808,
+          "topic": "gameplan",
+          "text": "Once you have boots, check if Zeri could get dived alone. If she’s safe, leave lane to match Sylas’s roam."
+        }
       ]
     },
     {
@@ -58048,6 +60786,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2204,
+          "topic": "laning",
+          "text": "If you hit level three while Yasuo is still two, engage with early Ignite and the knockup."
+        },
+        {
+          "at": 3204,
+          "topic": "gameplan",
+          "text": "Clear the safe ward first. Leave the control ward until an ally can cover you against a brush ambush."
+        }
       ]
     },
     {
@@ -58274,6 +61024,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 62,
+          "text": "When you hit level two first, Flash in with Bubble before Viktor gets his laser. He has to dodge or spend Flash."
+        },
+        {
+          "topic": "mechanics",
+          "at": 827,
+          "text": "Use a Blast Cone like Portal Jump to close a big gap, but check where you’ll land before committing."
+        },
+        {
+          "topic": "gameplan",
+          "at": 686,
+          "text": "Track Twitch before spending Bubble on Viktor. If Twitch roams while E is down, he can collect your shutdown."
+        }
       ]
     },
     {
@@ -58320,6 +61087,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 1160,
+          "text": "Keep trades with Fizz very short. If you spend your spells in front of him, he can jump in, proc Electrocute and leave."
+        },
+        {
+          "topic": "mechanics",
+          "at": 1726,
+          "text": "Throw Q when you Portal Jump backward. You have to return, but you’ll have a long-range shot ready when you do."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1641,
+          "text": "Try to finish low targets with Ignite alone. Saving Flash gives you a way out of Jarvan’s Cataclysm."
+        }
       ]
     },
     {
@@ -58369,6 +61153,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 2757,
+          "text": "Watch for Ezreal to spend E before aiming a hook at him. If it’s ready, he can buffer the blink and escape."
+        },
+        {
+          "topic": "mechanics",
+          "at": 2978,
+          "text": "When Camille overcommits, hook her back through the slow so Corki can finish the kill."
+        },
+        {
+          "topic": "gameplan",
+          "at": 3720,
+          "text": "Link Knight’s Vow to Corki so you absorb some of the damage when assassins get on top of him."
+        }
       ]
     },
     {
@@ -58428,6 +61229,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 34,
+          "topic": "laning",
+          "text": "Trade an auto and Q with your shield up. Avoid all damage, even from minions, for eight seconds to get it back."
+        },
+        {
+          "at": 57,
+          "topic": "mechanics",
+          "text": "When mana runs low, wait for Manaflow Band to be ready before spending more on Q poke."
+        },
+        {
+          "at": 388,
+          "topic": "gameplan",
+          "text": "After using R to burst a target, keep contributing with Q and autos if the fight continues."
+        }
       ]
     },
     {
@@ -58488,6 +61306,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 1762,
+          "topic": "laning",
+          "text": "Start E if Yasuo opens with his dash and fights you. It hits about as hard as Q and slows his attacks."
+        },
+        {
+          "at": 2144,
+          "topic": "mechanics",
+          "text": "Use Q to strip Yasuo’s passive shield before you commit your burst."
+        },
+        {
+          "at": 2477,
+          "topic": "gameplan",
+          "text": "If an ally can’t follow your engage, wait for a teamfight and aim R at several enemies at once."
+        }
       ]
     },
     {
@@ -58535,6 +61370,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 3433,
+          "topic": "laning",
+          "text": "Against Katarina’s Doran’s Shield, wait until Manaflow Band is ready before spending mana to poke with Q."
+        },
+        {
+          "at": 3686,
+          "topic": "mechanics",
+          "text": "Start your empowered auto before Katarina jumps. If she stays in vision, the hit still follows her."
+        },
+        {
+          "at": 4928,
+          "topic": "gameplan",
+          "text": "Ult from fog to give enemies less time to Flash. If they escape, target them again in the next fight."
+        }
       ]
     },
     {
@@ -58719,6 +61571,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 688,
+          "topic": "laning",
+          "text": "Trade with W, an auto and Q. Hold your own E until Fizz spends his so he can’t dodge your burst."
+        },
+        {
+          "at": 1561,
+          "topic": "gameplan",
+          "text": "At objectives, look to burst a squishy target. Use R to soften them up as they approach."
+        }
       ]
     },
     {
@@ -58778,6 +61642,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2123,
+          "topic": "laning",
+          "text": "If Locke cancels his recall, keep shoving. He has to stay for the wave or give up a lot of minions."
+        },
+        {
+          "at": 2671,
+          "topic": "mechanics",
+          "text": "Mark with W before blinking into a wave. Otherwise E can fire at a nearby minion instead of Locke."
+        },
+        {
+          "at": 2332,
+          "topic": "gameplan",
+          "text": "Spot the jungler on a ward before diving mid. Plan to leave through the opposite side of the jungle."
+        }
       ]
     },
     {
@@ -58838,6 +61719,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2854,
+          "topic": "laning",
+          "text": "Keep shoving Xerath under his turret early to pressure him before he can put his range advantage to work."
+        },
+        {
+          "at": 3725,
+          "topic": "gameplan",
+          "text": "If your team has already won the fight mid and Camille is showing top, keep pushing for the bot turret."
+        }
       ]
     },
     {
@@ -58899,6 +61792,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 319,
+          "topic": "laning",
+          "text": "Drop W when Katarina goes in. If she backs off and gives you room, freeze the wave and stack."
+        },
+        {
+          "at": 52,
+          "topic": "mechanics",
+          "text": "Don’t rely on caging the center of a dagger. Katarina can blink to its edge and avoid the stun."
+        },
+        {
+          "at": 1870,
+          "topic": "gameplan",
+          "text": "Shove mid when the enemy is threatening soul. Pulling them back to defend buys time to take dragon."
+        }
       ]
     },
     {
@@ -58957,6 +61867,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "at": 2209,
+          "topic": "laning",
+          "text": "Don’t face-check Qiyana at level one. She can swap elements with W and keep autoing if she starts on top of you."
+        },
+        {
+          "at": 2550,
+          "topic": "mechanics",
+          "text": "Check Qiyana’s mana before standing near walls. If she can’t afford her full ult combo, you have more room."
+        },
+        {
+          "at": 2987,
+          "topic": "gameplan",
+          "text": "Consider Rod of Ages to survive burst. Veigar’s passive keeps adding damage while you build health."
+        }
       ]
     },
     {
@@ -59016,6 +61943,18 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 3431,
+          "topic": "laning",
+          "text": "Last-hit with Q for permanent AP, but give Yone space while it’s down. That’s his opening to trade."
+        },
+        {
+          "at": 4141,
+          "topic": "gameplan",
+          "text": "Aim for at least ten passive stacks per minute. Check your count against the clock even after a rough lane."
+        }
       ]
     },
     {
@@ -59197,6 +62136,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 113,
+          "topic": "laning",
+          "text": "Save E after a trade so your gray health can heal you. Use the shield if you’re about to get dived."
+        },
+        {
+          "at": 74,
+          "topic": "mechanics",
+          "text": "Stun the target before diving in with W. The knockup is easy to see coming, but landing it cuts its cooldown."
+        },
+        {
+          "at": 346,
+          "topic": "gameplan",
+          "text": "Look for fights even on early health purchases. Giant’s Belt already adds damage to your autos and Q."
+        }
       ]
     },
     {
@@ -59256,6 +62212,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 1605,
+          "topic": "laning",
+          "text": "Back out of Irelia’s auto range when she has four stacks. Hitting a champion refreshes the timer."
+        },
+        {
+          "at": 2712,
+          "topic": "mechanics",
+          "text": "Lead Tongue Lash toward the sidestep you expect. The projectile is slow enough to dodge on reaction."
+        },
+        {
+          "at": 3094,
+          "topic": "gameplan",
+          "text": "Against Irelia and Yasuo, keep teamfights simple. Hit whichever melee champion is in front of you."
+        }
       ]
     },
     {
@@ -59316,6 +62289,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 3300,
+          "topic": "laning",
+          "text": "Wait for Aurora to step clear of the wave before throwing Q. Minions block it, and a hit restores missing health."
+        },
+        {
+          "at": 4940,
+          "topic": "mechanics",
+          "text": "Let Devour run its full duration and time Q with the forced spit to hit the enemy as they come out."
+        },
+        {
+          "at": 3344,
+          "topic": "gameplan",
+          "text": "Build health before buying AP. Heartsteel improves the AP ratio on Tahm’s passive, making later AP buys stronger."
+        }
       ]
     },
     {
@@ -59364,6 +62354,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 19,
+          "text": "Let the wave come toward you and last-hit from range. With Ignite, Sylas only needs one chain to start a lethal trade."
+        },
+        {
+          "topic": "mechanics",
+          "at": 897,
+          "text": "Layer Event Horizon on Rengar’s crowd control to hold his target in place for your burst."
+        },
+        {
+          "topic": "gameplan",
+          "at": 1149,
+          "text": "When a target slips away, look for the next objective before you commit the team to a long chase."
+        }
       ]
     },
     {
@@ -59410,6 +62417,23 @@
       "summonerSpells": [
         4,
         21
+      ],
+      "tips": [
+        {
+          "topic": "laning",
+          "at": 2082,
+          "text": "Recall as the wave slow-pushes toward you. You can walk back without losing much farm to Locke."
+        },
+        {
+          "topic": "mechanics",
+          "at": 2965,
+          "text": "Aim Final Spark while a teammate can follow up. Even if the target Flashes out of the beam, your ally can finish them."
+        },
+        {
+          "topic": "gameplan",
+          "at": 2268,
+          "text": "Locke’s speed makes it hard to land your combo. Focus on clearing waves and ward mid to spot Rek’Sai’s gank."
+        }
       ]
     },
     {
@@ -59469,6 +62493,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 16,
+          "topic": "laning",
+          "text": "If Sylas misses a spell, punish with Q and autos. Your own cooldowns are long early on."
+        },
+        {
+          "at": 255,
+          "topic": "mechanics",
+          "text": "Cast E after R charms the group to chain a stun. Follow with a double Q if your passive is ready."
+        },
+        {
+          "at": 1449,
+          "topic": "gameplan",
+          "text": "Let enemies walk into your spells. Seraphine has a much harder time landing them in a chase."
+        }
       ]
     },
     {
@@ -59528,6 +62569,18 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 1753,
+          "topic": "laning",
+          "text": "Trade back with autos and Q as LeBlanc spends her spells. Her long cooldown gives you time to even up the trade."
+        },
+        {
+          "at": 2934,
+          "topic": "gameplan",
+          "text": "Group with your late-game carry. One good ult and follow-up combo can win the fight even after a rough lane."
+        }
       ]
     },
     {
@@ -59587,6 +62640,18 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 3331,
+          "topic": "laning",
+          "text": "Take W to set up a double Q early, so the extra burst is ready if Sylas jumps in."
+        },
+        {
+          "at": 3245,
+          "topic": "gameplan",
+          "text": "Check Yasuo’s Wind Wall before committing your spells in a teamfight. It can erase the entire combo."
+        }
       ]
     },
     {
@@ -59646,6 +62711,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 569,
+          "topic": "laning",
+          "text": "If Sion rushes magic resist, keep landing spells on him for stacks even when you can’t kill him."
+        },
+        {
+          "at": 994,
+          "topic": "mechanics",
+          "text": "Hide your cage inside a brush to stun enemies like Pyke when they walk in without vision."
+        },
+        {
+          "at": 1251,
+          "topic": "gameplan",
+          "text": "Farm a side lane until your items come online. Rotate for picks where your team has vision."
+        }
       ]
     },
     {
@@ -59706,6 +62788,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 1531,
+          "topic": "laning",
+          "text": "Treat early Q hits on Kennen as stacks. Start looking for heavier poke around levels seven to nine."
+        },
+        {
+          "at": 1671,
+          "topic": "mechanics",
+          "text": "Land a quick combo when a gank comes in. The speed from Stormraider’s Surge can get you out of reach."
+        },
+        {
+          "at": 2176,
+          "topic": "gameplan",
+          "text": "Build toward Deathcap and level 11. With enough stacks, a Q and W can set up a kill with R in one rotation."
+        }
       ]
     },
     {
@@ -59767,6 +62866,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 90,
+          "topic": "laning",
+          "text": "Auto LeBlanc back as she dashes in and use your potion to stay healthy through repeated trades."
+        },
+        {
+          "at": 1449,
+          "topic": "mechanics",
+          "text": "As stacks cut W’s cooldown, cast it repeatedly into grouped enemies. It becomes your main source of damage."
+        },
+        {
+          "at": 486,
+          "topic": "gameplan",
+          "text": "Focus on stacking AP and reaching your defensive items. Even landing every spell can lose you an early duel."
+        }
       ]
     },
     {
@@ -59816,6 +62932,23 @@
       "summonerSpells": [
         4,
         6
+      ],
+      "tips": [
+        {
+          "at": 2001,
+          "topic": "laning",
+          "text": "Farm from range and let Lissandra have the first push. Look for Q hits on her as you collect CS."
+        },
+        {
+          "at": 3954,
+          "topic": "mechanics",
+          "text": "Hide just around the corner from your teammate. When Graves commits, surprise him with cage."
+        },
+        {
+          "at": 4626,
+          "topic": "gameplan",
+          "text": "When your team lacks map control, pressure while Banshee’s shield is up. It makes you much harder to pick off."
+        }
       ]
     },
     {
@@ -59875,6 +63008,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 287,
+          "topic": "laning",
+          "text": "Step into the wave to poke Vladimir. Hitting a nearby minion with Q lets the shards reach him."
+        },
+        {
+          "at": 572,
+          "topic": "mechanics",
+          "text": "Recast E while the claw is inside a wall near its far edge. You’ll pop out on that side to surprise enemies."
+        },
+        {
+          "at": 857,
+          "topic": "gameplan",
+          "text": "Look for fights around major objectives where Lissandra can hit several enemies at once."
+        }
       ]
     },
     {
@@ -59935,6 +63085,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 1635,
+          "topic": "laning",
+          "text": "Respect Viktor’s early poke. Around six, the shorter Q cooldown gives you a better chance to duel him."
+        },
+        {
+          "at": 2460,
+          "topic": "mechanics",
+          "text": "After ulting a melee target, root them with W to keep them in Malignance’s burn and kite with repeated Qs."
+        },
+        {
+          "at": 2076,
+          "topic": "gameplan",
+          "text": "Follow Qiyana into fights with your crowd control. You don’t have to match Viktor’s damage to win them."
+        }
       ]
     },
     {
@@ -59997,6 +63164,23 @@
       "summonerSpells": [
         4,
         12
+      ],
+      "tips": [
+        {
+          "at": 3100,
+          "topic": "laning",
+          "text": "Respect Anivia’s early all-in even when she looks low. Lissandra can struggle to finish off her egg."
+        },
+        {
+          "at": 4184,
+          "topic": "mechanics",
+          "text": "After diving in and casting your spells, use Zhonya’s to stay alive as the Frozen Thralls go off."
+        },
+        {
+          "at": 3166,
+          "topic": "gameplan",
+          "text": "Take Teleport into mages who can push you out. Later, teleport behind the enemy to start fights with R."
+        }
       ]
     },
     {
@@ -60289,6 +63473,18 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 25,
+          "topic": "laning",
+          "text": "As Diana aims Q at a minion, dodge downward. Her crescent follows the same curve each time."
+        },
+        {
+          "at": 1696,
+          "topic": "gameplan",
+          "text": "Fill the path from mid with mushrooms as you take Baron. Force enemies to sweep or take damage to contest."
+        }
       ]
     },
     {
@@ -60349,6 +63545,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 2181,
+          "topic": "laning",
+          "text": "Prioritize farm against Jayce. The mushroom build comes online at level 11 with two items."
+        },
+        {
+          "at": 2462,
+          "topic": "mechanics",
+          "text": "Place mushrooms along the edges of mid lane where champions might step on them but minions won’t."
+        },
+        {
+          "at": 3069,
+          "topic": "gameplan",
+          "text": "Trap the area around the objective you plan to contest next. Early mushrooms at Herald can expire before you use them."
+        }
       ]
     },
     {
@@ -60410,6 +63623,23 @@
       "summonerSpells": [
         4,
         14
+      ],
+      "tips": [
+        {
+          "at": 4235,
+          "topic": "laning",
+          "text": "Blind Nasus as he goes for a cannon to deny the last hit, then step back to drop minion aggro."
+        },
+        {
+          "at": 5428,
+          "topic": "mechanics",
+          "text": "Leave a mushroom on the enemy’s route to your retreating teammates to discourage a chase."
+        },
+        {
+          "at": 5721,
+          "topic": "gameplan",
+          "text": "Avoid pushing too far alone in a side lane. Nasus can run you down once he lands Wither."
+        }
       ]
     },
     {
