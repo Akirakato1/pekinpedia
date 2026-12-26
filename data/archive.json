@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-25T09:14:23.527Z",
+  "updatedAt": "2026-12-26T04:28:10.418Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,40 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "SwbIQXXWQYk",
+      "title": "Punishing Naughty List players with 2000 Damage PER MINUTE 1600 AP VEIGAR. 600 STACKS at 35 MINUTES",
+      "publishedAt": "2026-12-26",
+      "publishedTimestamp": "2026-12-26T03:30:43.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2110,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3661,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Veigar"
+      ],
+      "durationSeconds": 5208,
+      "verifiedChapterStarts": {
+        "Game 2": 2111,
+        "Arena": 3662
+      },
+      "reviewedGameStarts": [
+        0,
+        2111
+      ]
+    },
     {
       "status": "reviewed",
       "id": "SgkbSEUqNys",
@@ -116577,6 +116611,178 @@
           "topic": "gameplan",
           "at": 2072,
           "text": "After buying Torch and boots, push mid first so you can move with Graves when he invades."
+        }
+      ]
+    },
+    {
+      "videoId": "SwbIQXXWQYk",
+      "startSeconds": 0,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Viktor",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 22,
+        "deaths": 2,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        6657,
+        3089,
+        3137,
+        3157,
+        3102,
+        3175
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          679,
+          1056,
+          1275,
+          1603,
+          1963,
+          1966
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SwbIQXXWQYk&t=2087s",
+        "gameplayAt": 0,
+        "laneAt": 85,
+        "scoreboardAt": 2087,
+        "finalHudAt": 2056,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 25 UTC. Veigar starts with Flash and Teleport. The rune overlay at 0:07 agrees with the record. Viktor is opposite Veigar mid at 2:00 in game. The progression screen shows Master at 582 LP. Both teams, all six slots and the 22/2/14 win in 34:55 match the scoreboard. The timeline identifies participant 3 by PUUID. Veigar sold Crimson Lucidity at 32:45 and bought Sorcerer's Shoes at 32:46, immediately upgraded to Spellslinger's Shoes. The Game 2 marker at 35:10 still shows the first game's graphs. The new game starts at 35:11.",
+        "matchId": "NA1_5705499390",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5705499390",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 2085,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 59,
+          "topic": "laning",
+          "text": "If you’re going to miss a melee minion anyway, start an auto and cancel it to bait Viktor’s laser."
+        },
+        {
+          "at": 420,
+          "topic": "mechanics",
+          "text": "Trap Viktor inside the cage. Even if he avoids the stun, the smaller space makes it easier to land W and Q for extra stacks."
+        },
+        {
+          "at": 1980,
+          "topic": "gameplan",
+          "text": "After a late pick, find a wave that can reach a turret. Veigar’s stacked AP makes his autos hit structures hard enough to end quickly."
+        }
+      ]
+    },
+    {
+      "videoId": "SwbIQXXWQYk",
+      "startSeconds": 2111,
+      "champion": "Veigar",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Vladimir",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 3,
+        "deaths": 2,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8230,
+          8226,
+          8210,
+          8236
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5010,
+          5011
+        ]
+      },
+      "items": [
+        6657,
+        3171,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          513,
+          649,
+          1421
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=SwbIQXXWQYk&t=3658s",
+        "gameplayAt": 2111,
+        "laneAt": 2209,
+        "scoreboardAt": 3658,
+        "finalHudAt": 3638,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 25 UTC. The clock resets to 0:31 with Flash and Teleport. Veigar faces Vladimir mid at 2:09 in game. The progression screen shows Master at 611 LP. Both lineups, the six inventory slots and the 3/2/8 win in 26:03 match the scoreboard. The timeline identifies participant 8 by PUUID. Ionian Boots of Lucidity bought at 10:49 upgraded to Crimson Lucidity at 11:43. The Shadowflame purchase was undone before Deathcap. Doran's Ring, Oblivion Orb and Fiendish Codex are excluded. The scoreboard is still visible at 1:01:01. Arena starts at 1:01:02 and is excluded.",
+        "matchId": "NA1_5705528742",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5705528742",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 3655,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 2147,
+          "topic": "laning",
+          "text": "When Vladimir has empowered Q ready, farm from range. Make him walk farther to reach you instead of stepping up to poke."
+        },
+        {
+          "at": 2410,
+          "topic": "gameplan",
+          "text": "If Vladimir roams deep into bot lane, shove mid to deny him farm. Stay for a plate if he’s still away."
+        },
+        {
+          "at": 2508,
+          "topic": "mechanics",
+          "text": "Place the edge of E between you and Vladimir so he has to walk into the stun to reach you with Q."
         }
       ]
     }
