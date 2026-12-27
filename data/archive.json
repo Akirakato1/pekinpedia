@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-26T04:28:10.418Z",
+  "updatedAt": "2026-12-27T03:58:53.778Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,40 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "sPEKPl5jRrc",
+      "title": "This ITEM is SO OP ON JHIN to make you have NO COOLDOWNS. But NO ONE DOES IT. 87 HASTE from 1 ITEM.",
+      "publishedAt": "2026-12-27",
+      "publishedTimestamp": "2026-12-27T02:44:11.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "durationSeconds": 5614,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2389,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3975,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Jhin"
+      ],
+      "verifiedChapterStarts": {
+        "Game 2": 2390,
+        "Arena": 3976
+      },
+      "reviewedGameStarts": [
+        0,
+        2390
+      ]
+    },
     {
       "status": "reviewed",
       "id": "SwbIQXXWQYk",
@@ -116783,6 +116817,180 @@
           "at": 2508,
           "topic": "mechanics",
           "text": "Place the edge of E between you and Vladimir so he has to walk into the stun to reach you with Q."
+        }
+      ]
+    },
+    {
+      "videoId": "sPEKPl5jRrc",
+      "startSeconds": 0,
+      "champion": "Jhin",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 7,
+        "assists": 18
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8992,
+          8224,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6697,
+        3171,
+        6696,
+        3031,
+        2517,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          588,
+          763,
+          1007,
+          1383,
+          1832,
+          2185
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sPEKPl5jRrc&t=2388s",
+        "gameplayAt": 0,
+        "laneAt": 86,
+        "scoreboardAt": 2388,
+        "finalHudAt": 2352,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 26 UTC. The 0:06 rune overlay and Flash and Barrier agree with the record. Jhin faces Taliyah mid at 2:00 in game. Master at 901 LP. Both lineups, the six final items and the 13/7/18 victory in 39:52 match the scoreboard. The KPM Build timeline identifies participant 3 by PUUID. The mid quest finished at 12:29, so Ionian Boots bought at 12:43 upgraded immediately to Crimson Lucidity. The 39:49 chapter marker still shows the scoreboard. Game 2 starts at 39:50.",
+        "matchId": "NA1_5706132430",
+        "matchSource": "https://www.deeplol.gg/summoner/na/Lillia%20Hoof%20Pics-NA1/matches/NA1_5706132430",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 2386,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 152,
+          "topic": "mechanics",
+          "text": "When Taliyah steps on an E trap, land W right away to hold her in place until it explodes."
+        },
+        {
+          "at": 415,
+          "topic": "laning",
+          "text": "Soften the three caster minions near Taliyah so Q kills each one. Every kill adds damage to the last bounce if it hits her."
+        },
+        {
+          "at": 2079,
+          "topic": "gameplan",
+          "text": "With this much haste, use R to poke when an enemy gets slowed or rooted. You can afford to fire even if they’re too healthy to kill."
+        }
+      ]
+    },
+    {
+      "videoId": "sPEKPl5jRrc",
+      "startSeconds": 2390,
+      "champion": "Jhin",
+      "lane": "bot",
+      "role": "bot",
+      "opponent": "Smolder",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 11,
+        "deaths": 5,
+        "assists": 14
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "secondaryStyle": 8000,
+        "primary": [
+          8992,
+          8224,
+          8210,
+          8236
+        ],
+        "secondary": [
+          8009,
+          8017
+        ],
+        "shards": [
+          5008,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6697,
+        3158,
+        6696,
+        3036
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          415,
+          624,
+          930,
+          1200
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=sPEKPl5jRrc&t=3974s",
+        "gameplayAt": 2390,
+        "laneAt": 2476,
+        "scoreboardAt": 3974,
+        "finalHudAt": 3949,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 27 UTC. The clock resets to 0:31 with Flash and Barrier. Jhin and Nami face Smolder and Rell bot at 1:57 in game. Master at 930 LP. Both lineups, the six slots, extra boots and 11/5/14 victory in 26:35 match the scoreboard. The KPM Build timeline identifies participant 4 by PUUID. Ionian Boots bought at 10:24 moved to the boot slot at 11:39. Doran's Helm, Caulfield's Warhammer and Pickaxe are excluded. The scoreboard remains at 1:06:15. Arena begins at 1:06:16 and is excluded.",
+        "matchId": "NA1_5706162103",
+        "matchSource": "https://www.deeplol.gg/summoner/na/Lillia%20Hoof%20Pics-NA1/matches/NA1_5706162103",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 3971,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 2553,
+          "topic": "laning",
+          "text": "Step forward as your minions get low to push Smolder out of Q range. If he has to last-hit with W, he misses those stacks."
+        },
+        {
+          "at": 3152,
+          "topic": "mechanics",
+          "text": "Aim successive R shots across the enemy’s escape route. They have to risk getting hit to leave, and dodging keeps them in range."
+        },
+        {
+          "at": 3800,
+          "topic": "gameplan",
+          "text": "Against a Baron siege, cover the approaches to your turret with traps and poke with W to keep enemies from stepping up to hit it."
         }
       ]
     }
