@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-27T03:58:53.778Z",
+  "updatedAt": "2026-12-28T03:22:57.190Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,38 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "JSKbhFEwmBY",
+      "title": "My team was STUNNED at how CRIT AD AHRI MID could CARRY ENTIRE FIGHTS SINGLE HANDEDLY",
+      "publishedAt": "2026-12-28",
+      "publishedTimestamp": "2026-12-28T03:04:32.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "durationSeconds": 3750,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Spoiler"
+        },
+        {
+          "seconds": 24,
+          "label": "AD Ahri Mid"
+        },
+        {
+          "seconds": 2379,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Ahri"
+      ],
+      "verifiedChapterStarts": {
+        "Arena": 2380
+      },
+      "reviewedGameStarts": [
+        24
+      ]
+    },
     {
       "status": "reviewed",
       "id": "sPEKPl5jRrc",
@@ -116991,6 +117023,95 @@
           "at": 3800,
           "topic": "gameplan",
           "text": "Against a Baron siege, cover the approaches to your turret with traps and poke with W to keep enemies from stepping up to hit it."
+        }
+      ]
+    },
+    {
+      "videoId": "JSKbhFEwmBY",
+      "startSeconds": 24,
+      "champion": "Ahri",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Sylas",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 17,
+        "deaths": 7,
+        "assists": 10
+      },
+      "runes": {
+        "primaryStyle": 8000,
+        "secondaryStyle": 8300,
+        "primary": [
+          8008,
+          8009,
+          9104,
+          8017
+        ],
+        "secondary": [
+          8321,
+          8313
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3032,
+        3172,
+        3095,
+        3031,
+        3036,
+        3072
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          569,
+          693,
+          1051,
+          1407,
+          1617,
+          2130
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=JSKbhFEwmBY&t=2376s",
+        "gameplayAt": 24,
+        "laneAt": 105,
+        "scoreboardAt": 2376,
+        "finalHudAt": 2339,
+        "notes": "Goodras Hips#na2 (North America), December 27 UTC. The spoiler ends at 0:24. The opening rune overlay and Flash and Barrier match the record. Ahri faces Sylas mid at 2:00 in game. Master at 1,159 LP. Both teams, all six inventory slots and the 17/7/10 win in 39:19 match the scoreboard. KPM's Build timeline identifies participant 3 by PUUID. Berserker's Greaves bought at 11:33 upgraded to Gunmetal Greaves on quest completion at 11:50. The scoreboard is still visible at 39:39. Arena starts at 39:40 and is excluded.",
+        "matchId": "NA1_5706756053",
+        "matchSource": "https://kpm.gg/lol/na/Goodras%20Hips-na2?match=NA1_5706756053",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 2361,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 103,
+          "topic": "mechanics",
+          "text": "On crit Ahri, max E first. The longer Charm holds your target in place, the more auto attacks you can land."
+        },
+        {
+          "at": 416,
+          "topic": "laning",
+          "text": "Watch the timer on Sylas’s stolen Spirit Rush. Press forward once it expires while he still can’t steal it from you again."
+        },
+        {
+          "at": 2014,
+          "topic": "gameplan",
+          "text": "If your team can avoid a dive during a Baron siege, push the empty top lane to draw Mundo away. Use R to escape when he comes back."
         }
       ]
     }
