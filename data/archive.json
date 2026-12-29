@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-28T03:22:57.190Z",
+  "updatedAt": "2026-12-29T03:21:30.899Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,36 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "dcpcEJkLtVg",
+      "title": "This is why ZOE is ALWAYS S TIER. Strong laning into INSANE ONE SHOTS with Q during MID and LATE",
+      "publishedAt": "2026-12-29",
+      "publishedTimestamp": "2026-12-29T02:52:18.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1747,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3391,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Zoe"
+      ],
+      "durationSeconds": 4818,
+      "reviewedGameStarts": [
+        0,
+        1747
+      ]
+    },
     {
       "status": "reviewed",
       "id": "JSKbhFEwmBY",
@@ -117112,6 +117142,178 @@
           "at": 2014,
           "topic": "gameplan",
           "text": "If your team can avoid a dive during a Baron siege, push the empty top lane to draw Mundo away. Use R to escape when he comes back."
+        }
+      ]
+    },
+    {
+      "videoId": "dcpcEJkLtVg",
+      "startSeconds": 0,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 13,
+        "deaths": 3,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        6655,
+        3175,
+        4646,
+        3089,
+        3157
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          463,
+          611,
+          985,
+          1404,
+          1581
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=dcpcEJkLtVg&t=1741s",
+        "gameplayAt": 0,
+        "laneAt": 90,
+        "scoreboardAt": 1741,
+        "finalHudAt": 1690,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 28 UTC. Zoe opens mid with Flash and Ignite and lanes against Taliyah. Master at 959 LP. The 13/3/17 win in 28:44, both lineups and all six slots match the record. KPM's Build timeline matches participant 8 by PUUID. Sorcerer's Shoes bought at 10:11 upgraded at 11:32. Dark Seal excluded. Doran's Ring sold at 20:04.",
+        "matchId": "NA1_5706821214",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5706821214",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 1734,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 82,
+          "topic": "laning",
+          "text": "When Taliyah steps up to hold the wave outside her tower, aim E at her and fit in one last auto as you back away."
+        },
+        {
+          "at": 1024,
+          "topic": "mechanics",
+          "text": "Q starts cooling down on the first cast. Delay the redirect so a second Q can land before sleep ends. Tenacity tightens that window."
+        },
+        {
+          "at": 1173,
+          "topic": "gameplan",
+          "text": "Before dragon, aim bubbles at enemies stepping up to ward. Even if they cleanse the first sleep, the next one can set up your team."
+        }
+      ]
+    },
+    {
+      "videoId": "dcpcEJkLtVg",
+      "startSeconds": 1747,
+      "champion": "Zoe",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Aurora",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 3,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8000,
+        "primary": [
+          8112,
+          8139,
+          8140,
+          8105
+        ],
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5005,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        3175,
+        6655,
+        4646,
+        3102
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          627,
+          825,
+          1116,
+          1537
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=dcpcEJkLtVg&t=3390s",
+        "gameplayAt": 1749,
+        "laneAt": 1835,
+        "scoreboardAt": 3390,
+        "finalHudAt": 3365,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 28 UTC. Zoe faces Aurora mid at 2:00 in game. Flash and Ignite are visible at 29:19. Master at 988 LP. The 9/3/9 win in 27:38, both lineups and all six slots match the record. KPM's Build timeline matches participant 8 by PUUID. Sorcerer's Shoes bought at 10:27 upgraded at 12:01, before Luden's Echo at 13:45. Doran's Ring and Dark Seal excluded. Arena begins at 56:31.",
+        "matchId": "NA1_5706839512",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5706839512",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 3388,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 1752,
+          "topic": "laning",
+          "text": "Trade as soon as Aurora misses Q, then back off before its short cooldown ends. Your minions won’t block it."
+        },
+        {
+          "at": 2503,
+          "topic": "mechanics",
+          "text": "When a distant bubble lands and the target is just out of reach, Flash forward to extend Q’s range and hit them while they sleep."
+        },
+        {
+          "at": 2856,
+          "topic": "gameplan",
+          "text": "If Aurora can burst you from a brush, push the side wave and wait for her to show up to clear it before you commit."
         }
       ]
     }
