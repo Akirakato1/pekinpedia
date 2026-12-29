@@ -1,6 +1,6 @@
 # Pekinpedia
 
-[Search PekinWoof’s Summoner’s Rift games](https://akirakato1.github.io/pekinpedia/) from 2025 onward by champion, season or role. Check builds, runes and tips, then jump to the footage.
+[Search PekinWoof’s Summoner’s Rift games](https://akirakato1.github.io/pekinpedia/) from 2025 onward by champion, lane opponent, season or role. Check builds, runes and tips, then jump to the footage.
 
 ## How updates work
 

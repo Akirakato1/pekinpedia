@@ -3,8 +3,6 @@ import { installGameTooltips } from './game-tooltips.js';
 import { copyMatchImage, tipTopics } from './match-share.js?v=match-tips';
 
 const $ = selector => document.querySelector(selector);
-const input = $('#champion-input');
-const suggestions = $('#suggestions');
 const dialog = $('#detail-dialog');
 const results = $('#results');
 const toast = $('#toast');
@@ -61,11 +59,10 @@ let toastTimer;
 let archive, assets;
 let championIds = [];
 let videoById = new Map();
-let matches = [];
-let highlight = -1;
 const params = new URLSearchParams(location.search);
 const requestedView = params.get('view');
-const state = { champions: new Set(), roles: new Set(), seasons: new Set(), view: ['videos', 'favorites'].includes(requestedView) ? requestedView : 'games', sort: 'newest', page: 1 };
+const state = { champions: new Set(), opponents: new Set(), roles: new Set(), seasons: new Set(), view: ['videos', 'favorites'].includes(requestedView) ? requestedView : 'games', sort: 'newest', page: 1 };
+const championFilters = { champion: state.champions, opponent: state.opponents };
 const favorites = readFavorites();
 
 if (state.view === 'favorites') {
@@ -647,13 +644,17 @@ function renderFilters() {
   for (const button of document.querySelectorAll('[data-season]')) button.setAttribute('aria-pressed', state.seasons.has(Number(button.dataset.season)));
   for (const button of document.querySelectorAll('[data-role]')) button.setAttribute('aria-pressed', state.roles.has(button.dataset.role));
   $('#champion-filters').hidden = !state.champions.size;
-  $('#champion-strip').innerHTML = [...state.champions].map(id => `<button type="button" class="filter-chip champion-chip" data-champion="${escape(id)}" aria-label="Remove ${escape(championName(id))} filter">${icon(assets.champions[id], 23, '', true)}${escape(championName(id))}<span class="chip-remove" aria-hidden="true">×</span></button>`).join('');
+  for (const [field, selected] of Object.entries(championFilters)) {
+    const prefix = field === 'opponent' ? 'vs ' : '';
+    $(`#${field}-strip`).innerHTML = [...selected].map(id => `<button type="button" class="filter-chip champion-chip" data-${field}="${escape(id)}" aria-label="Remove ${prefix}${escape(championName(id))} filter">${icon(assets.champions[id], 23, '', true)}${prefix}${escape(championName(id))}<span class="chip-remove" aria-hidden="true">×</span></button>`).join('');
+  }
 }
 
-function matchingGames({ ignoreChampions = false } = {}) {
+function matchingGames(ignoreField) {
   return archive.games.filter(game =>
     (!state.seasons.size || state.seasons.has(gameSeason(game))) &&
-    (ignoreChampions || !state.champions.size || state.champions.has(game.champion)) &&
+    (ignoreField === 'champion' || !state.champions.size || state.champions.has(game.champion)) &&
+    (ignoreField === 'opponent' || !state.opponents.size || state.opponents.has(game.opponent)) &&
     (!state.roles.size || state.roles.has(gameRole(game)))
   );
 }
@@ -663,7 +664,7 @@ function matchingVideos(games) {
   return archive.videos.filter(video => {
     if (video.status === 'excluded') return false;
     if (withGames.has(video.id)) return true;
-    if (state.roles.size) return false;
+    if (state.roles.size || state.opponents.size) return false;
     if (state.seasons.size && (video.status === 'reviewed' || !state.seasons.has(uploadSeason(video)))) return false;
     return !state.champions.size || video.champions?.some(id => state.champions.has(id));
   });
@@ -704,12 +705,10 @@ function render({ keepFilters = false } = {}) {
 
 function syncUrl() {
   const url = new URL(location.href);
-  url.searchParams.delete('champion');
-  url.searchParams.delete('role');
-  url.searchParams.delete('season');
-  for (const champion of state.champions) url.searchParams.append('champion', champion);
-  for (const role of state.roles) url.searchParams.append('role', role);
-  for (const season of state.seasons) url.searchParams.append('season', season);
+  for (const [key, values] of Object.entries({ ...championFilters, role: state.roles, season: state.seasons })) {
+    url.searchParams.delete(key);
+    for (const value of values) url.searchParams.append(key, value);
+  }
   if (state.view === 'games') url.searchParams.delete('view');
   else url.searchParams.set('view', state.view);
   history.replaceState(null, '', url);
@@ -721,24 +720,8 @@ function applyFilters() {
   render();
 }
 
-function addChampion(champion, showArchive = false) {
-  state.champions.add(champion);
-  const games = matchingGames();
-  state.view = !games.length && matchingVideos(games).length ? 'videos' : 'games';
-  input.value = '';
-  input.setCustomValidity('');
-  closeSuggestions();
-  applyFilters();
-  if (showArchive) $('#archive').scrollIntoView({ block: 'start' });
-  else input.focus({ preventScroll: true });
-}
-
-function closeSuggestions() {
-  suggestions.hidden = true;
-  input.setAttribute('aria-expanded', 'false');
-  input.removeAttribute('aria-activedescendant');
-  matches = [];
-  highlight = -1;
+function exactChampion(query) {
+  return championIds.find(id => normalize(id) === query || normalize(championName(id)) === query);
 }
 
 function searchMatches(query) {
@@ -747,22 +730,101 @@ function searchMatches(query) {
     .sort((a, b) => Number(normalize(championName(b)).startsWith(query)) - Number(normalize(championName(a)).startsWith(query))).slice(0, 8);
 }
 
-function suggest() {
-  matches = searchMatches(normalize(input.value));
-  if (!matches.length) return closeSuggestions();
-  highlight = -1;
-  input.removeAttribute('aria-activedescendant');
-  const availableGames = matchingGames({ ignoreChampions: true });
-  suggestions.innerHTML = matches.map((id, index) => `<li role="option" id="suggestion-${index}" data-suggestion="${escape(id)}" aria-selected="false">${icon(assets.champions[id], 23, '', true)}${escape(championName(id))}<span>${state.champions.has(id) ? 'Selected' : countText(availableGames.filter(game => game.champion === id).length, 'game')}</span></li>`).join('');
-  suggestions.hidden = false;
-  input.setAttribute('aria-expanded', 'true');
+function setupChampionSearch(field, selected) {
+  const input = $(`#${field}-input`);
+  const suggestions = document.getElementById(input.getAttribute('aria-controls'));
+  const strip = $(`#${field}-strip`);
+  let matches = [];
+  let highlight = -1;
+
+  function closeSuggestions() {
+    suggestions.hidden = true;
+    input.setAttribute('aria-expanded', 'false');
+    input.removeAttribute('aria-activedescendant');
+    matches = [];
+    highlight = -1;
+  }
+
+  function selectChampion(id) {
+    selected.add(id);
+    if (field === 'champion') {
+      const games = matchingGames();
+      state.view = !games.length && matchingVideos(games).length ? 'videos' : 'games';
+    }
+    input.value = '';
+    input.setCustomValidity('');
+    closeSuggestions();
+    applyFilters();
+    input.focus({ preventScroll: true });
+  }
+
+  function suggest() {
+    if (!archive) return;
+    matches = searchMatches(normalize(input.value));
+    if (!matches.length) return closeSuggestions();
+    highlight = -1;
+    input.removeAttribute('aria-activedescendant');
+    // Count each option with the other filters applied, including the other side of the matchup.
+    const availableGames = matchingGames(field);
+    suggestions.innerHTML = matches.map((id, index) => {
+      const count = selected.has(id) ? 'Selected' : countText(availableGames.filter(game => game[field] === id).length, 'game');
+      return `<li role="option" id="${field}-suggestion-${index}" data-suggestion="${escape(id)}" aria-selected="false">${icon(assets.champions[id], 23, '', true)}${escape(championName(id))}<span>${count}</span></li>`;
+    }).join('');
+    suggestions.scrollTop = 0;
+    suggestions.hidden = false;
+    input.setAttribute('aria-expanded', 'true');
+  }
+
+  input.form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!archive) return;
+    const query = normalize(input.value);
+    if (!query) return closeSuggestions();
+    const id = matches[highlight] || exactChampion(query) || searchMatches(query)[0];
+    if (id) return selectChampion(id);
+    input.setCustomValidity('Choose a League champion by name.');
+    input.reportValidity();
+  });
+
+  input.addEventListener('input', () => {
+    input.setCustomValidity('');
+    suggest();
+  });
+  input.addEventListener('focus', suggest);
+  input.addEventListener('blur', closeSuggestions);
+  input.addEventListener('keydown', event => {
+    if (event.key === 'Escape') return closeSuggestions();
+    if (!['ArrowUp', 'ArrowDown'].includes(event.key) || suggestions.hidden) return;
+    event.preventDefault();
+    highlight = (highlight === -1 && event.key === 'ArrowUp') ? matches.length - 1 : (highlight + (event.key === 'ArrowDown' ? 1 : -1) + matches.length) % matches.length;
+    [...suggestions.children].forEach((option, index) => option.setAttribute('aria-selected', index === highlight));
+    const active = suggestions.children[highlight];
+    input.setAttribute('aria-activedescendant', active.id);
+    active.scrollIntoView({ block: 'nearest' });
+  });
+  // Keep the highlighted option until the suggestion or submit button handles the click.
+  input.form.addEventListener('mousedown', event => {
+    if (document.activeElement === input && event.target.closest('button, [data-suggestion]')) event.preventDefault();
+  });
+  suggestions.addEventListener('click', event => {
+    const option = event.target.closest('[data-suggestion]');
+    if (option) selectChampion(option.dataset.suggestion);
+  });
+  strip.addEventListener('click', event => {
+    const chip = event.target.closest(`[data-${field}]`);
+    if (!chip) return;
+    const index = [...strip.children].indexOf(chip);
+    selected.delete(chip.dataset[field]);
+    applyFilters();
+    const next = strip.children[index] || strip.lastElementChild || input;
+    next.focus({ preventScroll: true });
+  });
 }
+
+for (const [field, selected] of Object.entries(championFilters)) setupChampionSearch(field, selected);
 
 document.addEventListener('click', event => {
   if (!archive) return;
-  const option = event.target.closest('[data-suggestion]');
-  if (option) return addChampion(option.dataset.suggestion);
-  if (!event.target.closest('#search-form')) closeSuggestions();
   if (event.target.closest('a[href]')) return;
   const favorite = event.target.closest('[data-favorite]');
   if (favorite) return toggleFavorite(favorite);
@@ -770,15 +832,6 @@ document.addEventListener('click', event => {
   if (action) {
     if (action.classList.contains('match')) action.querySelector('.match-identity').focus({ preventScroll: true });
     return actions.get(Number(action.dataset.action))?.();
-  }
-  const chip = event.target.closest('[data-champion]');
-  if (chip) {
-    const next = (chip.nextElementSibling || chip.previousElementSibling)?.dataset.champion;
-    state.champions.delete(chip.dataset.champion);
-    applyFilters();
-    const focus = [...document.querySelectorAll('[data-champion]')].find(button => button.dataset.champion === next) || input;
-    focus.focus({ preventScroll: true });
-    return;
   }
   const season = Number(event.target.closest('[data-season]')?.dataset.season);
   if (filterSeasons.has(season)) {
@@ -816,36 +869,10 @@ $('#sort').addEventListener('change', event => {
   render({ keepFilters: true });
 });
 
-$('#search-form').addEventListener('submit', event => {
-  event.preventDefault();
-  if (!archive) return;
-  const query = normalize(input.value);
-  if (!query) return closeSuggestions();
-  const exact = championIds.find(id => normalize(id) === query || normalize(championName(id)) === query);
-  const selected = matches[highlight] || exact || searchMatches(query)[0];
-  if (selected) return addChampion(selected);
-  input.setCustomValidity('Choose a League champion by name.');
-  input.reportValidity();
-});
-
-input.addEventListener('input', () => {
-  input.setCustomValidity('');
-  if (archive) suggest();
-});
-input.addEventListener('focus', () => { if (archive) suggest(); });
-input.addEventListener('keydown', event => {
-  if (event.key === 'Escape') { closeSuggestions(); return; }
-  if (!['ArrowUp', 'ArrowDown'].includes(event.key) || suggestions.hidden) return;
-  event.preventDefault();
-  highlight = (highlight === -1 && event.key === 'ArrowUp') ? matches.length - 1 : (highlight + (event.key === 'ArrowDown' ? 1 : -1) + matches.length) % matches.length;
-  [...suggestions.children].forEach((option, index) => option.setAttribute('aria-selected', index === highlight));
-  input.setAttribute('aria-activedescendant', `suggestion-${highlight}`);
-  suggestions.children[highlight].scrollIntoView({ block: 'nearest' });
-});
 document.addEventListener('keydown', event => {
   if (event.key !== '/' || event.altKey || event.ctrlKey || event.metaKey || dialog.open || state.view === 'favorites' || event.target.closest('input, textarea, select, [contenteditable]')) return;
   event.preventDefault();
-  input.focus();
+  $('#champion-input').focus();
 });
 
 async function loadJson(path, cache = 'default') {
@@ -874,10 +901,11 @@ try {
     if (filterSeasons.has(season)) state.seasons.add(season);
   }
 
-  for (const value of params.getAll('champion')) {
-    const requested = normalize(value);
-    const champion = championIds.find(id => normalize(id) === requested || normalize(championName(id)) === requested);
-    if (champion) state.champions.add(champion);
+  for (const [field, selected] of Object.entries(championFilters)) {
+    for (const value of params.getAll(field)) {
+      const id = exactChampion(normalize(value));
+      if (id) selected.add(id);
+    }
   }
   for (const role of params.getAll('role')) if (filterRoles.includes(role)) state.roles.add(role);
   render();

@@ -73,8 +73,8 @@ button, select { color: inherit; }
 .search { display: flex; align-items: center; gap: 12px; position: relative; max-width: 530px; color: var(--muted); padding: 6px 6px 6px 15px; background: #121429; border: 1px solid #63463c; border-radius: 9px; box-shadow: 0 10px 32px #0a091962; }
 .search:focus-within { border-color: var(--brand-orange); }
 .search > button:focus-visible { outline-color: var(--brand-orange); }
-.search input { outline: none; width: 100%; min-width: 0; padding: 3px 0; border: none; background: transparent; color: var(--ink); font-size: 15px; }
-.search input::placeholder { color: #b1b5ce; }
+.search input, .opponent-search input { outline: none; width: 100%; min-width: 0; padding: 3px 0; border: none; background: transparent; color: var(--ink); font-size: 15px; }
+.search input::placeholder, .opponent-search input::placeholder { color: #b1b5ce; }
 .search > svg { flex: none; }
 .search > button, .action-primary { color: #fff; border: 1px solid transparent; border-radius: 6px; font-weight: 700; padding: 9px 16px; white-space: nowrap; }
 .search > button { background: #c34519; }
@@ -98,6 +98,17 @@ button, select { color: inherit; }
 .filter-row { display: grid; grid-template-columns: 76px minmax(0, 1fr); align-items: start; gap: 8px; }
 .filter-label { display: flex; align-items: center; min-height: 36px; color: var(--muted); font-size: 12px; font-weight: 700; }
 .filter-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.opponent-search { position: relative; display: flex; align-self: flex-start; width: min(242px, 100%); min-height: 36px; padding-left: 11px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+.opponent-search:focus-within { border-color: var(--violet); }
+.opponent-search input { font-size: 13px; }
+.opponent-search button { display: grid; place-items: center; flex: none; width: 36px; padding: 0; color: var(--violet); background: transparent; border: 0; border-radius: 5px; }
+.opponent-search button:hover, .opponent-search button:focus-visible { background: #322852; color: var(--ink); }
+.opponent-search .suggestions { border-color: #524678; font-size: 13px; }
+.opponent-search .suggestions li { gap: 6px; padding: 6px; }
+.opponent-search .suggestions li:is(:hover, [aria-selected="true"]) { background: #322852; }
+.opponent-search .suggestions li span:last-child { font-size: 12px; white-space: nowrap; }
+#opponent-strip { flex: 1 1 min-content; }
+#opponent-strip:empty { display: none; }
 .filter-chip { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: #d3d7ee; font-size: 13px; line-height: 1; }
 .filter-chip.champion-chip { padding-left: 5px; }
 .role-filter { justify-content: center; width: 42px; padding: 4px; }
@@ -369,6 +380,7 @@ dialog .toast { position: sticky; bottom: 0; margin-top: 10px; }
   .filter-options { gap: 5px; }
   .filter-chip { font-size: 11px; min-height: 30px; padding-right: 6px; padding-left: 6px; }
   .role-filter { width: 36px; }
+  .opponent-search { width: min(200px, 100%); min-height: 32px; }
   .role-filter .role-icon { width: 21px; height: 21px; }
   .champion-chip .game-icon { width: 19px; height: 19px; }
   .match { grid-template-columns: 26px 52px minmax(0, .72fr) minmax(0, 1fr) 66px; grid-template-areas: "favorite identity identity matchup thumbnail" ". spells items items items"; padding: 7px; font-size: 12px; }
