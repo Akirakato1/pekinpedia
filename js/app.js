@@ -557,17 +557,19 @@ function championBuilds(champion, games) {
 }
 
 let activeBuildChampion;
+let activeFrequency = 'champion';
 const frequencyShare = new Intl.NumberFormat('en', { style: 'percent', maximumFractionDigits: 2 });
 
-function championFrequency(games, expanded) {
+function frequencyList(games, field, expanded) {
   const counts = new Map();
   let total = 0;
-  for (const { champion } of games) {
+  for (const game of games) {
+    const champion = game[field];
     if (!Object.hasOwn(assets.champions, champion)) continue;
     counts.set(champion, (counts.get(champion) ?? 0) + 1);
     total += 1;
   }
-  if (!total) return '<p class="empty">No games with a known champion match these filters.</p>';
+  if (!total) return `<p class="empty">No games with a known ${field} match these filters.</p>`;
 
   const ranked = [...counts].sort(([a, aCount], [b, bCount]) => bCount - aCount || championName(a).localeCompare(championName(b)));
   const maxCount = ranked[0][1];
@@ -579,22 +581,23 @@ function championFrequency(games, expanded) {
     <span class="champion-frequency-track" aria-hidden="true"><span style="width:${count / maxCount * 100}%"></span></span>
   </li>`).join('')}</ol>`;
   const remainder = ranked.slice(visibleCount);
-  const more = remainder.length ? `<details class="champion-frequency-more" ${expanded ? 'open' : ''}>
-    <summary><span>Show ${remainder.length} more</span><span>Show fewer champions</span></summary>${list(remainder)}</details>` : '';
+  const more = remainder.length ? `<details class="champion-frequency-more" data-frequency="${field}" ${expanded ? 'open' : ''}>
+    <summary><span>Show ${remainder.length} more</span><span>Show fewer ${field}s</span></summary>${list(remainder)}</details>` : '';
   return list(ranked.slice(0, visibleCount)) + more;
 }
 
-function renderBuildTabs(panel, champions, games) {
-  panel.innerHTML = `<div class="build-champion-tabs" role="tablist" aria-label="Champion builds">${champions.map((champion, index) => `
+function renderPanelTabs(panel, { label, entries, activeKey, onSelect }) {
+  panel.innerHTML = `<div class="build-champion-tabs" role="tablist" aria-label="${label}">${entries.map(({ title }, index) => `
     <button type="button" class="build-champion-tab" role="tab" id="build-tab-${index}" aria-controls="build-panel-${index}" aria-selected="false" tabindex="-1">
-      ${icon(assets.champions[champion], 19, '', true)}${escape(championName(champion))}</button>`).join('')}</div>
-    ${champions.map((_, index) => `<div class="build-champion-panel" id="build-panel-${index}" role="tabpanel" aria-labelledby="build-tab-${index}" tabindex="0" hidden></div>`).join('')}`;
+      ${title}</button>`).join('')}</div>
+    ${entries.map((_, index) => `<div class="build-champion-panel" id="build-panel-${index}" role="tabpanel" aria-labelledby="build-tab-${index}" tabindex="0" hidden></div>`).join('')}`;
   const tabList = panel.querySelector('.build-champion-tabs');
   const tabs = [...tabList.querySelectorAll('[role="tab"]')];
   const panels = [...panel.querySelectorAll('[role="tabpanel"]')];
 
   function activate(index, focus = false) {
-    activeBuildChampion = champions[index];
+    const entry = entries[index];
+    onSelect(entry.key);
     for (const [tabIndex, tab] of tabs.entries()) {
       const selected = tabIndex === index;
       tab.setAttribute('aria-selected', selected);
@@ -602,7 +605,7 @@ function renderBuildTabs(panel, champions, games) {
       panels[tabIndex].hidden = !selected;
     }
     const active = panels[index];
-    if (!active.hasChildNodes()) active.innerHTML = championBuilds(activeBuildChampion, games.filter(game => game.champion === activeBuildChampion));
+    if (!active.hasChildNodes()) active.innerHTML = entry.content();
     if (focus) tabs[index].focus();
   }
 
@@ -621,22 +624,50 @@ function renderBuildTabs(panel, champions, games) {
     event.preventDefault();
     activate(next, true);
   });
-  activate(Math.max(0, champions.indexOf(activeBuildChampion)));
+  activate(Math.max(0, entries.findIndex(entry => entry.key === activeKey)));
+}
+
+function renderFrequencyTabs(panel, games) {
+  const labels = { champion: 'Champions', opponent: 'Lane opponents' };
+  const expanded = new Set([...panel.querySelectorAll('details[data-frequency][open]')].map(section => section.dataset.frequency));
+  renderPanelTabs(panel, {
+    label: 'Frequency',
+    activeKey: activeFrequency,
+    entries: Object.entries(labels).map(([key, title]) => ({
+      key, title, content: () => frequencyList(games, key, expanded.has(key))
+    })),
+    onSelect(field) {
+      activeFrequency = field;
+      $('#builds-title').textContent = field === 'champion' ? 'Champion frequency' : 'Opponent frequency';
+      $('.build-heading p').textContent = `Share of games with a known ${field}`;
+    }
+  });
 }
 
 function renderBuilds(games) {
   const panel = $('#build-results');
   const champions = [...state.champions];
-  $('#builds-title').textContent = champions.length ? 'Build overview' : 'Champion frequency';
-  $('.build-heading p').textContent = champions.length ? 'Rune pages and finished items' : 'Share of games with a known champion';
+  panel.classList.toggle('frequency-view', !champions.length);
   if (!champions.length) {
     activeBuildChampion = undefined;
-    panel.innerHTML = championFrequency(games, panel.querySelector('.champion-frequency-more')?.open);
-  } else if (champions.length === 1) {
+    return renderFrequencyTabs(panel, games);
+  }
+  $('#builds-title').textContent = 'Build overview';
+  $('.build-heading p').textContent = 'Rune pages and finished items';
+  if (champions.length === 1) {
     [activeBuildChampion] = champions;
     panel.innerHTML = championBuilds(activeBuildChampion, games);
   } else {
-    renderBuildTabs(panel, champions, games);
+    renderPanelTabs(panel, {
+      label: 'Champion builds',
+      activeKey: activeBuildChampion,
+      entries: champions.map(champion => ({
+        key: champion,
+        title: icon(assets.champions[champion], 19, '', true) + escape(championName(champion)),
+        content: () => championBuilds(champion, games.filter(game => game.champion === champion))
+      })),
+      onSelect(champion) { activeBuildChampion = champion; }
+    });
   }
 }
 

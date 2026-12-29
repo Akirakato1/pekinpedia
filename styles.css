@@ -452,6 +452,8 @@ dialog .toast { position: sticky; bottom: 0; margin-top: 10px; }
 #build-results .build-champion-tab { display: inline-flex; flex: none; align-items: center; gap: 5px; min-height: 30px; padding: 3px 7px; border: 1px solid var(--line); border-radius: 5px; background: #191c32; color: var(--muted); font-size: 12px; }
 #build-results .build-champion-tab:is([aria-selected="true"], :hover) { border-color: #7e6ccc; background: #292346; color: var(--ink); }
 #build-results .build-champion-tab:focus-visible { outline-offset: -2px; }
+#build-results.frequency-view .build-champion-tab { flex: 1; justify-content: center; min-height: 34px; font-weight: 700; white-space: nowrap; }
+#build-results.frequency-view .build-champion-panel > .empty { margin: 0; }
 
 .about-main { max-width: 810px; padding-block: 42px 18px; }
 .about-intro { padding: clamp(20px, 5vw, 40px); border: 1px solid #383353; border-radius: var(--radius); background: linear-gradient(120deg, #201b39, #15172b 75%); }
