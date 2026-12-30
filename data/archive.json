@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-29T03:21:30.899Z",
+  "updatedAt": "2026-12-30T05:23:50.157Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,36 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "HqakcEjfQ5I",
+      "title": "Teaching High Elo to never disrespect seeing Nidalee Mid in their games ever again",
+      "publishedAt": "2026-12-30",
+      "publishedTimestamp": "2026-12-30T04:52:00.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "durationSeconds": 3998,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 1157,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 2562,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Nidalee"
+      ],
+      "reviewedGameStarts": [
+        0,
+        1157
+      ]
+    },
     {
       "status": "reviewed",
       "id": "dcpcEJkLtVg",
@@ -117314,6 +117344,174 @@
           "at": 2856,
           "topic": "gameplan",
           "text": "If Aurora can burst you from a brush, push the side wave and wait for her to show up to clear it before you commit."
+        }
+      ]
+    },
+    {
+      "videoId": "HqakcEjfQ5I",
+      "startSeconds": 0,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Yone",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 8,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3175,
+        4646
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          566,
+          642,
+          949
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=HqakcEjfQ5I&t=1153s",
+        "gameplayAt": 0,
+        "laneAt": 102,
+        "scoreboardAt": 1153,
+        "finalHudAt": 1098,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 30 UTC. Nidalee faces Yone mid. The rune overlay at 0:11 and opening Flash and Barrier agree with the match record. Master at 1,018 LP. Both lineups, the 19:00 win, 8/1/8 KDA and all six slots match. KPM's Build timeline confirms participant 3 by PUUID. Sorcerer's Shoes upgraded at purchase at 10:42, after Luden's Echo at 9:26. Doran's Ring was sold and Dark Seal is excluded.",
+        "matchId": "NA1_5708092958",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5708092958",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 1115,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 79,
+          "topic": "laning",
+          "text": "Use human E to heal after trading with Yone. The lower your health, the more it heals, and the attack speed helps you proc Electrocute."
+        },
+        {
+          "at": 251,
+          "topic": "mechanics",
+          "text": "When Yone dives onto you, you can Pounce without a Hunt mark. Swap back to human form at close range for an easier spear."
+        },
+        {
+          "at": 788,
+          "topic": "gameplan",
+          "text": "When Yone roams, track his route and throw your spear from fog of war. It's easier to land than a spear he sees coming in lane."
+        }
+      ]
+    },
+    {
+      "videoId": "HqakcEjfQ5I",
+      "startSeconds": 1157,
+      "champion": "Nidalee",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Katarina",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 12,
+        "deaths": 1,
+        "assists": 8
+      },
+      "runes": {
+        "primaryStyle": 8100,
+        "secondaryStyle": 8200,
+        "primary": [
+          8112,
+          8143,
+          8140,
+          8135
+        ],
+        "secondary": [
+          8233,
+          8236
+        ],
+        "shards": [
+          5005,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        6655,
+        3175,
+        3100,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          537,
+          635,
+          973,
+          1248
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=HqakcEjfQ5I&t=2561s",
+        "gameplayAt": 1158,
+        "laneAt": 1215,
+        "scoreboardAt": 2561,
+        "finalHudAt": 2540,
+        "notes": "Lillia Hoof Pics#NA1 (North America), December 30 UTC. Game 2 starts in the 19:17 chapter, with Flash and Barrier visible at 19:18. Nidalee lanes against Katarina before moving to raptors. Master at 1,043 LP. The 23:42 win, 12/1/8 KDA, both teams and all six slots match DeepLoL and OP.GG. KPM's Build timeline matches participant 8 by PUUID. Sorcerer's Shoes upgraded at purchase at 10:35. Doran's Ring was sold and Dark Seal is excluded. Arena starts at 42:42.",
+        "matchId": "NA1_5708216317",
+        "matchSource": "https://www.deeplol.gg/summoner/na/Lillia%20Hoof%20Pics-NA1/matches/NA1_5708216317",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 2559,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 1299,
+          "topic": "laning",
+          "text": "When Katarina wants to recall, spear the wave from range. Even if you miss her, crashing it forces her to choose between farm and a reset."
+        },
+        {
+          "at": 1347,
+          "topic": "mechanics",
+          "text": "If Katarina hugs a wall, throw your spear down the narrow gap. She has less room to sidestep."
+        },
+        {
+          "at": 1530,
+          "topic": "gameplan",
+          "text": "Leave the enemy blue buff if a kill looks uncertain. Katarina can shove quickly and cost you a full wave while you're away."
         }
       ]
     }
