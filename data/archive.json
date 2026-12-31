@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-30T05:23:50.157Z",
+  "updatedAt": "2026-12-31T06:40:45.943Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,36 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "Lg_-908fuM8",
+      "title": "How I land the MOST INSANE HOOKS on BLITZCRANK to WIN LANE",
+      "publishedAt": "2026-12-31",
+      "publishedTimestamp": "2026-12-31T04:36:25.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2112,
+          "label": "Game 2 (Would usually scrap this)"
+        },
+        {
+          "seconds": 3999,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Blitzcrank"
+      ],
+      "durationSeconds": 5555,
+      "reviewedGameStarts": [
+        0,
+        2112
+      ]
+    },
     {
       "status": "reviewed",
       "id": "HqakcEjfQ5I",
@@ -117512,6 +117542,180 @@
           "at": 1530,
           "topic": "gameplan",
           "text": "Leave the enemy blue buff if a kill looks uncertain. Katarina can shove quickly and cost you a full wave while you're away."
+        }
+      ]
+    },
+    {
+      "videoId": "Lg_-908fuM8",
+      "startSeconds": 0,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Nautilus",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 1,
+        "deaths": 2,
+        "assists": 17
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8351,
+          8306,
+          8345,
+          8347
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8473,
+          8242
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3009,
+        3869,
+        2065,
+        3742
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          292,
+          825,
+          931,
+          1729
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Lg_-908fuM8&t=2109s",
+        "gameplayAt": 0,
+        "laneAt": 100,
+        "scoreboardAt": 2109,
+        "finalHudAt": 2078,
+        "notes": "Lillia Hoof Pics#NA1 (North America), Dec 31 UTC. Blitzcrank supports Katarina against Nautilus and Kennen. The opening Flash and Ignite and rune overlay at 0:06 agree with DeepLoL. Both lineups, 35:11 win, 1/2/17 and all six slots match. The client shows Master 1,028 LP and the game ID at 35:10. KPM's timeline matches participant 10 by PUUID. Celestial Opposition was selected at 13:45 in game after the ward quest at 13:37. Dark Seal and Lost Chapter excluded.",
+        "matchId": "NA1_5708784654",
+        "matchSource": "https://www.deeplol.gg/summoner/na/Lillia%20Hoof%20Pics-NA1/matches/NA1_5708784654",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 2102,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 59,
+          "topic": "laning",
+          "text": "Aim Q just past the edge of the minion wave. A champion’s larger hitbox can stick out far enough for the hook to catch them."
+        },
+        {
+          "at": 678,
+          "topic": "mechanics",
+          "text": "Watch Nautilus near walls. If his anchor catches terrain as your hook lands, he can pull himself back out."
+        },
+        {
+          "at": 1118,
+          "topic": "gameplan",
+          "text": "If you keep getting picked off before fights, take vision around dragon early and hook from a cleared brush as enemies walk in."
+        }
+      ]
+    },
+    {
+      "videoId": "Lg_-908fuM8",
+      "startSeconds": 2112,
+      "champion": "Blitzcrank",
+      "lane": "bot",
+      "role": "support",
+      "opponent": "Camille",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 10,
+        "deaths": 6,
+        "assists": 11
+      },
+      "runes": {
+        "primaryStyle": 8300,
+        "primary": [
+          8351,
+          8306,
+          8345,
+          8347
+        ],
+        "secondaryStyle": 8400,
+        "secondary": [
+          8473,
+          8242
+        ],
+        "shards": [
+          5007,
+          5001,
+          5001
+        ]
+      },
+      "items": [
+        3009,
+        2065,
+        3869,
+        3118,
+        3100,
+        3041
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        14
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          442,
+          850,
+          975,
+          1303,
+          1789,
+          1799
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Lg_-908fuM8&t=3998s",
+        "gameplayAt": 2113,
+        "laneAt": 2207,
+        "scoreboardAt": 3998,
+        "finalHudAt": 3974,
+        "notes": "Lillia Hoof Pics#NA1 (North America), Dec 23 UTC. Blitzcrank supports Zed against Camille and Akali with Flash and Ignite. The client shows Master 492 LP. Both teams, the 31:37 loss, 10/6/11 and all six slots match KPM and DeepLoL. KPM's timeline matches participant 5 by PUUID. Celestial Opposition was selected at 16:15 in game. The undone Blasting Wand was later repurchased for Malignance. Lich Bane preceded the Dark Seal upgrade to Mejai's. Arena follows at 1:06:39.",
+        "matchId": "NA1_5704342865",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5704342865",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 3994,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 2172,
+          "topic": "mechanics",
+          "text": "When Camille fires E at a wall, try aiming Q at her anchor point right away. If she dives you, she’ll dash straight toward the hook."
+        },
+        {
+          "at": 2275,
+          "topic": "laning",
+          "text": "Before pulling Camille in, check Zed’s energy and shadow. Wait until he has both so he can follow up."
+        },
+        {
+          "at": 3195,
+          "topic": "gameplan",
+          "text": "Once your team secures dragon, protect your shutdown. If you’re low and get caught, spend Flash to escape instead of trading your bounty."
         }
       ]
     }
