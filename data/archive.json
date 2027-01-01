@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2026-12-31T06:40:45.943Z",
+  "updatedAt": "2027-01-01T04:25:04.465Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,36 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "Ix83UMqhsa8",
+      "title": "No one expects Seraphine Mid in High Elo to be able to carry. But she can.",
+      "publishedAt": "2027-01-01",
+      "publishedTimestamp": "2027-01-01T03:27:52.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "durationSeconds": 5193,
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Game 1"
+        },
+        {
+          "seconds": 2082,
+          "label": "Game 2"
+        },
+        {
+          "seconds": 3867,
+          "label": "Arena"
+        }
+      ],
+      "champions": [
+        "Seraphine"
+      ],
+      "reviewedGameStarts": [
+        0,
+        2082
+      ]
+    },
     {
       "status": "reviewed",
       "id": "Lg_-908fuM8",
@@ -117716,6 +117746,180 @@
           "at": 3195,
           "topic": "gameplan",
           "text": "Once your team secures dragon, protect your shutdown. If you’re low and get caught, spend Flash to escape instead of trading your bounty."
+        }
+      ]
+    },
+    {
+      "videoId": "Ix83UMqhsa8",
+      "startSeconds": 0,
+      "champion": "Seraphine",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Mel",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 5,
+        "deaths": 1,
+        "assists": 24
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        2503,
+        3175,
+        3040,
+        3116,
+        3089
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          547,
+          694,
+          983,
+          1366,
+          1798
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ix83UMqhsa8&t=2081s",
+        "gameplayAt": 0,
+        "laneAt": 90,
+        "scoreboardAt": 2081,
+        "finalHudAt": 2033,
+        "notes": "Lillia Hoof Pics#NA1 (North America), Dec 31 UTC. Seraphine lanes mid against Mel. The 0:04 rune overlay, Flash and Teleport, both lineups, 34:33 win, 5/1/24 and six slots agree with KPM and DeepLoL. The profile shows the Master crest. KPM's timeline identifies participant 8 by PUUID. Spellslinger's Shoes replaced Sorcerer's Shoes at purchase. Seraph's Embrace uses Archangel's Staff completion at 16:23. Dark Seal excluded.",
+        "matchId": "NA1_5709267625",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5709267625",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 2045,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 482,
+          "topic": "laning",
+          "text": "If Mel’s reflect might be back up, save R. When Leona lands her stun, follow with Q to finish the gank."
+        },
+        {
+          "at": 908,
+          "topic": "gameplan",
+          "text": "Fight in narrow corridors where enemies bunch up. Keep E ready after the charm so R, E and Q can all hit the same group."
+        },
+        {
+          "at": 1093,
+          "topic": "mechanics",
+          "text": "Aim R through allies and the enemy frontline. Each champion extends its range, letting you force Kai’Sa’s Cleanse from far back."
+        }
+      ]
+    },
+    {
+      "videoId": "Ix83UMqhsa8",
+      "startSeconds": 2082,
+      "champion": "Seraphine",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Taliyah",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 6,
+        "deaths": 5,
+        "assists": 6
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8214,
+          8226,
+          8210,
+          8236
+        ],
+        "secondaryStyle": 8000,
+        "secondary": [
+          9105,
+          8017
+        ],
+        "shards": [
+          5007,
+          5008,
+          5011
+        ]
+      },
+      "items": [
+        2503,
+        3171,
+        3116,
+        4005,
+        4645
+      ],
+      "result": "loss",
+      "summonerSpells": [
+        4,
+        12
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          531,
+          612,
+          1042,
+          1340,
+          1757
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=Ix83UMqhsa8&t=3865s",
+        "gameplayAt": 2082,
+        "laneAt": 2172,
+        "scoreboardAt": 3865,
+        "finalHudAt": 3842,
+        "notes": "Lillia Hoof Pics#NA1 (North America), started Dec 31 UTC. Seraphine lanes mid against Taliyah. Flash and Teleport, both teams, 29:56 loss, 6/5/6 and all six slots match DeepLoL. The client shows Master 1,026 LP. KPM's timeline identifies participant 3 by PUUID. Ionian Boots of Lucidity completed at 10:12 and upgraded to Crimson Lucidity at 12:31. Slot six is empty. Arena follows at 1:04:27.",
+        "matchId": "NA1_5709324136",
+        "matchSource": "https://www.deeplol.gg/summoner/na/Lillia%20Hoof%20Pics-NA1/matches/NA1_5709324136",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 3859,
+        "runeSource": "match-record"
+      },
+      "tips": [
+        {
+          "at": 2110,
+          "topic": "laning",
+          "text": "Against Taliyah’s fast push, hold Q until it kills the casters. Poking too early leaves them awkward to last-hit under your turret."
+        },
+        {
+          "at": 2503,
+          "topic": "mechanics",
+          "text": "When you Flash into Q range, keep E ready. If Taliyah sidesteps Q, aim E into her dodge."
+        },
+        {
+          "at": 2898,
+          "topic": "gameplan",
+          "text": "Against a fed Mundo, build for crowd control and peel for Jinx. Let her handle his health bar while you keep him off her."
         }
       ]
     }
