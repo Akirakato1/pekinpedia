@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2027-01-02T05:23:16.821Z",
+  "updatedAt": "2027-01-02T06:20:41.119Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -118014,7 +118014,24 @@
         "rankSource": "footage",
         "rankAt": 1697,
         "runeSource": "match-record"
-      }
+      },
+      "tips": [
+        {
+          "at": 32,
+          "topic": "laning",
+          "text": "Start W against Fizz to drain him when he steps into melee range. Start E if you want to poke from farther away."
+        },
+        {
+          "at": 179,
+          "topic": "mechanics",
+          "text": "After R fears enemies from fog, press Q, silence with E, then drain. The more health they lose during R, the harder the last tick of W hits."
+        },
+        {
+          "at": 1613,
+          "topic": "gameplan",
+          "text": "If killing Naafiri wins the fight, use R on her alone. Waiting for several enemies to group can cost you the pick."
+        }
+      ]
     }
   ]
 }
