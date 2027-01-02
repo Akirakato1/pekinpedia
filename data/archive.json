@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "from": "2025-01-01",
-  "updatedAt": "2027-01-01T04:25:04.465Z",
+  "updatedAt": "2027-01-02T05:23:16.821Z",
   "catalogSource": "https://www.youtube.com/@PekinWoof/videos",
   "channels": [
     {
@@ -10,6 +10,31 @@
     }
   ],
   "videos": [
+    {
+      "status": "reviewed",
+      "id": "HSFZQikwQp0",
+      "title": "FIDDLE MID is STILL SO STRONG for CARRYING. Not ONLY with ultimate too. Drain DESTROYS MELEES",
+      "publishedAt": "2027-01-02",
+      "publishedTimestamp": "2027-01-02T05:16:44.000Z",
+      "channelId": "UCP9q8DRbsTDPhU4E0R3-1rA",
+      "chapters": [
+        {
+          "seconds": 0,
+          "label": "Fid Mid"
+        },
+        {
+          "seconds": 1703,
+          "label": "Arena"
+        }
+      ],
+      "durationSeconds": 3373,
+      "champions": [
+        "Fiddlesticks"
+      ],
+      "reviewedGameStarts": [
+        0
+      ]
+    },
     {
       "status": "reviewed",
       "id": "Ix83UMqhsa8",
@@ -117922,6 +117947,74 @@
           "text": "Against a fed Mundo, build for crowd control and peel for Jinx. Let her handle his health bar while you keep him off her."
         }
       ]
+    },
+    {
+      "videoId": "HSFZQikwQp0",
+      "startSeconds": 0,
+      "champion": "Fiddlesticks",
+      "lane": "mid",
+      "role": "mid",
+      "opponent": "Fizz",
+      "patch": "16.24.1",
+      "kda": {
+        "kills": 9,
+        "deaths": 6,
+        "assists": 9
+      },
+      "runes": {
+        "primaryStyle": 8200,
+        "primary": [
+          8229,
+          8226,
+          8210,
+          8237
+        ],
+        "secondaryStyle": 8100,
+        "secondary": [
+          8126,
+          8106
+        ],
+        "shards": [
+          5007,
+          5008,
+          5001
+        ]
+      },
+      "items": [
+        3118,
+        3175,
+        3157,
+        4645
+      ],
+      "result": "win",
+      "summonerSpells": [
+        4,
+        21
+      ],
+      "rank": "master",
+      "evidence": {
+        "itemOrderSource": "match-timeline",
+        "itemOrderSeconds": [
+          682,
+          876,
+          1219,
+          1439
+        ],
+        "kind": "scoreboard",
+        "label": "Final scoreboard",
+        "source": "https://www.youtube.com/watch?v=HSFZQikwQp0&t=1702s",
+        "gameplayAt": 0,
+        "laneAt": 90,
+        "scoreboardAt": 1702,
+        "finalHudAt": 1669,
+        "notes": "Lillia Hoof Pics#NA1 (North America), Jan 2 UTC. Fiddlesticks lanes mid against Fizz. The 0:04 rune overlay, Flash and Barrier, both teams, 28:28 win, 9/6/9 and all six slots agree with KPM and DeepLoL. The client shows Master 1,049 LP. KPM's timeline identifies participant 8 by PUUID. Sorcerer's Shoes upgraded immediately to Spellslinger's Shoes at 14:36 after the mid quest. Dark Seal and the effigy are excluded. Slot six is empty. Arena follows at 28:23.",
+        "matchId": "NA1_5710030227",
+        "matchSource": "https://kpm.gg/lol/na/Lillia%20Hoof%20Pics-NA1?match=NA1_5710030227",
+        "summonerSpellsSource": "match-record",
+        "rankSource": "footage",
+        "rankAt": 1697,
+        "runeSource": "match-record"
+      }
     }
   ]
 }
